@@ -1,0 +1,15 @@
+{
+  "seq": 16,
+  "source_pdf": "book_full",
+  "source_page": 17,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 21,
+  "running_header": null,
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

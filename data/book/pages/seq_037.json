@@ -1,0 +1,17 @@
+{
+  "seq": 37,
+  "source_pdf": "book_full",
+  "source_page": 38,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": 35,
+  "running_header": null,
+  "chapter_marker": 3,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "MAHĀBHĀRATA - WHATS AND WHAT NOTS"
+  ],
+  "text": "An Itihāsa is an effort to convey the universal truth as stories related to humans and non-humans. Mahābhārata, one of the greatest Itihāsa composed by Veda Vyāsa, aims to express and narrate eternal truths on human nature. It touches upon various aspects like how truth can be experienced, communicated, understood, and verified. Such truths are derived from thousands of years of observation, study, and analysis by Ṛṣis and other dedicated scholars. The Ṛṣis are often called ‘Mantra dṛṣṭākkal’. ‘Dṛṣṭākkal’ means one who has experienced it. They are not the creators of aphorisms. These truths are verbal expressions of what they have experienced and understood in their meditations. All the aphorisms expressed by the great Ṛṣis based on their experiences have been combined, classified, and edited by the great sage named Kṛṣṇa Dvaipāyana. Since he edited it, he came to be known as the editor of the Vedas or Veda",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

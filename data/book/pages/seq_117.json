@@ -1,0 +1,17 @@
+{
+  "seq": 117,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 68,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 10,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "MAHĀBHĀRATA IN ADAGES"
+  ],
+  "text": "Chapter 10\n\nMAHĀBHĀRATA IN ADAGES\n\n\"Even if you don't know the first thing about the Mahābhārata, chances are you've still used a phrase or two that came straight from its storyline. Breaking cultural and linguistic boundaries, this poetic work has seeped into the collective psyche of an entire civilization. The ripples of the itihasa have spread out even into the most mundane aspects of our lives.\"",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

@@ -1,0 +1,18 @@
+{
+  "seq": 106,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 57,
+  "model": "gemini-flash-lite-latest",
+  "status": "ok",
+  "book_page": 110,
+  "running_header": "Kingship and Polity Acumen",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "\"Whatever is found in Mahābhārata about Dharma, Artha,\nKāma and Mokṣa, maybe found anywhere else.\n\nBut, of these whatever is not in this Itihāsa, cannot be\nfound elsewhere.\"\n\nMahābhārata 01.56.33\n\nLet us look for laws and policies from Mahābhārata,\nworth emulating today. The module explores why ideas on\ngovernance suggested by Mahābhārata need to be taken up",
+  "sanskrit_slokas": [
+    "धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ\nयदिहास्ति तदന്യत्र यन्नेहास्ति न तत्कचित्",
+    "dharme cārthe ca kāme ca mokṣe ca bharatarṣabha\nyadihāsti tadanyatra yannehāsti na tatkvacit"
+  ],
+  "footnotes": []
+}

@@ -1,0 +1,143 @@
+{
+  "total_pages": 181,
+  "ok_pages": 181,
+  "error_pages": 0,
+  "total_words": 34870,
+  "chapters": {
+    "1": {
+      "title": "A Preamble to the Grand Itihāsa",
+      "pages": 15,
+      "page_range": [
+        3,
+        15
+      ],
+      "words": 3021
+    },
+    "2": {
+      "title": "Mahābhārata: A Brief Summary",
+      "pages": 16,
+      "page_range": [
+        19,
+        32
+      ],
+      "words": 3653
+    },
+    "3": {
+      "title": "Mahābhārata: What's and What Nots",
+      "pages": 6,
+      "page_range": [
+        35,
+        39
+      ],
+      "words": 1147
+    },
+    "4": {
+      "title": "Dharmic Insights of a Butcher",
+      "pages": 6,
+      "page_range": [
+        43,
+        49
+      ],
+      "words": 1275
+    },
+    "5": {
+      "title": "The Unbroken Legacy",
+      "pages": 16,
+      "page_range": [
+        51,
+        66
+      ],
+      "words": 2438
+    },
+    "6": {
+      "title": "A Timeless Itihāsa for Timely Needs",
+      "pages": 12,
+      "page_range": [
+        69,
+        80
+      ],
+      "words": 2624
+    },
+    "7": {
+      "title": "Pratijñā",
+      "pages": 12,
+      "page_range": [
+        83,
+        94
+      ],
+      "words": 2658
+    },
+    "8": {
+      "title": "Karṇa: The Maestro Who Went Wide of the Mark",
+      "pages": 10,
+      "page_range": [
+        97,
+        106
+      ],
+      "words": 2036
+    },
+    "9": {
+      "title": "Kingship and Polity Acumen",
+      "pages": 12,
+      "page_range": [
+        109,
+        120
+      ],
+      "words": 2394
+    },
+    "10": {
+      "title": "Mahābhārata in Adages",
+      "pages": 12,
+      "page_range": [
+        123,
+        134
+      ],
+      "words": 2303
+    },
+    "11": {
+      "title": "Popular Regional Tales",
+      "pages": 12,
+      "page_range": [
+        137,
+        147
+      ],
+      "words": 2595
+    },
+    "12": {
+      "title": "Strategical Silhouette of an Extraordinary Peace Mission",
+      "pages": 12,
+      "page_range": [
+        151,
+        162
+      ],
+      "words": 2453
+    },
+    "13": {
+      "title": "Yājñasenī: A Woman from Fire",
+      "pages": 7,
+      "page_range": [
+        166,
+        172
+      ],
+      "words": 1700
+    },
+    "14": {
+      "title": "Death and Deathlessness",
+      "pages": 10,
+      "page_range": [
+        175,
+        184
+      ],
+      "words": 2466
+    },
+    "15": {
+      "title": "The Goal of Life",
+      "pages": 7,
+      "page_range": [
+        187,
+        193
+      ],
+      "words": 1548
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "seq": 17,
+  "source_pdf": "book_full",
+  "source_page": 18,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 2,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "MAHĀBHĀRATA - A BRIEF SUMMARY"
+  ],
+  "text": "Chapter 2\n\nMAHĀBHĀRATA -\nA BRIEF SUMMARY\n\nThe web of a complex plot is aesthetically woven\nby the Itihāsa author Maharṣi Vyāsa.\n\nBut what is the main thread that ties it all\ntogether? Let's find out.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

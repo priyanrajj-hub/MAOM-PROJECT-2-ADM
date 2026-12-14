@@ -1,439 +1,579 @@
 {
   "chapter": 9,
+  "theme": "Kingship and Polity Acumen",
+  "domain": "Statecraft & Polity",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q-9-1-0-326a",
+      "id": "ch09-q01",
       "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Statecraft & Polity",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Vairagya manifest?",
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 111,
+      "source_quote": "There is no kingdom nor any king, no lawbreaker nor any magistrate to administer a penalty to the wrongdoer.",
+      "stem": "According to Bhīṣma's exposition on the ideal republic in Śānti Parva, what is the primary mechanism by which order is maintained?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The absolute authority of the monarch",
+        "The fear of punishment from the state",
+        "Strict enforcement of penal codes by magistrates",
+        "People protect each other by virtue of Dharma"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "People protect each other by virtue of Dharma",
+      "explanation": "Bhīṣma states that in an ideal republic, there is no king or magistrate because people protect each other through Dharma (p. 111). The other options describe conventional state structures, which Bhīṣma explicitly says are absent in this ideal state.",
+      "verified": true
     },
     {
-      "id": "q-9-1-1-21fa",
+      "id": "ch09-q02",
       "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Statecraft & Polity",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Purusha manifest?",
+      "section": "The Nature of Jurisdiction",
+      "book_page": 115,
+      "source_quote": "Unless there is a disaster, no one should ever beg. However, if there is a disaster, one can beg from others.",
+      "stem": "What is the Mahābhārata's stance on begging within a kingdom?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Begging is a noble profession and should be encouraged",
+        "The king should provide a daily allowance for all beggars",
+        "No one should beg unless there is a disaster",
+        "Begging is strictly forbidden under all circumstances"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "No one should beg unless there is a disaster",
+      "explanation": "Bhīṣma insists that there should be no beggars in the kingdom, allowing it only in the event of a disaster (p. 115). The other options either encourage or completely ban it without the disaster exception.",
+      "verified": true
     },
     {
-      "id": "q-9-1-2-d30c",
+      "id": "ch09-q03",
       "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Statecraft & Polity",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Prakriti manifest?",
+      "section": "Conclusion",
+      "book_page": 119,
+      "source_quote": "You should not entertain any doubt about whether Time is instrumental in the creation of a king or the king responsible for the present day (Time). The king causes the present situation (Time).",
+      "stem": "What does Bhīṣma advise Yudhiṣṭhira regarding the relationship between the King and Time?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The king should wait for the right time to act",
+        "The king is responsible for creating the present situation (Time)",
+        "Time is the only factor that determines the fate of a nation",
+        "Time and the king are completely independent of each other"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The king is responsible for creating the present situation (Time)",
+      "explanation": "Bhīṣma clarifies that the king is the cause of the present age, not a passive observer of Time (p. 119). The other options suggest a passive or deterministic view that the text explicitly refutes.",
+      "verified": true
     },
     {
-      "id": "q-9-2-0-1a24",
+      "id": "ch09-q04",
       "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-2-1-4e9c",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Ahankara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-2-2-3b56",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Jnana manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-3-0-0908",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-3-1-f4f5",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Brahman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-3-2-439d",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Prakriti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-4-0-7479",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Yoga manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-4-1-7e16",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-4-2-3160",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Prakriti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-5-0-d85e",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Ahankara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-5-1-212e",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-9-5-2-a328",
-      "chapter": 9,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Fall of Bhishma, how does Brahman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 9, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-ch9-1",
-      "chapter": 9,
-      "section": "B. Ideal republic and Dharma",
-      "concept_id": "dharma_etymology",
+      "domain": "Statecraft & Polity",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "According to Mahābhārata 12.110.11, the word 'Dharma' is derived from which Sanskrit verbal root?",
-      "stem_variants": [
-        "From which root does the term 'Dharma' originate as cited in Śānti Parva 12.110.11?"
-      ],
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 111,
+      "source_quote": "There is no kingdom nor any king, no lawbreaker nor any magistrate to administer a penalty to the wrongdoer.",
+      "stem": "According to Bhīṣma’s description of an ideal republic in Śānti Parva, what is the primary mechanism that keeps society safe?",
       "options": [
-        "dhṛ (meaning to hold, bear, or uphold)",
-        "dhyai (meaning to meditate or contemplate)",
-        "dhāv (meaning to run or cleanse)",
-        "dā (meaning to give or bestow)"
+        "People protect each other by virtue of Dharma",
+        "The absolute authority of the monarch",
+        "The presence of a standing army",
+        "Strict enforcement of penal codes"
       ],
-      "distractor_pool": [
-        "kṛ (meaning to act or create)",
-        "śru (meaning to hear or learn)"
-      ],
-      "answer": "dhṛ (meaning to hold, bear, or uphold)",
-      "accepted_answers": [
-        "dhṛ (meaning to hold, bear, or uphold)",
-        "dhṛ"
-      ],
-      "explanation": "In Śānti Parva 12.110.11, Dharma is explicitly derived from the verbal root 'dhṛ' (dhāraṇe), signifying that which upholds, sustains, and holds society together.",
-      "page_ref": "Book pages 109-110",
-      "source_quote": "Dharma is defined (12.110.11) as that which upholds the people, from the root dhṛ, 'to uphold'.",
-      "tags": [
-        "dharma",
-        "etymology",
-        "shanti-parva"
-      ],
-      "angle": "factual"
+      "answer": "People protect each other by virtue of Dharma",
+      "explanation": "Bhīṣma explains that in an ideal republic, there is no king or magistrate because people uphold Dharma themselves (p. 111). The other options describe conventional state structures that Bhīṣma explicitly says are absent in this ideal state.",
+      "verified": true
     },
     {
-      "id": "q-ch9-2",
+      "id": "ch09-q05",
       "chapter": 9,
-      "section": "C. Administration and spies",
-      "concept_id": "administrative_hierarchy",
+      "domain": "Statecraft & Polity",
+      "difficulty": 1,
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 112,
+      "source_quote": "One must appoint a headman for every village, then one for ten villages, one for twenty, one for one hundred, and one for one thousand.",
+      "stem": "What is the administrative hierarchy recommended by Bhīṣma for protecting the kingdom?",
+      "options": [
+        "1, 10, 20, 100, 1000",
+        "1, 10, 50, 100, 500",
+        "1, 5, 10, 50, 100",
+        "1, 2, 4, 8, 16"
+      ],
+      "answer": "1, 10, 20, 100, 1000",
+      "explanation": "The text explicitly lists the hierarchy as a headman for one, ten, twenty, one hundred, and one thousand villages (p. 112). The other options are incorrect sequences.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q06",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In Bhīṣma's administrative model for the kingdom, what is the precise ascending order of village groupings overseen by appointed heads?",
-      "stem_variants": [
-        "Which sequence correctly outlines Bhīṣma's village administration tiers?"
-      ],
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 111,
+      "source_quote": "The word ‘Dharma’ is derived from the root word ‘dhṛ-dhāraṇe’, which means to uphold.",
+      "stem": "What is the etymological root and meaning of the word 'Dharma' as presented in the text?",
       "options": [
-        "1, 10, 20, 100, 1000 villages",
-        "1, 5, 25, 50, 100 villages",
-        "1, 10, 50, 100, 500 villages",
-        "1, 12, 24, 120, 1200 villages"
+        "‘dhāra-dharma’, which means to judge",
+        "‘dhṛ-dhāraṇe’, which means to uphold",
+        "‘dhṛ-dharma’, which means to punish",
+        "‘dharma-dhṛti’, which means to rule"
       ],
-      "distractor_pool": [
-        "1, 8, 16, 64, 256 villages",
-        "1, 10, 100, 1000, 10000 villages"
-      ],
-      "answer": "1, 10, 20, 100, 1000 villages",
-      "accepted_answers": [
-        "1, 10, 20, 100, 1000 villages"
-      ],
-      "explanation": "Bhīṣma prescribes an administrative hierarchy consisting of a head for a single village, then tiers for 10, 20, 100, and 1,000 villages, each tier reporting upward.",
-      "page_ref": "Book page 110",
-      "source_quote": "Bhīṣma recommends a head for every village, one for ten villages, then twenty, hundred and thousand, each reporting upward...",
-      "tags": [
-        "administration",
-        "polity",
-        "bhisma"
-      ],
-      "angle": "structural"
+      "answer": "‘dhṛ-dhāraṇe’, which means to uphold",
+      "explanation": "The text explicitly defines Dharma as derived from the root 'dhṛ-dhāraṇe', meaning to uphold (p. 111). The other options are incorrect linguistic fabrications not found in the source.",
+      "verified": true
     },
     {
-      "id": "q-ch9-3",
+      "id": "ch09-q07",
       "chapter": 9,
-      "section": "C. Administration and spies",
-      "concept_id": "tirthas_intelligence",
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "Mahābhārata’s Economic Thought",
+      "book_page": 113,
+      "source_quote": "He must glance towards the production and expenses of artisans, to ensure that they have a good living and the craft flourishes.",
+      "stem": "According to Bhīṣma, what is the role of the town supervisor regarding artisans?",
+      "options": [
+        "To force them to work for the state without pay",
+        "To limit their production to prevent market saturation",
+        "To tax them at the highest possible rate",
+        "To ensure they have a good living and the craft flourishes"
+      ],
+      "answer": "To ensure they have a good living and the craft flourishes",
+      "explanation": "Bhīṣma instructs that the supervisor must monitor artisans to ensure they live well and their craft flourishes (p. 113). The other options suggest exploitation, which contradicts the text's focus on prosperity.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q08",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "The Nature of Jurisdiction",
+      "book_page": 115,
+      "source_quote": "Drinking houses, prostitutes, pimps, gamblers and others who are like them must all be controlled. They can cause injury to the kingdom.",
+      "stem": "Which groups does Bhīṣma explicitly warn Yudhiṣṭhira to control to prevent injury to the kingdom?",
+      "options": [
+        "Foreign diplomats and royal advisors",
+        "Drinking houses, prostitutes, pimps, and gamblers",
+        "Teachers and students of the Vedas",
+        "Farmers, artisans, and traders"
+      ],
+      "answer": "Drinking houses, prostitutes, pimps, and gamblers",
+      "explanation": "Bhīṣma lists these specific groups as potential sources of injury to the kingdom that must be controlled (p. 114-115). The other options are productive members of society.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q09",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "Janaka and the Brāhmaṇa",
+      "book_page": 117,
+      "source_quote": "As a punishment for the crime committed by a Brāhmaṇa, King Janaka asked him to leave his country and live elsewhere.",
+      "stem": "What was the initial punishment King Janaka imposed on the Brāhmaṇa?",
+      "options": [
+        "Public humiliation",
+        "Exile from the country",
+        "Imprisonment for life",
+        "A heavy financial fine"
+      ],
+      "answer": "Exile from the country",
+      "explanation": "The text states that Janaka asked the Brāhmaṇa to leave his country and live elsewhere as punishment (p. 117). The other options are not mentioned as the punishment.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q10",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "The Nature of Jurisdiction",
+      "book_page": 115,
+      "source_quote": "From Cāṇakya to Śrī Rāmakṛṣṇa Paramahaṃsa, from Samarth Rāmdās to Thāthāchariar, from Vidyāraṇya Swāmi to Mātā Amritānandamayī Devī all of them have given valuable advice to different rulers.",
+      "stem": "Which of the following figures is mentioned as having provided valuable advice to rulers in the Indian tradition?",
+      "options": [
+        "Macaulay",
+        "Mātā Amritānandamayī Devī",
+        "Simon Kuznets",
+        "Milton Friedman"
+      ],
+      "answer": "Mātā Amritānandamayī Devī",
+      "explanation": "The text lists Mātā Amritānandamayī Devī among the sages and leaders who have advised rulers (p. 115). The others are either economists or historical figures mentioned in different contexts.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q11",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 111,
+      "source_quote": "The word ‘Dharma’ is derived from the root word ‘dhṛ-dhāraṇe’, which means to uphold.",
+      "stem": "What is the etymological root and meaning of the word 'Dharma' as provided in the text?",
+      "options": [
+        "‘dharma-dhṛ’, meaning to punish",
+        "‘dha-dharma’, meaning to rule",
+        "‘dhāra-ṇa’, meaning to collect",
+        "‘dhṛ-dhāraṇe’, meaning to uphold"
+      ],
+      "answer": "‘dhṛ-dhāraṇe’, meaning to uphold",
+      "explanation": "The text explicitly states that Dharma is derived from the root 'dhṛ-dhāraṇe', which means to uphold (p. 111). The other options are incorrect derivations not mentioned in the source.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q12",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the Sabhā Parva, what protocol does Sage Nārada recommend to Yudhiṣṭhira regarding intelligence gathering on the 'tīrthas' (key state offices)?",
-      "stem_variants": [
-        "How should intelligence operatives be organized and distributed across the tīrthas according to Nārada?"
-      ],
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 112,
+      "source_quote": "One must appoint a headman for every village, then one for ten villages, one for twenty, one for one hundred, and one for one thousand.",
+      "stem": "What is the hierarchical administrative structure recommended by Bhīṣma for protecting a kingdom?",
       "options": [
-        "Deploy triads of mutually unacquainted spies to monitor 18 tīrthas of the adversary and 15 of one's own domain",
-        "Deploy pairs of related spies to monitor 15 tīrthas of the adversary and 18 of one's own domain",
-        "Assign four rotating spies to each of the 33 internal tīrthas without monitoring foreign courts",
-        "Use single undercover ascetics to inspect 12 ministerial tīrthas in both allied and enemy territories"
+        "A decentralized system of village heads for 1, 10, 20, 100, and 1000 units",
+        "A centralized bureaucracy reporting to a single minister",
+        "A military-led governance system for every district",
+        "A council of elders for every thousand villages"
       ],
-      "distractor_pool": [
-        "Deploy triads of spies to monitor all 33 tīrthas strictly within the capital",
-        "Appoint five overt ambassadors across 18 foreign ministries"
-      ],
-      "answer": "Deploy triads of mutually unacquainted spies to monitor 18 tīrthas of the adversary and 15 of one's own domain",
-      "accepted_answers": [
-        "Deploy triads of mutually unacquainted spies to monitor 18 tīrthas of the adversary and 15 of one's own domain"
-      ],
-      "explanation": "Nārada asks Yudhiṣṭhira if he employs groups of three spies, unknown to one another, to inspect the eighteen tīrthas on the enemy's side and fifteen tīrthas within his own administration.",
-      "page_ref": "Book page 111",
-      "source_quote": "Nārada asks Yudhiṣṭhira whether he uses groups of three spies unknown to each other to learn about the eighteen tīrthas... on the other side and fifteen on his own.",
-      "tags": [
-        "intelligence",
-        "narada",
-        "sabha-parva",
-        "espionage"
-      ],
-      "angle": "analytical"
+      "answer": "A decentralized system of village heads for 1, 10, 20, 100, and 1000 units",
+      "explanation": "Bhīṣma advises a specific hierarchy of headmen for 1, 10, 20, 100, and 1000 villages to ensure reporting and protection (p. 112). The other options misrepresent the specific numerical hierarchy provided.",
+      "verified": true
     },
     {
-      "id": "q-ch9-4",
+      "id": "ch09-q13",
       "chapter": 9,
-      "section": "F. Misplaced compassion",
-      "concept_id": "strategic_retaliation",
+      "domain": "Statecraft & Polity",
+      "difficulty": 3,
+      "section": "Mahābhārata’s Economic Thought",
+      "book_page": 114,
+      "source_quote": "Do you pay wages to your soldiers in advance? O’ scorcher of enemies! Do you distribute riches from the enemy kingdom among the chiefs of your army?",
+      "stem": "Which of the following is a question Maharṣi Nārada asks Yudhiṣṭhira regarding the management of wealth and soldiers?",
+      "options": [
+        "Do you consult the merchants before spending?",
+        "Do you keep all enemy spoils for the royal treasury?",
+        "Do you invest state wealth in foreign markets?",
+        "Do you pay wages to your soldiers in advance?"
+      ],
+      "answer": "Do you pay wages to your soldiers in advance?",
+      "explanation": "Nārada specifically asks if soldiers are paid in advance and if spoils are distributed among army chiefs (p. 114). The other options are not mentioned in this specific dialogue.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q14",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 3,
+      "section": "Misplaced Compassion",
+      "book_page": 116,
+      "source_quote": "Oh Rādheya! Now you remember Dharma! Bhagavān then reminded Karṇa of his adharmic deeds, especially with Draupadī and Abhimanyu.",
+      "stem": "Why did Śrī Kṛṣṇa intervene when Karṇa asked for time to pull his chariot wheel out of the sand?",
+      "options": [
+        "Because he wanted to spare Karṇa's life",
+        "Because he felt the battle was unfair to the horses",
+        "To remind Karṇa of his previous adharmic deeds",
+        "To allow Arjuna to practice his aim"
+      ],
+      "answer": "To remind Karṇa of his previous adharmic deeds",
+      "explanation": "Kṛṣṇa intervened to point out the hypocrisy of Karṇa invoking Dharma only when he was in trouble, citing his past adharmic actions (p. 116). The other options are incorrect interpretations of Kṛṣṇa's motive.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q15",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 3,
+      "section": "Janaka and the Brāhmaṇa",
+      "book_page": 118,
+      "source_quote": "He said that he has conquered the five senses, and mind and renounced Mamatā (attachment).",
+      "stem": "What realization led King Janaka to allow the Brāhmaṇa to stay in his kingdom?",
+      "options": [
+        "He wanted to show off his own generosity",
+        "He was afraid of the Brāhmaṇa's curse",
+        "He realized the Brāhmaṇa was a powerful sage",
+        "He realized the land did not belong to him and he had renounced attachment"
+      ],
+      "answer": "He realized the land did not belong to him and he had renounced attachment",
+      "explanation": "Janaka realized that the nation did not belong to him or his forefathers, and having conquered his senses and renounced attachment, he allowed the Brāhmaṇa to stay (p. 118). The other options are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q16",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 3,
+      "section": "Administration and spies",
+      "book_page": 113,
+      "source_quote": "The hint here is to deploy three mutually unknown spies and collect details from eighteen categories of people",
+      "stem": "In the conversation between Maharṣi Nārada and Yudhiṣṭhira, how many categories of people are to be monitored on the enemy's side?",
+      "options": [
+        "Eighteen categories",
+        "Twenty categories",
+        "Fifteen categories",
+        "Ten categories"
+      ],
+      "answer": "Eighteen categories",
+      "explanation": "The text states that Nārada advises monitoring eighteen categories of people on the opposite side and fifteen on one's own side (p. 113). The other numbers are distractors related to the administrative hierarchy.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q17",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 3,
+      "section": "Mahābhārata’s Economic Thought",
+      "book_page": 113,
+      "source_quote": "He must check the sales, purchases, expenses, shops, and routes of traders, impose taxes, and act to ensure their ‘yoga and kṣema’",
+      "stem": "What is the role of the town supervisor regarding the economic welfare of traders?",
+      "options": [
+        "To ensure their ‘yoga and kṣema’ (prosperity)",
+        "To seize all profits for the royal treasury",
+        "To force traders to sell goods at a fixed low price",
+        "To limit the number of traders in the town"
+      ],
+      "answer": "To ensure their ‘yoga and kṣema’ (prosperity)",
+      "explanation": "The text specifies that the town supervisor must check various economic activities to ensure the traders' 'yoga and kṣema', which is defined as prosperity (p. 113). The other options contradict the goal of supporting the traders' livelihood.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q18",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "How does Kṛṣṇa philosophically justify sanctioning the breaches of warfare conduct during the killings of Karṇa and Duryodhana?",
-      "stem_variants": [
-        "What is the ethical rationale articulated by Kṛṣṇa when setting aside conventional rules of engagement against Karṇa and Duryodhana?"
-      ],
+      "section": "The Analogy of the Ideal Republic",
+      "book_page": 113,
+      "source_quote": "The hint here is to deploy three mutually unknown spies and collect details from eighteen categories of people on the other side.",
+      "stem": "In the Sabhā Parva, what specific intelligence-gathering strategy does Maharṣi Nārada suggest to Yudhiṣṭhira?",
       "options": [
-        "Unconventional or retaliatory tactics are justified as a last resort against adversaries who have systematically abandoned Dharma and weaponized its norms in bad faith",
-        "Kings and warriors are inherently exempt from karmic retributions during an officially declared Dharmayuddha",
-        "Adharma is an equally valid tactical path to victory whenever a righteous king faces military defeat",
-        "Warfare inherently operates beyond the realm of morality, rendering all ethical distinctions void on the battlefield"
+        "Publicly announcing the monitoring of eighteen ministries",
+        "Deploying a single trusted advisor to monitor the enemy",
+        "Using groups of three mutually unknown spies",
+        "Relying on reports from the head of the judiciary only"
       ],
-      "distractor_pool": [
-        "Arjuna and Bhīma possessed absolute divine mandate to eliminate enemies by any arbitrary method",
-        "Balarāma’s strict adherence to rules was declared an invalid heresy by the assembled sages"
-      ],
-      "answer": "Unconventional or retaliatory tactics are justified as a last resort against adversaries who have systematically abandoned Dharma and weaponized its norms in bad faith",
-      "accepted_answers": [
-        "Unconventional or retaliatory tactics are justified as a last resort against adversaries who have systematically abandoned Dharma and weaponized its norms in bad faith"
-      ],
-      "explanation": "The text explains that Kṛṣṇa does not advocate adharmic methods as a standard practice, but reserves them as a vital last resort against opponents who systematically embodied adharma and cynically invoked Dharma only when vulnerable.",
-      "page_ref": "Book pages 113-115",
-      "source_quote": "The point: Kṛṣṇa does not advocate adharmic means in all battles but as a last resort against enemies who themselves used adharma.",
-      "tags": [
-        "ethics",
-        "krishna",
-        "rajadharma",
-        "warfare"
-      ],
-      "angle": "philosophical"
+      "answer": "Using groups of three mutually unknown spies",
+      "explanation": "Nārada advises using groups of three spies who do not know one another to monitor eighteen categories of people on the other side (p. 112-113). The other options contradict the requirement for anonymity and the specific number of spies.",
+      "verified": true
     },
     {
-      "id": "q-ch9-5",
+      "id": "ch09-q19",
       "chapter": 9,
-      "section": "G. Janaka-Brāhmaṇa saṃvāda and conclusion",
-      "concept_id": "janaka_nirmamata",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the Janaka-Brāhmaṇa dialogue recounted in the Anugītā (Aśvamedhika Parva), what essential realization proved King Janaka's qualification to turn the 'dharma-cakra' toward Brahma-prāpti?",
-      "stem_variants": [
-        "Why did Dharmarāja, disguised as an exiled Brāhmaṇa, deem King Janaka worthy of turning the dharma-cakra in the Anugītā?"
-      ],
+      "domain": "Statecraft & Polity",
+      "difficulty": 4,
+      "section": "Misplaced Compassion",
+      "book_page": 116,
+      "source_quote": "Kṛṣṇa is not advocating adharmic methods in all battles, but uses them as a last resort to kill enemies who have resorted to adharmic methods.",
+      "stem": "Under what condition does the text argue that Śrī Kṛṣṇa advocates the use of adharmic methods?",
       "options": [
-        "He recognized that the territory belonged neither to himself nor his ancestors, conquering his senses and renouncing 'mamatā' to rule purely for the welfare of others",
-        "He demonstrated complete legal jurisdiction over every parcel of land by citing ancestral Vedic grants",
-        "He abdicated his throne immediately and took up ascetic sannyāsa in the forest to eliminate royal guilt",
-        "He proved that a kṣatriya ruler possesses superior spiritual knowledge compared to an ordained brāhmaṇa"
+        "As a last resort against enemies who have themselves used adharmic methods",
+        "Whenever the army is outnumbered by the enemy",
+        "Whenever the king desires to expand his territory",
+        "To punish political rivals within the kingdom"
       ],
-      "distractor_pool": [
-        "He established a comprehensive taxation system that eliminated all poverty throughout Mithilā",
-        "He defeated Dharmarāja in a formal debate on ritual sacrifice and caste duties"
+      "answer": "As a last resort against enemies who have themselves used adharmic methods",
+      "explanation": "The text clarifies that Kṛṣṇa's use of adharma is a tactical last resort against those who have already abandoned Dharma (p. 117). The other options suggest using adharma for convenience or aggression, which the text rejects.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q20",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 4,
+      "section": "Conclusion",
+      "book_page": 119,
+      "source_quote": "And in a democracy, we, the people, create kings and are solely responsible for the creation of a new India.",
+      "stem": "How does the author apply the Mahābhārata's lesson about kings to a modern democracy?",
+      "options": [
+        "The people are responsible for creating the leaders and the nation's destiny",
+        "Democracy makes the concept of kingship obsolete",
+        "The people should wait for a divine king to emerge",
+        "The king is no longer relevant in modern governance"
       ],
-      "answer": "He recognized that the territory belonged neither to himself nor his ancestors, conquering his senses and renouncing 'mamatā' to rule purely for the welfare of others",
-      "accepted_answers": [
-        "He recognized that the territory belonged neither to himself nor his ancestors, conquering his senses and renouncing 'mamatā' to rule purely for the welfare of others"
+      "answer": "The people are responsible for creating the leaders and the nation's destiny",
+      "explanation": "The author argues that in a democracy, the citizens act as the 'king-makers' and thus bear the responsibility for the nation's state (p. 119). The other options either dismiss the relevance of the lesson or suggest passivity.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q21",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 4,
+      "section": "The Nature of Jurisdiction",
+      "book_page": 114,
+      "source_quote": "He must milk the kingdom like a bee sucks honey without damaging the flower and flies away.",
+      "stem": "What does the metaphor of the 'bee sucking honey' imply for a king's taxation policy?",
+      "options": [
+        "The king should extract revenue without damaging the subjects' ability to thrive",
+        "The king should avoid all taxation to keep the subjects happy",
+        "The king should take as much as possible before the flower dies",
+        "The king should only collect taxes from the wealthy"
       ],
-      "explanation": "Upon being asked where his kingdom begins and ends, Janaka introspected and realized the land did not belong to him or his ancestors; having conquered his senses and relinquished mamatā (possessiveness/mineness), he governed solely as an unattached instrument of Dharma, qualifying him for Brahma-prāpti.",
-      "page_ref": "Book pages 115-116",
-      "source_quote": "Janaka reflected and realised the land belonged neither to him nor his forefathers; he had conquered his five senses and mind, given up mamatā and acted only for others' benefit. The Brāhmaṇa was Dharmarāja in disguise, who said such a king... is fit to turn the dharma-cakra... whose goal is Brahma-prāpti (MB 14.32.25).",
-      "tags": [
-        "anugita",
-        "janaka",
-        "nirmamata",
-        "asvamedhika-parva"
+      "answer": "The king should extract revenue without damaging the subjects' ability to thrive",
+      "explanation": "The bee metaphor illustrates that a king should collect taxes (milk the kingdom) in a way that sustains the subjects rather than destroying their livelihood (p. 114). The other options misinterpret the balance between revenue and welfare.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q22",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 4,
+      "section": "Misplaced Compassion",
+      "book_page": 116,
+      "source_quote": "Oh Rādheya! Now you remember Dharma! Bhagavān then reminded Karṇa of his adharmic deeds, especially with Draupadī and Abhimanyu.",
+      "stem": "Why did Kṛṣṇa refuse to let Arjuna stop fighting when Karṇa’s chariot wheel got stuck?",
+      "options": [
+        "Because Karṇa was a better warrior",
+        "Because the war had to end before sunset",
+        "Because Kṛṣṇa wanted to test Arjuna’s strength",
+        "Because Karṇa had previously committed adharmic acts against Draupadī and Abhimanyu"
       ],
-      "angle": "deep_philosophical"
+      "answer": "Because Karṇa had previously committed adharmic acts against Draupadī and Abhimanyu",
+      "explanation": "Kṛṣṇa reminded Karṇa of his past adharmic deeds to justify continuing the battle, rejecting Karṇa's sudden appeal to Dharma (p. 116). The other options are not the reason provided in the text.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q23",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 4,
+      "section": "Janaka and the Brāhmaṇa",
+      "book_page": 118,
+      "source_quote": "The King understood that the nation did not belong to him, nor to his forefathers. He said that he has conquered the five senses",
+      "stem": "What realization led King Janaka to allow the Brāhmaṇa to stay wherever he wished?",
+      "options": [
+        "He realized he needed the Brāhmaṇa's advice for his kingdom",
+        "He realized he had made a mistake in the legal proceedings",
+        "He realized the Brāhmaṇa was a powerful sage",
+        "He realized the nation did not belong to him and he had conquered his senses"
+      ],
+      "answer": "He realized the nation did not belong to him and he had conquered his senses",
+      "explanation": "Janaka realized that the land was not his property and that he had renounced attachment (mamatā) after conquering his senses (p. 118). This realization changed his perspective on his authority.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q24",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 5,
+      "section": "The Nature of Jurisdiction",
+      "book_page": 114,
+      "source_quote": "He must milk the kingdom like a bee sucks honey without damaging the flower and flies away.",
+      "stem": "What does the metaphor of the 'bee and the flower' signify regarding the King's taxation policy?",
+      "options": [
+        "The king should extract as much wealth as possible quickly",
+        "The king should collect revenue without damaging the subjects' ability to prosper",
+        "The king should only collect taxes during times of war",
+        "The king should wait for the subjects to offer honey voluntarily"
+      ],
+      "answer": "The king should collect revenue without damaging the subjects' ability to prosper",
+      "explanation": "The bee metaphor illustrates that a king should extract resources (taxes) gently, ensuring the source (the subjects/economy) remains unharmed and sustainable (p. 114). The other options misinterpret the metaphor as either excessive greed or total passivity.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q25",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 5,
+      "section": "Misplaced Compassion",
+      "book_page": 117,
+      "source_quote": "This tactic was lost to our civilisational memory and the examples of Pṛthvirāj Chauhān’s encounter with Muhammed Ghorī and more recently, the 1962 episode with China are grave reminders of this fact.",
+      "stem": "Which historical events does the author cite as reminders of the negative consequences of 'misplaced compassion'?",
+      "options": [
+        "The fall of the Vijayanagara Empire and the arrival of the British",
+        "Pṛthvirāj Chauhān’s encounter with Muhammed Ghorī and the 1962 China episode",
+        "The Mauryan Empire's expansion and the Kalinga war",
+        "The Battle of Kurukṣetra and the exile of the Pāṇḍavas"
+      ],
+      "answer": "Pṛthvirāj Chauhān’s encounter with Muhammed Ghorī and the 1962 China episode",
+      "explanation": "The author explicitly links the concept of 'misplaced compassion' to the historical failures of Pṛthvirāj Chauhān and the 1962 border conflict (p. 117). The other options are not cited in this context.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q26",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 5,
+      "section": "Janaka and the Brāhmaṇa",
+      "book_page": 118,
+      "source_quote": "Only such a king, who renounced his Mamatā and works for the benefit of others, is suitable for controlling the dharma cakra in the universe.",
+      "stem": "According to the Brāhmaṇa (Dharmarāja), what is the primary qualification for a king to control the 'dharma cakra'?",
+      "options": [
+        "Having a vast army and strong fortifications",
+        "Being born into a royal lineage with divine right",
+        "Renouncing Mamatā and working for the benefit of others",
+        "Having conquered the most territory in the world"
+      ],
+      "answer": "Renouncing Mamatā and working for the benefit of others",
+      "explanation": "The text states that only a king who has renounced Mamatā (attachment) and works for others is fit to turn the dharma cakra (p. 118). The other options focus on power and lineage, which the text de-emphasizes.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q27",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 5,
+      "section": "Misplaced Compassion",
+      "book_page": 117,
+      "source_quote": "Kṛṣṇa is not advocating adharmic methods in all battles, but uses them as a last resort to kill enemies who have resorted to adharmic methods.",
+      "stem": "According to the author, what is the strategic lesson for national security policymakers regarding Kṛṣṇa’s use of adharma?",
+      "options": [
+        "Adharma should be used as the first option to win quickly",
+        "Adharma should only be used against foreign invaders",
+        "Adharma is a last resort against enemies who have already used it",
+        "Adharma is never acceptable under any circumstances"
+      ],
+      "answer": "Adharma is a last resort against enemies who have already used it",
+      "explanation": "The author argues that Kṛṣṇa's actions serve as a lesson that adharmic methods are a last resort against those who have already abandoned Dharma (p. 117). The other options misrepresent the 'last resort' condition.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q28",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 5,
+      "section": "Janaka and the Brāhmaṇa",
+      "book_page": 118,
+      "source_quote": "Only such a king, who renounced his Mamatā and works for the benefit of others, is suitable for controlling the dharma cakra",
+      "stem": "According to Dharmarāja, what kind of king is suitable for controlling the 'dharma cakra'?",
+      "options": [
+        "A king who expands his territory through conquest",
+        "A king who accumulates wealth for his descendants",
+        "A king who renounces Mamatā and works for the benefit of others",
+        "A king who strictly follows the advice of his ministers"
+      ],
+      "answer": "A king who renounces Mamatā and works for the benefit of others",
+      "explanation": "Dharmarāja states that only a king who has renounced attachment (Mamatā) and works for others is fit to control the dharma cakra (p. 118). The other options describe traits that are not the focus of this spiritual-political requirement.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q29",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "Administration and spies",
+      "book_page": 112,
+      "source_quote": "He must appoint spies to travel throughout the Earth. Let them find out if my policy is sound",
+      "stem": "According to Bhīṣma, what is the primary purpose of appointing spies to travel throughout the kingdom?",
+      "options": [
+        "To collect taxes from the villagers",
+        "To arrest those who are begging in the streets",
+        "To find out if the king's policy is sound and his conduct is praised",
+        "To manage the eighteen tīrthas of the enemy"
+      ],
+      "answer": "To find out if the king's policy is sound and his conduct is praised",
+      "explanation": "Bhīṣma advises that spies are necessary to evaluate the soundness of policy and the king's reputation among the people (p. 112). While spies monitor other things, this is the specific reason Bhīṣma gives for their travel.",
+      "verified": true
+    },
+    {
+      "id": "ch09-q30",
+      "chapter": 9,
+      "domain": "Statecraft & Polity",
+      "difficulty": 2,
+      "section": "Mahābhārata’s Economic Thought",
+      "book_page": 114,
+      "source_quote": "Do you pay wages to your soldiers in advance? O’ scorcher of enemies! Do you distribute riches from the enemy kingdom",
+      "stem": "Which of the following does Maharṣi Nārada specifically ask Yudhiṣṭhira regarding his soldiers?",
+      "options": [
+        "Do you provide them with free land after retirement?",
+        "Do you pay wages to your soldiers in advance?",
+        "Do you ensure they are all from the same clan?",
+        "Do you train them in the use of the Gāṇḍiva?"
+      ],
+      "answer": "Do you pay wages to your soldiers in advance?",
+      "explanation": "Nārada asks Yudhiṣṭhira if he pays wages to his soldiers in advance as part of his inquiry into proper wealth management (p. 114). The other options are not mentioned in the text.",
+      "verified": true
     }
   ]
 }

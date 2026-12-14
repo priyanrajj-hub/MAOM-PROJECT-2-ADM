@@ -1,83 +1,364 @@
 {
   "chapter": 14,
-  "theme": "The Final Journey",
-  "abstract": "Chapter 14 of the Mahabharata unveils The Final Journey — a moment that tests the moral, spiritual, and philosophical limits of its characters. Through vivid narrative and timeless wisdom, this chapter reveals the stakes of dharmic living.",
+  "theme": "Death and Deathlessness",
+  "domain": "Philosophy & Mind",
+  "book_page_range": "pp. 175–184",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 15,
+  "abstract": "This chapter explores the philosophical journey from death to deathlessness, contrasting the ego-driven 'I and mine' mindset with the path of selflessness. Through the Mahāprasthānika Parva and various anecdotes, it illustrates how attachment and pride lead to spiritual death, while compassion and dharma lead to immortality.",
+  "summary": "The chapter begins with the Bṛhadāraṇyaka Upaniṣad prayer 'asato mā sad gamaya', emphasizing a transition from the unreal to the real and from death to immortality (p. 175). It frames this not as a worldly request, but as a realization of the eternal, blissful consciousness beyond the body and mind (p. 176).\n\nThe narrative shifts to the Mahāprasthānika Parva, where the Pāṇḍavas and Draupadī embark on their final journey to the Himalayas. One by one, they fall due to subtle ego-based flaws: Draupadī for partiality, Sahadeva for pride in wisdom, Nakula for pride in beauty, Arjuna for pride in valour, and Bhīma for pride in strength and overeating (pp. 177–178). Yudhiṣṭhira, however, remains steadfast in his compassion, refusing to abandon a dog that followed him, even at the cost of heaven (p. 179).\n\nUltimately, the chapter identifies the two-letter word 'mama' (mine) as the root of death, and the three-letter concept 'na mama' (not mine) as the path to eternal Brahman (p. 180). Through stories like the sculptor and Death, and Amma's tale of the dirt clod and dry leaf, the author reinforces that shedding ego and attachment is the only way to experience the presence of God and achieve deathlessness (pp. 180–183).",
   "objectives": [
-    "Understand the key events and their moral significance in The Final Journey.",
-    "Analyse the choices made by Yudhishthira and their consequences.",
-    "Connect the chapter's philosophical teachings to the Bhagavad Gita's framework.",
-    "Identify the central dharmic dilemma and its resolution."
+    "Understand the philosophical meaning of the Bṛhadāraṇyaka Upaniṣad prayer.",
+    "Analyze the specific ego-based flaws that caused the fall of each Pāṇḍava.",
+    "Distinguish between the concepts of 'mama' (mine) and 'na mama' (not mine).",
+    "Explain the significance of Yudhiṣṭhira's refusal to abandon the dog.",
+    "Apply the lessons of self-sacrifice from the dirt clod and dry leaf story to modern life.",
+    "Define the difference between death and deathlessness as presented by Vyāsa."
   ],
   "highlights": [
-    "The contrast between 'mama' (mine, leading to death) and 'na mama' (not mine, leading to Brahman) from Aśvamedha Parva 14.13.03.",
-    "The fall of the five companions exposes subtle egoistic flaws (ahaṃkāra) rather than gross sins.",
-    "Yudhiṣṭhira's refusal to enter Svarga without the devoted dog demonstrates that steadfastness in compassion (dharmaniṣṭhā) supersedes religious reward."
+    "The Bṛhadāraṇyaka Upaniṣad prayer is a cry to transcend limitedness, not a request for worldly gains (p. 176).",
+    "The Mahāprasthānika Parva narrates the Pāṇḍavas' final journey to the Himalayas (p. 176).",
+    "Draupadī fell first due to her partiality for Arjuna (p. 177).",
+    "Sahadeva fell due to his pride in his own wisdom (p. 177).",
+    "Nakula fell due to his pride in his physical beauty (p. 177).",
+    "Arjuna fell because he boasted of his valour and disrespected other warriors (p. 178).",
+    "Bhīma fell due to his gluttony, boasting, and disrespect toward others (p. 178).",
+    "Yudhiṣṭhira's refusal to abandon the dog was a test of his dharmaniṣṭhā (p. 179).",
+    "The two-letter word 'mama' (mine) leads to death, while 'na mama' (not mine) leads to immortality (p. 180).",
+    "The dirt clod and dry leaf represent the sacrifice of ego and past tendencies to serve others (p. 183)."
   ],
   "characters": [
     {
-      "name": "Yudhishthira",
-      "role": "Only he reaches Heaven's gate; passes the final test"
+      "name": "Yudhiṣṭhira",
+      "role": "The eldest Pāṇḍava whose compassion and steadfastness in Dharma allow him to ascend to heaven in his physical body."
     },
     {
-      "name": "Pandavas",
-      "role": "Each falls during the final journey, ego by ego"
+      "name": "Indra",
+      "role": "The Lord of the Gods who tests Yudhiṣṭhira's resolve by offering him heaven on the condition of abandoning the dog."
     },
     {
-      "name": "Draupadi",
-      "role": "First to fall — her love was unequal, her flaw"
+      "name": "Dharma Deva",
+      "role": "The God of Dharma who manifests as the dog to test Yudhiṣṭhira's character."
+    },
+    {
+      "name": "Rāma Tīrtha",
+      "role": "A spiritual teacher whose story about a sculptor illustrates how the 'doer-self' is claimed by death."
+    },
+    {
+      "name": "Amma (Śrī Mātā Amritānandamayī Devī)",
+      "role": "A spiritual leader who narrates the story of the dirt clod and dry leaf to explain the dissolution of ego."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "The Prayer for Immortality",
+      "book_pages": "pp. 175–176",
+      "points": [
+        "The Bṛhadāraṇyaka Upaniṣad provides the mantra 'asato mā sad gamaya' (p. 175).",
+        "It is a sincere admission of human limitedness (p. 176).",
+        "The prayer seeks to realize the eternal, blissful consciousness that is the substratum of all creation (p. 176).",
+        "It is a journey from the misidentification of the self to the true Self (p. 176)."
+      ]
+    },
+    {
+      "section_title": "The Great Departure",
+      "book_pages": "pp. 176–177",
+      "points": [
+        "The Mahāprasthānika Parva details the Pāṇḍavas' final journey to the Himalayas (p. 176).",
+        "They installed Parīkṣit as king and gave away all their worldly possessions (p. 176).",
+        "They traveled in the order of Yudhiṣṭhira, Bhīma, Arjuna, the twins, and Draupadī, with a dog joining them (p. 176).",
+        "They witnessed the flooding of Dvārakā before heading north (p. 177)."
+      ]
+    },
+    {
+      "section_title": "The Fall of the Pāṇḍavas",
+      "book_pages": "pp. 177–178",
+      "points": [
+        "Draupadī fell due to her partiality for Arjuna (p. 177).",
+        "Sahadeva fell because he believed no one equaled his wisdom (p. 177).",
+        "Nakula fell because he believed no one equaled his beauty (p. 177).",
+        "Arjuna fell because he boasted of his valour and disrespected other warriors (p. 178).",
+        "Bhīma fell due to his gluttony, boasting, and disrespect (p. 178)."
+      ]
+    },
+    {
+      "section_title": "Yudhiṣṭhira's Test",
+      "book_pages": "pp. 178–179",
+      "points": [
+        "Indra offered Yudhiṣṭhira a place in heaven (p. 178).",
+        "Yudhiṣṭhira refused to enter heaven without his brothers and Draupadī (p. 178).",
+        "He further refused to abandon the dog, prioritizing compassion over heavenly prosperity (p. 179).",
+        "The dog revealed itself as Dharma Deva, confirming Yudhiṣṭhira passed the test of dharmaniṣṭhā (p. 179)."
+      ]
+    },
+    {
+      "section_title": "The Philosophy of Ego",
+      "book_pages": "pp. 179–180",
+      "points": [
+        "Vyāsa uses the Parva to distinguish between death and deathlessness (p. 179).",
+        "The 'three-letter word' ego (ahaṃkāra) caused the others to fall (p. 180).",
+        "Rāma Tīrtha's story of the sculptor shows that the 'doer-self' is the flaw that death claims (p. 180).",
+        "The Mahābhārata confirms that 'mama' (mine) is death, while 'na mama' (not mine) is eternal (p. 180)."
+      ]
+    },
+    {
+      "section_title": "The Sacrifice of Self",
+      "book_pages": "pp. 181–183",
+      "points": [
+        "Amma narrates the story of a dirt clod and a dry leaf (p. 181).",
+        "They sacrificed themselves to help a lotus seed and a tulasī seed (pp. 182–183).",
+        "The dirt clod represents vāsanās that dissolve in love (p. 183).",
+        "The dry leaf represents the past that fertilizes the present (p. 184).",
+        "Killing ego and attachment to remove another's sorrow makes one beloved of God (p. 183)."
+      ]
     }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 14 — The Final Journey — begins with a pivotal moment that ripples through the entire epic. The characters involved are not merely actors in a tale; they are archetypes of the universal human condition, each embodying a fragment of cosmic truth."
-    },
-    {
       "type": "sloka_translation",
-      "sanskrit": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च",
-      "english_translation": "Birth is certain for the dead; death is certain for the born.",
-      "content": "This verse from Chapter 14 captures the essential teaching embedded in The Final Journey. Meditate on it as you study the events that follow."
+      "sanskrit": "व्यक्षरस्तु भवेन्मृत्युस्त्यक्षरं ब्रह्म शाश्वतम्\nममेति व्यक्षरो मृत्युर्ममेति च शाश्वतम्",
+      "english_translation": "A two-letter Sanskrit word leads one to death while a three-letter Sanskrit word leads one to Immortality. The two-letter word is 'mama' which means 'mine' and the three-letter word is 'na mama', meaning 'not mine'.",
+      "content": "Mahābhārata 14.13.03 (p. 180)"
     },
     {
       "type": "key_concept",
-      "content": "The central dharmic dilemma of Chapter 14: Yudhishthira must choose between personal desire and universal duty. This choice — repeated throughout the Mahabharata — is the heartbeat of the epic's moral philosophy."
-    },
-    {
-      "type": "paragraph",
-      "content": "By the end of The Final Journey, the reader understands that the Mahabharata is not a story about war. It is a story about the war within — the battle between ego and truth, between attachment and liberation, between what we desire and what is right."
+      "title": "Dharmaniṣṭhā",
+      "content": "Steadfastness in Dharma. Yudhiṣṭhira's refusal to abandon the dog, even at the risk of losing heaven, demonstrated his unwavering commitment to compassion and duty, which is the hallmark of a deathless soul (p. 179)."
     },
     {
       "type": "key_concept",
-      "content": "Remember: the Mahabharata teaches that every action (karma) creates its ripple in time. What Yudhishthira does in Chapter 14 echoes across every subsequent chapter of the epic."
+      "title": "The Ego of 'Mine'",
+      "content": "The chapter posits that the feeling of 'I' and 'mine' (mama) is the root cause of spiritual death. As long as one identifies with these, they are subject to the cycle of death; when these fade, one becomes deathless (p. 180)."
+    },
+    {
+      "type": "key_concept",
+      "title": "Flowers of Self-Sacrifice",
+      "content": "Amma explains that the lotus and tulasī are beloved by Kṛṣṇa because they represent the sacrifice of the dirt clod and dry leaf, symbolizing the dissolution of ego and past tendencies for the benefit of others (p. 183)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Total travelers in the final journey",
+      "value": "7 (5 Pāṇḍavas, Draupadī, 1 dog)"
+    },
+    {
+      "label": "Order of fall",
+      "value": "Draupadī, Sahadeva, Nakula, Arjuna, Bhīma"
+    },
+    {
+      "label": "Bṛhadāraṇyaka Upaniṣad reference",
+      "value": "I.iii.28"
+    },
+    {
+      "label": "Mahābhārata verse reference",
+      "value": "14.13.03"
+    },
+    {
+      "label": "Number of sculptor's replicas",
+      "value": "12"
+    },
+    {
+      "label": "Meaning of 'mama'",
+      "value": "Mine (2 letters, leads to death)"
+    },
+    {
+      "label": "Meaning of 'na mama'",
+      "value": "Not mine (3 letters, leads to immortality)"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Death vs. Deathlessness",
+      "headers": [
+        "Aspect",
+        "Death",
+        "Deathlessness"
+      ],
+      "rows": [
+        [
+          "Root Cause",
+          "Ego (I and mine)",
+          "Selflessness"
+        ],
+        [
+          "Pāṇḍava Example",
+          "Draupadī, Sahadeva, Nakula, Arjuna, Bhīma",
+          "Yudhiṣṭhira"
+        ],
+        [
+          "Symbolism",
+          "Hard dirt clod/dry leaf",
+          "Lotus/Tulasī (Self-sacrifice)"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Compassion over Prosperity",
+      "application": "Yudhiṣṭhira chose the dog over heaven. In leadership, prioritize the welfare of those who are devoted to you over personal gain or status."
+    },
+    {
+      "principle": "Dissolution of Ego",
+      "application": "Recognize that 'I' and 'mine' thoughts limit your perspective. Practice selflessness to become more effective and connected to your team."
+    },
+    {
+      "principle": "Accountability for Flaws",
+      "application": "The Pāṇḍavas fell due to specific ego-flaws. Regularly audit your own biases (pride, partiality, boasting) to prevent them from hindering your progress."
+    },
+    {
+      "principle": "Service as Fertilizer",
+      "application": "Like the dry leaf, use your past experiences and failures as fertilizer for the present, ensuring your actions serve the growth of others."
     }
   ],
   "glossary": [
     {
-      "term": "Dharma",
-      "definition": "Cosmic order, righteousness, and moral duty — the central axis around which the Mahabharata revolves.",
-      "context": "Tested relentlessly in Chapter 14: The Final Journey."
+      "term": "Mahāprasthānika Parva",
+      "definition": "The penultimate book of the Mahābhārata describing the great departure of the Pāṇḍavas.",
+      "context": "p. 176"
     },
     {
-      "term": "Karma",
-      "definition": "The law of cause and effect — every action generates a consequence that must be lived through.",
-      "context": "The actions of Yudhishthira in this chapter create karma that shapes the epic's future."
+      "term": "Dharmaniṣṭhā",
+      "definition": "Steadfastness in Dharma.",
+      "context": "p. 179"
     },
     {
-      "term": "Moksha",
-      "definition": "Liberation from the cycle of birth, death, and rebirth — the ultimate aim of all dharmic action.",
-      "context": "The distant horizon that every character is unknowingly moving toward."
+      "term": "Ahaṃkāra",
+      "definition": "Ego or the sense of 'I'.",
+      "context": "p. 180"
+    },
+    {
+      "term": "Mama",
+      "definition": "Mine; a two-letter word leading to death.",
+      "context": "p. 180"
+    },
+    {
+      "term": "Na mama",
+      "definition": "Not mine; a three-letter concept leading to immortality.",
+      "context": "p. 180"
+    },
+    {
+      "term": "Vāsanās",
+      "definition": "Negative tendencies or impressions.",
+      "context": "p. 183"
+    },
+    {
+      "term": "Asat",
+      "definition": "The unreal.",
+      "context": "p. 175"
+    },
+    {
+      "term": "Sat",
+      "definition": "The real.",
+      "context": "p. 175"
+    },
+    {
+      "term": "Mṛtyu",
+      "definition": "Death.",
+      "context": "p. 175"
+    },
+    {
+      "term": "Amṛta",
+      "definition": "Immortality.",
+      "context": "p. 175"
+    },
+    {
+      "term": "Svarga",
+      "definition": "Heaven.",
+      "context": "p. 178"
+    },
+    {
+      "term": "Itihāsa",
+      "definition": "History or epic narrative.",
+      "context": "p. 180"
     }
   ],
-  "summary": "Chapter 14 explores the philosophical distinction between 'death' and 'deathlessness' as framed by the Bṛhadāraṇyaka Upaniṣad prayer ('asato mā sad gamaya') and the Mahāprasthānika Parva of the Mahābhārata. After renouncing the kingdom and crowning Parīkṣit, the Pāṇḍavas and Draupadī embark on their final journey to the Himalayas accompanied by a stray dog. Along the ascent, each falls due to subtle egoistic attachments: Draupadī due to partiality for Arjuna, Sahadeva for intellectual arrogance, Nakula for vanity in appearance, Arjuna for boasting and disrespecting other warriors, and Bhīma for gluttony and pride in his physical power. Yudhiṣṭhira presses forward and is offered bodily ascension to Svarga by Indra. However, Yudhiṣṭhira refuses to abandon the devoted dog, showing that true Dharma transcends personal gain. The dog reveals itself as Dharma Deva, affirming Yudhiṣṭhira's steadfast virtue (dharmaniṣṭhā). The chapter reinforces that while the identification with 'I' and 'mine' (mama) leads to spiritual death, renunciation of ego (na mama) leads to immortality (Brahman), illustrated further through parables from Swami Rāma Tīrtha and Amma.",
-  "in_depth_explanation": "### Death and Deathlessness: Sanatsujātīya Teachings — Point-by-Point Analysis\n\n#### 1. Overcoming the Illusion of Mortality\n- Sage Sanatsujāta teaches Dhṛtarāṣṭra that 'Pramāda' (heedlessness / spiritual negligence) is the true cause of death.\n- Physical death is a mere biological event; spiritual extinction occurs when one identifies completely with the ego and sensory attachments.\n",
-  "mindmap_chart": "graph TD\n  A[Final Journey: Mahāprasthānika Parva] --> B[The Falls of the Companions]\n  A --> C[Yudhiṣṭhira's Final Test]\n  B --> B1[Draupadī: Partiality]\n  B --> B2[Sahadeva: Pride in Wisdom]\n  B --> B3[Nakula: Vanity of Beauty]\n  B --> B4[Arjuna: Boasting & Disrespect]\n  B --> B5[Bhīma: Gluttony & Pride in Strength]\n  C --> D[Indra Offers Svarga in Flesh]\n  D --> E[Yudhiṣṭhira Demands Dog Accompanies Him]\n  E --> F[Dog Revealed as Dharma Deva]\n  F --> G[True Immortality: na mama / Selflessness]",
-  "point_by_point_explanation": [
+  "exam_practice": [
     {
-      "section_title": "1. Overcoming the Illusion of Mortality",
-      "points": [
-        "Sage Sanatsujāta teaches Dhṛtarāṣṭra that 'Pramāda' (heedlessness / spiritual negligence) is the true cause of death.",
-        "Physical death is a mere biological event; spiritual extinction occurs when one identifies completely with the ego and sensory attachments."
-      ]
+      "question": "Why did the Pāṇḍavas fall during their final journey?",
+      "answer": "Each fell due to a specific ego-based flaw: Draupadī for partiality, Sahadeva for pride in wisdom, Nakula for pride in beauty, Arjuna for pride in valour, and Bhīma for pride in strength and gluttony."
+    },
+    {
+      "question": "What is the significance of the two-letter word 'mama'?",
+      "answer": "According to the Mahābhārata (14.13.03), 'mama' means 'mine'. It represents the ego and attachment that bind a person to the cycle of death."
+    },
+    {
+      "question": "How did Yudhiṣṭhira demonstrate his deathless nature?",
+      "answer": "He demonstrated it through his boundless compassion and steadfastness in Dharma, specifically by refusing to abandon a dog even when offered entry into heaven."
+    },
+    {
+      "question": "What does the story of the dirt clod and dry leaf teach?",
+      "answer": "It teaches that by sacrificing one's ego and past tendencies (vāsanās) to serve others, one becomes beloved of God and achieves a state of selflessness."
+    },
+    {
+      "question": "What is the core message of the Bṛhadāraṇyaka Upaniṣad prayer mentioned?",
+      "answer": "It is a plea to transcend human limitedness and realize the eternal, blissful consciousness that is the true Self, rather than seeking worldly gains."
     }
+  ],
+  "flashcards": [
+    {
+      "concept": "Mahāprasthānika Parva",
+      "question": "What does this Parva describe?",
+      "answer": "The great departure of the Pāṇḍavas to the Himalayas (p. 176)."
+    },
+    {
+      "concept": "Draupadī's Fall",
+      "question": "Why did Draupadī fall?",
+      "answer": "Because of her great partiality for Arjuna (p. 177)."
+    },
+    {
+      "concept": "Sahadeva's Fall",
+      "question": "Why did Sahadeva fall?",
+      "answer": "Because he thought no one equaled his wisdom (p. 177)."
+    },
+    {
+      "concept": "Nakula's Fall",
+      "question": "Why did Nakula fall?",
+      "answer": "Because he thought no one equaled his beauty (p. 177)."
+    },
+    {
+      "concept": "Arjuna's Fall",
+      "question": "Why did Arjuna fall?",
+      "answer": "Because he boasted of his valour and disrespected other warriors (p. 178)."
+    },
+    {
+      "concept": "Bhīma's Fall",
+      "question": "Why did Bhīma fall?",
+      "answer": "Because he ate too much, boasted of his strength, and disrespected others (p. 178)."
+    },
+    {
+      "concept": "Mama vs Na Mama",
+      "question": "Which leads to death and which to immortality?",
+      "answer": "'Mama' (mine) leads to death; 'na mama' (not mine) leads to immortality (p. 180)."
+    },
+    {
+      "concept": "The Dog",
+      "question": "Who was the dog that followed Yudhiṣṭhira?",
+      "answer": "Dharma Deva, testing Yudhiṣṭhira's steadfastness in Dharma (p. 179)."
+    },
+    {
+      "concept": "Sculptor Story",
+      "question": "What was the sculptor's error?",
+      "answer": "The 'doer-self' or ego (p. 180)."
+    },
+    {
+      "concept": "Dirt Clod",
+      "question": "What does the dirt clod represent?",
+      "answer": "A hard mass of vāsanās that dissolves in the water of love (p. 183)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Death and Deathlessness\"]\n  N2[\"Prayer for Immortality\"]\n  N3[\"Mahāprasthānika Parva\"]\n  N4[\"The Final Journey\"]\n  N5[\"The Fall of the Pāṇḍavas\"]\n  N6[\"Ego Flaws\"]\n  N7[\"Draupadī Partiality\"]\n  N8[\"Sahadeva Wisdom\"]\n  N9[\"Nakula Beauty\"]\n  N10[\"Arjuna Valour\"]\n  N11[\"Bhīma Strength\"]\n  N12[\"Yudhiṣṭhira Test\"]\n  N13[\"Dharma Deva\"]\n  N14[\"Philosophy of Ego\"]\n  N15[\"Mama vs Na Mama\"]\n  N16[\"Amma Story\"]\n  N17[\"Self-Sacrifice\"]\n  N1 --> N2\n  N1 --> N3\n  N3 --> N4\n  N4 --> N5\n  N5 --> N6\n  N6 --> N7\n  N6 --> N8\n  N6 --> N9\n  N6 --> N10\n  N6 --> N11\n  N1 --> N12\n  N12 --> N13\n  N1 --> N14\n  N14 --> N15\n  N1 --> N16\n  N16 --> N17",
+  "source_pages": [
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184
   ]
 }

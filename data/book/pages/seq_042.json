@@ -1,0 +1,17 @@
+{
+  "seq": 42,
+  "source_pdf": "book_full",
+  "source_page": 43,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 4,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "DHARMIC INSIGHTS OF A BUTCHER"
+  ],
+  "text": "Chapter 4\n\nDHARMIC INSIGHTS OF A BUTCHER\n\nAre you ready to unlock the secrets of the ages?\n\nThe greatest teachers await us in the most unexpected places. You shouldn't be surprised when a Butcher imparts invaluable insights on Dharma.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

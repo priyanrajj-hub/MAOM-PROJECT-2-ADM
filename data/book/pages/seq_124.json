@@ -1,0 +1,18 @@
+{
+  "seq": 124,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 75,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 129,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "महाजनो येन गतः स पन्थाः\n\nmahājano yena gataḥ sa panthāḥ\nThe Way of Mahatmas is the Way\n\nThis is another important adage used popularly in debates on dharma. This is part of a śloka from Mahābhārata. The complete śloka is as follows.\n\nतर्कोऽप्रतिष्ठः श्रुतयो विभिन्ना नासाव् ऋषियस्य मतं न भिन्नम्।\nधर्मस्य तत्त्वं निहितं गुहायां महाजनो येन गतः स पन्थाः॥\n\ntarko 'pratiṣṭhaḥ śrutayo vibhinnā nāsāv ṛṣir yasya matam na bhinnam |\ndharmasya tattvaṃ nihitaṃ guhāyāṃ mahājano yena gataḥ sa panthāḥ ||\n\nThrough mere logical arguments and contemplation, one cannot determine the subtle principle of dharma. If one decides to follow dharma by relying on intellectual arguments, then it means one will have to accept and follow the words of the person who is more intelligent. Similarly, it is very difficult to distinguish the subtle tenets of dharma directly from vedic scriptures since they are diverse and highly contextual. If one decides to follow only one ācārya (teacher), then only a few theories of that ācārya will be universally acceptable. It is often said that the principle of dharma is like a treasure hidden in a cave. The only way is to follow the path taken by Mahātmas.\n\nThe Upa-parva ‘Yakṣa praśna’ in the Vana Parva presents many discussions related to dharma. The incident happens during the exile of the Pāṇḍavas in the Dvaita forest.",
+  "sanskrit_slokas": [
+    "तर्कोऽप्रतिष्ठः श्रुतयो विभिन्ना नासाव् ऋषियस्य मतं न भिन्नम्।\nधर्मस्य तत्त्वं निहितं गुहायां महाजनो येन गतः स पन्थाः॥",
+    "tarko 'pratiṣṭhaḥ śrutayo vibhinnā nāsāv ṛṣir yasya matam na bhinnam |\ndharmasya tattvaṃ nihitaṃ guhāyāṃ mahājano yena gataḥ sa panthāḥ ||"
+  ],
+  "footnotes": []
+}

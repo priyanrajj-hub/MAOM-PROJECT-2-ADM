@@ -1,0 +1,17 @@
+{
+  "seq": 1,
+  "source_pdf": "book_full",
+  "source_page": 2,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": 3,
+  "running_header": null,
+  "chapter_marker": 1,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "A PREAMBLE TO THE GRAND ITIHĀSA"
+  ],
+  "text": "Is it possible at all to measure knowledge? Interestingly, Mahābhārata narrates an account of such a measurement¹. It is said that once the Devās came together and quantified knowledge. The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side of a weighing scale, and Mahābhārata was placed on the other. Vedas, devoid of a beginning or end, are considered an infinite source of wisdom. Both Itihāsas, including Mahābhārata, acknowledge the wisdom of Vedas as supreme². In fact, Mahābhārata reveals that all Itihāsas and purāṇās are intended to convey the supreme ideas of Vedas to untrained people³. However, as the Devās put them to test, the scales tipped toward Mahābhārata.\n\nMahābhārata is described as the pañcamaveda or the fifth Veda. In fact, the Chāndogya Upaniṣad describes all purāṇās and Itihāsas as pañcamaveda⁴. Sometimes Nāṭyaśāstra⁵ and Āyurveda⁶ are also categorized similarly. Then again, for",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

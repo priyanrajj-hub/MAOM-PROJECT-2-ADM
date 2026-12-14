@@ -1,83 +1,356 @@
 {
   "chapter": 10,
-  "theme": "Drona's Tactics",
-  "abstract": "Chapter 10 of the Mahabharata unveils Drona's Tactics — a moment that tests the moral, spiritual, and philosophical limits of its characters. Through vivid narrative and timeless wisdom, this chapter reveals the stakes of dharmic living.",
+  "theme": "Mahābhārata in Adages",
+  "domain": "Applied Wisdom",
+  "book_page_range": "pp. 123–134",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 15,
+  "abstract": "This chapter explores how the Mahābhārata has permeated Indian linguistic and social life through enduring adages and Nyāyas. It examines the philosophical depth of these expressions, illustrating how ancient wisdom continues to shape modern ethical and strategic decision-making.",
+  "summary": "The chapter begins by discussing how adages, whether born from historical experience or literary influence, enrich communication. The Mahābhārata, as a grand itihāsa, has provided numerous expressions that have become part of the Indian vernacular, such as comparing a giant to Bhīma or describing a chaotic fight as a 'Mahābhārata war' (pp. 123–125).\n\nCentral to the chapter are four major adages: 'Yato dharmas tato jayaḥ' (Victory to Dharma), which serves as the refrain of the epic and is inscribed on the Supreme Court of India's emblem; 'Ati sarvatra varjayet' (Avoid excess), which warns against the destructive nature of greed and misplaced charity; 'Mahājano yena gataḥ sa panthāḥ' (Follow the path of the great), which guides one through the complexities of dharma; and 'Vayaṃ pañcādhikaṃ śatam' (We are 105), which emphasizes unity against external threats (pp. 126–131).\n\nThe chapter concludes by introducing 'Nyāyas'—popular maxims that condense complex logic into short phrases. Examples like the 'Kūrmāṅga Nyāya' (tortoise limbs) and 'Sundopasunda Nyāya' (mutual destruction) demonstrate how the epic's stories provide frameworks for understanding human behavior and logical reasoning (pp. 132–134).",
   "objectives": [
-    "Understand the key events and their moral significance in Drona's Tactics.",
-    "Analyse the choices made by Drona and their consequences.",
-    "Connect the chapter's philosophical teachings to the Bhagavad Gita's framework.",
-    "Identify the central dharmic dilemma and its resolution."
+    "Identify the core philosophical message of the Mahābhārata through its primary adage.",
+    "Analyze the dangers of excess as illustrated by the lives of Karṇa, Duryodhana, and Rāvaṇa.",
+    "Understand the context of the Yakṣa Praśna and the guidance it provides for determining the path of dharma.",
+    "Explain the strategic importance of unity as demonstrated by Yudhiṣṭhira's '105' principle.",
+    "Define the concept of Nyāyas and their role in condensing ancient wisdom into practical maxims."
   ],
   "highlights": [
-    "The phrase 'Yato dharmas tato jayaḥ' was first uttered by Karṇa in the epic narrative, though most famously used by Gāndhārī to bless Duryodhana.",
-    "The subhāṣita 'Ati sarvatra varjayet' synthesizes figures across Itihāsa and Purāṇa: Karṇa for extreme charity, Duryodhana for excessive greed, and Rāvaṇa for excessive desire.",
-    "Yudhiṣṭhira's 'Vayaṃ pañcādhikaṃ śatam' sets down an early framework of tiered conflict resolution: domestic dispute yields to collective survival when external aggressors strike."
+    "The Mahābhārata was originally named 'Jaya', meaning victory (p. 126).",
+    "Gāndhārī blessed Duryodhana with 'Yato dharmas tato jayaḥ' before the war (p. 126).",
+    "The adage 'Yato dharmas tato jayaḥ' is inscribed on the emblem of the Supreme Court of India (p. 127).",
+    "The subhāṣita 'Ati sarvatra varjayet' warns against excessive charity, greed, and desire (p. 127).",
+    "Karṇa is cited as an example of 'ati-dāna' (excessive donation) which led to his death (p. 128).",
+    "The adage 'Mahājano yena gataḥ sa panthāḥ' was Yudhiṣṭhira's answer to the Yakṣa (p. 130).",
+    "Yudhiṣṭhira's '105' principle teaches that the Pāṇḍavas and Kauravas are united against outsiders (p. 131).",
+    "Colonel G. A. Jacob compiled 'A Handful of Popular Maxims' to document Indian Nyāyas (p. 132).",
+    "The Sundopasunda Nyāya, found in the Ādi Parva, describes mutual destruction (p. 133).",
+    "The Kūrmāṅga Nyāya is derived from the Bhagavadgītā 2.58 regarding the withdrawal of senses (p. 133)."
   ],
   "characters": [
     {
-      "name": "Drona",
-      "role": "Brilliant teacher caught between duty and grief"
+      "name": "Gāndhārī",
+      "role": "Used the adage 'Yato dharmas tato jayaḥ' to bless her son Duryodhana, attempting to invoke dharma in him (p. 126)."
     },
     {
-      "name": "Yudhishthira",
-      "role": "Forced to utter a half-lie — his first moral fall"
+      "name": "Karṇa",
+      "role": "The first to use the 'Yato dharmas tato jayaḥ' adage and an example of the dangers of excessive charity (p. 126, 128)."
     },
     {
-      "name": "Abhimanyu",
-      "role": "Young hero trapped in Chakravyuha and slain"
+      "name": "Duryodhana",
+      "role": "Symbolizes 'ati-lobha' (excessive greed) and the tragic consequences of disunity (p. 128)."
+    },
+    {
+      "name": "Yudhiṣṭhira",
+      "role": "Provided the adage 'Mahājano yena gataḥ sa panthāḥ' to the Yakṣa and articulated the '105' unity principle (p. 130, 131)."
+    },
+    {
+      "name": "Dharma Deva",
+      "role": "Appeared as a Yakṣa to test Yudhiṣṭhira's wisdom in the Vana Parva (p. 130)."
+    },
+    {
+      "name": "Colonel G. A. Jacob",
+      "role": "A scholar who compiled and translated Indian Nyāyas into English as 'Popular Maxims' (p. 132)."
+    },
+    {
+      "name": "Sunda and Upasunda",
+      "role": "Invincible asura brothers whose mutual destruction serves as the foundation for the Sundopasunda Nyāya (p. 133)."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "The Power of Adages",
+      "book_pages": "pp. 123–125",
+      "points": [
+        "Adages are essential to effective communication, reflecting the cultural and historical heritage of a community (p. 123).",
+        "They range from deep philosophical sūktas to simple, casual proverbs (p. 124).",
+        "The Mahābhārata has deeply influenced Indian language, with characters like Bhīma becoming synonymous with size (p. 124).",
+        "The term 'Mahābhārata' itself is used to describe any intense or terrible conflict (p. 125)."
+      ]
+    },
+    {
+      "section_title": "Yato Dharmas Tato Jayaha",
+      "book_pages": "pp. 126–127",
+      "points": [
+        "This is the refrain of the Mahābhārata, reflecting its original name 'Jaya' (p. 126).",
+        "It represents the victory of righteousness and is the core message of the epic (p. 126).",
+        "Gāndhārī used this phrase to bless Duryodhana, hoping to guide him toward dharma (p. 126).",
+        "The phrase is officially used on the emblem of the Supreme Court of India (p. 127)."
+      ]
+    },
+    {
+      "section_title": "Ati Sarvatra Varjayet",
+      "book_pages": "pp. 127–128",
+      "points": [
+        "This adage warns that excess in anything leads to destruction (p. 127).",
+        "The subhāṣita highlights Karṇa (excessive charity), Duryodhana (excessive greed), and Rāvaṇa (excessive desire) (p. 127).",
+        "Generosity must be tempered with the understanding of dharma to avoid self-destruction (p. 128).",
+        "Duryodhana's refusal to accept half the kingdom led to his and his family's ruin (p. 128)."
+      ]
+    },
+    {
+      "section_title": "Mahājano Yena Gataḥ Sa Panthāḥ",
+      "book_pages": "pp. 129–130",
+      "points": [
+        "This adage addresses the difficulty of determining the subtle principles of dharma through logic or scripture alone (p. 129).",
+        "It suggests that the path of dharma is like a treasure hidden in a cave, best found by following the great souls (p. 129).",
+        "Yudhiṣṭhira used this to answer the Yakṣa's question 'kaḥ panthāḥ' (What is the way?) (p. 130).",
+        "The Yakṣa, revealed as Dharma Deva, restored the lives of the Pāṇḍavas after Yudhiṣṭhira's correct answers (p. 130)."
+      ]
+    },
+    {
+      "section_title": "Vayaṃ Pañcādhikaṃ Śatam",
+      "book_pages": "pp. 130–132",
+      "points": [
+        "This adage emphasizes the strength of unity, meaning 'we are 105' (p. 130).",
+        "Yudhiṣṭhira used this to explain that while the Pāṇḍavas and Kauravas fight each other, they are a single unit against outsiders (p. 131).",
+        "The principle is vital for the sustainability of families, communities, and nations (p. 132)."
+      ]
+    },
+    {
+      "section_title": "Nyāyas and Popular Maxims",
+      "book_pages": "pp. 132–134",
+      "points": [
+        "Nyāyas are short phrases that condense complex logic into principles, similar to idioms (p. 132).",
+        "Colonel G. A. Jacob documented these in his work 'A Handful of Popular Maxims' (p. 132).",
+        "The Kūrmāṅga Nyāya (tortoise limbs) illustrates the withdrawal of senses (p. 133).",
+        "The Sundopasunda Nyāya illustrates mutual destruction through the story of the two asura brothers (p. 133)."
+      ]
     }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 10 — Drona's Tactics — begins with a pivotal moment that ripples through the entire epic. The characters involved are not merely actors in a tale; they are archetypes of the universal human condition, each embodying a fragment of cosmic truth."
-    },
-    {
       "type": "sloka_translation",
-      "sanskrit": "गुरोरप्यवलिप्तस्य कार्याकार्यमजानतः",
-      "english_translation": "Even a teacher who is confused about right and wrong must be corrected.",
-      "content": "This verse from Chapter 10 captures the essential teaching embedded in Drona's Tactics. Meditate on it as you study the events that follow."
+      "sanskrit": "यतो धर्मस्ततो जयः",
+      "english_translation": "Where there is Dharma, there is Victory.",
+      "content": "The primary message of the Mahābhārata, appearing in various contexts (p. 126)."
     },
     {
       "type": "key_concept",
-      "content": "The central dharmic dilemma of Chapter 10: Drona must choose between personal desire and universal duty. This choice — repeated throughout the Mahabharata — is the heartbeat of the epic's moral philosophy."
-    },
-    {
-      "type": "paragraph",
-      "content": "By the end of Drona's Tactics, the reader understands that the Mahabharata is not a story about war. It is a story about the war within — the battle between ego and truth, between attachment and liberation, between what we desire and what is right."
+      "title": "Ati Sarvatra Varjayet",
+      "content": "The principle that excess of anything—be it charity, greed, or desire—leads to destruction. It serves as a warning against losing balance in life (p. 127–128)."
     },
     {
       "type": "key_concept",
-      "content": "Remember: the Mahabharata teaches that every action (karma) creates its ripple in time. What Drona does in Chapter 10 echoes across every subsequent chapter of the epic."
+      "title": "Mahājano Yena Gataḥ Sa Panthāḥ",
+      "content": "The wisdom that because dharma is subtle and logic is often inconclusive, one should follow the path established by great souls (p. 129)."
+    },
+    {
+      "type": "key_concept",
+      "title": "Sundopasunda Nyāya",
+      "content": "A maxim describing mutual destruction, based on the story of two brothers who destroyed each other over a woman (p. 133)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Original name of Mahābhārata",
+      "value": "Jaya"
+    },
+    {
+      "label": "Total strength of Pāṇḍavas and Kauravas",
+      "value": "105"
+    },
+    {
+      "label": "Yakṣa Praśna location",
+      "value": "Dvaita forest"
+    },
+    {
+      "label": "Sundopasunda story location",
+      "value": "Ādi Parva chapters 209–212"
+    },
+    {
+      "label": "Gītā verse for Kūrmāṅga Nyāya",
+      "value": "2.58"
+    },
+    {
+      "label": "Number of volumes in Jacob's Maxims",
+      "value": "3"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "The Three Excesses",
+      "headers": [
+        "Excess Type",
+        "Character",
+        "Consequence"
+      ],
+      "rows": [
+        [
+          "Ati-dāna",
+          "Karṇa",
+          "Death due to loss of armor"
+        ],
+        [
+          "Ati-lobha",
+          "Duryodhana",
+          "Destruction of self and family"
+        ],
+        [
+          "Ati-kāma",
+          "Rāvaṇa",
+          "Ruined by excessive desire"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Victory of Dharma",
+      "application": "In leadership, prioritize ethical conduct over short-term gains, as dharma is the ultimate foundation of success."
+    },
+    {
+      "principle": "Avoidance of Excess",
+      "application": "Practice moderation in all professional and personal endeavors to prevent self-destructive outcomes."
+    },
+    {
+      "principle": "Unity in Diversity",
+      "application": "Recognize that internal conflicts should not weaken the collective strength of an organization when facing external challenges."
+    },
+    {
+      "principle": "Following the Great",
+      "application": "When faced with complex ethical dilemmas, look to the precedents set by established, virtuous leaders rather than relying solely on personal logic."
     }
   ],
   "glossary": [
     {
+      "term": "Itihāsa",
+      "definition": "Historical epic or narrative of the past.",
+      "context": "Used to describe the Mahābhārata (p. 124)."
+    },
+    {
+      "term": "Sūkta",
+      "definition": "Well-spoken verse containing philosophical ideas.",
+      "context": "Used to describe types of adages (p. 124)."
+    },
+    {
+      "term": "Subhāṣita",
+      "definition": "Well-spoken verses that offer wisdom.",
+      "context": "The source of the 'Ati sarvatra varjayet' adage (p. 127)."
+    },
+    {
+      "term": "Nyāya",
+      "definition": "A popular maxim or logical principle derived from a story.",
+      "context": "Discussed as a way to condense wisdom (p. 132)."
+    },
+    {
+      "term": "Kūrma",
+      "definition": "Tortoise.",
+      "context": "Used in the Kūrmāṅga Nyāya (p. 133)."
+    },
+    {
+      "term": "Aṅga",
+      "definition": "Limbs or organs.",
+      "context": "Used in the Kūrmāṅga Nyāya (p. 133)."
+    },
+    {
+      "term": "Yakṣa",
+      "definition": "A nature-spirit.",
+      "context": "The form taken by Dharma Deva to test Yudhiṣṭhira (p. 130)."
+    },
+    {
       "term": "Dharma",
-      "definition": "Cosmic order, righteousness, and moral duty — the central axis around which the Mahabharata revolves.",
-      "context": "Tested relentlessly in Chapter 10: Drona's Tactics."
+      "definition": "Righteousness or duty.",
+      "context": "The central theme of the Mahābhārata (p. 126)."
     },
     {
-      "term": "Karma",
-      "definition": "The law of cause and effect — every action generates a consequence that must be lived through.",
-      "context": "The actions of Drona in this chapter create karma that shapes the epic's future."
+      "term": "Jaya",
+      "definition": "Victory.",
+      "context": "The original name of the Mahābhārata (p. 126)."
     },
     {
-      "term": "Moksha",
-      "definition": "Liberation from the cycle of birth, death, and rebirth — the ultimate aim of all dharmic action.",
-      "context": "The distant horizon that every character is unknowingly moving toward."
+      "term": "Ācārya",
+      "definition": "Teacher or master.",
+      "context": "Mentioned in the context of following a single teacher (p. 129)."
     }
   ],
-  "summary": "Chapter 10 explores how the Mahābhārata has permeated Indian vernacular culture, literature, and legal institutions through enduring adages, maxims (nyāyas), and idioms. Core maxims examined include 'Yato dharmas tato jayaḥ' (Where there is Dharma, there is victory), the epic's primary refrain used by Gāndhārī and featured on the Supreme Court of India's crest; 'Ati sarvatra varjayet' (Excess in anything should be avoided), illustrated by Karṇa's extreme charity, Duryodhana's greed, and Rāvaṇa's lust; 'Mahājano yena gataḥ sa panthāḥ' (The path trodden by great souls is the way), delivered by Yudhiṣṭhira during the Yakṣa Praśna in the Dvaita forest; and 'Vayaṃ pañcādhikaṃ śatam' (We are one hundred and five), Yudhiṣṭhira's imperative of familial and collective solidarity when facing external adversaries. The chapter also outlines classical nyāyas compiled by Col. G. A. Jacob, such as Kūrmāṅga Nyāya (the tortoise withdrawing its limbs) and Sundopasunda Nyāya (mutual self-destruction), alongside colloquial idioms like 'Urvaśī Śāpa Upakāram' and 'Vyāsa Ghaṭ'.",
-  "in_depth_explanation": "### Mahābhārata in Adages: Practical Wisdom for Modern Life — Point-by-Point Analysis\n\n#### 1. Proverbial Truths Distilled Across Generations\n- 'Dharmo rakṣati rakṣitaḥ' (Dharma protects those who protect it) is not blind mysticism but a psychological and sociological law of reciprocal stability.\n- 'Yato dharmas tato jayaḥ' (Where there is Dharma, there is victory) redefines victory from short-term conquest to ultimate spiritual alignment.\n",
-  "mindmap_chart": "graph TD\n  A[Mahābhārata in Adages] --> B[Foundational Refrains]\n  B --> B1[Yato Dharmas Tato Jayaḥ - Gāndhārī / SC Crest]\n  B --> B2[Mahājano Yena Gataḥ - Yakṣa Praśna]\n  A --> C[Prudential & Strategic Maxims]\n  C --> C1[Ati Sarvatra Varjayet - Danger of Extremes]\n  C1 --> C1a[Karṇa: Ati-dāna]\n  C1 --> C1b[Duryodhana: Ati-lobha]\n  C1 --> C1c[Rāvaṇa: Ati-kāma]\n  C --> C2[Vayaṃ Pañcādhikaṃ Śatam - External Unity]\n  A --> D[Nyāyas and Idiomatic Tropes]\n  D --> D1[Kūrmāṅga Nyāya - Sensory Withdrawal Gītā 2.58]\n  D --> D2[Sundopasunda Nyāya - Mutual Annihilation]\n  D --> D3[Col. G. A. Jacob - Popular Maxims]",
-  "point_by_point_explanation": [
+  "exam_practice": [
     {
-      "section_title": "1. Proverbial Truths Distilled Across Generations",
-      "points": [
-        "'Dharmo rakṣati rakṣitaḥ' (Dharma protects those who protect it) is not blind mysticism but a psychological and sociological law of reciprocal stability.",
-        "'Yato dharmas tato jayaḥ' (Where there is Dharma, there is victory) redefines victory from short-term conquest to ultimate spiritual alignment."
-      ]
+      "question": "Why is 'Yato dharmas tato jayaḥ' considered the refrain of the Mahābhārata?",
+      "answer": "It is the central message of the epic, reflecting its original name 'Jaya', and is frequently cited by key characters like Karṇa, Gāndhārī, and Kṛṣṇa."
+    },
+    {
+      "question": "What does the adage 'Ati sarvatra varjayet' teach?",
+      "answer": "It teaches that excess in any form—charity, greed, or desire—leads to destruction, as demonstrated by the fates of Karṇa, Duryodhana, and Rāvaṇa."
+    },
+    {
+      "question": "How did Yudhiṣṭhira answer the Yakṣa's question regarding the path of dharma?",
+      "answer": "He answered with the adage 'Mahājano yena gataḥ sa panthāḥ', stating that one should follow the path taken by great souls because dharma is too subtle for logic alone."
+    },
+    {
+      "question": "What is the significance of the '105' principle in the Mahābhārata?",
+      "answer": "It signifies that while the Pāṇḍavas and Kauravas may fight each other, they are a united force of 105 against external threats."
+    },
+    {
+      "question": "What is a Nyāya and who compiled them?",
+      "answer": "A Nyāya is a popular maxim that condenses a principle from a story; Colonel G. A. Jacob compiled them in 'A Handful of Popular Maxims'."
     }
+  ],
+  "flashcards": [
+    {
+      "concept": "Jaya",
+      "question": "What was the original name of the Mahābhārata?",
+      "answer": "Jaya (p. 126)."
+    },
+    {
+      "concept": "Supreme Court",
+      "question": "Which adage is on the Supreme Court of India's emblem?",
+      "answer": "Yato dharmas tato jayaḥ (p. 127)."
+    },
+    {
+      "concept": "Ati-dāna",
+      "question": "Who is the example of ati-dāna (excessive charity)?",
+      "answer": "Karṇa (p. 128)."
+    },
+    {
+      "concept": "Ati-lobha",
+      "question": "Who is the example of ati-lobha (excessive greed)?",
+      "answer": "Duryodhana (p. 128)."
+    },
+    {
+      "concept": "Yakṣa Praśna",
+      "question": "Where did the Yakṣa Praśna incident occur?",
+      "answer": "Dvaita forest (p. 129)."
+    },
+    {
+      "concept": "105",
+      "question": "What does 'vayaṃ pañcādhikaṃ śatam' mean?",
+      "answer": "We are 105 (unity against outsiders) (p. 130)."
+    },
+    {
+      "concept": "Nyāya",
+      "question": "Who compiled 'A Handful of Popular Maxims'?",
+      "answer": "Colonel G. A. Jacob (p. 132)."
+    },
+    {
+      "concept": "Kūrmāṅga",
+      "question": "What does Kūrmāṅga Nyāya represent?",
+      "answer": "The withdrawal of senses like a tortoise (p. 133)."
+    },
+    {
+      "concept": "Sundopasunda",
+      "question": "What does Sundopasunda Nyāya describe?",
+      "answer": "Mutual destruction (p. 133)."
+    },
+    {
+      "concept": "Dharma Deva",
+      "question": "Who was the Yakṣa in the Vana Parva?",
+      "answer": "Dharma Deva (p. 130)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Chapter 10: Mahābhārata in Adages\"]\n  N2[\"Yato dharmas tato jayaḥ\"]\n  N3[\"Ati sarvatra varjayet\"]\n  N4[\"Mahājano yena gataḥ sa panthāḥ\"]\n  N5[\"Vayaṃ pañcādhikaṃ śatam\"]\n  N6[\"Nyāyas\"]\n  N7[\"Refrain of Jaya\"]\n  N8[\"Karṇa and Duryodhana\"]\n  N9[\"Yakṣa Praśna\"]\n  N10[\"Unity against outsiders\"]\n  N11[\"Kūrmāṅga Nyāya\"]\n  N12[\"Sundopasunda Nyāya\"]\n  N13[\"Colonel G. A. Jacob\"]\n  N1 --> N2\n  N1 --> N3\n  N1 --> N4\n  N1 --> N5\n  N1 --> N6\n  N2 --> N7\n  N3 --> N8\n  N4 --> N9\n  N5 --> N10\n  N6 --> N11\n  N6 --> N12\n  N6 --> N13",
+  "source_pages": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
   ]
 }

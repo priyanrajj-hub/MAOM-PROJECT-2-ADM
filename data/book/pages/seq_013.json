@@ -1,0 +1,23 @@
+{
+  "seq": 13,
+  "source_pdf": "book_full",
+  "source_page": 14,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 13,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "Reference"
+  ],
+  "text": "hold back from discussing the Adharma of the Dharmic side and the Dharma of the Adharmic side. The Itihāsa reminds us that Dharma tattva is subtle and difficult to grasp if not impossible³⁰.\n\nKnown as Jaya, Bhārata, Kṛṣnaveda, and Mahābhārata, this grand Itihāsa begins with the chanting of the maṅgalācaraṇa śloka. The same śloka is also found in Mahābhāgavatam.\n\nनारायणं नमस्कृत्य नरं चैव नरोत्तमम्।\nदेवीं सरस्वतीं व्यासं ततो जयमुदीरयेत्।।\n\nnārāyaṇaṃ namaskṛtya naraṃ caiva narottamam\ndevīṃ sarasvatīṃ (vyāsaṃ) tato jayam udīrayet\n\nBefore starting Jaya, one has to offer namaskāram and bow down to the supreme Nara-Nārāyaṇa, Sarasvatī Devi and Maharṣi Vyāsa. Nara-Nārāyaṇas are Mahāmunis, who were once part of Bhagavān Viṣṇu Himself. Mahābhārata says that, in the Dwāpara Yuga, they took birth as Śrī Kṛṣṇa and Arjuna. Chanting the maṅgalācaraṇa, let us approach Mahābhārata, as per the Itihāsa's own instructions, with Śraddhā and Saddharmaniṣṭhā³¹. Let us discover the mysteries of puruṣārthās with the aid of the divine words of wisdom from Maharṣi Vyāsa. Let the study of Mahābhārata become an initiation, upanayana, into the divine wisdom of Bhāratmāta.\n\nReference\n\n1 Phalasruti, Anukramanika parva, ā diparva, MB\n\n2 Chatterjee, Satischandra, and Dhirendra Mohan Datta. An introduction to Indian philosophy. University of Calcutta, 1954.",
+  "sanskrit_slokas": [
+    "नारायणं नमस्कृत्य नरं चैव नरोत्तमम्।\nदेवीं सरस्वतीं व्यासं ततो जयमुदीरयेत्।।",
+    "nārāyaṇaṃ namaskṛtya naraṃ caiva narottamam\ndevīṃ sarasvatīṃ (vyāsaṃ) tato jayam udīrayet"
+  ],
+  "footnotes": [
+    "30",
+    "31"
+  ]
+}

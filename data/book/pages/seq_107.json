@@ -1,0 +1,21 @@
+{
+  "seq": 107,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 58,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 111,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "The Analogy of the Ideal Republic"
+  ],
+  "text": "today. Finally, we examine the practicality of these ideas for nation and nation-building.\n\nThe Analogy of the Ideal Republic\nIf one needs the details of what a just state is like, then better try to understand Bhīṣma’s ideas. He explains how a state might embody great virtues like wisdom and justice. Bhīṣma embarks on a long exposition about the ideal republic. He sets forth this idea,\n\nनैव राज्यं न राजासीन्न दण्डो न च दाण्डिकः\nधर्मेणैव प्रजाः सर्वा रक्षन्ति च परस्परम्\n\nnaiva rājyaṃ na rājāsīnna daṇḍo na ca dāṇḍikaḥ\ndharmeṇaiva prajāḥ sarvā rakṣanti ca parasparam\n\nMahābhārata 12.59.14\n\nThis is part of a conversation between Bhīṣma and Yudhiṣṭhira from Śānti Parva. It means, “There is no kingdom nor any king, no lawbreaker nor any magistrate to administer a penalty to the wrongdoer. People protect each other by virtue of Dharma.” What a venerable thought! Here Bhīṣma stresses one thing - holding on to Dharma. Within Mahābhārata Dharma is defined as,\n\nधारणाद्धर्म इत्याहुर्धर्मेण विधृताः प्रजाः\ndhāraṇāddharma ityāhurdharmeṇa vidhṛtāḥ prajāḥ\n\nMahābhārata 12.110.11\n\nThe word ‘Dharma’ is derived from the root word ‘dhṛ-dhāraṇe’, which means to uphold. When people do the right thing and hold on to righteousness, a stable society is",
+  "sanskrit_slokas": [
+    "नैव राज्यं न राजासीन्न दण्डो न च दाण्डिकः\nधर्मेणैव प्रजाः सर्वा रक्षन्ति च परस्परम्",
+    "naiva rājyaṃ na rājāsīnna daṇḍo na ca dāṇḍikaḥ\ndharmeṇaiva prajāḥ sarvā rakṣanti ca parasparam",
+    "धारणाद्धर्म इत्याहुर्धर्मेण विधृताः प्रजाः\ndhāraṇāddharma ityāhurdharmeṇa vidhṛtāḥ prajāḥ"
+  ],
+  "footnotes": []
+}

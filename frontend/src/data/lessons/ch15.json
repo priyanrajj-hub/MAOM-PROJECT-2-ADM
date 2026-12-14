@@ -1,84 +1,328 @@
 {
   "chapter": 15,
-  "theme": "Ascension to Heaven",
-  "abstract": "Chapter 15 of the Mahabharata unveils Ascension to Heaven — a moment that tests the moral, spiritual, and philosophical limits of its characters. Through vivid narrative and timeless wisdom, this chapter reveals the stakes of dharmic living.",
+  "theme": "The Goal of Life",
+  "domain": "Mokṣa & Purpose",
+  "book_page_range": "pp. 187–193",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 15,
+  "abstract": "This chapter clarifies that Sanātana Dharma is not opposed to wealth or success, provided they are pursued through the correct sequence of life goals. It emphasizes that true success is achieved by aligning one's desires and actions with Dharma, ultimately leading to inner peace and independence.",
+  "summary": "The chapter begins by debunking the misconception that Sanātana Dharma opposes wealth or worldly success. It introduces the Avāhanti homa from the Taittirīya Upaniṣad, which prescribes four goals in a specific order: Dhana-prāpti (wealth), Citta-śuddhi (purity of mind), Jñānaprāpti (knowledge), and Śiṣyaprāpti (sharing knowledge). Wealth is placed first because it is the necessary instrument for performing karma and serving society, provided it is earned and spent with the judiciousness of one who views money as Lakṣmī Devī (pp. 187–189).\n\nThe text contrasts this with modern society, where success is often reduced to external markers like university brands, job titles, and material possessions. This pursuit often leads to competition, the neglect of core values like integrity and compassion, and an inability to manage failure. The Ṛṣis proposed a different sequence: healthy Kāma (desire) leads to Artha (success/money), which is then used for Dharmic purposes, ultimately leading to Mokṣa, defined here as inner independence and peace (pp. 190–191).\n\nFinally, the chapter highlights the relevance of the Mahābhārata in navigating these life goals. It concludes with the 'Bhārata Sāvitrī,' four verses by Maharṣi Vyāsa that summarize the essence of the epic. These verses remind us that while worldly victories are fleeting, Dharma and the soul are eternal, and one should never abandon Dharma for the sake of desire, fear, or greed (pp. 192–193).",
   "objectives": [
-    "Understand the key events and their moral significance in Ascension to Heaven.",
-    "Analyse the choices made by Yudhishthira and their consequences.",
-    "Connect the chapter's philosophical teachings to the Bhagavad Gita's framework.",
-    "Identify the central dharmic dilemma and its resolution."
+    "Understand the correct sequence of the four human goals: Dharma, Artha, Kāma, and Mokṣa.",
+    "Explain the significance of the Avāhanti homa and its four-fold order.",
+    "Analyze why wealth is considered a necessary instrument for Dharma.",
+    "Identify the dangers of pursuing Kāma without discernment.",
+    "Recognize the importance of the Bhārata Sāvitrī in summarizing the Mahābhārata's essence.",
+    "Define Mokṣa in the context of daily life as inner independence and peace."
   ],
   "highlights": [
-    "Sanātana Dharma does not reject wealth or ambition; the Avāhanti homa explicitly places dhana-prāpti as the foundational first step for performing karma and societal welfare.",
-    "The phrase 'tato me śriyam āvaha' establishes that wealth without prior discernment, intellect, and moral training leads to self-destruction.",
-    "The Bhārata Sāvitrī condenses the entire philosophical message of the Mahābhārata into four verses: Dharma is eternal and should never be forsaken for pleasure, greed, fear, or bodily survival."
+    "Sanātana Dharma is not against wealth, business, or fame (p. 187).",
+    "The Avāhanti homa order: Wealth, Purity of Mind, Knowledge, Students (p. 187).",
+    "Money is dangerous in the hands of the unintelligent; one must gain intelligence before prosperity (p. 188).",
+    "Giving children excess pocket money without maturity can lead to harmful habits (p. 189).",
+    "Modern society often equates parental love with school performance and success with university brands (p. 190).",
+    "The correct sequence: Healthy Kāma -> Artha -> Dharma -> Mokṣa (p. 190).",
+    "Mokṣa in this context means inner independence, peace, and happiness (p. 191).",
+    "Adharma has consequences: enjoyment, happiness, and peace are lost (p. 192).",
+    "Bhārata Sāvitrī consists of four verses that summarize the entire Mahābhārata (p. 192).",
+    "Dharma and the soul are eternal; pleasure, pain, and the body are fleeting (p. 193)."
   ],
   "characters": [
     {
-      "name": "Yudhishthira",
-      "role": "Refuses heaven without his companions — ultimate dharma"
+      "name": "Maharṣi Vyāsa",
+      "role": "The author of the Mahābhārata who summarized its essence in the four verses of the Bhārata Sāvitrī (p. 192)."
     },
     {
-      "name": "Pandavas",
-      "role": "Reunited in the divine realm after all trials"
+      "name": "Lakṣmī Devī",
+      "role": "The Goddess of prosperity; viewing money as her form brings judiciousness in spending (p. 189)."
     },
     {
-      "name": "Dharma",
-      "role": "The dog who walked beside — revealed as God himself"
+      "name": "Ṛṣis",
+      "role": "Ancient sages who declared the four goals of human life: Dharma, Artha, Kāma, and Mokṣa (p. 190)."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "Wealth and Sanātana Dharma",
+      "book_pages": "pp. 187–188",
+      "points": [
+        "Sanātana Dharma does not oppose wealth or fame (p. 187).",
+        "The Taittirīya Upaniṣad prescribes the Avāhanti homa for four specific goals (p. 187).",
+        "The order is: Dhana-prāpti, Citta-śuddhi, Jñānaprāpti, and Śiṣyaprāpti (p. 187).",
+        "Wealth is the first goal because it is required to perform karma and karma yoga (p. 188)."
+      ]
+    },
+    {
+      "section_title": "The Importance of Intelligence and Dharma",
+      "book_pages": "pp. 188–189",
+      "points": [
+        "The phrase 'tato me śriyam āvaha' means bringing prosperity after gaining intelligence (p. 188).",
+        "Money is dangerous in the hands of an unintelligent person (p. 188).",
+        "Knowledge of Dharmaśāstra is essential to know how to use money correctly (p. 188).",
+        "Treating money as Lakṣmī Devī fosters judiciousness in spending (p. 189)."
+      ]
+    },
+    {
+      "section_title": "Modern Success vs. Ancient Wisdom",
+      "book_pages": "pp. 189–190",
+      "points": [
+        "Society currently uses external markers like university brands and possessions as yardsticks for success (p. 189).",
+        "Parental love is often wrongly equated with school performance (p. 190).",
+        "The modern surge for excellence often leads to competition rather than collaboration (p. 190).",
+        "Values like integrity, compassion, and truthfulness are often disregarded in the pursuit of fame (p. 190)."
+      ]
+    },
+    {
+      "section_title": "The Correct Sequence of Life Goals",
+      "book_pages": "pp. 190–191",
+      "points": [
+        "The Ṛṣis declared four goals: Dharma, Artha, Kāma, and Mokṣa (p. 190).",
+        "The correct sequence starts with healthy Kāma (desire) (p. 190).",
+        "A sound body and mind are the best instruments to achieve Artha (success/money) (p. 191).",
+        "Wealth should be used for Dharmic purposes, leading to Mokṣa (p. 191)."
+      ]
+    },
+    {
+      "section_title": "The Misguided Goal of Kāma",
+      "book_pages": "pp. 191–192",
+      "points": [
+        "Many graduates today view Kāma (desire fulfillment) as the sole goal of life (p. 191).",
+        "This pursuit often lacks discernment, leading to the justification of unethical means (p. 192).",
+        "Taking bribes and calling it 'Dharma these days' is a sign of moral decay (p. 192).",
+        "Adharma results in the loss of true happiness, peace, and Mokṣa (p. 192)."
+      ]
+    },
+    {
+      "section_title": "The Bhārata Sāvitrī",
+      "book_pages": "pp. 192–193",
+      "points": [
+        "The Mahābhārata is an unparalleled text that exposes every aspect of life and Dharma (p. 192).",
+        "The Bhārata Sāvitrī consists of four verses that summarize the entire epic (p. 192).",
+        "Reading these verses is said to provide the same benefit as reading the entire Mahābhārata (p. 192).",
+        "The verses emphasize that Dharma and the soul are eternal, while pleasure and pain are fleeting (p. 193)."
+      ]
     }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 15 — Ascension to Heaven — begins with a pivotal moment that ripples through the entire epic. The characters involved are not merely actors in a tale; they are archetypes of the universal human condition, each embodying a fragment of cosmic truth."
-    },
-    {
       "type": "sloka_translation",
-      "sanskrit": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः",
-      "english_translation": "May all beings be happy; may all beings be free from suffering.",
-      "content": "This verse from Chapter 15 captures the essential teaching embedded in Ascension to Heaven. Meditate on it as you study the events that follow."
+      "sanskrit": "na jātu kāmānna bhayānna lobhāddharmaṃ tyajejjīvitasyāpi hetoḥ; nityo dharmaḥ sukhaduḥkhe tvanitye; jīvo nityo heturasya tvanityaḥ",
+      "english_translation": "Never abandon Dharma for pleasure, fear, greed, or even to save one’s life. Happiness and sorrow are both fleeting; only Dharma and the soul are eternal. The body may hold the soul, but it is not everlasting.",
+      "content": "Bhārata Sāvitrī, Mahābhārata (p. 193)"
     },
     {
       "type": "key_concept",
-      "content": "The central dharmic dilemma of Chapter 15: Yudhishthira must choose between personal desire and universal duty. This choice — repeated throughout the Mahabharata — is the heartbeat of the epic's moral philosophy."
-    },
-    {
-      "type": "paragraph",
-      "content": "By the end of Ascension to Heaven, the reader understands that the Mahabharata is not a story about war. It is a story about the war within — the battle between ego and truth, between attachment and liberation, between what we desire and what is right."
+      "title": "Avāhanti Homa Order",
+      "content": "The Taittirīya Upaniṣad prescribes four goals: 1. Dhana-prāpti (wealth), 2. Citta-śuddhi (purity of mind), 3. Jñānaprāpti (knowledge), and 4. Śiṣyaprāpti (sharing knowledge). Wealth is the foundation for performing karma and serving society (p. 187)."
     },
     {
       "type": "key_concept",
-      "content": "Remember: the Mahabharata teaches that every action (karma) creates its ripple in time. What Yudhishthira does in Chapter 15 echoes across every subsequent chapter of the epic."
+      "title": "Mokṣa as Inner Independence",
+      "content": "In this chapter, Mokṣa is defined as inner independence, peace, and happiness—the ability to relax and enjoy life, rather than dragging one's life as a burden (p. 191)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Goals in Avāhanti homa",
+      "value": "4"
+    },
+    {
+      "label": "Puruṣārthas",
+      "value": "4 (Dharma, Artha, Kāma, Mokṣa)"
+    },
+    {
+      "label": "Bhārata Sāvitrī verses",
+      "value": "4"
+    },
+    {
+      "label": "Primary source for Avāhanti homa",
+      "value": "Taittirīya Upaniṣad"
+    },
+    {
+      "label": "Correct sequence of goals",
+      "value": "Kāma -> Artha -> Dharma -> Mokṣa"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Correct vs. Modern Sequence of Life Goals",
+      "headers": [
+        "Stage",
+        "Correct (Ṛṣis)",
+        "Modern Pattern"
+      ],
+      "rows": [
+        [
+          "Start",
+          "Healthy Kāma",
+          "Kāma without discernment"
+        ],
+        [
+          "Means",
+          "Artha via Dharma",
+          "Any means justified"
+        ],
+        [
+          "End",
+          "Mokṣa (Inner Peace)",
+          "Anxiety and loss of peace"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Wealth as an Instrument",
+      "application": "View wealth as a tool for social well-being and karma yoga, not just personal indulgence."
+    },
+    {
+      "principle": "Judiciousness in Spending",
+      "application": "Treat resources with the respect of Lakṣmī Devī to ensure they are used for purposeful, Dharmic ends."
+    },
+    {
+      "principle": "Dharma over Convenience",
+      "application": "Never abandon ethical principles for short-term gain, fear, or greed, as Dharma is the only eternal value."
+    },
+    {
+      "principle": "Inner Independence",
+      "application": "Cultivate inner peace and space within to avoid the burden of anxiety and the obsession with external success."
     }
   ],
   "glossary": [
     {
-      "term": "Dharma",
-      "definition": "Cosmic order, righteousness, and moral duty — the central axis around which the Mahabharata revolves.",
-      "context": "Tested relentlessly in Chapter 15: Ascension to Heaven."
+      "term": "Avāhanti homa",
+      "definition": "A Sādhana in the Taittirīya Upaniṣad for wealth, mental purity, knowledge, and students.",
+      "context": "Used to explain the Vedic view on wealth (p. 187)."
     },
     {
-      "term": "Karma",
-      "definition": "The law of cause and effect — every action generates a consequence that must be lived through.",
-      "context": "The actions of Yudhishthira in this chapter create karma that shapes the epic's future."
+      "term": "Dhana-prāpti",
+      "definition": "Obtaining wealth.",
+      "context": "The first goal in the Avāhanti homa (p. 187)."
     },
     {
-      "term": "Moksha",
-      "definition": "Liberation from the cycle of birth, death, and rebirth — the ultimate aim of all dharmic action.",
-      "context": "The distant horizon that every character is unknowingly moving toward."
+      "term": "Citta-śuddhi",
+      "definition": "Purity of mind.",
+      "context": "The second goal in the Avāhanti homa (p. 187)."
+    },
+    {
+      "term": "Jñānaprāpti",
+      "definition": "Obtaining knowledge.",
+      "context": "The third goal in the Avāhanti homa (p. 187)."
+    },
+    {
+      "term": "Śiṣyaprāpti",
+      "definition": "Obtaining students to share knowledge.",
+      "context": "The fourth goal in the Avāhanti homa (p. 187)."
+    },
+    {
+      "term": "Paramparā",
+      "definition": "Tradition or lineage.",
+      "context": "Preserved through knowledge and children (p. 188)."
+    },
+    {
+      "term": "Bhārata Sāvitrī",
+      "definition": "Four concluding verses of the Mahābhārata.",
+      "context": "Summarizes the essence of the entire epic (p. 192)."
+    },
+    {
+      "term": "Saṃsāra",
+      "definition": "The world of flux and rebirth.",
+      "context": "Described as an endless stream of people passing through (p. 193)."
+    },
+    {
+      "term": "Mokṣa",
+      "definition": "Inner independence, peace, and happiness.",
+      "context": "The ultimate goal of life (p. 191)."
+    },
+    {
+      "term": "Artha",
+      "definition": "Success, fame, and money.",
+      "context": "One of the four Puruṣārthas (p. 190)."
     }
   ],
-  "summary": "Chapter 15 challenges modern misconceptions about spirituality and wealth, establishing that Sanātana Dharma fully supports prosperity, business, and worldly success when guided by Dharma. Citing the Taittirīya Upaniṣad's Avāhanti homa, it presents the four progressive stages of growth: dhana-prāpti (wealth), citta-śuddhi (purity of mind), jñāna-prāpti (knowledge), and śiṣya-prāpti (transmitting wisdom to students to preserve paramparā). Wealth is an essential instrument for karma yoga and societal welfare, but it requires prior intelligence and ethical grounding (dharmaśāstra) so it does not corrupt. The chapter critiques contemporary society's hyper-competitive obsession with vanity metrics—such as elite degrees, brand emblems, and unchecked material gratification (unrestrained kāma)—which alienates individuals and destroys inner peace. Reorienting the puruṣārthas, the text explains how disciplined, healthy desire (kāma) fuels ethical enterprise (artha), directed by righteousness (dharma), ultimately securing inner independence and peace (mokṣa). It concludes with the Bhārata Sāvitrī, Vyāsa's four culminating verses of the Mahābhārata, which warn that worldly gains vanish in the flux of saṃsāra, and urge humanity never to abandon eternal Dharma for fleeting pleasure, fear, greed, or mortal survival.",
-  "in_depth_explanation": "### The Goal of Life: Moksha and Svargarohana — Point-by-Point Analysis\n\n#### 1. The Ascent and the Ultimate Dog Companion\n- As the Pāṇḍavas fall one by one on the Himālayas due to their subtle ego attachments, Yudhiṣṭhira refuses heaven unless his faithful dog (Dharma incarnate) can enter with him.\n- Supreme revelation: Compassion for the humblest living creature outweighs personal celestial reward.\n- The epic concludes where it began: an uncompromising celebration of selfless Dharma as the sole eternal truth.\n",
-  "mindmap_chart": "graph TD\n  A[Puruṣārthas & Goal of Life] --> B[Vedic Approach to Wealth]\n  A --> C[Critique of Modern Success]\n  A --> D[Bhārata Sāvitrī: Epic Synthesis]\n  \n  B --> B1[Avāhanti Homa: Dhana -> Citta-śuddhi -> Jñāna -> Śiṣya]\n  B --> B2[Tato me śriyam āvaha: Discernment before Lakṣmī]\n  \n  C --> C1[Unchecked Kāma as Primary Goal]\n  C --> C2[Hyper-competition & Discarded Dharma]\n  C --> C3[Result: Anxiety, Alienation & Emptiness]\n  \n  D --> D1[Vyāsa's Lament: Neglect of Dharma]\n  D --> D2[Dharma yields both Artha and Kāma]\n  D --> D3[Soul and Dharma are Eternal; Body is Transient]",
-  "point_by_point_explanation": [
+  "exam_practice": [
     {
-      "section_title": "1. The Ascent and the Ultimate Dog Companion",
-      "points": [
-        "As the Pāṇḍavas fall one by one on the Himālayas due to their subtle ego attachments, Yudhiṣṭhira refuses heaven unless his faithful dog (Dharma incarnate) can enter with him.",
-        "Supreme revelation: Compassion for the humblest living creature outweighs personal celestial reward.",
-        "The epic concludes where it began: an uncompromising celebration of selfless Dharma as the sole eternal truth."
-      ]
+      "question": "Why is wealth mentioned first in the Avāhanti homa?",
+      "answer": "Wealth is mentioned first because it is the necessary instrument for performing karma and karma yoga, and for working towards the well-being of society (p. 188)."
+    },
+    {
+      "question": "What is the danger of pursuing Kāma without discernment?",
+      "answer": "Pursuing Kāma without discernment leads to the justification of unethical means, such as bribery, which results in the loss of happiness, peace, and Mokṣa (p. 192)."
+    },
+    {
+      "question": "How does the chapter define Mokṣa in the context of daily life?",
+      "answer": "Mokṣa is defined as inner independence, peace, and happiness—the ability to relax and enjoy life rather than dragging it as a burden (p. 191)."
+    },
+    {
+      "question": "What is the significance of the Bhārata Sāvitrī?",
+      "answer": "The Bhārata Sāvitrī consists of four verses by Vyāsa that summarize the essence of the Mahābhārata; reading them is said to provide the same benefit as reading the entire epic (p. 192)."
+    },
+    {
+      "question": "What does 'tato me śriyam āvaha' signify?",
+      "answer": "It signifies that one should bring prosperity (Lakṣmī) only after gaining intelligence, as money is dangerous in the hands of the unintelligent (p. 188)."
     }
+  ],
+  "flashcards": [
+    {
+      "concept": "Avāhanti Homa",
+      "question": "What are the four goals of the Avāhanti homa?",
+      "answer": "Dhana-prāpti, Citta-śuddhi, Jñānaprāpti, and Śiṣyaprāpti (p. 187)."
+    },
+    {
+      "concept": "Puruṣārthas",
+      "question": "What are the four aims of human life?",
+      "answer": "Dharma, Artha, Kāma, and Mokṣa (p. 190)."
+    },
+    {
+      "concept": "Bhārata Sāvitrī",
+      "question": "How many verses are in the Bhārata Sāvitrī?",
+      "answer": "Four (p. 192)."
+    },
+    {
+      "concept": "Mokṣa",
+      "question": "How is Mokṣa defined in this chapter?",
+      "answer": "Inner independence, peace, and happiness (p. 191)."
+    },
+    {
+      "concept": "Tato me śriyam āvaha",
+      "question": "What does this phrase mean?",
+      "answer": "Bring prosperity after gaining intelligence (p. 188)."
+    },
+    {
+      "concept": "Modern Success",
+      "question": "What are the common yardsticks of success today?",
+      "answer": "Money, material possessions, and fame (p. 190)."
+    },
+    {
+      "concept": "Dharma",
+      "question": "What is the eternal value according to the Bhārata Sāvitrī?",
+      "answer": "Dharma (p. 193)."
+    },
+    {
+      "concept": "Wealth",
+      "question": "Is Sanātana Dharma against wealth?",
+      "answer": "No, it is not against wealth, business, or fame (p. 187)."
+    },
+    {
+      "concept": "Pocket Money",
+      "question": "Why is excess pocket money for children dangerous?",
+      "answer": "They lack the maturity to spend it purposefully and may fall into harmful habits (p. 189)."
+    },
+    {
+      "concept": "Vyāsa",
+      "question": "Who summarized the Mahābhārata in four verses?",
+      "answer": "Maharṣi Vyāsa (p. 192)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Ch 15: The Goal of Life\"]\n  N2[\"Wealth and Sanātana Dharma\"]\n  N3[\"Avāhanti homa\"]\n  N4[\"4 Goals in Order\"]\n  N5[\"Dhana-prāpti\"]\n  N6[\"Citta-śuddhi\"]\n  N7[\"Jñānaprāpti\"]\n  N8[\"Śiṣyaprāpti\"]\n  N9[\"Correct Sequence\"]\n  N10[\"Kāma\"]\n  N11[\"Artha\"]\n  N12[\"Dharma\"]\n  N13[\"Mokṣa\"]\n  N14[\"Bhārata Sāvitrī\"]\n  N15[\"4 Verses\"]\n  N16[\"Dharma is Eternal\"]\n  N1 --> N2\n  N2 --> N3\n  N3 --> N4\n  N4 --> N5\n  N4 --> N6\n  N4 --> N7\n  N4 --> N8\n  N1 --> N9\n  N9 --> N10\n  N9 --> N11\n  N9 --> N12\n  N9 --> N13\n  N1 --> N14\n  N14 --> N15\n  N14 --> N16",
+  "source_pages": [
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193
   ]
 }

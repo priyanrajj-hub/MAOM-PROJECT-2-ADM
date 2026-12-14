@@ -1,0 +1,15 @@
+{
+  "seq": 43,
+  "source_pdf": "book_full",
+  "source_page": 44,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": null,
+  "is_divider_or_blank": true,
+  "section_headings": [],
+  "text": "DHARMIC INSIGHTS\nOF A BUTCHER\n\nAre you ready to unlock the secrets of the ages?\nThe greatest teachers are often the most\nunexpected ones. The shackles of ignorance fall\nwhen a Butcher imparts invaluable insights on\nDharma.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

@@ -1,0 +1,20 @@
+{
+  "seq": 115,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 66,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 119,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "References"
+  ],
+  "text": "they must have exposure to the practical aspects of their lessons. It is said in Mahābhārata that,\n\nकालो वा कारणं राज्ञो राजा वा कालकारणम्\nइति ते संशयो मा भूद्राजा कालस्य कारणम्\n\nkālo vā kāraṇaṃ rājño rājā vā kālakāraṇam\niti te saṃśayo mā bhūdrājā kālasya kāraṇam\n\nMahābhārata 12.70.06\n\nHere, Bhīṣma advises Yudhiṣṭhira that “You should not entertain any doubt about whether Time is instrumental in the creation of a king or the king responsible for the present day (Time). The king causes the present situation (Time).” [translation by Bibek Debroy, Mahābhārata].\n\nYes, Kings create the destiny of the nation. And in a democracy, we, the people, create kings and are solely responsible for the creation of a new India. Just like a firm, ruling a nation also demands certain strategic approaches to various cultures.\n\nReferences\n1. Jack Healy (2021), The New York Times, New York City. https://www.nytimes.com/2021/01/11/us/who-died-in-capitol-building-attack.html\n2. Violence mars peaceful protest as mobs hijack tractor parade on Republic Day, The New Indian Express, 27th January 2021. Can be retrieved from https://www.newindianexpress.com/nation/2021/jan/27/mobs-hijack-tractor-parade-2255460.html.\n3. Bibek Debroy, The Mahābhārata.\n4. D S Sivānandan, ‘Mahābhārata - Manifesto for the 21st century’,",
+  "sanskrit_slokas": [
+    "कालो वा कारणं राज्ञो राजा वा कालकारणम्\nइति ते संशयो मा भूद्राजा कालस्य कारणम्",
+    "kālo vā kāraṇaṃ rājño rājā vā kālakāraṇam\niti te saṃśayo mā bhūdrājā kālasya kāraṇam"
+  ],
+  "footnotes": []
+}

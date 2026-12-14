@@ -1,60 +1,354 @@
 {
   "chapter": 11,
-  "theme": "Karna's Vow",
-  "abstract": "This chapter dives deeply into the complexities of Karna's Vow, providing crucial context for the epic's narrative.",
+  "theme": "Popular Regional Tales",
+  "domain": "Living Traditions",
+  "book_page_range": "pp. 137–147",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 20,
+  "abstract": "This chapter explores how the Mahābhārata functions as a living tradition, manifesting in diverse regional tales, oral histories, and rituals that exist outside or alongside the original Vyāsa Mahābhārata. It highlights four specific narratives—Aravan, Śakuntalā, the Malanada Duryodhana temple, and Barbarīka—to demonstrate the cultural depth and creative evolution of the epic across India.",
+  "summary": "The Mahābhārata is likened to a giant tree with roots spreading across Greater India, manifesting in unique regional flavors through oral traditions, art, and rituals (p. 137). This chapter examines four prominent tales that diverge from or supplement the Vyāsa Mahābhārata. The first is the story of Aravan, the son of Arjuna and the Nāga princess Ulūpī, whose sacrifice in the Tamil tradition (Parata Veṇpā) is commemorated through the 18-day Kūvāgam festival, where transgender devotees (Aravānis) ritually marry and mourn him (pp. 137–139).\n\nNext, the chapter contrasts the dramatic version of Duṣyanta and Śakuntalā found in Kālidāsa’s 'Abhijñānaśākuntalam'—featuring Durvāsā’s curse and a lost ring—with the version in the Vyāsa Mahābhārata, where the king feigns forgetfulness to avoid public embarrassment until a divine voice intervenes (pp. 140–142). The third narrative focuses on the Poruvazhi Malanada Temple in Kerala, the only South Indian temple dedicated to Duryodhana, where he is worshipped as a devotee of Śiva (pp. 142–144). Finally, the chapter details the story of Barbarīka (Khāṭūśyām), a warrior with three infallible arrows who sacrifices his head to Kṛṣṇa to ensure the victory of Dharma, a tale found in the Skanda Purāṇa rather than the Vyāsa Mahābhārata (pp. 144–147).",
   "objectives": [
-    "Understand the core principle behind Ahankara.",
-    "Analyze the character motivations impacting the events of Karna's Vow.",
-    "Apply the philosophical teachings to real-world ethical dilemmas."
+    "Understand the distinction between the Vyāsa Mahābhārata and regional oral traditions.",
+    "Analyze the ritual significance of the Kūvāgam festival and the figure of Aravan.",
+    "Compare the narrative differences between Kālidāsa’s play and the Vyāsa text regarding Śakuntalā.",
+    "Examine the unique cultural context of the Malanada Duryodhana Temple in Kerala.",
+    "Trace the legend of Barbarīka and his role as a symbol of sacrifice in the Kaliyuga.",
+    "Appreciate how regional retellings contribute to the living nature of the Mahābhārata."
+  ],
+  "highlights": [
+    "The Mahābhārata has spread across Greater India like a giant tree with fibrous roots (p. 137).",
+    "Arjuna’s exile was caused by breaking a privacy agreement with his brothers, a rule recommended by Nārada (p. 138).",
+    "In the Tamil 'Parata Veṇpā' (9th century), Aravan performs 'kaḷappali' (sacrifice to the battlefield) to ensure Pāṇḍava victory (p. 138).",
+    "The Kūvāgam festival involves transgender women ('Aravānis') marrying Aravan and mourning his death (p. 139).",
+    "Kālidāsa’s 'Abhijñānaśākuntalam' introduces the curse of Durvāsā and the ring swallowed by a fish, which are absent in the Vyāsa text (pp. 140–141).",
+    "In the Vyāsa Mahābhārata, Duṣyanta rejects Śakuntalā to avoid public suspicion, only accepting her after a disembodied voice confirms her truth (p. 142).",
+    "Malanada Temple in Kerala is the only South Indian temple dedicated to Duryodhana (p. 142).",
+    "The Malanada temple has no idol; it features a raised platform where Duryodhana is considered absorbed in Śiva Caitanya (p. 143).",
+    "Barbarīka was granted three infallible arrows by Goddess Durgā (p. 145).",
+    "Barbarīka’s story is not in the Vyāsa Mahābhārata but is detailed in the Skanda Purāṇa (p. 147)."
+  ],
+  "characters": [
+    {
+      "name": "Arāvan",
+      "role": "Son of Arjuna and Ulūpī; a Nāga warrior who sacrifices himself for the Pāṇḍavas' victory."
+    },
+    {
+      "name": "Ulūpī",
+      "role": "A Nāga princess who marries Arjuna during his exile."
+    },
+    {
+      "name": "Duṣyanta",
+      "role": "A king of the Puru lineage who marries Śakuntalā and fathers Bharata."
+    },
+    {
+      "name": "Durvāsā",
+      "role": "A sage whose curse causes Duṣyanta to forget Śakuntalā in Kālidāsa’s version."
+    },
+    {
+      "name": "Duryodhana",
+      "role": "The Kaurava king, worshipped as a deity at the Malanada temple in Kerala."
+    },
+    {
+      "name": "Barbarīka",
+      "role": "Son of Ghaṭotkaca; a warrior who sacrifices his head to Kṛṣṇa and is worshipped as Khāṭūśyām."
+    },
+    {
+      "name": "Pēruntevaṇār",
+      "role": "Tamil poet who wrote the 9th-century 'Pārata Venpa'."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "Overview: Regional Diversity of the Mahābhārata",
+      "book_pages": "p. 137",
+      "points": [
+        "**Living Pluralism Across India:** The Mahābhārata extends far beyond Vyāsa's Sanskrit text into regional folklore, temples, festivals, and devotional traditions across Tamil Nadu, Kerala, Rajasthan, and North India (p. 137).",
+        "**Four Representative Regional Traditions:** This chapter examines four distinct regional expressions—**Arāvan (Kūvagam festival)** in Tamil Nadu, **Duṣyanta and Śakuntalā**, the **Malanada Duryodhana Temple** in Kerala, and **Khāṭūśyām (Barbarīka)**—illustrating how local communities reinterpret epic characters through empathy, dharma, and devotion (pp. 137–147).",
+        "**Why Regional Tales Matter:** Rather than treating the epic as a rigid monologue, regional retellings highlight marginalized perspectives, unconventional devotion, and timeless moral nuance rooted in the core Itihāsa.",
+        "**Chapter Context:** Mahābhārata has spread across Greater India like a giant tree with spreading roots; each region has its own flavour outside Vyāsa's text, found in regional writings, oral tradition, art and rituals. This chapter narrates four popular tales that are not in Vyāsa Mahābhārata (or differ from it)."
+      ]
+    },
+    {
+      "section_title": "Story of Arāvan and the Kūvagam Festival",
+      "book_pages": "pp. 137–140",
+      "points": [
+        "Arjuna’s exile resulted from violating a privacy agreement with his brothers, which Nārada had advised (p. 138).",
+        "Arjuna married the Nāga princess Ulūpī, and their son was Arāvan (p. 138).",
+        "While Vyāsa’s text depicts Arāvan dying in battle against Alambuṣa, the Tamil 'Pārata Venpa' describes his ritual self-sacrifice (kaḷappali) to Goddess Kālī (p. 138).",
+        "Arāvan requested a boon to marry before his death; Kṛṣṇa assumed the form of Mohinī to fulfill this (p. 139).",
+        "The Kūvāgam festival involves transgender women (Arāvanis) marrying Arāvan, followed by his sacrifice and their subsequent mourning (p. 139)."
+      ]
+    },
+    {
+      "section_title": "The Story of Duṣyanta and Śakuntalā",
+      "book_pages": "pp. 140–142",
+      "points": [
+        "Kālidāsa’s 'Abhijñānaśākuntalam' adds the elements of Durvāsā’s curse and a lost ring found in a fish (p. 140).",
+        "In the Vyāsa Mahābhārata, there is no curse; Duṣyanta rejects Śakuntalā to avoid public embarrassment (p. 142).",
+        "A divine voice from the sky confirms Śakuntalā’s truthfulness in the Vyāsa version (p. 142).",
+        "Duṣyanta accepts his son Bharata only after the divine intervention, ensuring the legitimacy of the heir (p. 142)."
+      ]
+    },
+    {
+      "section_title": "Malanada Duryodhana Temple",
+      "book_pages": "pp. 142–144",
+      "points": [
+        "Located in Poruvazhi, Kerala, this is the only South Indian temple dedicated to Duryodhana (p. 142).",
+        "Legend states Duryodhana was offered toddy by a Kuruva woman during his search for the Pāṇḍavas; he was touched by their hospitality (p. 143).",
+        "The temple has no sanctum; it features a raised platform where Duryodhana is believed to be absorbed in Śiva Caitanya (p. 143).",
+        "The 'Malakkuda' festival is an eight-day event marking the end of the agricultural season (p. 144).",
+        "The temple priest acts as a 'prati-puruṣa' (representative) of Duryodhana’s son (p. 144)."
+      ]
+    },
+    {
+      "section_title": "Khāṭūśyām",
+      "book_pages": "pp. 144–147",
+      "points": [
+        "Barbarīka is the son of Ghaṭotkaca and Morwī (p. 145).",
+        "He received three infallible arrows from Goddess Durgā, intended to protect, mark, and kill (p. 145).",
+        "Kṛṣṇa, fearing Barbarīka’s intervention would destroy Dharma, asked for his head as a sacrifice (p. 146).",
+        "Barbarīka watched the war from a hilltop and reported seeing only the Sudarśana Cakra and Draupadī as Mahākālī (p. 146).",
+        "He is worshipped as 'Khāṭūśyām' in the Kaliyuga, a story detailed in the Skanda Purāṇa (p. 147)."
+      ]
+    },
+    {
+      "section_title": "Comparative Synthesis & Cultural Takeaways",
+      "book_pages": "pp. 137–147",
+      "points": [
+        "**Shared Motif of Sacrifice & Dignity:** Arāvan's voluntary battlefield sacrifice and Barbarīka's (Khāṭūśyām's) gift of his head both celebrate selfless surrender before the Kurukṣetra war.",
+        "**Nuance Over Binary Stereotypes:** The Malanada Duryodhana Temple in Kerala reminds learners that Indian cultural memory refuses simplistic demonization—honoring fairness, hospitality, and reverence where communities experienced it.",
+        "**Ethical Duty in Memory & Recognition:** The Duṣyanta–Śakuntalā episode highlights accountability, promise-keeping, and the dignity of women when social status or memory falters.",
+        "**ADM Takeaway — Contextual Empathy:** Wise decision-makers and scholars listen to local perspectives and lived traditions rather than imposing a single flattened narrative."
+      ]
+    }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 11 centers around the profound concept of Jnana. As the epic unfolds, characters are forced to make decisions that balance their personal desires with universal duties."
-    },
-    {
-      "type": "sloka_translation",
-      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।",
-      "english_translation": "You have a right to perform your prescribed duty, but you are not entitled to the fruits of action.",
-      "content": "This foundational verse reminds us that action itself is our responsibility, not the outcome."
+      "type": "key_concept",
+      "title": "Kaḷappali",
+      "content": "A ritual 'sacrifice to the battlefield' performed before war to ensure victory. In the Tamil tradition, Arāvan performs this sacrifice to Goddess Kālī (p. 138)."
     },
     {
       "type": "key_concept",
-      "content": "Focusing on the alignment of Prakriti reveals the deeper spiritual undertone of horizontal actions."
+      "title": "Prati-puruṣa",
+      "content": "A representative or substitute. At the Malanada Duryodhana temple, the priest acts as a representative of Duryodhana’s son to perform his last rites (p. 144)."
     },
     {
-      "type": "paragraph",
-      "content": "Ultimately, the events described in 'Karna's Vow' serve as a metaphorical battlefield for the human soul, urging the reader toward self-realization."
+      "type": "key_concept",
+      "title": "Living Traditions",
+      "content": "The concept that the Mahābhārata is not a static text but a dynamic cultural force that evolves through regional retellings, oral histories, and local rituals (p. 147)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Exile duration for breaking agreement",
+      "value": "12 years"
+    },
+    {
+      "label": "Kūvāgam festival duration",
+      "value": "18 days"
+    },
+    {
+      "label": "Earliest surviving Tamil Mahābhārata",
+      "value": "Pārata Venpa (9th century)"
+    },
+    {
+      "label": "Malanada festival duration",
+      "value": "8 days"
+    },
+    {
+      "label": "Number of sub-shrines at Malanada",
+      "value": "13"
+    },
+    {
+      "label": "Barbarīka's arrows",
+      "value": "3 infallible arrows"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Duṣyanta and Śakuntalā: Kālidāsa vs. Vyāsa",
+      "headers": [
+        "Feature",
+        "Kālidāsa's Play",
+        "Vyāsa Mahābhārata"
+      ],
+      "rows": [
+        [
+          "Cause of forgetfulness",
+          "Durvāsā's curse",
+          "Pretense to avoid embarrassment"
+        ],
+        [
+          "Ring",
+          "Lost in river/fish",
+          "Not present"
+        ],
+        [
+          "Recognition",
+          "Ring restores memory",
+          "Divine voice from sky"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Respect for Local Context",
+      "application": "Just as the Mahābhārata adapts to regional cultures, leaders should respect local traditions and customs to build sustainable relationships."
+    },
+    {
+      "principle": "Strategic Sacrifice",
+      "application": "Barbarīka’s willingness to sacrifice his personal ambition for the greater good of Dharma serves as a model for selfless leadership."
+    },
+    {
+      "principle": "Managing Public Perception",
+      "application": "Duṣyanta’s concern for public suspicion highlights the importance of transparency and legitimacy in decision-making."
+    },
+    {
+      "principle": "Inclusivity in Tradition",
+      "application": "The Kūvāgam festival demonstrates how ancient epics can provide a space for marginalized communities to find identity and belonging."
     }
   ],
   "glossary": [
     {
-      "term": "Atman",
-      "definition": "A fundamental philosophical concept in Vedic literature.",
-      "context": "Used prominently during the discussions in Karna's Vow."
+      "term": "Kaḷappali",
+      "definition": "Sacrifice to the battlefield.",
+      "context": "Ritual performed by Arāvan in the Tamil tradition (p. 138)."
     },
     {
-      "term": "Yoga",
-      "definition": "Action, work, or deed; also refers to the spiritual principle of cause and effect.",
-      "context": "The driving force behind character choices."
-    }
-  ],
-  "summary": "Chapter 11 explores how the Mahābhārata expanded beyond Vyāsa's Sanskrit epic into vibrant regional oral traditions, literature, and temple rituals across India. It focuses on four prominent non-Vyāsa or divergent regional narratives: (1) The Tamil tradition of Aravan (son of Arjuna and Ulūpī), who offers himself as a battlefield sacrifice (kaḷappali) to Goddess Kālī, marries Kṛṣṇa in the form of Mohinī, and is commemorated at the annual 18-day Kūvāgam festival by transgender devotees (Aravānis); (2) The divergence between Kālidāsa's romantic drama Abhijñānaśākuntalam (featuring Durvāsā's curse and the signet ring) and Vyāsa's Sambhava Parva, where King Duṣyanta feigns ignorance of Śakuntalā purely out of political prudence until a divine voice authenticates his son Bharata; (3) The Malanada Duryodhana Temple in Poruvazhi, Kerala, South India's only temple dedicated to Duryodhana, rooted in a legend of indigenous hospitality from the Kuruva community and celebrated through ancestor worship and the Malakkuda festival; and (4) The folk-puranic tradition of Barbarīka (Khāṭū Śyām, from the Skanda Purāṇa), the son of Ghaṭotkaca, whose vow to fight for the losing side and possession of three infallible arrows led Kṛṣṇa to request his head as an auspicious pre-war sacrifice.",
-  "in_depth_explanation": "### Popular Regional Tales: Polyphony of the Living Tradition — Point-by-Point Analysis\n\n#### 1. Grassroots Retellings and Folk Interpretations\n- Across Indian languages (Tamil Villiputturar, Bengali Kashiram Das, Malayalam Ezhuthachan), local adaptations introduce folk characters and sub-narratives.\n- These variations highlight regional perspectives on justice, gender, and devotion without eroding the core Vedic framework.\n",
-  "mindmap_chart": "graph TD\n  A[Regional Mahābhārata Traditions] --> B[Aravan / Tamil Tradition]\n  A --> C[Duṣyanta & Śakuntalā]\n  A --> D[Malanada Duryodhana Temple]\n  A --> E[Barbarīka / Khāṭū Śyām]\n  B --> B1[Son of Arjuna & Ulūpī]\n  B --> B2[Kaḷappali to Kālī]\n  B --> B3[Marriage to Mohinī]\n  B --> B4[Kūvāgam Festival & Aravānis]\n  C --> C1[Kālidāsa: Curse, Ring, Fish]\n  C --> C2[Vyāsa: Political Caution & Sky Voice]\n  D --> D1[Poruvazhi, Kerala]\n  D --> D2[Kuruva Hospitality & Toddy]\n  D --> D3[No Idol: Raised Platform with Nandis]\n  D --> D4[Malakkuda Festival & Ancestor Worship]\n  E --> E1[Ghaṭotkaca & Morvī]\n  E --> E2[3 Infallible Arrows from Durgā]\n  E --> E3[Vow: Fight for Losing Side]\n  E --> E4[Head Sacrificed to Kṛṣṇa; Skanda Purāṇa]",
-  "highlights": [
-    "Highlights the sociological significance of the 18-day Kūvāgam festival, where Aravānis undergo sacred marriage on the 14th day and ritual widowhood on the 16th day.",
-    "Sharp contrast between Kālidāsa's romantic literary adaptations and the strictly pragmatic, statecraft-oriented depiction of Duṣyanta in Vyāsa's Sambhava Parva.",
-    "Details the unique ritual architecture of Malanada Temple, where Duryodhana is worshipped without a sanctum or idol, represented by Śiva Caitanya and paying property taxes in his name.",
-    "Explains Barbarīka's strategic paradox regarding his vow to defend the weaker side and his post-war cosmic vision of the battlefield."
-  ],
-  "point_by_point_explanation": [
+      "term": "Arāvanis",
+      "definition": "Transgender devotees.",
+      "context": "Participants in the Kūvāgam festival (p. 139)."
+    },
     {
-      "section_title": "1. Grassroots Retellings and Folk Interpretations",
-      "points": [
-        "Across Indian languages (Tamil Villiputturar, Bengali Kashiram Das, Malayalam Ezhuthachan), local adaptations introduce folk characters and sub-narratives.",
-        "These variations highlight regional perspectives on justice, gender, and devotion without eroding the core Vedic framework."
-      ]
+      "term": "Mohinī",
+      "definition": "Kṛṣṇa's female form.",
+      "context": "Married Arāvan before his sacrifice (p. 139)."
+    },
+    {
+      "term": "Aḻukaḷam",
+      "definition": "Mourning ground.",
+      "context": "Where Arāvanis grieve for Arāvan (p. 140)."
+    },
+    {
+      "term": "Tāli",
+      "definition": "Sacred marriage thread.",
+      "context": "Tied by priests during the Kūvāgam marriage ritual (p. 139)."
+    },
+    {
+      "term": "Malanada",
+      "definition": "Temple on the hill.",
+      "context": "Refers to the Duryodhana temple in Kerala (p. 142)."
+    },
+    {
+      "term": "Malakkuda",
+      "definition": "Annual festival.",
+      "context": "Celebrated at the Malanada temple (p. 144)."
+    },
+    {
+      "term": "Kodiyēṭṭu",
+      "definition": "Flag hoisting ceremony.",
+      "context": "Starts the Malanada festival (p. 144)."
+    },
+    {
+      "term": "Prati-puruṣa",
+      "definition": "Representative.",
+      "context": "The priest who acts for Duryodhana’s son (p. 144)."
+    },
+    {
+      "term": "Śiva Caitanya",
+      "definition": "Presence of Śiva.",
+      "context": "Duryodhana is considered absorbed in this at Malanada (p. 143)."
     }
+  ],
+  "exam_practice": [
+    {
+      "question": "How does the Tamil tradition of Arāvan differ from the Vyāsa Mahābhārata?",
+      "answer": "In Vyāsa’s text, Arāvan dies fighting the rākṣasa Alambuṣa. In the Tamil 'Pārata Venpa', he performs a ritual self-sacrifice (kaḷappali) to Goddess Kālī to ensure Pāṇḍava victory (p. 138)."
+    },
+    {
+      "question": "What is the significance of the Kūvāgam festival?",
+      "answer": "It is an 18-day festival in Tamil Nadu where transgender women (Arāvanis) ritually marry Arāvan, mourn his death, and celebrate his sacrifice, reflecting the living nature of the epic (p. 139)."
+    },
+    {
+      "question": "Why did Duṣyanta initially reject Śakuntalā in the Vyāsa Mahābhārata?",
+      "answer": "He feigned forgetfulness to avoid public embarrassment, stating that accepting her on her word alone would raise suspicion and prevent his son from being considered a legitimate heir (p. 142)."
+    },
+    {
+      "question": "What makes the Malanada Duryodhana Temple unique?",
+      "answer": "It is the only South Indian temple dedicated to Duryodhana, features no idol, and is a site where he is worshipped as a devotee of Śiva (p. 142–143)."
+    },
+    {
+      "question": "Who was Barbarīka and why did Kṛṣṇa ask for his head?",
+      "answer": "Barbarīka was a warrior with three infallible arrows who planned to fight for the losing side. Kṛṣṇa asked for his head because his intervention would have destroyed the balance of Dharma (p. 145–146)."
+    }
+  ],
+  "flashcards": [
+    {
+      "concept": "Arāvan",
+      "question": "Who were the parents of Arāvan?",
+      "answer": "Arjuna and the Nāga princess Ulūpī (p. 138)."
+    },
+    {
+      "concept": "Kūvāgam",
+      "question": "What is the primary ritual performed by Arāvanis at Kūvāgam?",
+      "answer": "They marry Arāvan and then mourn his death (p. 139)."
+    },
+    {
+      "concept": "Śakuntalā",
+      "question": "What is the source of the curse in Kālidāsa's version of Śakuntalā?",
+      "answer": "Sage Durvāsā (p. 140)."
+    },
+    {
+      "concept": "Malanada",
+      "question": "Which deity is Duryodhana worshipped alongside at Malanada?",
+      "answer": "Bhagavān Śiva (p. 143)."
+    },
+    {
+      "concept": "Barbarīka",
+      "question": "What boon did Barbarīka receive from Goddess Durgā?",
+      "answer": "Three infallible arrows (p. 145)."
+    },
+    {
+      "concept": "Pārata Venpa",
+      "question": "Who wrote the 9th-century Pārata Venpa?",
+      "answer": "Pēruntevaṇār (p. 138)."
+    },
+    {
+      "concept": "Malakkuda",
+      "question": "When is the Malakkuda festival celebrated?",
+      "answer": "On the second Friday of the Malayalam month Mīnam (p. 144)."
+    },
+    {
+      "concept": "Khāṭūśyām",
+      "question": "In which text is the story of Barbarīka detailed?",
+      "answer": "The Skanda Purāṇa (p. 147)."
+    },
+    {
+      "concept": "Arjuna's Exile",
+      "question": "Why did Arjuna go into exile?",
+      "answer": "He broke a privacy agreement with his brothers (p. 138)."
+    },
+    {
+      "concept": "Duryodhana's Offering",
+      "question": "What was Duryodhana offered by the Kuruva woman?",
+      "answer": "Toddy (p. 143)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Chapter 11: Popular Regional Tales\"]\n  N2[\"Arāvan and Kūvāgam\"]\n  N3[\"Duṣyanta and Śakuntalā\"]\n  N4[\"Malanada Duryodhana Temple\"]\n  N5[\"Barbarīka Khāṭūśyām\"]\n  N6[\"Arjuna and Ulūpī\"]\n  N7[\"Mohinī and Sacrifice\"]\n  N8[\"Kālidāsa vs Vyāsa\"]\n  N9[\"Śiva Caitanya\"]\n  N10[\"Malakkuda Festival\"]\n  N11[\"Three Infallible Arrows\"]\n  N12[\"Skanda Purāṇa\"]\n  N1 --> N2\n  N1 --> N3\n  N1 --> N4\n  N1 --> N5\n  N2 --> N6\n  N2 --> N7\n  N3 --> N8\n  N4 --> N9\n  N4 --> N10\n  N5 --> N11\n  N5 --> N12",
+  "source_pages": [
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
   ]
 }

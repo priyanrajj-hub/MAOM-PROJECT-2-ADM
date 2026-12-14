@@ -1,657 +1,579 @@
 {
   "chapter": 15,
+  "theme": "The Goal of Life",
+  "domain": "Mokṣa & Purpose",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q15d1n0",
+      "id": "ch15-q01",
       "chapter": 15,
+      "domain": "Mokṣa & Purpose",
       "difficulty": 1,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Atman shape the choices of the characters?",
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "Taittirīya Upaniṣad discusses a particular Sādhana known as Avahanti homam. Avahanti homam is actually done for four things",
+      "stem": "Which of the following is NOT one of the four things for which the Avahanti homam is performed?",
       "options": [
-        "It demands selfless action rooted in righteousness",
-        "It results in isolation and abandonment",
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all"
+        "Dhanaprāpti",
+        "Jñānaprāpti",
+        "Cittaśuddhi",
+        "Mokṣaprāpti"
       ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 15, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
+      "answer": "Mokṣaprāpti",
+      "explanation": "The text explicitly lists the four goals of the Avahanti homam as Dhanaprāpti, Cittaśuddhi, Jñānaprāpti, and Śiṣyaprāpti (p. 187). Mokṣaprāpti is not included in this specific list of four.",
+      "verified": true
     },
     {
-      "id": "q15d1n1",
+      "id": "ch15-q02",
       "chapter": 15,
+      "domain": "Mokṣa & Purpose",
       "difficulty": 1,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Samsara shape the choices of the characters?",
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 192,
+      "source_quote": "Maharṣi Vyāsa summarizes the essence of this great itihasa in four verses at the end. These verses are known as ‘Bhārata Sāvitrī’.",
+      "stem": "What is the name of the four verses that summarize the essence of the Mahābhārata?",
       "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment",
-        "It reinforces caste hierarchy above all"
+        "Dharma Sāvitrī",
+        "Artha Sāvitrī",
+        "Bhārata Sāvitrī",
+        "Mokṣa Sāvitrī"
       ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 15, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
+      "answer": "Bhārata Sāvitrī",
+      "explanation": "The text explicitly identifies the four verses at the end of the Mahābhārata that summarize its essence as 'Bhārata Sāvitrī' (p. 192).",
+      "verified": true
     },
     {
-      "id": "q15d1n2",
+      "id": "ch15-q03",
       "chapter": 15,
+      "domain": "Mokṣa & Purpose",
       "difficulty": 1,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Bhakti shape the choices of the characters?",
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 189,
+      "source_quote": "The parents think that giving money to their children so that they can eat or drink what they like, is an expression of love.",
+      "stem": "What do parents often mistakenly believe is an expression of love towards their children?",
       "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all",
-        "It results in isolation and abandonment",
-        "It transforms personal grief into universal understanding"
+        "Teaching them Dharma",
+        "Giving them excess pocket money",
+        "Helping them find a job",
+        "Encouraging them to study"
       ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 15, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
+      "answer": "Giving them excess pocket money",
+      "explanation": "The text notes that parents often think giving money to children so they can consume what they like is an expression of love, but it warns that this is dangerous due to the children's lack of maturity (p. 189).",
+      "verified": true
     },
     {
-      "id": "q15d2n0",
+      "id": "ch15-q04",
       "chapter": 15,
-      "difficulty": 2,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Atman shape the choices of the characters?",
-      "options": [
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes",
-        "It guides the soul toward liberation through conscious choice",
-        "It denies the importance of action"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 15, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d2n1",
-      "chapter": 15,
-      "difficulty": 2,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It promotes revenge and retaliation",
-        "It transforms personal grief into universal understanding",
-        "It denies the importance of action",
-        "It encourages attachment to outcomes"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 15, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d2n2",
-      "chapter": 15,
-      "difficulty": 2,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It reveals that ego is the root of all suffering",
-        "It promotes revenge and retaliation",
-        "It denies the importance of action",
-        "It encourages attachment to outcomes"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 15, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d3n0",
-      "chapter": 15,
-      "difficulty": 3,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Atman shape the choices of the characters?",
-      "options": [
-        "It strengthens blind loyalty to rulers",
-        "It transforms personal grief into universal understanding",
-        "It causes paralysis through overthinking",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 15, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d3n1",
-      "chapter": 15,
-      "difficulty": 3,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It causes paralysis through overthinking",
-        "It advocates for withdrawal from all conflict",
-        "It reveals that ego is the root of all suffering",
-        "It strengthens blind loyalty to rulers"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 15, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d3n2",
-      "chapter": 15,
-      "difficulty": 3,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It causes paralysis through overthinking",
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict",
-        "It inspires detachment from outcome while embracing duty"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 15, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d4n0",
-      "chapter": 15,
-      "difficulty": 4,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Atman shape the choices of the characters?",
-      "options": [
-        "It dismisses the value of moral inquiry",
-        "It reveals that ego is the root of all suffering",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 15, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d4n1",
-      "chapter": 15,
-      "difficulty": 4,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It argues that fate alone determines destiny",
-        "It promotes hedonism as the highest pursuit",
-        "It inspires detachment from outcome while embracing duty",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 15, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d4n2",
-      "chapter": 15,
-      "difficulty": 4,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 15, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d5n0",
-      "chapter": 15,
-      "difficulty": 5,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Atman shape the choices of the characters?",
-      "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It leads to the accumulation of material wealth",
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 15, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d5n1",
-      "chapter": 15,
-      "difficulty": 5,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It demands selfless action rooted in righteousness",
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride",
-        "It leads to the accumulation of material wealth"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 15, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q15d5n2",
-      "chapter": 15,
-      "difficulty": 5,
-      "stem": "In Chapter 15 (Ascension to Heaven): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It guides the soul toward liberation through conscious choice",
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 15, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Ascension to Heaven."
-    },
-    {
-      "id": "q-15-1-0-c3c1",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Purusha manifest?",
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "Taittirīya Upaniṣad discusses a particular Sādhana known as Avahanti homam. Avahanti homam is actually done for four things",
+      "stem": "According to the Taittirīya Upaniṣad, what is the first of the four things sought through the Avahanti homam?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Jñānaprāpti",
+        "Cittaśuddhi",
+        "Śiṣyaprāpti",
+        "Dhanaprāpti"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Dhanaprāpti",
+      "explanation": "The text explicitly lists the four goals of the Avahanti homam in order, with Dhanaprāpti (obtaining wealth) being the first (p. 187). The other options are subsequent steps in the process.",
+      "verified": true
     },
     {
-      "id": "q-15-1-1-b69a",
+      "id": "ch15-q05",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Bhakti manifest?",
+      "section": "The correct sequence",
+      "book_page": 190,
+      "source_quote": "Our ancient Ṛṣis declared that any human being in this world is expected to achieve four things in life - Dharma, Artha, Kāma and Mokṣa.",
+      "stem": "Which of the following is one of the four things ancient Ṛṣis declared that every human being is expected to achieve?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Kāma",
+        "Business expansion",
+        "University graduation",
+        "Fame"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Kāma",
+      "explanation": "The text explicitly lists Dharma, Artha, Kāma, and Mokṣa as the four things humans are expected to achieve (p. 190). The other options are modern markers of success, not the ancient goals.",
+      "verified": true
     },
     {
-      "id": "q-15-1-2-f850",
+      "id": "ch15-q06",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Purusha manifest?",
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "Sanātana Dharma has never been against making such goals, or leading a good life like that. Sanātana Dharma was never against becoming wealthy",
+      "stem": "What is the author's stance on Sanātana Dharma's view regarding wealth and fame?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "It is not against them",
+        "It considers them a sin",
+        "It is strictly against them",
+        "It only allows them for the wealthy"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "It is not against them",
+      "explanation": "The text explicitly states that Sanātana Dharma is not against making money or attaining fame and glory (p. 187). The other options contradict this statement.",
+      "verified": true
     },
     {
-      "id": "q-15-2-0-a457",
+      "id": "ch15-q07",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Prakriti manifest?",
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 188,
+      "source_quote": "Money is the first. Because money is required to perform karma or even karma yoga.",
+      "stem": "Why is money (Dhanaprāpti) mentioned first in the sequence of the Avahanti homam?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "To ensure personal luxury",
+        "To gain fame in society",
+        "To compete with others",
+        "To perform karma and karma yoga"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "To perform karma and karma yoga",
+      "explanation": "The text states that money is mentioned first because it is required to perform karma or even karma yoga and to work towards the well-being of society (p. 188). The other options are not the primary reasons cited for this specific order.",
+      "verified": true
     },
     {
-      "id": "q-15-2-1-d5f7",
+      "id": "ch15-q08",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Dharma manifest?",
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "In our surge towards excellence we compete, not collaborate, in advancing our own causes. We trample over others and forsake the spirit of togetherness.",
+      "stem": "What is a negative consequence of the modern 'surge towards excellence' described in the chapter?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Improved moral values",
+        "Increased collaboration",
+        "Forsaking the spirit of togetherness",
+        "Greater focus on dharma"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Forsaking the spirit of togetherness",
+      "explanation": "The text explicitly states that in the surge towards excellence, we compete rather than collaborate, trample over others, and forsake the spirit of togetherness (p. 190). The other options contradict the text's description of modern society.",
+      "verified": true
     },
     {
-      "id": "q-15-2-2-3f58",
+      "id": "ch15-q09",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Prakriti manifest?",
+      "section": "Where society goes wrong",
+      "book_page": 191,
+      "source_quote": "the idea he or she gets as the goal of life, is Kāma. The goal of life is Kāma, desire. I have to fulfill desires, all my desires.",
+      "stem": "What does the text identify as the misguided 'goal of life' for many university graduates today?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Kāma",
+        "Mokṣa",
+        "Artha",
+        "Dharma"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Kāma",
+      "explanation": "The text notes that students coming out of reputable universities often adopt the idea that the goal of life is Kāma, which is defined as fulfilling all desires without discernment (p. 191).",
+      "verified": true
     },
     {
-      "id": "q-15-3-0-595a",
+      "id": "ch15-q10",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-3-1-a78b",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Bhakti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-3-2-4e58",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Brahman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-4-0-cf25",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Jnana manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-4-1-bb66",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Samsara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-4-2-3bf4",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Vairagya manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-5-0-4d0f",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-5-1-ebd4",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Karma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-15-5-2-97b8",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Ascension to Heaven, how does Karma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 15, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-ch15-1",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "avahanti_homa_sequence",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "According to the Taittirīya Upaniṣad cited in Chapter 15, what are the four blessings sought through the Avāhanti homa in their correct sequence?",
-      "stem_variants": [
-        "In the Avāhanti homa of the Taittirīya Upaniṣad, what is the exact order of the four goals mentioned?"
-      ],
-      "options": [
-        "Dhana-prāpti, Citta-śuddhi, Jñāna-prāpti, Śiṣya-prāpti",
-        "Jñāna-prāpti, Citta-śuddhi, Dhana-prāpti, Mokṣa",
-        "Citta-śuddhi, Jñāna-prāpti, Dhana-prāpti, Śiṣya-prāpti",
-        "Dhana-prāpti, Kāma-prāpti, Dharma-prāpti, Mokṣa"
-      ],
-      "distractor_pool": [
-        "Jñāna-prāpti, Citta-śuddhi, Dhana-prāpti, Mokṣa",
-        "Citta-śuddhi, Jñāna-prāpti, Dhana-prāpti, Śiṣya-prāpti",
-        "Dhana-prāpti, Kāma-prāpti, Dharma-prāpti, Mokṣa"
-      ],
-      "answer": "Dhana-prāpti, Citta-śuddhi, Jñāna-prāpti, Śiṣya-prāpti",
-      "accepted_answers": [
-        "Dhana-prāpti, Citta-śuddhi, Jñāna-prāpti, Śiṣya-prāpti"
-      ],
-      "explanation": "The Taittirīya Upaniṣad lists the four outcomes of the Avāhanti homa in the specific order: dhana-prāpti (wealth), citta-śuddhi (purity of mind), jñāna-prāpti (knowledge), and śiṣya-prāpti (students to transmit knowledge and preserve paramparā).",
-      "page_ref": "187",
-      "source_quote": "The Taittirīya Upaniṣad prescribes the Avāhanti homa for four things in this order: dhana-prāpti (obtaining wealth), citta-śuddhi (purity of mind), jñāna-prāpti (knowledge) and śiṣya-prāpti (students with whom to share it).",
-      "tags": [
-        "taittiriya_upanisad",
-        "avahanti_homa",
-        "wealth",
-        "purusartha"
-      ],
-      "angle": "factual"
-    },
-    {
-      "id": "q-ch15-2",
-      "chapter": 15,
-      "section": "1",
-      "concept_id": "tato_me_sriyam_avaha",
+      "domain": "Mokṣa & Purpose",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the Upaniṣadic phrase 'tato me śriyam āvaha', what does the qualifier 'tato' ('after that') signify regarding the pursuit of wealth?",
-      "stem_variants": [
-        "Why does the Upaniṣad pray for Lakṣmī with the word 'tato' ('after that')?"
-      ],
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "Dharma leads to Artha and Kāma, yet it is often neglected. Dharma should never be forsaken for pleasure, fear, greed, or even to save one’s life.",
+      "stem": "According to the Bhārata Sāvitrī, for what reason should Dharma NEVER be forsaken?",
       "options": [
-        "Wealth should only be sought after acquiring intelligence and worldly literacy",
-        "Wealth should only be sought after renouncing all family responsibilities",
-        "Lakṣmī should be invoked after reaching old age and retiring from active work",
-        "Prosperity should only follow complete mastery over scriptural rituals"
+        "To save one's life",
+        "To gain more wealth",
+        "To achieve higher education",
+        "To travel abroad"
       ],
-      "distractor_pool": [
-        "Wealth should only be sought after renouncing all family responsibilities",
-        "Lakṣmī should be invoked after reaching old age and retiring from active work",
-        "Prosperity should only follow complete mastery over scriptural rituals"
-      ],
-      "answer": "Wealth should only be sought after acquiring intelligence and worldly literacy",
-      "accepted_answers": [
-        "Wealth should only be sought after acquiring intelligence and worldly literacy"
-      ],
-      "explanation": "'Tato' means 'after gaining intelligence', indicating that money in the hands of an unwise or undisciplined individual causes evil, making discernment and moral guidance a prerequisite for receiving wealth.",
-      "page_ref": "187-188",
-      "source_quote": "The Upaniṣad says 'tato me śriyam āvaha', 'after that bring Lakṣmī to me'; 'after' here means after gaining intelligence, meaning worldly literacy before setting goals...",
-      "tags": [
-        "upanishad",
-        "lakshmi",
-        "intelligence",
-        "dharmasastra"
-      ],
-      "angle": "conceptual"
+      "answer": "To save one's life",
+      "explanation": "The text quotes the Bhārata Sāvitrī, stating that Dharma should never be forsaken for pleasure, fear, greed, or even to save one's life (p. 193).",
+      "verified": true
     },
     {
-      "id": "q-ch15-3",
+      "id": "ch15-q11",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "life_goals_sequence",
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "The correct sequence",
+      "book_page": 190,
+      "source_quote": "When your thoughts are healthy, when your thinking is healthy, when your body is healthy, when your intellect is healthy, it becomes the best instrument to perform action in the world.",
+      "stem": "What does the text describe as the 'best instrument to perform action in the world'?",
+      "options": [
+        "A large amount of money",
+        "A prestigious university degree",
+        "A high-ranking job title",
+        "A sound mind in a sound body"
+      ],
+      "answer": "A sound mind in a sound body",
+      "explanation": "The text states that when thoughts, body, and intellect are healthy, it becomes a 'sound mind in a sound body', which is the best instrument for action (p. 190-191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q12",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "The Upaniṣad says, \"tatomesriyamavaha\". After that, bring Lakṣmī Devī, Goddess of prosperity to me. After what? tata, after that here means after gaining intelligence.",
+      "stem": "In the context of the phrase 'tatomesriyamavaha', what must be gained before seeking prosperity?",
+      "options": [
+        "Political power",
+        "Social status",
+        "Intelligence",
+        "Physical strength"
+      ],
+      "answer": "Intelligence",
+      "explanation": "The text clarifies that 'tata' refers to gaining intelligence, which is necessary because money is dangerous in the hands of an unintelligent person (p. 188). The other options are not mentioned as prerequisites for prosperity in this context.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q13",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "How does Chapter 15 pragmatically redefine the sequence of human pursuits (Kāma, Artha, Dharma, Mokṣa) for an individual in everyday life?",
-      "stem_variants": [
-        "What is the practical functional progression of the four goals articulated in the chapter?"
-      ],
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 188,
+      "source_quote": "The Upaniṣad says, \"tatomesriyamavaha\". After that, bring Lakṣmī Devī, Goddess of prosperity to me. After what? tata, after that here means after gaining intelligence.",
+      "stem": "In the context of the Upaniṣadic phrase 'tatomesriyamavaha', what does the word 'tata' (after that) specifically refer to?",
       "options": [
-        "Cultivating healthy desires for body and mind (Kāma), which enables earning success (Artha), applied toward righteous deeds (Dharma), culminating in inner independence (Mokṣa)",
-        "Abandoning Kāma completely, performing pure Dharma, gathering Artha for sacrifices, and attaining Mokṣa through asceticism",
-        "Maximizing Artha through any available avenue, fulfilling all Kāma, paying reparations through Dharma, and seeking Mokṣa in post-retirement",
-        "Securing Mokṣa first through philosophical detachment, followed by Dharma, Artha, and controlled Kāma"
+        "After gaining students",
+        "After gaining wealth",
+        "After gaining intelligence",
+        "After gaining fame"
       ],
-      "distractor_pool": [
-        "Abandoning Kāma completely, performing pure Dharma, gathering Artha for sacrifices, and attaining Mokṣa through asceticism",
-        "Maximizing Artha through any available avenue, fulfilling all Kāma, paying reparations through Dharma, and seeking Mokṣa in post-retirement",
-        "Securing Mokṣa first through philosophical detachment, followed by Dharma, Artha, and controlled Kāma"
-      ],
-      "answer": "Cultivating healthy desires for body and mind (Kāma), which enables earning success (Artha), applied toward righteous deeds (Dharma), culminating in inner independence (Mokṣa)",
-      "accepted_answers": [
-        "Cultivating healthy desires for body and mind (Kāma), which enables earning success (Artha), applied toward righteous deeds (Dharma), culminating in inner independence (Mokṣa)"
-      ],
-      "explanation": "The text explains that natural human desire (kāma) must first be kept healthy (sound body and mind) so it forms an effective instrument to earn wealth and success (artha). That wealth is used for dharmic duties, naturally ripening into mokṣa, understood as inner peace and freedom.",
-      "page_ref": "188",
-      "source_quote": "...as ordinary humans we have kāma (desire), which should not damage our health... With this we gain success, fame and money (artha), use it for dharmic purposes, and ultimately reach mokṣa.",
-      "tags": [
-        "purusartha",
-        "kama",
-        "artha",
-        "dharma",
-        "moksa"
-      ],
-      "angle": "analytical"
+      "answer": "After gaining intelligence",
+      "explanation": "The text clarifies that 'tata' means after gaining intelligence, which is described as the worldly literacy needed before setting out with goals, because money is dangerous in the hands of an unintelligent person (p. 188).",
+      "verified": true
     },
     {
-      "id": "q-ch15-4",
+      "id": "ch15-q14",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "modern_distortion_of_dharma",
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "The correct sequence",
+      "book_page": 190,
+      "source_quote": "Our ancient Ṛṣis declared that any human being in this world is expected to achieve four things in life - Dharma, Artha, Kāma and Mokṣa.",
+      "stem": "What is the correct sequence of life goals as presented by the Ṛṣis in the chapter?",
+      "options": [
+        "Artha, Kāma, Dharma, Mokṣa",
+        "Kāma, Artha, Dharma, Mokṣa",
+        "Dharma, Artha, Kāma, Mokṣa",
+        "Mokṣa, Dharma, Artha, Kāma"
+      ],
+      "answer": "Dharma, Artha, Kāma, Mokṣa",
+      "explanation": "The text lists the four goals as Dharma, Artha, Kāma, and Mokṣa (p. 190). While the text later discusses the practical sequence starting with healthy Kāma, the overarching declaration by the Ṛṣis is given in the order of Dharma, Artha, Kāma, and Mokṣa.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q15",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 192,
+      "source_quote": "It is traditionally hailed that reading these verses have the same benefit as reading the entire Mahābhārata.",
+      "stem": "What is the traditional belief regarding the reading of the Bhārata Sāvitrī?",
+      "options": [
+        "It provides the same benefit as reading the entire Mahābhārata",
+        "It grants material wealth",
+        "It ensures a long life",
+        "It guarantees immediate Mokṣa"
+      ],
+      "answer": "It provides the same benefit as reading the entire Mahābhārata",
+      "explanation": "The text states that it is traditionally hailed that reading these four verses has the same benefit as reading the entire Mahābhārata (p. 192).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q16",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "And much to our own disappointment, money, material possession and fame are the only yardsticks of our success.",
+      "stem": "According to the chapter, what are the primary 'yardsticks' of success in modern society?",
+      "options": [
+        "Integrity, faith, and compassion",
+        "Collaboration, loyalty, and truthfulness",
+        "Knowledge, dharma, and mokṣa",
+        "Money, material possession, and fame"
+      ],
+      "answer": "Money, material possession, and fame",
+      "explanation": "The text argues that modern society has reduced the definition of success to money, material possessions, and fame, while disregarding time-honored values like faith and compassion (p. 190).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q17",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "In our surge towards excellence we compete, not collaborate, in advancing our own causes. We trample over others and forsake the spirit of togetherness.",
+      "stem": "What is identified as a negative consequence of the modern 'surge towards excellence'?",
+      "options": [
+        "Forsaking the spirit of togetherness",
+        "Improved management of failure",
+        "Increased collaboration",
+        "Greater focus on spiritual values"
+      ],
+      "answer": "Forsaking the spirit of togetherness",
+      "explanation": "The text explicitly states that in the pursuit of modern excellence, we compete rather than collaborate, leading us to trample others and forsake the spirit of togetherness (p. 190). The other options are positive traits that are actually neglected.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q18",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "For the time being, let Mokṣa mean an inner independence, a peace, a happiness within. To be able to relax and enjoy life, take that as mokṣa.",
+      "stem": "How does the chapter define 'Mokṣa' for the purpose of its current discussion?",
+      "options": [
+        "The ultimate state of self-realization",
+        "Inner independence, peace, and happiness",
+        "Accumulation of material wealth",
+        "Graduation from a prestigious university"
+      ],
+      "answer": "Inner independence, peace, and happiness",
+      "explanation": "The text explicitly asks the reader to forget the ultimate state of self-realization for a moment and define Mokṣa as inner independence, peace, and happiness (p. 191). The other options are either long-term goals or unrelated material pursuits.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q19",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "What critical societal failure does the chapter identify when graduates treat unchecked Kāma as the primary goal of life?",
-      "stem_variants": [
-        "According to Chapter 15, how does making undisciplined Kāma the primary goal warp society's perception of Dharma?"
-      ],
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 189,
+      "source_quote": "Sanātana Dharma calls for making and spending money by means of Dharma. A person knowledgeable of dharmaśāstra is immediately educated or made aware of how to use money.",
+      "stem": "According to the text, why is knowledge of dharmaśāstra essential before one acquires money?",
       "options": [
-        "People justify any corrupt means to acquire wealth—even rebranding adharmic actions like bribery as 'modern dharma'—inevitably losing peace and genuine happiness",
-        "Society turns excessively ascetic, rejecting technological innovations and scientific enterprise",
-        "Academic institutions shut down because youth abandon professional ambitions in pursuit of instant enlightenment",
-        "Governments ban private enterprise to prevent competition between social classes"
+        "To increase one's social status",
+        "To ensure judicious spending",
+        "To avoid taxes",
+        "To hide wealth from others"
       ],
-      "distractor_pool": [
-        "Society turns excessively ascetic, rejecting technological innovations and scientific enterprise",
-        "Academic institutions shut down because youth abandon professional ambitions in pursuit of instant enlightenment",
-        "Governments ban private enterprise to prevent competition between social classes"
-      ],
-      "answer": "People justify any corrupt means to acquire wealth—even rebranding adharmic actions like bribery as 'modern dharma'—inevitably losing peace and genuine happiness",
-      "accepted_answers": [
-        "People justify any corrupt means to acquire wealth—even rebranding adharmic actions like bribery as 'modern dharma'—inevitably losing peace and genuine happiness"
-      ],
-      "explanation": "When kāma is pursued without discernment, artha is accumulated by justifying corrupt means as acceptable pragmatism (e.g., claiming taking bribes is 'dharma these days'). Consequently, adharma destroys peace, happiness, and inner freedom.",
-      "page_ref": "188-189",
-      "source_quote": "To get kāma needs artha, and for money people justify any means, calling it 'Dharma these days' (e.g. taking bribes because everyone does). But adharma has consequences: enjoyment, happiness, peace and mokṣa go out the door.",
-      "tags": [
-        "dharma",
-        "modern_critique",
-        "ethics",
-        "corruption"
-      ],
-      "angle": "critical"
+      "answer": "To ensure judicious spending",
+      "explanation": "The text explains that knowledge of dharmaśāstra educates one on how to use money, and treating money as Lakṣmī Devī brings a 'judiciousness' to spending (p. 189). The other options are not mentioned as reasons for studying dharmaśāstra.",
+      "verified": true
     },
     {
-      "id": "q-ch15-5",
+      "id": "ch15-q20",
       "chapter": 15,
-      "section": "1",
-      "concept_id": "bharata_savitri_core_message",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the Bhārata Sāvitrī, what core paradox and supreme injunction does Sage Vyāsa proclaim with upraised arms at the conclusion of the Mahābhārata?",
-      "stem_variants": [
-        "What is the climactic realization articulated in Vyāsa's Bhārata Sāvitrī regarding the relationship between Dharma, Artha, Kāma, and the mortal body?"
-      ],
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Where society goes wrong",
+      "book_page": 192,
+      "source_quote": "For example, you take bribes and say that it is Dharma these days as everyone else does it. So, what's wrong?",
+      "stem": "How do people justify adharmic actions like taking bribes in the modern context described?",
       "options": [
-        "Although Dharma naturally yields both Artha and Kāma, nobody listens; one must never abandon Dharma out of desire, fear, greed, or even to preserve one's life, as Dharma and the soul alone are eternal",
-        "Because Artha and Kāma inevitably destroy human civilization, one must abandon all action and flee to the forest before old age arrives",
-        "Victory in war is the only absolute standard of righteousness, and physical longevity outweighs adherence to abstract ethical codes",
-        "Dharma and the physical body are equally eternal, whereas emotional attachments to family members are the sole cause of transmigration"
+        "By saying it is Dharma because everyone else does it",
+        "By claiming it leads to Mokṣa",
+        "By arguing that the scriptures support it",
+        "By claiming it is necessary for survival"
       ],
-      "distractor_pool": [
-        "Because Artha and Kāma inevitably destroy human civilization, one must abandon all action and flee to the forest before old age arrives",
-        "Victory in war is the only absolute standard of righteousness, and physical longevity outweighs adherence to abstract ethical codes",
-        "Dharma and the physical body are equally eternal, whereas emotional attachments to family members are the sole cause of transmigration"
+      "answer": "By saying it is Dharma because everyone else does it",
+      "explanation": "The text explains that people justify adharmic means by claiming 'it is all Dharma these days' because everyone else is doing it, which leads to the loss of peace and happiness (p. 192).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q21",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "Happiness and sorrow are both fleeting; only Dharma and the soul are eternal.",
+      "stem": "What does the Bhārata Sāvitrī identify as the only things that are eternal?",
+      "options": [
+        "The body and the soul",
+        "Dharma and the soul",
+        "Happiness and sorrow",
+        "Wealth and fame"
       ],
-      "answer": "Although Dharma naturally yields both Artha and Kāma, nobody listens; one must never abandon Dharma out of desire, fear, greed, or even to preserve one's life, as Dharma and the soul alone are eternal",
-      "accepted_answers": [
-        "Although Dharma naturally yields both Artha and Kāma, nobody listens; one must never abandon Dharma out of desire, fear, greed, or even to preserve one's life, as Dharma and the soul alone are eternal"
+      "answer": "Dharma and the soul",
+      "explanation": "The text explicitly states that happiness and sorrow are fleeting, while only Dharma and the soul are eternal (p. 193).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q22",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Where society goes wrong",
+      "book_page": 192,
+      "source_quote": "For example, you take bribes and say that it is Dharma these days as everyone else does it. So, what's wrong? Though people don't realise, there is a consequence to adharma.",
+      "stem": "What is the consequence of justifying adharmic actions like bribery by claiming 'it is Dharma these days'?",
+      "options": [
+        "Preservation of the paramparā",
+        "Greater social acceptance",
+        "Increased material success",
+        "Loss of enjoyment, happiness, peace, and mokṣa"
       ],
-      "explanation": "In the four verses of the Bhārata Sāvitrī, Vyāsa cries out that Dharma yields both material prosperity (Artha) and desires (Kāma), yet people neglect it. He commands that Dharma must never be abandoned for pleasure, fear, greed, or mortal survival, because joys and sorrows and the body pass away, while Dharma and the soul endure eternally.",
-      "page_ref": "189",
-      "source_quote": "Vyāsa cries out with raised arms yet no one listens; Dharma leads to Artha and Kāma, yet it is neglected; never abandon Dharma for pleasure, fear, greed or even to save one's life; happiness and sorrow are fleeting, only Dharma and the soul are eternal...",
-      "tags": [
-        "bharata_savitri",
-        "vyasa",
-        "dharma",
-        "moksa",
-        "eternity"
+      "answer": "Loss of enjoyment, happiness, peace, and mokṣa",
+      "explanation": "The text warns that while people may justify adharma, the consequence is that enjoyment, happiness, peace, and the defined mokṣa are lost (p. 192). The other options are false justifications or unrelated outcomes.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q23",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "So, using a sound body, mind and intellect, we achieve success, fame, money in life which is called Artha.",
+      "stem": "In the correct sequence of life goals, what is the primary purpose of having a 'sound body, mind and intellect'?",
+      "options": [
+        "To accumulate fame at any cost",
+        "To act as the best instrument to perform action in the world",
+        "To compete with others for university spots",
+        "To avoid the burden of old age"
       ],
-      "angle": "philosophical"
+      "answer": "To act as the best instrument to perform action in the world",
+      "explanation": "The text explains that a sound body, mind, and intellect serve as the best instrument to perform action in the world, which then leads to achieving Artha (p. 191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q24",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "People are always dragging on in their life. Dragging implies that it's a huge burden they are carrying throughout their life, especially in old age.",
+      "stem": "What does the text imply by the phrase 'dragging on in their life'?",
+      "options": [
+        "Carrying a huge burden throughout life",
+        "Achieving Mokṣa through hard work",
+        "Living a life of purpose and joy",
+        "Successfully balancing Artha and Dharma"
+      ],
+      "answer": "Carrying a huge burden throughout life",
+      "explanation": "The text defines 'dragging' as carrying a huge burden throughout life, which leads to helplessness in old age (p. 191). The other options describe the opposite of this state.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q25",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "Don't think about the ultimate state of self-realization. Let us forget that for some time. For the time being, let Mokṣa mean an inner independence, a peace, a happiness within.",
+      "stem": "How does the author suggest we define 'Mokṣa' for the purpose of living a balanced life?",
+      "options": [
+        "The accumulation of material wealth",
+        "The completion of all worldly desires",
+        "Inner independence, peace, and happiness",
+        "The ultimate state of self-realization"
+      ],
+      "answer": "Inner independence, peace, and happiness",
+      "explanation": "The author advises the reader to temporarily set aside the concept of self-realization and instead define Mokṣa as inner independence, peace, and happiness, which allows one to relax and enjoy life (p. 191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q26",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "You are overburdened with thoughts and emotions, the past simply gushes in. The future is filled with anxiety and you have no present.",
+      "stem": "Why does the author argue that many people today are unable to enjoy their lives?",
+      "options": [
+        "Because they live in care homes",
+        "Because they are burdened by the past and anxious about the future",
+        "Because they lack money",
+        "Because they do not have enough education"
+      ],
+      "answer": "Because they are burdened by the past and anxious about the future",
+      "explanation": "The text explains that people are overburdened with thoughts, the past gushes in, and the future is filled with anxiety, leaving them with no present and no life (p. 191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q27",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "I cry out, but my pleas fall on deaf ears. Dharma leads to Artha and Kāma, yet it is often neglected.",
+      "stem": "What is the central frustration expressed by Vyāsa in the Bhārata Sāvitrī?",
+      "options": [
+        "That people do not read the Mahābhārata",
+        "That Dharma is neglected despite leading to Artha and Kāma",
+        "That there is not enough money in the world",
+        "That people are too poor"
+      ],
+      "answer": "That Dharma is neglected despite leading to Artha and Kāma",
+      "explanation": "The text quotes Vyāsa as crying out that Dharma is often neglected, even though it is the foundation that leads to Artha and Kāma (p. 193).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q28",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 192,
+      "source_quote": "Maharṣi Vyāsa summarizes the essence of this great itihasa in four verses at the end. These verses are known as ‘Bhārata Sāvitrī’.",
+      "stem": "What is the traditional significance of reading the four verses known as 'Bhārata Sāvitrī'?",
+      "options": [
+        "It replaces the need for dharmaśāstra",
+        "It provides the same benefit as reading the entire Mahābhārata",
+        "It ensures success in prestigious universities",
+        "It grants material wealth"
+      ],
+      "answer": "It provides the same benefit as reading the entire Mahābhārata",
+      "explanation": "The text states that it is traditionally hailed that reading these four verses has the same benefit as reading the entire Mahābhārata (p. 192). The other options are not mentioned as benefits of these specific verses.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q29",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "Dharma should never be forsaken for pleasure, fear, greed, or even to save one’s life. Happiness and sorrow are both fleeting; only Dharma and the soul are eternal.",
+      "stem": "According to the Bhārata Sāvitrī, what are the only two things that are eternal?",
+      "options": [
+        "Pleasure and greed",
+        "The body and the soul",
+        "Dharma and the soul",
+        "Happiness and sorrow"
+      ],
+      "answer": "Dharma and the soul",
+      "explanation": "The text explicitly states that happiness and sorrow are fleeting, while only Dharma and the soul are eternal (p. 193). The other options are either fleeting or not mentioned as eternal.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q30",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "I cry out, but my pleas fall on deaf ears. Dharma leads to Artha and Kāma, yet it is often neglected.",
+      "stem": "What does the Bhārata Sāvitrī suggest about the relationship between Dharma, Artha, and Kāma?",
+      "options": [
+        "Artha and Kāma are more important than Dharma",
+        "Artha and Kāma should be pursued without Dharma",
+        "Dharma is an obstacle to Artha and Kāma",
+        "Dharma leads to Artha and Kāma"
+      ],
+      "answer": "Dharma leads to Artha and Kāma",
+      "explanation": "The text quotes the Bhārata Sāvitrī, which states that Dharma leads to Artha and Kāma, yet it is often neglected (p. 193). The other options misrepresent this relationship.",
+      "verified": true
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "seq": 35,
+  "source_pdf": "book_full",
+  "source_page": 36,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 3,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "MAHĀBHĀRATA - WHATS AND WHATNOTS"
+  ],
+  "text": "Now we know the main story line.\n\nYet, some may ask, what treasures lie within its narration that warrant our devoted attention? What lessons and insights does this venerable epic offer to us, the modern generation? Why, indeed, should we seek to befriend this ancient one who has stood the trials of time?",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

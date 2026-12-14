@@ -1,0 +1,20 @@
+{
+  "seq": 164,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 115,
+  "model": "gemini-flash-lite-latest",
+  "status": "ok",
+  "book_page": 175,
+  "running_header": null,
+  "chapter_marker": 14,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "DEATH AND DEATHLESSNESS"
+  ],
+  "text": "Bṛhadāraṇyaka Upaniṣad bestows upon us, a beautiful mantra that is chanted by millions, even now after thousands of years of its inception.\n\nIn most simple terms, the meaning of the prayer would be,\n\"Lead me from the asat to sat.\nLead me from darkness to light.\nLead me from death to immortality.\"\n\nThis is not a prayer imploring for worldly things like food, health, glory, fame or even heaven. This is a sincere",
+  "sanskrit_slokas": [
+    "ॐ असतो मा सद्गमय ।\nतमसो मा ज्योतिर्गमय ।\nमृत्योर्मा अमृतं गमय ।[1]",
+    "Om Asato Maa Sadgamaya |\nTamaso Maa Jyotir-Gamaya |\nMrtyor-Maa Amrtam Gamaya |"
+  ],
+  "footnotes": []
+}

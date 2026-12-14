@@ -1,650 +1,579 @@
 {
   "chapter": 12,
+  "theme": "Strategical Silhouette of an Extraordinary Peace Mission",
+  "domain": "Strategy & Diplomacy",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q12d1n0",
+      "id": "ch12-q01",
       "chapter": 12,
+      "domain": "Strategy & Diplomacy",
       "difficulty": 1,
-      "stem": "In Chapter 12 (The Night Massacre): how does Moksha shape the choices of the characters?",
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "In Saṃskṛtam, Udyoga means effort or active preparation. Here we could see a very strenuous effort towards ‘peace’ as well as preparations for ‘war’",
+      "stem": "What is the literal meaning of the term 'Udyoga' as used in the context of the Udyoga Parva?",
       "options": [
-        "It advocates for withdrawal from all conflict",
-        "It transforms personal grief into universal understanding",
-        "It strengthens blind loyalty to rulers",
-        "It causes paralysis through overthinking"
+        "Peace and meditation",
+        "Victory and glory",
+        "Effort or active preparation",
+        "War and destruction"
       ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 12, the principle of Moksha ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
+      "answer": "Effort or active preparation",
+      "explanation": "The text explicitly defines 'Udyoga' as effort or active preparation (p. 152). The other options are incorrect interpretations of the term within the context of the Parva's dual focus on peace and war.",
+      "verified": true
     },
     {
-      "id": "q12d1n1",
+      "id": "ch12-q02",
       "chapter": 12,
+      "domain": "Strategy & Diplomacy",
       "difficulty": 1,
-      "stem": "In Chapter 12 (The Night Massacre): how does Yoga shape the choices of the characters?",
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "The Pāṇḍavas raised an army of seven Akṣauhiṇī. An Akṣauhiṇī is a unit of battle formation consisting of a huge number of chariots",
+      "stem": "How many Akṣauhiṇīs did the Pāṇḍavas raise in preparation for the potential conflict?",
       "options": [
-        "It advocates for withdrawal from all conflict",
-        "It strengthens blind loyalty to rulers",
-        "It reveals that ego is the root of all suffering",
-        "It causes paralysis through overthinking"
+        "Seven",
+        "Five",
+        "Eleven",
+        "Eighteen"
       ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 12, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
+      "answer": "Seven",
+      "explanation": "The text states the Pāṇḍavas raised seven Akṣauhiṇīs, while Duryodhana raised eleven (p. 152). The total number of eighteen is the sum of both sides, not the Pāṇḍavas' individual count.",
+      "verified": true
     },
     {
-      "id": "q12d1n2",
+      "id": "ch12-q03",
       "chapter": 12,
+      "domain": "Strategy & Diplomacy",
       "difficulty": 1,
-      "stem": "In Chapter 12 (The Night Massacre): how does Brahman shape the choices of the characters?",
+      "section": "Background",
+      "book_page": 151,
+      "source_quote": "Losing the bet to the deceitful games of Śakuni, the five Pāṇḍavas and their wife Draupadī lived in the forest for twelve years",
+      "stem": "How many years did the Pāṇḍavas spend in the forest following the deceitful game of dice?",
       "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It advocates for withdrawal from all conflict",
-        "It causes paralysis through overthinking",
-        "It strengthens blind loyalty to rulers"
+        "Five",
+        "Thirteen",
+        "Twelve",
+        "Ten"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 12, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
+      "answer": "Twelve",
+      "explanation": "The text states they lived in the forest for twelve years, followed by one year incognito, totaling thirteen years (p. 151). The question asks specifically for the forest duration.",
+      "verified": true
     },
     {
-      "id": "q12d2n0",
+      "id": "ch12-q04",
       "chapter": 12,
-      "difficulty": 2,
-      "stem": "In Chapter 12 (The Night Massacre): how does Moksha shape the choices of the characters?",
-      "options": [
-        "It reveals that ego is the root of all suffering",
-        "It promotes hedonism as the highest pursuit",
-        "It dismisses the value of moral inquiry",
-        "It argues that fate alone determines destiny"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 12, the principle of Moksha ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d2n1",
-      "chapter": 12,
-      "difficulty": 2,
-      "stem": "In Chapter 12 (The Night Massacre): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It dismisses the value of moral inquiry",
-        "It argues that fate alone determines destiny",
-        "It inspires detachment from outcome while embracing duty",
-        "It promotes hedonism as the highest pursuit"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 12, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d2n2",
-      "chapter": 12,
-      "difficulty": 2,
-      "stem": "In Chapter 12 (The Night Massacre): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It demands selfless action rooted in righteousness",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 12, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d3n0",
-      "chapter": 12,
-      "difficulty": 3,
-      "stem": "In Chapter 12 (The Night Massacre): how does Moksha shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It inspires detachment from outcome while embracing duty",
-        "It creates stronger bonds of ego and pride",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 12, the principle of Moksha ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d3n1",
-      "chapter": 12,
-      "difficulty": 3,
-      "stem": "In Chapter 12 (The Night Massacre): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride",
-        "It demands selfless action rooted in righteousness",
-        "It leads to the accumulation of material wealth"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 12, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d3n2",
-      "chapter": 12,
-      "difficulty": 3,
-      "stem": "In Chapter 12 (The Night Massacre): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride",
-        "It guides the soul toward liberation through conscious choice",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 12, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d4n0",
-      "chapter": 12,
-      "difficulty": 4,
-      "stem": "In Chapter 12 (The Night Massacre): how does Moksha shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It demands selfless action rooted in righteousness",
-        "It results in isolation and abandonment",
-        "It reinforces caste hierarchy above all"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 12, the principle of Moksha ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d4n1",
-      "chapter": 12,
-      "difficulty": 4,
-      "stem": "In Chapter 12 (The Night Massacre): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It guides the soul toward liberation through conscious choice",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 12, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d4n2",
-      "chapter": 12,
-      "difficulty": 4,
-      "stem": "In Chapter 12 (The Night Massacre): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It transforms personal grief into universal understanding",
-        "It results in isolation and abandonment",
-        "It reinforces caste hierarchy above all"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 12, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d5n0",
-      "chapter": 12,
-      "difficulty": 5,
-      "stem": "In Chapter 12 (The Night Massacre): how does Moksha shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It denies the importance of action",
-        "It promotes revenge and retaliation",
-        "It guides the soul toward liberation through conscious choice"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 12, the principle of Moksha ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d5n1",
-      "chapter": 12,
-      "difficulty": 5,
-      "stem": "In Chapter 12 (The Night Massacre): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It encourages attachment to outcomes",
-        "It denies the importance of action",
-        "It promotes revenge and retaliation"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 12, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q12d5n2",
-      "chapter": 12,
-      "difficulty": 5,
-      "stem": "In Chapter 12 (The Night Massacre): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It reveals that ego is the root of all suffering",
-        "It promotes revenge and retaliation",
-        "It denies the importance of action"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 12, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Night Massacre."
-    },
-    {
-      "id": "q-12-1-0-0567",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Strategy & Diplomacy",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Brahman manifest?",
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 158,
+      "source_quote": "The first and foremost thing to appreciate is the ‘spare no effort’ attempt of Śrī Kṛṣṇa to establish peace amongst the cousin brothers.",
+      "stem": "What is the primary objective of Śrī Kṛṣṇa's peace mission as described in the chapter?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "To establish peace amongst the cousin brothers",
+        "To secure the kingdom of Indraprastha through military force",
+        "To test the loyalty of the Kaurava army generals",
+        "To humiliate Duryodhana in front of the royal court"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "To establish peace amongst the cousin brothers",
+      "explanation": "The text explicitly states that the primary effort of the mission was to establish peace between the cousins (p. 158). The other options are incorrect because Kṛṣṇa sought to avoid war, not initiate it, and his goal was reconciliation rather than humiliation or military conquest.",
+      "verified": true
     },
     {
-      "id": "q-12-1-1-2b4e",
+      "id": "ch12-q05",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Strategy & Diplomacy",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Brahman manifest?",
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
+      "stem": "According to the text, what is the definition of a 'Mahārathī'?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "A warrior who can fight over seven lakh warriors simultaneously",
+        "A king who rules over seven lakh subjects",
+        "A soldier who commands seven lakh infantry units",
+        "A diplomat who is skilled in seven languages"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "A warrior who can fight over seven lakh warriors simultaneously",
+      "explanation": "The text defines a Mahārathī as a warrior capable of fighting over seven lakh warriors simultaneously (p. 160). The other options misinterpret the definition provided in the source.",
+      "verified": true
     },
     {
-      "id": "q-12-1-2-7a12",
+      "id": "ch12-q06",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-2-0-c6df",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Strategy & Diplomacy",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Atman manifest?",
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "The Brahmin Purohita messenger reaches Hastināpura and politely demands back half the kingdom to Pāṇḍavas as it was rightfully theirs.",
+      "stem": "Who was the first delegate sent to Hastināpura to negotiate peace on behalf of the Pāṇḍavas?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Vidura",
+        "A well-learned house priest of the Pañcāla king Drupada",
+        "Bhagavān Kṛṣṇa",
+        "Sañjaya"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "A well-learned house priest of the Pañcāla king Drupada",
+      "explanation": "The text identifies the first delegate as the house priest of King Drupada (p. 152). Sañjaya was sent by Dhṛtarāṣṭra, and Kṛṣṇa went later.",
+      "verified": true
     },
     {
-      "id": "q-12-2-1-11cd",
+      "id": "ch12-q07",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Strategy & Diplomacy",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Karma manifest?",
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "Bhīṣma supports him but Karṇa ridicules stating that not even one-fourth of the kingdom will be given back, leave alone half.",
+      "stem": "Which character ridiculed the peace proposal by stating that not even one-fourth of the kingdom would be returned?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Duḥśāsana",
+        "Duryodhana",
+        "Karṇa",
+        "Dhṛtarāṣṭra"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Karṇa",
+      "explanation": "The text explicitly attributes the ridicule regarding the one-fourth share to Karṇa (p. 152). Duryodhana is the king who refuses, but the specific quote about the one-fourth is attributed to Karṇa.",
+      "verified": true
     },
     {
-      "id": "q-12-2-2-bd40",
+      "id": "ch12-q08",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Strategy & Diplomacy",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Atman manifest?",
+      "section": "Sañjaya's mission",
+      "book_page": 153,
+      "source_quote": "Dharmaputra Yudhiṣṭhira echoes back that they, too, consider peace superior, and if their kingdom at Indraprastha could be returned, they are willing to pardon",
+      "stem": "What specific condition did Yudhiṣṭhira set for pardoning the past misdoings of the Kauravas?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "A public apology from Dhṛtarāṣṭra",
+        "The return of their kingdom at Indraprastha",
+        "The exile of Duryodhana",
+        "The return of the entire kingdom"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The return of their kingdom at Indraprastha",
+      "explanation": "Yudhiṣṭhira specifically mentions the return of Indraprastha as the condition for pardoning the Kauravas (p. 153). The other options are not the specific terms mentioned in his response to Sañjaya.",
+      "verified": true
     },
     {
-      "id": "q-12-3-0-de42",
+      "id": "ch12-q09",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Bhakti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-3-1-e6fa",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Bhakti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-3-2-2fdd",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-4-0-3f7f",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Yoga manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-4-1-a60a",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Bhakti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-4-2-3be2",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Yoga manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-5-0-0255",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-5-1-48a7",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Ahankara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-12-5-2-2d08",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Night Massacre, how does Vairagya manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 12, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-ch12-1",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "armies_raised",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "How many total akṣauhiṇīs were raised across both sides, and how were they divided between the Pāṇḍavas and the Kauravas?",
-      "stem_variants": [
-        "What was the division of akṣauhiṇī units mobilized by the Pāṇḍavas and Kauravas prior to the Kurukṣetra war?"
-      ],
-      "options": [
-        "18 total: 7 Pāṇḍava, 11 Kaurava",
-        "18 total: 9 Pāṇḍava, 9 Kaurava",
-        "14 total: 6 Pāṇḍava, 8 Kaurava",
-        "21 total: 10 Pāṇḍava, 11 Kaurava"
-      ],
-      "distractor_pool": [
-        "18 total: 9 Pāṇḍava, 9 Kaurava",
-        "14 total: 6 Pāṇḍava, 8 Kaurava",
-        "21 total: 10 Pāṇḍava, 11 Kaurava"
-      ],
-      "answer": "18 total: 7 Pāṇḍava, 11 Kaurava",
-      "accepted_answers": [
-        "18 total: 7 Pāṇḍava, 11 Kaurava"
-      ],
-      "explanation": "The text states that the Pāṇḍavas raised an army of seven akṣauhiṇīs while Duryodhana, informed by spies, mobilized eleven akṣauhiṇīs, bringing the total to eighteen.",
-      "page_ref": "151-152",
-      "source_quote": "the Pāṇḍavas raised an army of seven akṣauhiṇīs... Duryodhana, informed by spies, raised eleven... Total 18 akṣauhiṇīs.",
-      "tags": [
-        "akṣauhiṇī",
-        "military-strength",
-        "udyoga-parva"
-      ],
-      "angle": "factual-recall"
-    },
-    {
-      "id": "q-ch12-2",
-      "chapter": 12,
-      "section": "1",
-      "concept_id": "diplomatic_protocol",
+      "domain": "Strategy & Diplomacy",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "Where did Kṛṣṇa choose to stay upon his diplomatic arrival in Hastināpura, refusing royal accommodations?",
-      "stem_variants": [
-        "Whose hospitality did Kṛṣṇa accept after rejecting Duryodhana's lavish arrangements?"
-      ],
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "Learning about this proactive measure through his spies, Duryodhana also starts gathering his side of the army and raises eleven Akṣauhiṇī.",
+      "stem": "How did Duryodhana learn about the Pāṇḍavas' military preparations?",
       "options": [
-        "At the humble residence of Vidura",
-        "At the palace of Grandfather Bhīṣma",
-        "In a military camp outside the city gates",
-        "At the royal guest pavilion of King Dhṛtarāṣṭra"
+        "Through his spies",
+        "Through Kṛṣṇa",
+        "Through Bhīṣma",
+        "Through a messenger"
       ],
-      "distractor_pool": [
-        "At the palace of Grandfather Bhīṣma",
-        "In a military camp outside the city gates",
-        "At the royal guest pavilion of King Dhṛtarāṣṭra"
-      ],
-      "answer": "At the humble residence of Vidura",
-      "accepted_answers": [
-        "At the humble residence of Vidura"
-      ],
-      "explanation": "Kṛṣṇa rejected the luxurious offerings arranged by Dhṛtarāṣṭra and Duryodhana as insincere pretenses, choosing instead to stay at Vidura's dwelling.",
-      "page_ref": "152",
-      "source_quote": "He refused Duryodhana's splendid arrangements and stayed with Vidura, who was overwhelmed.",
-      "tags": [
-        "vidura",
-        "kṛṣṇa",
-        "diplomacy"
-      ],
-      "angle": "behavioral-analysis"
+      "answer": "Through his spies",
+      "explanation": "The text states that Duryodhana learned of the Pāṇḍavas' seven Akṣauhiṇīs through his spies (p. 152). This led him to raise his own army of eleven.",
+      "verified": true
     },
     {
-      "id": "q-ch12-3",
+      "id": "ch12-q10",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "strategic_deterrence",
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "Sātyaki is present there with Kṛṣṇa throughout the peace talks. He is always alert and prepares his army outside when he senses Duryodhana might try to capture Kṛṣṇa.",
+      "stem": "Who accompanied Śrī Kṛṣṇa during the peace mission and alerted the soldiers when he sensed a plot to capture Kṛṣṇa?",
+      "options": [
+        "Arjuna",
+        "Vidura",
+        "Drupada",
+        "Sātyaki"
+      ],
+      "answer": "Sātyaki",
+      "explanation": "The text identifies Sātyaki as the chief army general who accompanied Kṛṣṇa and remained alert, sensing the plot to capture him (p. 160). Vidura was a host, not the escort, and Arjuna was not part of this specific mission.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q11",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 161,
+      "source_quote": "tyajetkulārthe puruṣaṃ grāmasyārthe kulaṃ tyajet grāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet",
+      "stem": "In the hierarchy of sacrifice mentioned by Kṛṣṇa, what is the final entity to be forsaken for the sake of one's soul?",
+      "options": [
+        "The family",
+        "The entire world",
+        "The nation",
+        "The village"
+      ],
+      "answer": "The entire world",
+      "explanation": "The śloka provided in the text states 'ātmārthe pṛthivīṃ tyajet', which translates to forsaking the entire world (pṛthivī) for the sake of the soul (p. 161). The other options are intermediate steps in the hierarchy.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q12",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "Which strategic security measure accompanied Kṛṣṇa on his peace mission, serving as a modern analog to docking naval ships during high-stakes diplomatic talks?",
-      "stem_variants": [
-        "What escort and armed preparedness did Kṛṣṇa maintain during his embassy to Hastināpura?"
-      ],
+      "section": "Before and on the journey",
+      "book_page": 154,
+      "source_quote": "Duryodhana had made splendid arrangements for Kṛṣṇa's stay but Kṛṣṇa did not accept his hospitality and went to the house of Vidura for his stay.",
+      "stem": "Why did Kṛṣṇa choose to stay at Vidura's house instead of the arrangements made by Duryodhana?",
       "options": [
-        "A weapon-equipped chariot, ten Mahārathis, and one thousand soldiers led by Sātyaki",
-        "An unarmed delegation of fifty sages and priests chanting Vedic hymns",
-        "An entire akṣauhiṇī division under the command of Arjuna and Bhīma",
-        "A solitary chariot driven by Dāruka without any defensive escort"
+        "Duryodhana's arrangements were insufficient",
+        "Vidura's house was closer to the court",
+        "He wanted to avoid Duryodhana's pretense and hospitality",
+        "Vidura was his relative"
       ],
-      "distractor_pool": [
-        "An unarmed delegation of fifty sages and priests chanting Vedic hymns",
-        "An entire akṣauhiṇī division under the command of Arjuna and Bhīma",
-        "A solitary chariot driven by Dāruka without any defensive escort"
-      ],
-      "answer": "A weapon-equipped chariot, ten Mahārathis, and one thousand soldiers led by Sātyaki",
-      "accepted_answers": [
-        "A weapon-equipped chariot, ten Mahārathis, and one thousand soldiers led by Sātyaki"
-      ],
-      "explanation": "Recognizing the volatile threat posed by Duryodhana, Kṛṣṇa exercised strategic deterrence by travelling with a weapon-equipped chariot, ten Mahārathis, and 1,000 soldiers, overseen alertly by general Sātyaki.",
-      "page_ref": "152-153",
-      "source_quote": "He went with a weapon-equipped chariot, ten Mahārathis and a thousand soldiers... parallel with naval ships at diplomatic meetings.",
-      "tags": [
-        "sātyaki",
-        "mahārathis",
-        "strategic-deterrence"
-      ],
-      "angle": "comparative-strategy"
+      "answer": "He wanted to avoid Duryodhana's pretense and hospitality",
+      "explanation": "The text notes that Kṛṣṇa brushed aside the lavish arrangements as a pretense and chose Vidura's house (p. 154). It was a rejection of Duryodhana's insincere hospitality.",
+      "verified": true
     },
     {
-      "id": "q-ch12-4",
+      "id": "ch12-q13",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "hierarchy_of_sacrifice",
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Before and on the journey",
+      "book_page": 154,
+      "source_quote": "I shall win eternal fame if I can save them through my efforts. Even if I am not unsuccessful, I shall have the consolation that I have done my best efforts.",
+      "stem": "According to Kṛṣṇa, what was his primary motivation for attempting the peace mission despite knowing it would likely fail?",
+      "options": [
+        "To prove his superiority",
+        "To gain the support of the Ṛṣis",
+        "To avoid the destruction of the Kauravas and do his best",
+        "To force Duryodhana into a public debate"
+      ],
+      "answer": "To avoid the destruction of the Kauravas and do his best",
+      "explanation": "Kṛṣṇa states he wants to save them from imminent death and will have the consolation of having done his best (p. 154). He is not seeking to prove superiority or force a debate.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q14",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "In the court",
+      "book_page": 156,
+      "source_quote": "He proudly boasts that he is ready to face the war and will not give them half the kingdom or five villages or even that much land that the point of a sharp needle can hold.",
+      "stem": "What was the minimum amount of land Duryodhana claimed he would give to the Pāṇḍavas?",
+      "options": [
+        "Half the kingdom",
+        "One-fourth of the kingdom",
+        "Not even the land a needle point can hold",
+        "Five villages"
+      ],
+      "answer": "Not even the land a needle point can hold",
+      "explanation": "Duryodhana explicitly refuses to give even the amount of land that the point of a sharp needle can hold (p. 156). This highlights his absolute refusal to compromise.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q15",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "In the court",
+      "book_page": 157,
+      "source_quote": "Duryodhana walks out of the assembly hall full of rage along with his brother Duḥśāsana.",
+      "stem": "Who accompanied Duryodhana when he walked out of the assembly hall in a rage?",
+      "options": [
+        "Duḥśāsana",
+        "Karṇa",
+        "Śakuni",
+        "Dhṛtarāṣṭra"
+      ],
+      "answer": "Duḥśāsana",
+      "explanation": "The text notes that Duryodhana left the assembly hall with his brother Duḥśāsana (p. 157). While Karṇa and Śakuni were involved in the plot, they are not mentioned as leaving with him at that specific moment.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q16",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 159,
+      "source_quote": "This audacious step taken by Bhagavān Śrī Kṛṣṇa is very firm evidence against the misrepresentation of him as one who sought war and instigated Arjuna towards it.",
+      "stem": "How does the author characterize the common misrepresentation of Śrī Kṛṣṇa regarding the war?",
+      "options": [
+        "That he was solely responsible for the death of the Kauravas",
+        "That he favored the Kauravas over the Pāṇḍavas",
+        "That he was a passive observer of the conflict",
+        "That he sought war and instigated Arjuna towards it"
+      ],
+      "answer": "That he sought war and instigated Arjuna towards it",
+      "explanation": "The text argues that Kṛṣṇa's peace mission serves as evidence against the claim that he sought war and instigated Arjuna (p. 159). The other options do not reflect the specific misrepresentation mentioned in the source.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q17",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that, of the ten Mahārathīs who accompany Śrī Kṛṣṇa, one is the chief army general Sātyaki who defeats even Karṇa in the Kurukṣetra war.",
+      "stem": "Which warrior accompanying Śrī Kṛṣṇa is noted for defeating Karṇa in the Kurukṣetra war?",
+      "options": [
+        "Dhṛtarāṣṭra",
+        "Drupada",
+        "Vidura",
+        "Sātyaki"
+      ],
+      "answer": "Sātyaki",
+      "explanation": "The text explicitly identifies Sātyaki as the Mahārathī who defeats Karṇa in the Kurukṣetra war (p. 160). The other individuals listed were not part of the escort or did not defeat Karṇa in that manner.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q18",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In Mahābhārata 5.126.48, Kṛṣṇa outlines an ascending hierarchy of sacrifice. Which of the following accurately represents this sequence?",
-      "stem_variants": [
-        "What is the progressive order of abandonment taught in the verse 'ātmārthe pṛthivīṃ tyajet' cited by Kṛṣṇa?"
-      ],
+      "section": "In the court",
+      "book_page": 157,
+      "source_quote": "A person may be abandoned for the sake of a family, a family may be sacrificed for the sake of a village, the village may be sacrificed for the sake of a Nation.",
+      "stem": "What is the hierarchical order of sacrifice mentioned by Kṛṣṇa to justify the potential removal of Duryodhana?",
       "options": [
-        "Individual for family, family for village, village for nation, world for the soul",
-        "Village for family, family for individual, nation for village, soul for the world",
-        "Individual for village, village for family, nation for world, soul for the kingdom",
-        "Family for individual, nation for village, world for family, soul for dharma"
+        "Village, Nation, Individual, Family",
+        "Nation, Village, Family, Individual",
+        "Family, Individual, Nation, Village",
+        "Individual, Family, Village, Nation"
       ],
-      "distractor_pool": [
-        "Village for family, family for individual, nation for village, soul for the world",
-        "Individual for village, village for family, nation for world, soul for the kingdom",
-        "Family for individual, nation for village, world for family, soul for dharma"
-      ],
-      "answer": "Individual for family, family for village, village for nation, world for the soul",
-      "accepted_answers": [
-        "Individual for family, family for village, village for nation, world for the soul"
-      ],
-      "explanation": "MB 5.126.48 states that an individual may be abandoned for a family, a family for a village, a village for the realm/nation, and all worldly considerations for the Self/soul (ātmārthe pṛthivīṃ tyajet). Kṛṣṇa invoked this to urge the Kurus to sacrifice Duryodhana to preserve the race.",
-      "page_ref": "152-153",
-      "source_quote": "a person may be abandoned for a family, a family for a village, a village for a nation, and the world for the soul, and told them to sacrifice Duryodhana to save the race.",
-      "tags": [
-        "shloka-analysis",
-        "mb-5.126.48",
-        "dharma-ethics"
-      ],
-      "angle": "ethical-philosophy"
+      "answer": "Individual, Family, Village, Nation",
+      "explanation": "The quote establishes that the individual is sacrificed for the family, the family for the village, and the village for the nation (p. 157). This logic is used to argue that Duryodhana must be sacrificed to save the race.",
+      "verified": true
     },
     {
-      "id": "q-ch12-5",
+      "id": "ch12-q19",
       "chapter": 12,
-      "section": "1",
-      "concept_id": "visvarupa_witnesses",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "When Kṛṣṇa manifested His cosmic Viśvarūpa in response to the Kaurava conspiracy to seize Him, who among the assembly were spiritually capable of maintaining their vision without closing their eyes in dread?",
-      "stem_variants": [
-        "Which specific individuals in the Kuru assembly did not close their eyes during Kṛṣṇa's cosmic revelation?"
-      ],
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis",
+      "book_page": 159,
+      "source_quote": "This audacious step taken by Bhagavān Śrī Kṛṣṇa is very firm evidence against the misrepresentation of him as one who sought war and instigated Arjuna towards it.",
+      "stem": "How does the author use Kṛṣṇa's peace mission to counter common misrepresentations of his character?",
       "options": [
-        "Droṇa, Bhīṣma, Vidura, Saṃjaya, and the assembled Ṛṣis",
-        "Dhṛtarāṣṭra, Karṇa, Duryodhana, and Duḥśāsana",
-        "Only Vidura and Gāndhārī",
-        "Sātyaki, Kṛpa, Aśvatthāmā, and King Bāhlīka"
+        "By showing he made every effort to avoid war",
+        "By proving he was a pacifist",
+        "By showing he was forced by the Pāṇḍavas",
+        "By showing he was afraid of the Kauravas"
       ],
-      "distractor_pool": [
-        "Dhṛtarāṣṭra, Karṇa, Duryodhana, and Duḥśāsana",
-        "Only Vidura and Gāndhārī",
-        "Sātyaki, Kṛpa, Aśvatthāmā, and King Bāhlīka"
+      "answer": "By showing he made every effort to avoid war",
+      "explanation": "The author argues that Kṛṣṇa's 'spare no effort' approach proves he did not seek war, contrary to those who claim he instigated it (p. 159). It emphasizes his dedication to peace despite the odds.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q20",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
+      "stem": "What is the definition of a 'Mahārathī' as provided in the text?",
+      "options": [
+        "A messenger who can travel across the universe",
+        "A warrior who can fight over seven lakh warriors simultaneously",
+        "A commander of eleven Akṣauhiṇīs",
+        "A king who rules seven nations"
       ],
-      "answer": "Droṇa, Bhīṣma, Vidura, Saṃjaya, and the assembled Ṛṣis",
-      "accepted_answers": [
-        "Droṇa, Bhīṣma, Vidura, Saṃjaya, and the assembled Ṛṣis"
+      "answer": "A warrior who can fight over seven lakh warriors simultaneously",
+      "explanation": "The text defines a Mahārathī as a warrior capable of fighting over seven lakh warriors at once (p. 160). This context is used to explain the strength of Kṛṣṇa's escort.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q21",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis",
+      "book_page": 160,
+      "source_quote": "Sātyaki is present there with Kṛṣṇa throughout the peace talks. He is always alert and prepares his army outside when he senses Duryodhana might try to capture Kṛṣṇa.",
+      "stem": "Which companion of Kṛṣṇa was responsible for alerting the soldiers when he sensed a plot to capture Kṛṣṇa?",
+      "options": [
+        "Arjuna",
+        "Sātyaki",
+        "Sañjaya",
+        "Vidura"
       ],
-      "explanation": "According to the chapter narrative, when Kṛṣṇa unleashed His radiant cosmic form (Viśvarūpa), the terror-stricken court closed their eyes, except for Droṇa, Bhīṣma, Vidura, Saṃjaya, and the Ṛṣis, whose spiritual clarity permitted them to behold the divine form.",
-      "page_ref": "152",
-      "source_quote": "Except Droṇa, Bhīṣma, Vidura, Saṃjaya and the Ṛṣis, everyone closed their eyes.",
-      "tags": [
-        "visvarupa",
-        "epiphany",
-        "hastinapura-court"
+      "answer": "Sātyaki",
+      "explanation": "The text identifies Sātyaki as the alert companion who prepared the army and warned Kṛṣṇa of the capture plot (p. 160). Vidura was informed, but Sātyaki was the one who sensed the danger.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q22",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 159,
+      "source_quote": "Bhagavān replies to both of them that he too knows the certainty that Duryodhana won't lend an ear to his peace talk nor would he give back the kingdom share; nevertheless, before proceeding to a war",
+      "stem": "Why did Kṛṣṇa proceed with the peace mission despite knowing it would likely fail?",
+      "options": [
+        "To prove his superiority to the Kauravas",
+        "To force Dhṛtarāṣṭra to abdicate the throne",
+        "To attempt peace before destruction and leave a message for future generations",
+        "To fulfill a promise made to Gāndhārī"
       ],
-      "angle": "theological-discernment"
+      "answer": "To attempt peace before destruction and leave a message for future generations",
+      "explanation": "Kṛṣṇa explains that he must try for peace to avoid colossal damage and to leave a record for future generations that every effort was made (p. 159). The other options are not supported by the text.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q23",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "As mentioned in the introduction, even today, Indian Naval Ships are docked at strategic locations whenever some chief personnel of our Nation is engaged in a diplomatic conversation",
+      "stem": "What modern strategic parallel does the author draw regarding Kṛṣṇa's escort of ten Mahārathīs?",
+      "options": [
+        "The use of diplomatic immunity for envoys",
+        "The use of secret service agents for protection",
+        "The reliance on international treaties for security",
+        "The docking of Indian Naval Ships during high-level diplomatic talks"
+      ],
+      "answer": "The docking of Indian Naval Ships during high-level diplomatic talks",
+      "explanation": "The author compares Kṛṣṇa's armed escort to the modern practice of docking Indian Naval Ships at strategic locations during diplomatic conversations (p. 160). The other options are not mentioned in the text.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q24",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Plot and Viśvarūpa",
+      "book_page": 158,
+      "source_quote": "Except for Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis, everybody got frightened at this terrible form and closed their eyes.",
+      "stem": "Who were the individuals that remained unafraid and kept their eyes open when Kṛṣṇa revealed his Viśvarūpa?",
+      "options": [
+        "Dhṛtarāṣṭra, Gāndhārī, and the Pāṇḍavas",
+        "Duryodhana, Duḥśāsana, Karṇa, and Śakuni",
+        "All the kings in the assembly",
+        "Droṇa, Bhīṣma, Vidura, Sañjaya, and Ṛṣis"
+      ],
+      "answer": "Droṇa, Bhīṣma, Vidura, Sañjaya, and Ṛṣis",
+      "explanation": "The text explicitly lists these specific figures as the ones who were not frightened by the Viśvarūpa (p. 158). The others were overwhelmed by the radiant form.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q25",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis",
+      "book_page": 161,
+      "source_quote": "For the sake of one’s soul, the entire world may be forsaken.",
+      "stem": "According to the śloka cited in the chapter, what is the final, ultimate sacrifice one might make for the sake of the soul?",
+      "options": [
+        "The entire world",
+        "The village",
+        "The family",
+        "The nation"
+      ],
+      "answer": "The entire world",
+      "explanation": "The verse concludes that for the sake of the soul, the entire world may be forsaken (p. 161). This represents the spiritual view of renunciation mentioned in the text.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q26",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis",
+      "book_page": 160,
+      "source_quote": "As mentioned in the introduction, even today, Indian Naval Ships are docked at strategic locations whenever some chief personnel of our Nation is engaged in a diplomatic conversation",
+      "stem": "What modern-day parallel does the author draw regarding Kṛṣṇa's peace mission and strategic precautions?",
+      "options": [
+        "The use of social media for diplomacy",
+        "The signing of peace treaties",
+        "The use of international mediators",
+        "The docking of Indian Naval Ships during diplomatic talks"
+      ],
+      "answer": "The docking of Indian Naval Ships during diplomatic talks",
+      "explanation": "The author compares Kṛṣṇa's escort of Mahārathīs to the modern practice of docking Naval Ships during high-stakes diplomatic conversations (p. 160). This illustrates the continuity of strategic caution.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q27",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 161,
+      "source_quote": "The Dharmic view of a greater good allows one to denounce relatively minor things and the spiritual view of complete renunciation leads one to Divinity.",
+      "stem": "According to the analysis of the śloka (MB 5.126.48), what does the 'spiritual view' lead to?",
+      "options": [
+        "Divinity",
+        "The preservation of the nation",
+        "The accumulation of wealth",
+        "The destruction of the enemy"
+      ],
+      "answer": "Divinity",
+      "explanation": "The text states that the spiritual view of complete renunciation leads one to Divinity (p. 161). The other options are not the focus of the spiritual view described.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q28",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 153,
+      "source_quote": "Bhagavān Kṛṣṇa agrees that he too understands that this journey to establish peace shall mostly be fruitless, but still, an effort has to be made in all ways to attempt peace before massive destruction happens.",
+      "stem": "How does Kṛṣṇa's perspective on the mission's success compare to Yudhiṣṭhira's?",
+      "options": [
+        "Yudhiṣṭhira wants to go, but Kṛṣṇa refuses to participate",
+        "They both acknowledge the mission will likely be fruitless, yet Kṛṣṇa insists on the necessity of the effort",
+        "Kṛṣṇa is optimistic while Yudhiṣṭhira is pessimistic",
+        "They both believe the mission will be a complete success"
+      ],
+      "answer": "They both acknowledge the mission will likely be fruitless, yet Kṛṣṇa insists on the necessity of the effort",
+      "explanation": "Both Yudhiṣṭhira and Kṛṣṇa agree that the mission is likely to fail, but Kṛṣṇa emphasizes the moral necessity of making the effort regardless of the outcome (p. 153). The other options misrepresent their shared understanding.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q29",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 158,
+      "source_quote": "Śrī Kṛṣṇa scoffs at Duryodhana for his ignorance in trying to seize him saying that Duryodhana out of his folly considers Kṛṣṇa as a single person, while he is everything in the universe.",
+      "stem": "What does Kṛṣṇa's Viśvarūpa reveal about his nature in the context of Duryodhana's attempt to capture him?",
+      "options": [
+        "That he is a deity who favors the Kauravas",
+        "That he is everything in the universe, not just a single person",
+        "That he is a single person who can be captured",
+        "That he is a powerful warrior with many weapons"
+      ],
+      "answer": "That he is everything in the universe, not just a single person",
+      "explanation": "Kṛṣṇa reveals that Duryodhana's folly is viewing him as a single person, whereas the Viśvarūpa demonstrates that he is everything in the universe (p. 158). The other options are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q30",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 154,
+      "source_quote": "Duryodhana had made splendid arrangements for Kṛṣṇa's stay but Kṛṣṇa did not accept his hospitality and went to the house of Vidura for his stay.",
+      "stem": "Where did Śrī Kṛṣṇa choose to stay upon arriving in Hastināpura?",
+      "options": [
+        "A camp outside the city walls",
+        "The house of Vidura",
+        "The guest quarters of Duryodhana",
+        "The royal palace of Dhṛtarāṣṭra"
+      ],
+      "answer": "The house of Vidura",
+      "explanation": "The text states that Kṛṣṇa rejected Duryodhana's hospitality and chose to stay at the house of Vidura (p. 154). The other options are incorrect as they represent places he explicitly avoided.",
+      "verified": true
     }
   ]
 }

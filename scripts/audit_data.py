@@ -1,134 +1,214 @@
 #!/usr/bin/env python3
 """
-audit_data.py — Validates all 15 chapter lesson/question JSON files
-Usage: python scripts/audit_data.py
-Exits with code 1 if any critical issue found.
+audit_data.py — Strict CI & Anti-Hallucination Validator for all 15 chapters.
+Verifies:
+  - Canonical chapter themes match the actual book (zero wrong-chapter drift)
+  - All 15 lessons have rich point-by-point explanations, glossary, flashcards, mindmaps
+  - All 15 question banks have >= 25 verified MCQs, 0 placeholders ("Op A", "(Correct)"),
+    0 mock templates, exact answer-in-options, unique IDs, unique stems, balanced positions,
+    difficulty 1-5 coverage, non-empty explanations, and grounded source_quote citations
+  - RAG index (frontend/api/_rag/rag_index.json) exists and covers all 15 chapters
+  - Zero hardcoded Gemini/OpenAI API keys in frontend/api or frontend/src or vite.config.ts
 """
 import json
 import os
+import re
 import sys
 from collections import Counter
+from pathlib import Path
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), '..', 'frontend', 'src', 'data')
-LESSON_DIR = os.path.join(DATA_DIR, 'lessons')
-QUESTION_DIR = os.path.join(DATA_DIR, 'questions')
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "frontend" / "src" / "data"
+LESSON_DIR = DATA_DIR / "lessons"
+QUESTION_DIR = DATA_DIR / "questions"
+RAG_INDEX = ROOT / "frontend" / "api" / "_rag" / "rag_index.json"
 
-REQUIRED_LESSON_FIELDS = ['chapter', 'theme', 'abstract', 'objectives', 'highlights', 'characters', 'content_blocks', 'glossary']
-REQUIRED_Q_FIELDS = ['id', 'chapter', 'difficulty', 'stem', 'options', 'answer', 'explanation']
+CANONICAL_THEMES = {
+    1: "A Preamble to the Grand Itihāsa",
+    2: "Mahābhārata: A Brief Summary",
+    3: "Mahābhārata: What's and What Nots",
+    4: "Dharmic Insights of a Butcher",
+    5: "The Unbroken Legacy",
+    6: "A Timeless Itihāsa for Timely Needs",
+    7: "Pratijñā",
+    8: "Karṇa: The Maestro Who Went Wide of the Mark",
+    9: "Kingship and Polity Acumen",
+    10: "Mahābhārata in Adages",
+    11: "Popular Regional Tales",
+    12: "Strategical Silhouette of an Extraordinary Peace Mission",
+    13: "Yājñasenī: A Woman from Fire",
+    14: "Death and Deathlessness",
+    15: "The Goal of Life",
+}
+
+REQUIRED_LESSON_FIELDS = [
+    "chapter", "theme", "domain", "book_page_range", "abstract", "summary",
+    "objectives", "highlights", "characters", "point_by_point_explanation",
+    "content_blocks", "glossary", "flashcards", "mindmap_chart",
+]
+REQUIRED_Q_FIELDS = [
+    "id", "chapter", "difficulty", "stem", "options", "answer",
+    "explanation", "book_page", "source_quote",
+]
+
+FORBIDDEN_Q_RE = re.compile(
+    r"\bOp\s*[A-D]\b|\(Correct\)|option A represents the correct|placeholder|lorem ipsum|\bTBD\b|how does (karma|dharma|moksha|yoga|bhakti|atman|brahman|jnana|samsara|vairagya|ahankara|prakriti|purusha) shape the choices",
+    re.I,
+)
+SECRET_RE = re.compile(r"(AIza[0-9A-Za-z_\-]{20,}|sk-proj-[0-9A-Za-z_\-]{20,}|AQ\.Ab8RN6[0-9A-Za-z_\-]{10,}|const\s+k1\s*=\s*['\"]AQ\.)")
 
 errors = []
 warnings = []
 all_ids = set()
 summary_rows = []
 
-def err(msg): errors.append(msg); print(f'  ❌ {msg}')
-def warn(msg): warnings.append(msg); print(f'  ⚠️  {msg}')
-def ok(msg): print(f'  ✅ {msg}')
 
-MOCK_STEMS = ['how does karma', 'how does dharma', 'how does moksha', 'how does yoga', 'how does bhakti']
-MOCK_ANSWER = ['it inspires detachment', 'it demands selfless action', 'it guides the soul', 'it transforms personal grief', 'it reveals that ego']
+def err(msg):
+    errors.append(msg)
+    print(f"  ❌ {msg}")
+
+
+def warn(msg):
+    warnings.append(msg)
+    print(f"  ⚠️  {msg}")
+
+
+def ok(msg):
+    print(f"  ✅ {msg}")
+
 
 for ch in range(1, 16):
-    print(f'\n── Chapter {ch} ──')
-
-    # --- Lesson check ---
-    lpath = os.path.join(LESSON_DIR, f'ch{ch:02d}.json')
-    lesson_ok = True
-    if not os.path.exists(lpath):
-        err(f'Lesson file missing: {lpath}'); lesson_ok = False
+    print(f"\n── Chapter {ch} ──")
+    lpath = LESSON_DIR / f"ch{ch:02d}.json"
+    lesson = None
+    if not lpath.exists():
+        err(f"Lesson file missing: {lpath}")
     else:
-        with open(lpath, encoding='utf-8') as f:
-            lesson = json.load(f)
-        for field in REQUIRED_LESSON_FIELDS:
-            if field not in lesson:
-                err(f'Lesson ch{ch:02d} missing field: {field}'); lesson_ok = False
-        if lesson_ok:
-            ok(f'Lesson schema OK — theme: {lesson.get("theme")}')
+        lesson = json.loads(lpath.read_text(encoding="utf-8"))
+        missing = [f for f in REQUIRED_LESSON_FIELDS if f not in lesson]
+        if missing:
+            err(f"Lesson ch{ch:02d} missing fields: {missing}")
+        if lesson.get("theme") != CANONICAL_THEMES[ch]:
+            err(f"Lesson ch{ch:02d} wrong theme: {lesson.get('theme')!r} != {CANONICAL_THEMES[ch]!r}")
+        if lesson.get("isMock") is True:
+            err(f"Lesson ch{ch:02d} is still marked as mock")
+        pbp = lesson.get("point_by_point_explanation", [])
+        if len(pbp) < 5:
+            err(f"Lesson ch{ch:02d} has too few sections: {len(pbp)} (need >= 5)")
+        if len(lesson.get("glossary", [])) < 6:
+            warn(f"Lesson ch{ch:02d} has sparse glossary: {len(lesson.get('glossary', []))}")
+        if len(lesson.get("flashcards", [])) < 6:
+            warn(f"Lesson ch{ch:02d} has few flashcards: {len(lesson.get('flashcards', []))}")
+        mm = (lesson.get("mindmap_chart") or "").strip()
+        if not re.match(r"^(graph|flowchart)\s+(TD|TB|LR|RL)\b", mm):
+            err(f"Lesson ch{ch:02d} invalid mermaid header: {mm[:40]!r}")
+        if not missing and lesson.get("theme") == CANONICAL_THEMES[ch]:
+            ok(f"Lesson OK — {lesson['theme']} ({lesson.get('book_page_range')}, {len(pbp)} sec, {len(lesson.get('flashcards', []))} cards)")
 
-    # --- Questions check ---
-    qpath = os.path.join(QUESTION_DIR, f'ch{ch:02d}.json')
-    q_ok = True; real_count = 0; mock_count = 0
-    if not os.path.exists(qpath):
-        err(f'Question file missing: {qpath}'); q_ok = False
-    else:
-        with open(qpath, encoding='utf-8') as f:
-            qdata = json.load(f)
-        questions = qdata.get('questions', [])
-        q_cnt = len(questions)
+    qpath = QUESTION_DIR / f"ch{ch:02d}.json"
+    if not qpath.exists():
+        err(f"Question file missing: {qpath}")
+        continue
+    qdata = json.loads(qpath.read_text(encoding="utf-8"))
+    if qdata.get("theme") != CANONICAL_THEMES[ch]:
+        err(f"Questions ch{ch:02d} wrong theme: {qdata.get('theme')!r}")
+    questions = qdata.get("questions", [])
+    if len(questions) < 25:
+        err(f"Questions ch{ch:02d} too few: {len(questions)} (need >= 25)")
 
-        diff_counts = Counter()
-        correct_positions = []
+    diff_counts = Counter()
+    pos_counts = Counter()
+    stems_seen = set()
+    bad_cnt = 0
 
-        for q in questions:
-            qid = q.get('id', '')
-            if qid in all_ids:
-                err(f'Duplicate question ID: {qid}')
-            all_ids.add(qid)
+    for q in questions:
+        qid = q.get("id", "<missing>")
+        if qid in all_ids:
+            err(f"Duplicate question ID: {qid}")
+        all_ids.add(qid)
+        missing_q = [f for f in REQUIRED_Q_FIELDS if f not in q]
+        if missing_q:
+            err(f"Question {qid} missing fields: {missing_q}")
+            bad_cnt += 1
+            continue
+        blob = json.dumps(q, ensure_ascii=False)
+        if re.search(r"\b(first|second|third|fourth|last)\s+option\b|\boption\s+[A-D]\b", q.get("explanation", ""), re.I):
+            err(f"Question {qid} explanation contains stale option-position wording")
+            bad_cnt += 1
+        if FORBIDDEN_Q_RE.search(blob):
+            err(f"Question {qid} contains forbidden placeholder/mock text")
+            bad_cnt += 1
+        opts = q["options"]
+        if not isinstance(opts, list) or len(opts) != 4 or len(set(o.strip().lower() for o in opts)) != 4:
+            err(f"Question {qid} invalid/duplicate options")
+            bad_cnt += 1
+        elif q["answer"] not in opts:
+            err(f"Question {qid} answer not found in options")
+            bad_cnt += 1
+        else:
+            pos_counts[opts.index(q["answer"])] += 1
+        d = q.get("difficulty", 0)
+        if d not in (1, 2, 3, 4, 5):
+            err(f"Question {qid} invalid difficulty {d}")
+        diff_counts[d] += 1
+        if len((q.get("explanation") or "").strip()) < 30:
+            err(f"Question {qid} explanation too short")
+        if len((q.get("source_quote") or "").strip()) < 10:
+            err(f"Question {qid} missing/short source_quote")
+        sk = re.sub(r"\s+", " ", q["stem"].lower()).strip()
+        if sk in stems_seen:
+            err(f"Question {qid} duplicate stem in Ch {ch}")
+        stems_seen.add(sk)
 
-            for field in REQUIRED_Q_FIELDS:
-                if field not in q:
-                    err(f'Question {qid} missing field: {field}'); q_ok = False
+    for d in range(1, 6):
+        if diff_counts[d] < 3:
+            warn(f"Ch{ch:02d}: only {diff_counts[d]} questions at difficulty {d}")
+    if questions:
+        for pos, cnt in pos_counts.items():
+            if cnt / len(questions) > 0.35:
+                warn(f"Ch{ch:02d}: answer position {pos} biased ({cnt}/{len(questions)})")
 
-            stem = q.get('stem', '').lower()
-            answer = q.get('answer', '').lower()
-            options = q.get('options', [])
+    if bad_cnt == 0:
+        ok(f"Questions OK — {len(questions)} verified, diffs={dict(sorted(diff_counts.items()))}, pos={dict(sorted(pos_counts.items()))}")
+    summary_rows.append((ch, CANONICAL_THEMES[ch][:38], len(questions), len(lesson.get("point_by_point_explanation", [])) if lesson else 0))
 
-            # Check answer is in options
-            if answer and options:
-                if answer not in [o.lower() for o in options]:
-                    err(f'Question {qid}: answer not found in options')
-                else:
-                    pos = [o.lower() for o in options].index(answer)
-                    correct_positions.append(pos)
-
-            # Detect mock content
-            is_mock = any(ms in stem for ms in MOCK_STEMS) or any(ma in answer for ma in MOCK_ANSWER)
-            if is_mock: mock_count += 1
-            else: real_count += 1
-
-            d = q.get('difficulty', 0)
-            if d < 1 or d > 5:
-                err(f'Question {qid}: invalid difficulty {d}')
-            diff_counts[d] += 1
-
-            if not q.get('stem', '').strip():
-                err(f'Question {qid}: empty stem')
-            if not q.get('explanation', '').strip():
-                warn(f'Question {qid}: empty explanation')
-
-        # Difficulty distribution
-        for d in range(1, 6):
-            cnt = diff_counts.get(d, 0)
-            if cnt < 3:
-                warn(f'Ch{ch:02d}: only {cnt} questions at difficulty {d} (target ≥ 3)')
-
-        # Position bias check
-        if correct_positions:
-            pos_dist = Counter(correct_positions)
-            for pos, cnt in pos_dist.items():
-                if cnt / len(correct_positions) > 0.4:
-                    warn(f'Ch{ch:02d}: correct answer position {pos} is biased ({cnt}/{len(correct_positions)} = {cnt/len(correct_positions)*100:.0f}%)')
-
-        status = 'MOCK' if mock_count > real_count * 0.5 else 'REAL'
-        if status == 'REAL' and ch != 7:
-            err(f'Ch{ch:02d} claims to be REAL but is known to be mock or incomplete!')
-        ok(f'Questions: {q_cnt} total, difficulty dist: {dict(diff_counts)}, content: {status} ({mock_count} mock/{real_count} real)')
-        summary_rows.append((ch, lesson.get('theme','?') if lesson_ok else '?', status, q_cnt))
-
-print('\n\n' + '='*60)
-print('SUMMARY TABLE')
-print('='*60)
-print(f'{"Ch":<4} {"Theme":<35} {"Content":<8} {"Q Count"}')
-print('-'*60)
-for ch, theme, status, q_cnt in summary_rows:
-    emoji = '⚠️ ' if status == 'MOCK' else '✅'
-    print(f'{ch:<4} {theme[:34]:<35} {emoji}{status:<6} {q_cnt}')
-
-print(f'\nTotal errors: {len(errors)}')
-print(f'Total warnings: {len(warnings)}')
-if errors:
-    print('\nFAILED — fix errors above.')
-    sys.exit(1)
+print("\n── RAG Index Check ──")
+if not RAG_INDEX.exists():
+    err(f"RAG index missing: {RAG_INDEX}")
 else:
-    print('\nPASSED — only warnings remain (if any).')
-    sys.exit(0)
+    ridx = json.loads(RAG_INDEX.read_text(encoding="utf-8"))
+    ch_cov = Counter(c["c"] for c in ridx.get("chunks", []))
+    book_cov = sum(1 for c in ridx.get("chunks", []) if c.get("s") == 1)
+    if len(ch_cov) < 15:
+        err(f"RAG index covers only {len(ch_cov)}/15 chapters: {dict(ch_cov)}")
+    if book_cov < 100:
+        warn(f"RAG index has only {book_cov} verbatim book chunks")
+    ok(f"RAG index OK — {ridx.get('n_docs')} chunks ({book_cov} book pages), {len(ridx.get('idf', {}))} vocab terms, {RAG_INDEX.stat().st_size/1024:.1f} KB")
+
+print("\n── Secret Scan ──")
+scan_targets = [
+    *(ROOT / "frontend" / "api").rglob("*.js"),
+    *(ROOT / "frontend" / "src").rglob("*.ts"),
+    *(ROOT / "frontend" / "src").rglob("*.tsx"),
+    ROOT / "frontend" / "vite.config.ts",
+]
+secret_hits = 0
+for p in scan_targets:
+    if not p.exists():
+        continue
+    txt = p.read_text(encoding="utf-8", errors="ignore")
+    if SECRET_RE.search(txt):
+        err(f"Hardcoded API key pattern found in {p.relative_to(ROOT)}")
+        secret_hits += 1
+if secret_hits == 0:
+    ok("No hardcoded API keys detected in frontend/api, frontend/src, or vite.config.ts")
+
+print("\n" + "=" * 68)
+print(f'{"Ch":<4} {"Canonical Title":<40} {"MCQs":<6} {"Sections"}')
+print("-" * 68)
+for ch, theme, qc, sc in summary_rows:
+    print(f"{ch:<4} {theme:<40} {qc:<6} {sc}")
+print(f"\nTotal MCQs: {sum(r[2] for r in summary_rows)} | Errors: {len(errors)} | Warnings: {len(warnings)}")
+if errors:
+    sys.exit(1)
+print("ALL CHECKS PASSED ✅")

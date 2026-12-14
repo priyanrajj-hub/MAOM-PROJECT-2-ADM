@@ -1,441 +1,579 @@
 {
   "chapter": 10,
+  "theme": "Mahābhārata in Adages",
+  "domain": "Applied Wisdom",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q-10-1-0-afe9",
+      "id": "ch10-q01",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Applied Wisdom",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Brahman manifest?",
+      "section": "About adages",
+      "book_page": 124,
+      "source_quote": "a child instinctively remembers Bhīma when he encounters a giant man.",
+      "stem": "When a child encounters a giant man, whom do they instinctively remember according to the text?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Duryodhana",
+        "Arjuna",
+        "Kumbhakarṇa",
+        "Bhīma"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Bhīma",
+      "explanation": "The text states that a child instinctively remembers Bhīma when seeing a giant man (p. 124). Kumbhakarṇa is mentioned as a comparison for someone who is fond of sleeping, not for size, making the other options incorrect.",
+      "verified": true
     },
     {
-      "id": "q-10-1-1-365f",
+      "id": "ch10-q02",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Applied Wisdom",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Moksha manifest?",
+      "section": "Ati sarvatra varjayet",
+      "book_page": 127,
+      "source_quote": "This is not a verse from the textual Mahābhārata rather it is part of a famous Subhāṣita (‘well-spoken verses’).",
+      "stem": "Is 'Ati sarvatra varjayet' a verse from the textual Mahābhārata?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "It is from the Bhagavadgītā",
+        "Yes, it is a core verse",
+        "It is from the Rāmāyaṇa",
+        "No, it is part of a Subhāṣita"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "No, it is part of a Subhāṣita",
+      "explanation": "The text clarifies that this adage is not from the textual Mahābhārata but is part of a famous Subhāṣita (p. 127). The other options misidentify its source.",
+      "verified": true
     },
     {
-      "id": "q-10-1-2-2fed",
+      "id": "ch10-q03",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Applied Wisdom",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Moksha manifest?",
+      "section": "Mahājano yena gataḥ sa panthāḥ",
+      "book_page": 129,
+      "source_quote": "The only way is to follow the path taken by Mahātmas.",
+      "stem": "What does the adage 'mahājano yena gataḥ sa panthāḥ' mean?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The way of Mahatmas is the way",
+        "The way of scriptures is the way",
+        "The way of the king is the way",
+        "The way of logic is the way"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The way of Mahatmas is the way",
+      "explanation": "The text translates the adage as 'The Way of Mahatmas is the Way' (p. 129). The other options contradict the text's explanation of the adage.",
+      "verified": true
     },
     {
-      "id": "q-10-2-0-206c",
+      "id": "ch10-q04",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Ahankara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-2-1-0d8d",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Jnana manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-2-2-a708",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Jnana manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-3-0-0a6c",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Brahman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-3-1-b633",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Vairagya manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-3-2-6ca3",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Bhakti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-4-0-cf93",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-4-1-7958",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-4-2-8bde",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Karma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-5-0-c3a5",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-5-1-c528",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-10-5-2-1510",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Drona's Tactics, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 10, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-ch10-1",
-      "chapter": 10,
-      "section": "1",
-      "concept_id": "yato_dharmas_tato_jayah",
+      "domain": "Applied Wisdom",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "Which adage from the Mahābhārata is inscribed on the emblem of the Supreme Court of India?",
-      "stem_variants": [
-        "What Mahābhārata motto is featured on the Supreme Court of India's crest?"
-      ],
+      "section": "Popular Maxims",
+      "book_page": 132,
+      "source_quote": "Nyāyas have been translated by the famous scholar Colonel G A Jacob as ‘Popular Maxims’",
+      "stem": "Who translated 'Nyāyas' as 'Popular Maxims'?",
       "options": [
-        "Yato dharmas tato jayaḥ",
-        "Dharmo rakṣati rakṣitaḥ",
-        "Satyameva jayate",
-        "Ahiṃsā paramo dharmaḥ"
+        "Colonel G. A. Jacob",
+        "Vācaspati Miśra",
+        "Narendra Kohli",
+        "Raghunathavarma"
       ],
-      "distractor_pool": [
-        "Dharmo rakṣati rakṣitaḥ",
-        "Satyameva jayate",
-        "Ahiṃsā paramo dharmaḥ"
-      ],
-      "answer": "Yato dharmas tato jayaḥ",
-      "accepted_answers": [
-        "Yato dharmas tato jayaḥ"
-      ],
-      "explanation": "'Yato dharmas tato jayaḥ' (Where there is Dharma, there is victory) is the foundational refrain of the Mahābhārata and is inscribed on the official insignia of the Supreme Court of India.",
-      "page_ref": "123",
-      "source_quote": "It is inscribed on the Supreme Court of India's emblem...",
-      "tags": [
-        "adages",
-        "dharma",
-        "supreme_court"
-      ],
-      "angle": "factual_recall"
+      "answer": "Colonel G. A. Jacob",
+      "explanation": "The text states that Colonel G. A. Jacob translated Nyāyas as 'Popular Maxims' (p. 132). The other names are associated with different parts of the chapter.",
+      "verified": true
     },
     {
-      "id": "q-ch10-2",
+      "id": "ch10-q05",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "vayam_pancadhikam_satam",
+      "domain": "Applied Wisdom",
+      "difficulty": 1,
+      "section": "Yato Dharmastato Jayaha",
+      "book_page": 126,
+      "source_quote": "The word ‘Jaya’ here means victory. Keep in mind that the first form of Mahābhārata was named ‘Jaya’.",
+      "stem": "What was the original name of the Mahābhārata, which also serves as the root meaning for the word 'Jaya' in the adage 'Yato Dharmastato Jayaha'?",
+      "options": [
+        "Jaya",
+        "Itihāsa",
+        "Dharma",
+        "Bhārata"
+      ],
+      "answer": "Jaya",
+      "explanation": "The text explicitly states that the first form of the Mahābhārata was named 'Jaya' (p. 126). The other options are either general terms or misinterpretations of the text.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q06",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 1,
+      "section": "vayaṁ pañcādhikam śatam",
+      "book_page": 130,
+      "source_quote": "This adage indicates that the path to the well-being of a society is to stand together, to achieve together, and experience together.",
+      "stem": "What is the primary message of the adage 'vayaṁ pañcādhikam śatam'?",
+      "options": [
+        "The superiority of the Pāṇḍavas",
+        "Unity is strength",
+        "The importance of individual achievement",
+        "The necessity of war"
+      ],
+      "answer": "Unity is strength",
+      "explanation": "The text links 'vayaṁ pañcādhikam śatam' to the essence of unity, noting that other phrases like 'Unity is strength' carry the same meaning (p. 130). The other options do not capture the core message of the adage.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q07",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "Under what specific circumstance did Yudhiṣṭhira utter the maxim 'Vayaṃ pañcādhikaṃ śatam' (We are one hundred and five)?",
-      "stem_variants": [
-        "In which episode did Yudhiṣṭhira instruct his brothers that Kurus are 105 against external adversaries?"
-      ],
+      "section": "Yato dharmas tato jayaḥ",
+      "book_page": 126,
+      "source_quote": "The word ‘Jaya’ here means victory. Keep in mind that the first form of Mahābhārata was named ‘Jaya’.",
+      "stem": "What was the original name of the Mahābhārata?",
       "options": [
-        "When Duryodhana was captured by the Gandharvas during the Pāṇḍavas' forest exile",
-        "During the peace embassy of Sañjaya prior to the Kurukṣetra war",
-        "When Jayadratha abducted Draupadī in the Kāmyaka forest",
-        "During the cattle raid of Virāṭa by the Trigartas and Kauravas"
+        "Bhārata",
+        "Dharma",
+        "Jaya",
+        "Itihāsa"
       ],
-      "distractor_pool": [
-        "During the peace embassy of Sañjaya prior to the Kurukṣetra war",
-        "When Jayadratha abducted Draupadī in the Kāmyaka forest",
-        "During the cattle raid of Virāṭa by the Trigartas and Kauravas"
-      ],
-      "answer": "When Duryodhana was captured by the Gandharvas during the Pāṇḍavas' forest exile",
-      "accepted_answers": [
-        "When Duryodhana was captured by the Gandharvas during the Pāṇḍavas' forest exile"
-      ],
-      "explanation": "When the Gandharva king Citrasena captured Duryodhana in the Dvaita forest, Bhīma felt relieved, but Yudhiṣṭhira commanded them to rescue him, stating that while they fight each other as 5 and 100, against an outsider they are 105.",
-      "page_ref": "124",
-      "source_quote": "When the Gandharvas captured Duryodhana during exile, Yudhiṣṭhira told Bhīma and Arjuna to free him...",
-      "tags": [
-        "yudhisthira",
-        "gandharva",
-        "unity"
-      ],
-      "angle": "narrative_context"
+      "answer": "Jaya",
+      "explanation": "The text explicitly mentions that the first form of the Mahābhārata was named 'Jaya' (p. 126). The other options are either themes or general terms, not the original name.",
+      "verified": true
     },
     {
-      "id": "q-ch10-3",
+      "id": "ch10-q08",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "ati_sarvatra_varjayet",
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 128,
+      "source_quote": "There are two phrases - ati dānat (excessive donation/charity) conveyed through Karṇa and ati lobhāt (excessive greed) associated with Duryodhana.",
+      "stem": "In the Subhāṣita of 'Ati sarvatra varjayet', which character is associated with 'ati lobhāt' (excessive greed)?",
+      "options": [
+        "Arjuna",
+        "Rāvaṇa",
+        "Duryodhana",
+        "Karṇa"
+      ],
+      "answer": "Duryodhana",
+      "explanation": "The text explicitly links 'ati lobhāt' (excessive greed) to Duryodhana (p. 128). Karṇa is linked to 'ati dānat' (excessive charity), and Rāvaṇa is linked to 'ati kāmāt' (excessive desire).",
+      "verified": true
+    },
+    {
+      "id": "ch10-q09",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "Mahājano yena gataḥ sa panthāḥ",
+      "book_page": 130,
+      "source_quote": "Yudhiṣṭhira then answered all the questions of the Yakṣa.",
+      "stem": "In which episode does Yudhiṣṭhira use the adage 'mahājano yena gataḥ sa panthāḥ'?",
+      "options": [
+        "During the coronation",
+        "During the exile in the forest",
+        "During the Kurukṣetra war",
+        "During the Yakṣa praśna"
+      ],
+      "answer": "During the Yakṣa praśna",
+      "explanation": "The text states that Yudhiṣṭhira answered the Yakṣa's questions, including 'kāḥ panthāḥ', with this adage during the 'Yakṣa praśna' (p. 129-130). While it occurred during the exile, the specific episode is the Yakṣa praśna.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q10",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "Popular Maxims",
+      "book_page": 133,
+      "source_quote": "The Gītā says that a devotee should withdraw his senses from the sense objects, just as a tortoise withdraws its limbs into its shell",
+      "stem": "What does the 'kūrmāṅga Nyāya' represent?",
+      "options": [
+        "The shell of a tortoise",
+        "The speed of a tortoise",
+        "The strength of a tortoise",
+        "The withdrawal of senses"
+      ],
+      "answer": "The withdrawal of senses",
+      "explanation": "The text explains that the 'kūrmāṅga Nyāya' (limbs of a tortoise) represents the withdrawal of senses from objects, as described in the Gītā (p. 133). The other options are literal interpretations of the tortoise, not the Nyāya's meaning.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q11",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "Yato Dharmastato Jayaha",
+      "book_page": 127,
+      "source_quote": "Today this message is inscribed on the emblem of the Supreme Court of India, our highest judicial body.",
+      "stem": "Which Indian institution features the adage 'Yato Dharmastato Jayaha' on its official emblem?",
+      "options": [
+        "The Parliament of India",
+        "The Supreme Court of India",
+        "The Indian Army",
+        "The Rashtrapati Bhavan"
+      ],
+      "answer": "The Supreme Court of India",
+      "explanation": "The text identifies the Supreme Court of India as the judicial body that has inscribed this adage on its emblem (p. 127). The other institutions are not mentioned in this context.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q12",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "Mahājano yena gataḥ sa panthāḥ",
+      "book_page": 129,
+      "source_quote": "The only way is to follow the path taken by Mahātmas.",
+      "stem": "What is the core meaning of the adage 'Mahājano yena gataḥ sa panthāḥ'?",
+      "options": [
+        "Follow the path of the Vedas only",
+        "Follow the path of the great souls",
+        "Follow the path of the most intelligent person",
+        "Follow the path of logical arguments"
+      ],
+      "answer": "Follow the path of the great souls",
+      "explanation": "The text explains that because dharma is like a treasure hidden in a cave, the only way is to follow the path taken by Mahātmas (great souls) (p. 129). The other options are explicitly rejected by the text as insufficient.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q13",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "According to the subhāṣita illustrating 'Ati sarvatra varjayet', which three vices/virtues led respectively to the downfall of Karṇa, Suyodhana (Duryodhana), and Daśagrīva (Rāvaṇa)?",
-      "stem_variants": [
-        "What respective excesses caused the destruction of Karṇa, Duryodhana, and Rāvaṇa in the traditional verse?"
-      ],
+      "section": "Yato dharmas tato jayaḥ",
+      "book_page": 126,
+      "source_quote": "When the battle between the Dhārtharāṣṭras (Sons of Dhṛtarāṣṭra) and the Pāṇḍavas (Sons of Pāṇḍu) was announced, Duryodhana went to seek blessings from his mother Gāndhārī.",
+      "stem": "Who blessed Duryodhana with the words 'Yato Dharmastato Jayaha' before the war?",
       "options": [
-        "Ati-dāna (excessive charity), Ati-lobha (excessive greed), and Ati-kāma (excessive lust)",
-        "Ati-krodha (excessive wrath), Ati-māna (excessive pride), and Ati-lobha (excessive greed)",
-        "Ati-dāna (excessive charity), Ati-ahaṃkāra (excessive ego), and Ati-moha (excessive delusion)",
-        "Ati-bhakti (excessive devotion), Ati-lobha (excessive greed), and Ati-mada (excessive arrogance)"
+        "Bhīṣma",
+        "Kṛṣṇa",
+        "Vyāsa",
+        "Gāndhārī"
       ],
-      "distractor_pool": [
-        "Ati-krodha (excessive wrath), Ati-māna (excessive pride), and Ati-lobha (excessive greed)",
-        "Ati-dāna (excessive charity), Ati-ahaṃkāra (excessive ego), and Ati-moha (excessive delusion)",
-        "Ati-bhakti (excessive devotion), Ati-lobha (excessive greed), and Ati-mada (excessive arrogance)"
-      ],
-      "answer": "Ati-dāna (excessive charity), Ati-lobha (excessive greed), and Ati-kāma (excessive lust)",
-      "accepted_answers": [
-        "Ati-dāna (excessive charity), Ati-lobha (excessive greed), and Ati-kāma (excessive lust)"
-      ],
-      "explanation": "The subhāṣita explicitly states: 'atidānād hataḥ Karṇaḥ atilobhāt Suyodhanaḥ, atikāmād Daśagrīvaḥ, ati sarvatra varjayet'—Karṇa fell through disproportionate charity, Duryodhana through uncontrolled greed, and Rāvaṇa through unchecked carnal desire.",
-      "page_ref": "123",
-      "source_quote": "atidānād hataḥ Karṇaḥ atilobhāt Suyodhanaḥ, atikāmād Daśagrīvaḥ, ati sarvatra varjayet",
-      "tags": [
-        "subhasita",
-        "ethics",
-        "karna",
-        "duryodhana"
-      ],
-      "angle": "textual_analysis"
+      "answer": "Gāndhārī",
+      "explanation": "The text states that when the battle was announced, Duryodhana sought blessings from his mother Gāndhārī, who blessed him with that specific verse (p. 126). While others recited it, she is the one who blessed him with it.",
+      "verified": true
     },
     {
-      "id": "q-ch10-4",
+      "id": "ch10-q14",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "mahajano_yena_gatah",
+      "domain": "Applied Wisdom",
+      "difficulty": 3,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 128,
+      "source_quote": "Karṇa donated his natural protective shield which paved the way for his death.",
+      "stem": "What act of 'ati dānat' (excessive charity) led to Karṇa's death?",
+      "options": [
+        "Donating his natural protective shield",
+        "Donating his weapons",
+        "Donating his wealth",
+        "Donating his kingdom"
+      ],
+      "answer": "Donating his natural protective shield",
+      "explanation": "The text states that Karṇa donated his natural protective shield, which paved the way for his death (p. 128). The other options are not mentioned as the cause of his demise.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q15",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 3,
+      "section": "Mahājano yena gataḥ sa panthāḥ",
+      "book_page": 129,
+      "source_quote": "Through mere logical arguments and contemplation, one cannot determine the subtle principle of dharma.",
+      "stem": "Why does the text argue that logic alone is insufficient to determine the principle of dharma?",
+      "options": [
+        "Because logic is too simple",
+        "Because one would have to follow the words of the most intelligent person",
+        "Because scriptures are always clear",
+        "Because logic is not a tool for dharma"
+      ],
+      "answer": "Because one would have to follow the words of the most intelligent person",
+      "explanation": "The text explains that if one relies on intellectual arguments, one would have to accept the words of the person who is more intelligent (p. 129). The other options are not the reason provided.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q16",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 3,
+      "section": "Popular Maxims",
+      "book_page": 133,
+      "source_quote": "The asuras Sunda and Upasunda were invincible brothers. They conquered the three worlds.",
+      "stem": "What does the 'Sundopasunda Nyāya' describe?",
+      "options": [
+        "Mutual destruction",
+        "The creation of the world",
+        "The conquest of the three worlds",
+        "The power of brothers"
+      ],
+      "answer": "Mutual destruction",
+      "explanation": "The text states that the 'Sundopasunda Nyāya' is used to describe mutual destruction, based on the story of the brothers who killed each other (p. 133). The other options are elements of the story but not the meaning of the Nyāya.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q17",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 3,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 127,
+      "source_quote": "This is not a verse from the textual Mahābhārata rather it is part of a famous Subhāṣita (‘well-spoken verses’).",
+      "stem": "What is the origin of the adage 'Ati sarvatra varjayet' according to the chapter?",
+      "options": [
+        "It is a direct verse from the Mahābhārata text",
+        "It is a verse from the Bhagavadgītā",
+        "It is a famous Subhāṣita",
+        "It is a quote by Swāmi Vivekānanda"
+      ],
+      "answer": "It is a famous Subhāṣita",
+      "explanation": "The text clarifies that 'Ati sarvatra varjayet' is not from the textual Mahābhārata but is part of a famous Subhāṣita (p. 127). The other options are incorrect attributions.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q18",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 3,
+      "section": "Mahājano yena gataḥ sa panthāḥ",
+      "book_page": 130,
+      "source_quote": "Yudhiṣṭhira then answered all the questions of the Yakṣa. One of the questions was, 'kāḥ panthāḥ', which means, 'What is the way?'",
+      "stem": "In which specific incident did Yudhiṣṭhira use the adage 'Mahājano yena gataḥ sa panthāḥ'?",
+      "options": [
+        "When speaking to Gāndhārī",
+        "During the peace negotiations",
+        "During the dice game",
+        "When answering the Yakṣa's questions"
+      ],
+      "answer": "When answering the Yakṣa's questions",
+      "explanation": "The text states that Yudhiṣṭhira answered the Yakṣa's question 'kāḥ panthāḥ' with this adage during the Yakṣa Praśna incident in the Vana Parva (p. 130). The other situations are not where this adage was used.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q19",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the Yakṣa Praśna, why does Yudhiṣṭhira argue that the path of the 'Mahājana' must be followed rather than relying exclusively on logic (tarka) or scriptural texts (śruti)?",
-      "stem_variants": [
-        "What epistemological limitation of tarka and śruti does Yudhiṣṭhira point out in Vana Parva?"
-      ],
+      "section": "Yato dharmas tato jayaḥ",
+      "book_page": 127,
+      "source_quote": "Today this message is inscribed on the emblem of the Supreme Court of India, our highest judicial body.",
+      "stem": "Which Indian institution features the adage 'Yato Dharmastato Jayaha' on its emblem?",
       "options": [
-        "Logic is inconclusive (apratiṣṭha) and śrutis offer diverse, contextual perspectives without a single universally accepted sage",
-        "Logic is entirely unholy while revealed texts have been corrupted across yugas",
-        "Logic is subordinate to royal decrees, and śrutis are reserved exclusively for sannyāsins",
-        "The Vedas explicitly forbid the application of rational inquiry to moral dilemmas"
+        "Parliament of India",
+        "Supreme Court of India",
+        "Election Commission",
+        "Rashtrapati Bhavan"
       ],
-      "distractor_pool": [
-        "Logic is entirely unholy while revealed texts have been corrupted across yugas",
-        "Logic is subordinate to royal decrees, and śrutis are reserved exclusively for sannyāsins",
-        "The Vedas explicitly forbid the application of rational inquiry to moral dilemmas"
-      ],
-      "answer": "Logic is inconclusive (apratiṣṭha) and śrutis offer diverse, contextual perspectives without a single universally accepted sage",
-      "accepted_answers": [
-        "Logic is inconclusive (apratiṣṭha) and śrutis offer diverse, contextual perspectives without a single universally accepted sage"
-      ],
-      "explanation": "The verse notes 'tarko 'pratiṣṭhaḥ śrutayo vibhinnā nāsāv ṛṣir yasya mataṃ na bhinnam'—reasoning is without final grounding because an intellect can always overturn another's argument, scriptures offer multifaceted prescriptions, and sages disagree; thus, the core of dharma is concealed and best illuminated by the conduct of great beings.",
-      "page_ref": "123-124",
-      "source_quote": "Logic alone cannot fix dharma's subtle principle (one would just follow the cleverest); the śrutis differ and are contextual...",
-      "tags": [
-        "yaksha_prashna",
-        "epistemology",
-        "dharma"
-      ],
-      "angle": "philosophical_reasoning"
+      "answer": "Supreme Court of India",
+      "explanation": "The text clearly identifies the Supreme Court of India as the institution that has this message inscribed on its emblem (p. 127). The other institutions are not mentioned in this context.",
+      "verified": true
     },
     {
-      "id": "q-ch10-5",
+      "id": "ch10-q20",
       "chapter": 10,
-      "section": "1",
-      "concept_id": "nyayas",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "Which Mahābhārata narrative directly serves as the origin of the 'Sundopasunda Nyāya', and what philosophical/strategic maxim does it represent?",
-      "stem_variants": [
-        "What is the source narrative and metaphorical meaning of Sundopasunda Nyāya?"
-      ],
+      "domain": "Applied Wisdom",
+      "difficulty": 4,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 128,
+      "source_quote": "If Duryodhana had settled for half the kingdom, he could have lived his whole life contentedly.",
+      "stem": "What alternative action does the text suggest could have saved Duryodhana from destruction?",
       "options": [
-        "The Ādi Parva tale of two mutually attached asura brothers who destroyed one another over the apsaras Tilottamā; representing mutual annihilation",
-        "The Sabhā Parva contest between Jarāsandha and Bhīma; representing combat between equals resulting in exhaustion",
-        "The Udyoga Parva debate between Karṇa and Śalya; representing internal sabotage within an alliance",
-        "The Śānti Parva parable of the cat and the mouse; representing temporary pragmatic coalitions between sworn enemies"
+        "Leaving the kingdom entirely",
+        "Seeking forgiveness from Kṛṣṇa",
+        "Settling for half the kingdom",
+        "Surrendering to the Pāṇḍavas"
       ],
-      "distractor_pool": [
-        "The Sabhā Parva contest between Jarāsandha and Bhīma; representing combat between equals resulting in exhaustion",
-        "The Udyoga Parva debate between Karṇa and Śalya; representing internal sabotage within an alliance",
-        "The Śānti Parva parable of the cat and the mouse; representing temporary pragmatic coalitions between sworn enemies"
+      "answer": "Settling for half the kingdom",
+      "explanation": "The text notes that if Duryodhana had settled for half the kingdom, he could have lived contentedly and avoided the dreadful bloodshed (p. 128). The other options are not presented as the specific alternative.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q21",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 4,
+      "section": "Mahājano yena gataḥ sa panthāḥ",
+      "book_page": 130,
+      "source_quote": "Yakṣa finally revealed that he was Dharma Deva.",
+      "stem": "Who was the Yakṣa who questioned Yudhiṣṭhira?",
+      "options": [
+        "Indra",
+        "Dharma Deva",
+        "Vāyu",
+        "Agni"
       ],
-      "answer": "The Ādi Parva tale of two mutually attached asura brothers who destroyed one another over the apsaras Tilottamā; representing mutual annihilation",
-      "accepted_answers": [
-        "The Ādi Parva tale of two mutually attached asura brothers who destroyed one another over the apsaras Tilottamā; representing mutual annihilation"
+      "answer": "Dharma Deva",
+      "explanation": "The text explicitly states that the Yakṣa revealed himself to be Dharma Deva after Yudhiṣṭhira answered his questions (p. 130). The other deities are not mentioned in this role.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q22",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 4,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 128,
+      "source_quote": "Karṇa donated his natural protective shield which paved the way for his death. This is presented here as an example of mindless donation.",
+      "stem": "Why is Karṇa cited as an example of 'ati dānat' (excessive donation) in the context of the adage 'Ati sarvatra varjayet'?",
+      "options": [
+        "He donated his kingdom to his enemies",
+        "He donated his wealth to the poor without discrimination",
+        "He donated his weapons to Duryodhana",
+        "He donated his natural protective shield which led to his death"
       ],
-      "explanation": "Sundopasunda Nyāya derives from chapters 209-212 of the Ādi Parva, where the invincible asura brothers Sunda and Upasunda turn upon each other and cause their own mutual destruction when infatuated with the apsaras Tilottamā, created by Viśvakarmā at Brahmā's direction.",
-      "page_ref": "124",
-      "source_quote": "Sundopasunda Nyāya: mutual destruction; source is Ādi Parva chapters 209-212: the invincible asura brothers Sunda and Upasunda conquered three worlds; Brahmā had Viśvakarmā create the apsaras Tilottamā...",
-      "tags": [
-        "nyaya",
-        "adi_parva",
-        "sundopasunda"
+      "answer": "He donated his natural protective shield which led to his death",
+      "explanation": "The text explains that Karṇa's donation of his natural protective shield was an example of 'mindless donation' that paved the way for his death (p. 128). The other options do not reflect the specific reason cited for his downfall.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q23",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 4,
+      "section": "Popular Maxims",
+      "book_page": 132,
+      "source_quote": "When certain stories from our ancient history, myths, and legends get deeply engraved in the minds of the people, the community imbibes certain principles emerging from these stories.",
+      "stem": "What is the definition of a 'Nyāya' according to the chapter?",
+      "options": [
+        "A type of legal document",
+        "A long epic poem",
+        "A short phrase representing great logic derived from stories",
+        "A religious ritual"
       ],
-      "angle": "literary_and_philosophical"
+      "answer": "A short phrase representing great logic derived from stories",
+      "explanation": "The text defines Nyāyas as short phrases or words that represent great logic, emerging from stories that have been deeply engraved in the minds of the people (p. 132). The other options are incorrect definitions.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q24",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 4,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 128,
+      "source_quote": "Atikāmāddaśagrīvastv ati sarvatra varjayet",
+      "stem": "In the subhāṣita for 'Ati sarvatra varjayet', which character is associated with 'ati kāma' (excessive desire)?",
+      "options": [
+        "Karṇa",
+        "Daśagrīva",
+        "Bhīṣma",
+        "Duryodhana"
+      ],
+      "answer": "Daśagrīva",
+      "explanation": "The text quotes the subhāṣita where 'atikāmāddaśagrīvastv' links Daśagrīva (Rāvaṇa) to excessive desire (p. 127-128). The other characters are linked to different excesses.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q25",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 5,
+      "section": "Yato dharmas tato jayaḥ",
+      "book_page": 126,
+      "source_quote": "The same verse appears in four different situations, associated with Gāndhārī, though it was Karṇa who first used it.",
+      "stem": "According to the text, who was the first person to use the adage 'Yato Dharmastato Jayaha'?",
+      "options": [
+        "Karṇa",
+        "Gāndhārī",
+        "Bhīṣma",
+        "Arjuna"
+      ],
+      "answer": "Karṇa",
+      "explanation": "The text explicitly notes that although the verse is associated with Gāndhārī in four situations, it was Karṇa who first used it (p. 126). The other figures are mentioned as later reciters.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q26",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 5,
+      "section": "Vayaṃ pañcādhikaṃ śatam",
+      "book_page": 131,
+      "source_quote": "When an external force takes over the Kuruvaṃśa, we, the Dhārtharāṣṭras and the Pāṇḍavas together are 105 people in strength.",
+      "stem": "What is the meaning of 'vayaṃ pañcādhikaṃ śatam'?",
+      "options": [
+        "We are 105 when we fight",
+        "We are 105 in the kingdom",
+        "We are 105 against outsiders",
+        "We are 105 in the war"
+      ],
+      "answer": "We are 105 against outsiders",
+      "explanation": "The text explains that the phrase means that when an external force takes over, the Pāṇḍavas and Dhārtharāṣṭras are 105 together (p. 131). The other options misrepresent the context of the unity.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q27",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 5,
+      "section": "Ati sarvatra varjayet",
+      "book_page": 128,
+      "source_quote": "If Duryodhana had settled for half the kingdom, he could have lived his whole life contentedly.",
+      "stem": "According to the analysis of 'Ati sarvatra varjayet', what specific action could have prevented the dreadful bloodshed of the Mahābhārata war?",
+      "options": [
+        "If Duryodhana had accepted half the kingdom",
+        "If Karṇa had refused to fight for Duryodhana",
+        "If the Pāṇḍavas had surrendered their claim",
+        "If Gāndhārī had stopped the war"
+      ],
+      "answer": "If Duryodhana had accepted half the kingdom",
+      "explanation": "The text states that if Duryodhana had settled for half the kingdom, he could have lived contentedly and avoided the dreadful bloodshed (p. 128). The other options are not presented as the primary solution to the conflict.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q28",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 1,
+      "section": "Conclusion",
+      "book_page": 134,
+      "source_quote": "‘Urvaśī śāpam Upakāram’ which indicates ‘a curse that turned out to be a timely boon’.",
+      "stem": "What does the idiom 'Urvaśī śāpam Upakāram' mean?",
+      "options": [
+        "A generous donation",
+        "A difficult task",
+        "A curse that turned out to be a timely boon",
+        "A great war"
+      ],
+      "answer": "A curse that turned out to be a timely boon",
+      "explanation": "The text explicitly defines 'Urvaśī śāpam Upakāram' as 'a curse that turned out to be a timely boon' (p. 134). The other options are incorrect meanings.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q29",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "vayaṁ pañcādhikam śatam",
+      "book_page": 131,
+      "source_quote": "When an external force takes over the Kuruvaṃśa, we, the Dhārtharāṣṭras and the Pāṇḍavas together are 105 people in strength.",
+      "stem": "According to Yudhiṣṭhira, how many people are they in strength when an external force attacks the Kuru family?",
+      "options": [
+        "5",
+        "105",
+        "100",
+        "110"
+      ],
+      "answer": "105",
+      "explanation": "Yudhiṣṭhira explains that when an external force takes over, the Dhārtharāṣṭras (100) and the Pāṇḍavas (5) are 105 people in strength (p. 131). The other numbers are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch10-q30",
+      "chapter": 10,
+      "domain": "Applied Wisdom",
+      "difficulty": 2,
+      "section": "kūrmāṅga Nyāya",
+      "book_page": 133,
+      "source_quote": "The Gītā says that a devotee should withdraw his senses from the sense objects, just as a tortoise withdraws its limbs into its shell (Bhagavadgītā 2.58).",
+      "stem": "What does the 'kūrmāṅga Nyāya' (maxim of the limbs of a tortoise) represent?",
+      "options": [
+        "The withdrawal of senses from sense objects",
+        "The speed of a tortoise",
+        "The strength of a shell",
+        "The longevity of a tortoise"
+      ],
+      "answer": "The withdrawal of senses from sense objects",
+      "explanation": "The text explains that this Nyāya represents the withdrawal of senses from sense objects, comparing it to a tortoise withdrawing its limbs (p. 133). The other options are not the symbolic meaning of the maxim.",
+      "verified": true
     }
   ]
 }

@@ -1,646 +1,579 @@
 {
   "chapter": 14,
+  "theme": "Death and Deathlessness",
+  "domain": "Philosophy & Mind",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q14d1n0",
+      "id": "ch14-q01",
       "chapter": 14,
+      "domain": "Philosophy & Mind",
       "difficulty": 1,
-      "stem": "In Chapter 14 (The Final Journey): how does Brahman shape the choices of the characters?",
+      "section": "The prayer: Asato mā sad gamaya",
+      "book_page": 175,
+      "source_quote": "Lead me from the asat to sat. Lead me from darkness to light. Lead me from death to immortality.",
+      "stem": "According to the Bṛhadāraṇyaka Upaniṣad mantra mentioned in the text, what is the third line of the prayer?",
       "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It has no meaningful impact on the characters",
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride"
+        "Lead me from the asat to sat",
+        "Lead me from limitedness to consciousness",
+        "Lead me from darkness to light",
+        "Lead me from death to immortality"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 14, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
+      "answer": "Lead me from death to immortality",
+      "explanation": "The text explicitly lists the three lines of the prayer on page 175. The third line is 'Lead me from death to immortality', which corresponds to the Sanskrit 'mṛtyormā amṛtaṃ gamaya'.",
+      "verified": true
     },
     {
-      "id": "q14d1n1",
+      "id": "ch14-q02",
       "chapter": 14,
+      "domain": "Philosophy & Mind",
       "difficulty": 1,
-      "stem": "In Chapter 14 (The Final Journey): how does Atman shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride",
-        "It has no meaningful impact on the characters",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 14, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d1n2",
-      "chapter": 14,
-      "difficulty": 1,
-      "stem": "In Chapter 14 (The Final Journey): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride",
-        "It guides the soul toward liberation through conscious choice",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 14, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d2n0",
-      "chapter": 14,
-      "difficulty": 2,
-      "stem": "In Chapter 14 (The Final Journey): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all",
-        "It results in isolation and abandonment",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 14, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d2n1",
-      "chapter": 14,
-      "difficulty": 2,
-      "stem": "In Chapter 14 (The Final Journey): how does Atman shape the choices of the characters?",
-      "options": [
-        "It results in isolation and abandonment",
-        "It justifies selfish ambition and power-seeking",
-        "It guides the soul toward liberation through conscious choice",
-        "It reinforces caste hierarchy above all"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 14, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d2n2",
-      "chapter": 14,
-      "difficulty": 2,
-      "stem": "In Chapter 14 (The Final Journey): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 14, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d3n0",
-      "chapter": 14,
-      "difficulty": 3,
-      "stem": "In Chapter 14 (The Final Journey): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It denies the importance of action",
-        "It encourages attachment to outcomes",
-        "It promotes revenge and retaliation"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 14, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d3n1",
-      "chapter": 14,
-      "difficulty": 3,
-      "stem": "In Chapter 14 (The Final Journey): how does Atman shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It promotes revenge and retaliation",
-        "It transforms personal grief into universal understanding",
-        "It denies the importance of action"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 14, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d3n2",
-      "chapter": 14,
-      "difficulty": 3,
-      "stem": "In Chapter 14 (The Final Journey): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It denies the importance of action",
-        "It encourages attachment to outcomes",
-        "It reveals that ego is the root of all suffering",
-        "It promotes revenge and retaliation"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 14, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d4n0",
-      "chapter": 14,
-      "difficulty": 4,
-      "stem": "In Chapter 14 (The Final Journey): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It advocates for withdrawal from all conflict",
-        "It strengthens blind loyalty to rulers",
-        "It causes paralysis through overthinking"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 14, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d4n1",
-      "chapter": 14,
-      "difficulty": 4,
-      "stem": "In Chapter 14 (The Final Journey): how does Atman shape the choices of the characters?",
-      "options": [
-        "It advocates for withdrawal from all conflict",
-        "It strengthens blind loyalty to rulers",
-        "It causes paralysis through overthinking",
-        "It reveals that ego is the root of all suffering"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 14, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d4n2",
-      "chapter": 14,
-      "difficulty": 4,
-      "stem": "In Chapter 14 (The Final Journey): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It advocates for withdrawal from all conflict",
-        "It inspires detachment from outcome while embracing duty",
-        "It strengthens blind loyalty to rulers",
-        "It causes paralysis through overthinking"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 14, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d5n0",
-      "chapter": 14,
-      "difficulty": 5,
-      "stem": "In Chapter 14 (The Final Journey): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It promotes hedonism as the highest pursuit",
-        "It reveals that ego is the root of all suffering",
-        "It dismisses the value of moral inquiry",
-        "It argues that fate alone determines destiny"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 14, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d5n1",
-      "chapter": 14,
-      "difficulty": 5,
-      "stem": "In Chapter 14 (The Final Journey): how does Atman shape the choices of the characters?",
-      "options": [
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry",
-        "It promotes hedonism as the highest pursuit",
-        "It inspires detachment from outcome while embracing duty"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 14, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q14d5n2",
-      "chapter": 14,
-      "difficulty": 5,
-      "stem": "In Chapter 14 (The Final Journey): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It argues that fate alone determines destiny",
-        "It promotes hedonism as the highest pursuit",
-        "It demands selfless action rooted in righteousness",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 14, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Final Journey."
-    },
-    {
-      "id": "q-14-1-0-b01d",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Karma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-1-1-439b",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Samsara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-1-2-c5a9",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-2-0-bcfd",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Prakriti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-2-1-9862",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-2-2-37eb",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Ahankara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-3-0-f403",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-3-1-61af",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Bhakti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-3-2-c7be",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-4-0-06a0",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Ahankara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-4-1-260a",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-4-2-72fc",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Karma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-5-0-0a59",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Prakriti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-5-1-9e4a",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-14-5-2-0f7e",
-      "chapter": 14,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Final Journey, how does Yoga manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 14, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-ch14-1",
-      "chapter": 14,
-      "section": "2.B",
-      "concept_id": "mahaprasthanika_parva_fall_order",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "Who was the first among the travellers to fall during the Pāṇḍavas' final journey to the Himalayas?",
-      "stem_variants": [
-        "During the great departure (Mahāprasthānika Parva), who collapsed first on the path?"
-      ],
+      "section": "Mahāprasthānika Parva: the great departure",
+      "book_page": 176,
+      "source_quote": "Yudhiṣṭhira walked in front, followed by Bhīma. Arjuna came after him, followed by the twins in the right order, and then the beautiful Draupadī at the back.",
+      "stem": "In the Mahāprasthānika Parva, who was the final person in the line of the Pāṇḍavas as they departed for the Himalayas?",
       "options": [
         "Draupadī",
+        "Bhīma",
         "Sahadeva",
-        "Nakula",
-        "Bhīma"
+        "Arjuna"
       ],
-      "distractor_pool": [
+      "answer": "Draupadī",
+      "explanation": "The text explicitly states the order of the procession, placing Draupadī at the back of the group (p. 176). The other options are incorrect as they were positioned ahead of her in the walking order.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q03",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 1,
+      "section": "Why they fell",
+      "book_page": 177,
+      "source_quote": "O Bhīma! She had a great partiality for Arjuna and she reaped the fruits of that.",
+      "stem": "According to Yudhiṣṭhira, what was the primary reason for Draupadī's fall during the journey?",
+      "options": [
+        "She lacked faith in Dharma",
+        "She was proud of her beauty",
+        "She had a great partiality for Arjuna",
+        "She was physically weak"
+      ],
+      "answer": "She had a great partiality for Arjuna",
+      "explanation": "Yudhiṣṭhira identifies Draupadī's partiality for Arjuna as the cause of her fall (p. 177). The other options are either not mentioned or attributed to other characters (e.g., Nakula's beauty).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q04",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 2,
+      "section": "Mahāprasthānika Parva: the great departure",
+      "book_page": 176,
+      "source_quote": "A dog later joined them as the seventh.",
+      "stem": "How many individuals, including the dog, were part of the group that departed for the Himalayas?",
+      "options": [
+        "Six",
+        "Seven",
+        "Five",
+        "Eight"
+      ],
+      "answer": "Seven",
+      "explanation": "The text states the five Pāṇḍavas and Draupadī departed, and a dog joined them as the seventh member of the group (p. 176).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q05",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 2,
+      "section": "Mahāprasthānika Parva: the great departure",
+      "book_page": 176,
+      "source_quote": "They instated Parīkṣit as the next King of the Kurus",
+      "stem": "Who was installed as the next King of the Kurus before the Pāṇḍavas departed?",
+      "options": [
+        "Parīkṣit",
+        "Bhīma",
         "Arjuna",
         "Yudhiṣṭhira"
       ],
-      "answer": "Draupadī",
-      "accepted_answers": [
-        "Draupadī"
-      ],
-      "explanation": "Draupadī was the first to fall during the Mahāprasthānika Parva, followed in order by Sahadeva, Nakula, Arjuna, and Bhīma.",
-      "page_ref": "176",
-      "source_quote": "One by one they fell, and to Bhīma's questions Yudhiṣṭhira gave reasons without looking back. Draupadī fell first...",
-      "tags": [
-        "mahaprasthanika_parva",
-        "draupadi",
-        "pandavas"
-      ],
-      "angle": "factual"
+      "answer": "Parīkṣit",
+      "explanation": "Page 176 clearly states that the Pāṇḍavas instated Parīkṣit as the next King of the Kurus before undertaking their great departure.",
+      "verified": true
     },
     {
-      "id": "q-ch14-2",
+      "id": "ch14-q06",
       "chapter": 14,
-      "section": "2.C",
-      "concept_id": "sahadeva_fall_reason",
+      "domain": "Philosophy & Mind",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "According to Yudhiṣṭhira, what specific flaw caused Sahadeva to fall on the journey?",
-      "stem_variants": [
-        "What shortcoming led to Sahadeva's demise during the great departure?"
-      ],
+      "section": "Amma's story and resolve",
+      "book_page": 182,
+      "source_quote": "The little clod and dry leaf discussed with each other, 'Why don't we go and wait on the path?'",
+      "stem": "Why did the dirt clod and the dry leaf decide to wait on the path of the Lord of Vṛndāvan?",
       "options": [
-        "He believed no one was his equal in wisdom",
-        "He was excessively vain about his physical appearance",
-        "He boasted that he would vanquish all enemies in a single day",
-        "He showed partiality towards a single sibling"
+        "To be swept away by the gopīs",
+        "To become famous",
+        "To gain liberation by touching His feet",
+        "To hide from the sun"
       ],
-      "distractor_pool": [
-        "He ate excessively and belittled opponents",
-        "He refused to share his prophetic visions"
-      ],
-      "answer": "He believed no one was his equal in wisdom",
-      "accepted_answers": [
-        "He believed no one was his equal in wisdom"
-      ],
-      "explanation": "Sahadeva fell because of intellectual pride—he harbored the notion that no one equalled him in wisdom.",
-      "page_ref": "176",
-      "source_quote": "Sahadeva: he thought no one equalled him in wisdom.",
-      "tags": [
-        "sahadeva",
-        "ahankara",
-        "flaws"
-      ],
-      "angle": "textual_flaw"
+      "answer": "To gain liberation by touching His feet",
+      "explanation": "The text states on page 182 that they believed if one lies in His path and touches His feet, it is enough to gain liberation.",
+      "verified": true
     },
     {
-      "id": "q-ch14-3",
+      "id": "ch14-q07",
       "chapter": 14,
-      "section": "2.E",
-      "concept_id": "asvamedha_parva_sloka_interpretation",
+      "domain": "Philosophy & Mind",
+      "difficulty": 2,
+      "section": "Why they fell",
+      "book_page": 177,
+      "source_quote": "He thought that there was no one to equal him in wisdom. O Bhīma! It is because of that lapse that he has fallen down.",
+      "stem": "Which Pāṇḍava fell because he believed no one equalled him in wisdom?",
+      "options": [
+        "Arjuna",
+        "Nakula",
+        "Bhīma",
+        "Sahadeva"
+      ],
+      "answer": "Sahadeva",
+      "explanation": "The text explicitly attributes the fall of Sahadeva to his pride in his own wisdom (p. 177). Nakula fell due to pride in beauty, and Arjuna and Bhīma fell for other reasons.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q08",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 2,
+      "section": "Why they fell",
+      "book_page": 178,
+      "source_quote": "O Bhīma you ate too much and you always boasted about your strength. You disrespected others. That is the reason you have fallen down.",
+      "stem": "What specific reasons did Yudhiṣṭhira give for Bhīma's fall?",
+      "options": [
+        "He failed to protect the dog",
+        "He had partiality for Draupadī",
+        "He was proud of his wisdom",
+        "He ate too much and boasted of his strength"
+      ],
+      "answer": "He ate too much and boasted of his strength",
+      "explanation": "Yudhiṣṭhira explicitly lists overeating, boasting about strength, and disrespecting others as the causes for Bhīma's collapse (p. 178). The other options are incorrect or misattributed.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q09",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 2,
+      "section": "Yudhiṣṭhira and the dog",
+      "book_page": 179,
+      "source_quote": "At that point, the dog that had followed him changed its form into Dharma Deva himself. It was another test to check the dharmaniratattvaṃ",
+      "stem": "Who did the dog reveal itself to be at the end of the journey?",
+      "options": [
+        "Dharma Deva",
+        "Bhagavān Kṛṣṇa",
+        "A celestial messenger",
+        "Lord Indra"
+      ],
+      "answer": "Dharma Deva",
+      "explanation": "The text states the dog transformed into Dharma Deva to test Yudhiṣṭhira's steadfastness in Dharma (p. 179). Indra was the one who arrived on the chariot, but he was not the dog.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q10",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the verse cited from the Aśvamedha Parva (14.13.03), what do the words 'mama' and 'na mama' specifically represent?",
-      "stem_variants": [
-        "How does Mahābhārata 14.13.03 categorize 'mama' (two letters) versus 'na mama' (three letters)?"
-      ],
+      "section": "Why they fell",
+      "book_page": 177,
+      "source_quote": "O Bhīma! She had a great partiality for Arjuna and she reaped the fruits of that.",
+      "stem": "According to Yudhiṣṭhira, what was the reason for Draupadī's fall?",
       "options": [
-        "'Mama' (mine) is death; 'na mama' (not mine) is eternal Brahman",
-        "'Mama' represents sorrow; 'na mama' represents fleeting happiness",
-        "'Mama' signifies heaven; 'na mama' signifies absolute liberation",
-        "'Mama' is righteous duty; 'na mama' is total inaction"
+        "She was proud of her beauty",
+        "She had a great partiality for Arjuna",
+        "She was physically exhausted",
+        "She was not as wise as the others"
       ],
-      "distractor_pool": [
-        "'Mama' is ego; 'na mama' is delusion",
-        "'Mama' is physical life; 'na mama' is spiritual rebirth"
-      ],
-      "answer": "'Mama' (mine) is death; 'na mama' (not mine) is eternal Brahman",
-      "accepted_answers": [
-        "'Mama' (mine) is death; 'na mama' (not mine) is eternal Brahman"
-      ],
-      "explanation": "The verse states 'mameti dvyakṣaro mṛtyur na mameti ca śāśvatam', meaning the two-letter word 'mama' (mine) brings death, whereas the three-letter phrase 'na mama' (not mine) leads to eternal Brahman.",
-      "page_ref": "177",
-      "source_quote": "mameti dvyakṣaro mṛtyur na mameti ca śāśvatam: the two-letter 'mama' (mine) is death; the three-letter 'na mama' (not mine) is eternal Brahman.",
-      "tags": [
-        "asvamedha_parva",
-        "philosophy",
-        "vedanta"
-      ],
-      "angle": "scriptural_concept"
+      "answer": "She had a great partiality for Arjuna",
+      "explanation": "Yudhiṣṭhira explains on page 177 that Draupadī fell because she harbored a great partiality for Arjuna, which she had to reap the fruits of.",
+      "verified": true
     },
     {
-      "id": "q-ch14-4",
+      "id": "ch14-q11",
       "chapter": 14,
-      "section": "2.F",
-      "concept_id": "amma_parable_symbolism",
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "Why they fell",
+      "book_page": 177,
+      "source_quote": "He thought that there was no one to equal him in wisdom.",
+      "stem": "What was the specific reason given for Sahadeva's fall?",
+      "options": [
+        "His pride in his physical strength",
+        "His partiality for Arjuna",
+        "His belief that no one equaled him in wisdom",
+        "His disrespect toward other warriors"
+      ],
+      "answer": "His belief that no one equaled him in wisdom",
+      "explanation": "On page 177, Yudhiṣṭhira informs Bhīma that Sahadeva fell because he suffered from the ego of thinking no one was his equal in wisdom.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q12",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "Why they fell",
+      "book_page": 177,
+      "source_quote": "But he held a view that there was no one equalling his beauty.",
+      "stem": "Which Pāṇḍava fell because he believed no one equaled his beauty?",
+      "options": [
+        "Bhīma",
+        "Nakula",
+        "Arjuna",
+        "Sahadeva"
+      ],
+      "answer": "Nakula",
+      "explanation": "The text explicitly states on page 177 that Nakula fell because he held the view that no one equaled his beauty.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q13",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "Why they fell",
+      "book_page": 178,
+      "source_quote": "Arjuna always said that he would burn down the enemy in a single day. Though he was proud of his valour, he wasn't able to accomplish that.",
+      "stem": "Why did Arjuna fall during the journey?",
+      "options": [
+        "He ate too much and boasted of his strength",
+        "He was partial to Draupadī",
+        "He was too attached to his brothers",
+        "He was proud of his valour and disrespected other warriors"
+      ],
+      "answer": "He was proud of his valour and disrespected other warriors",
+      "explanation": "Page 178 clarifies that Arjuna fell because he boasted about burning enemies in a single day (which he failed to do) and disrespected other valorous warriors.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q14",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "Why they fell",
+      "book_page": 178,
+      "source_quote": "O Bhīma you ate too much and you always boasted about your strength. You disrespected others.",
+      "stem": "What reasons did Yudhiṣṭhira provide for Bhīma's fall?",
+      "options": [
+        "Pride in wisdom and beauty",
+        "Partiality for Arjuna and overeating",
+        "Overeating, boasting of strength, and disrespecting others",
+        "Disrespecting the dog and the gods"
+      ],
+      "answer": "Overeating, boasting of strength, and disrespecting others",
+      "explanation": "Yudhiṣṭhira explicitly lists these three faults—overeating, boasting of strength, and disrespecting others—as the causes for Bhīma's fall on page 178.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q15",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "Amma's story and resolve",
+      "book_page": 183,
+      "source_quote": "Let me be of that much use to the world.",
+      "stem": "What act of self-sacrifice did the dirt clod perform to help the lotus seed?",
+      "options": [
+        "It prayed for the seed's rebirth",
+        "It turned into a flower",
+        "It provided shade for the seed",
+        "It rolled the seed into the pond"
+      ],
+      "answer": "It rolled the seed into the pond",
+      "explanation": "On page 183, the dirt clod, knowing it would dissolve in water, rolled the lotus seed into the pond to save it from the scorching heat.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q16",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the allegorical story shared by Amma, what do the dirt clod and the dry leaf symbolically represent in an individual's spiritual path?",
-      "stem_variants": [
-        "According to Amma's teaching in Chapter 14, what is the symbolic significance of the dirt clod dissolving and the dry leaf powdering away?"
-      ],
+      "section": "Yudhiṣṭhira and the dog",
+      "book_page": 179,
+      "source_quote": "At that point, the dog that had followed him changed its form into Dharma Deva himself.",
+      "stem": "What did the dog reveal itself to be at the end of the journey?",
       "options": [
-        "The dirt clod represents hardened vāsanās dissolved by devotion; the dry leaf represents the past becoming sustenance for the present",
-        "The dirt clod symbolizes physical strength; the dry leaf represents intellectual vanity",
-        "The dirt clod represents unresolved sins; the dry leaf symbolizes positive karmic merits",
-        "The dirt clod signifies earthly attachment; the dry leaf signifies renunciation of heaven"
+        "Lord Indra",
+        "Dharma Deva",
+        "A test of his own mind",
+        "A divine messenger"
       ],
-      "distractor_pool": [
-        "The dirt clod represents tamas; the dry leaf represents rajas",
-        "The dirt clod signifies bodily death; the dry leaf signifies liberation"
-      ],
-      "answer": "The dirt clod represents hardened vāsanās dissolved by devotion; the dry leaf represents the past becoming sustenance for the present",
-      "accepted_answers": [
-        "The dirt clod represents hardened vāsanās dissolved by devotion; the dry leaf represents the past becoming sustenance for the present"
-      ],
-      "explanation": "Amma explains that the dirt clod is the hardened mass of negative tendencies (vāsanās) dissolved in the waters of divine love, while the dry leaf is the past that surrenders itself to nourish and fertilize the future.",
-      "page_ref": "178",
-      "source_quote": "The clod is a hard mass of vāsanās (negative tendencies) that dissolves in the water of love and devotion; the dry leaf is the fallen leaf of the past that becomes fertiliser for the fruits of the present.",
-      "tags": [
-        "symbolism",
-        "vasanas",
-        "amma_parable"
-      ],
-      "angle": "allegorical_interpretation"
+      "answer": "Dharma Deva",
+      "explanation": "The text states on page 179 that the dog changed its form into Dharma Deva to test Yudhiṣṭhira's steadfastness in Dharma.",
+      "verified": true
     },
     {
-      "id": "q-ch14-5",
+      "id": "ch14-q17",
       "chapter": 14,
-      "section": "1 & 2.D",
-      "concept_id": "yudhisthira_indras_test_ethical_paradox",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "What is the primary philosophical paradox resolved by Yudhiṣṭhira’s refusal to abandon the dog when invited onto Indra’s chariot?",
-      "stem_variants": [
-        "Why does Yudhiṣṭhira's rejection of Indra's chariot represent the pinnacle of dharmaniṣṭhā?"
-      ],
+      "domain": "Philosophy & Mind",
+      "difficulty": 4,
+      "section": "The teaching: ego and selflessness",
+      "book_page": 180,
+      "source_quote": "All the remaining Pāṇḍavas and their wife succumbed to death because of a simple three-letter word 'ego'.",
+      "stem": "According to the chapter, what is the 'three-letter word' that caused the Pāṇḍavas and Draupadī to succumb to death?",
       "options": [
-        "It demonstrates that adhering to universal compassion and loyalty to a dependent outweighs the attainment of personal heavenly reward (Svarga)",
-        "It proves that ritual purity and caste proscriptions against dogs are superior to heavenly laws",
-        "It reveals that ascetics must reject all contact with celestial beings to attain Brahman",
-        "It illustrates that entering Svarga in a mortal physical body is inherently adharmic"
+        "Mama",
+        "Ego",
+        "Self",
+        "Mine"
       ],
-      "distractor_pool": [
-        "It highlights that heavenly rewards are entirely illusory and must be avoided by kings",
-        "It shows that fraternal affection is the only legitimate pathway to liberation"
+      "answer": "Ego",
+      "explanation": "The text explicitly identifies 'ego' as the three-letter word (in English) that caused the others to fall, representing their subtle identifications (p. 180).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q18",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 4,
+      "section": "The teaching: ego and selflessness",
+      "book_page": 181,
+      "source_quote": "The two-letter word is 'मम' or 'Mama' which means 'mine' and the three-letter word is 'न मम' or 'Namama', meaning 'not mine'.",
+      "stem": "In the context of the Aśvamedha Parva verse cited, what does the two-letter word 'Mama' represent?",
+      "options": [
+        "Immortality",
+        "Death",
+        "Selflessness",
+        "Eternal Brahman"
       ],
-      "answer": "It demonstrates that adhering to universal compassion and loyalty to a dependent outweighs the attainment of personal heavenly reward (Svarga)",
-      "accepted_answers": [
-        "It demonstrates that adhering to universal compassion and loyalty to a dependent outweighs the attainment of personal heavenly reward (Svarga)"
+      "answer": "Death",
+      "explanation": "Page 181 explains that 'Mama' (mine) is a two-letter word that leads to death, while 'Na mama' (not mine) is a three-letter word leading to immortality.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q19",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 4,
+      "section": "Amma's story and resolve",
+      "book_page": 184,
+      "source_quote": "The dirt clod is a hard mass of vāsanās or negative tendencies.",
+      "stem": "According to Amma's interpretation, what does the dirt clod represent in the human mind?",
+      "options": [
+        "The desire for heaven",
+        "A hard mass of vāsanās or negative tendencies",
+        "The fallen leaves of the past",
+        "The ego of beauty"
       ],
-      "explanation": "The episode poses a conflict between self-serving spiritual elevation (Svarga, immortality) and fundamental righteousness (Dharma). Yudhiṣṭhira clarifies that gaining prosperity or heaven by abandoning a loyal, dependent creature is an ignoble act, proving that selflessness and compassion surpass personal salvation.",
-      "page_ref": "176-177",
-      "source_quote": "Yudhiṣṭhira said he did not want prosperity gained by abandoning the devoted, and was ready to forsake heaven for the dog.",
-      "tags": [
-        "dharmanistha",
-        "ethics",
-        "yudhisthira",
-        "indra"
+      "answer": "A hard mass of vāsanās or negative tendencies",
+      "explanation": "Amma explains on page 183-184 that the dirt clod represents a hard mass of vāsanās that must be dissolved by the water of love and devotion.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q20",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 4,
+      "section": "Why they fell",
+      "book_page": 178,
+      "source_quote": "Arjuna always said that he would burn down the enemy in a single day. Though he was proud of his valour, he wasn't able to accomplish that.",
+      "stem": "What was the specific reason for Arjuna's fall, according to Yudhiṣṭhira?",
+      "options": [
+        "He ate too much",
+        "He was proud of his beauty",
+        "He was partial to Draupadī",
+        "He failed to fulfill his vow to burn the enemy in a day"
       ],
-      "angle": "philosophical_dilemma"
+      "answer": "He failed to fulfill his vow to burn the enemy in a day",
+      "explanation": "Yudhiṣṭhira explains that Arjuna's pride in his valour and his failure to burn the enemy in a single day, combined with disrespect for other warriors, caused his fall (p. 178). The other options are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q21",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 4,
+      "section": "Yudhiṣṭhira and the dog",
+      "book_page": 179,
+      "source_quote": "I do not want prosperity that comes about by abandoning those who are devoted to me.",
+      "stem": "Why did Yudhiṣṭhira refuse to abandon the dog even when offered entry to heaven?",
+      "options": [
+        "He wanted to test Indra's patience",
+        "He was afraid of Indra",
+        "He believed it was an ignoble act to abandon the devoted",
+        "He was not ready to leave his body"
+      ],
+      "answer": "He believed it was an ignoble act to abandon the devoted",
+      "explanation": "Yudhiṣṭhira's refusal is based on his moral conviction that a noble person cannot perform an ignoble act by abandoning those who are devoted to them (p. 179). The other options are not his stated reasons.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q22",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 5,
+      "section": "The teaching: ego and selflessness",
+      "book_page": 180,
+      "source_quote": "The little imp of the doer self is claimed by death.",
+      "stem": "In the story of the sculptor narrated by Rāma Tīrtha, why was the sculptor eventually caught by the messenger of Death?",
+      "options": [
+        "He revealed his doer-self by asking where he erred",
+        "He failed to make enough statues",
+        "He was not talented enough",
+        "He tried to run away from the messenger"
+      ],
+      "answer": "He revealed his doer-self by asking where he erred",
+      "explanation": "The sculptor was caught because he could not resist the ego of his own talent; by asking 'In what have I erred?', he revealed the 'little imp of the doer self' (p. 180).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q23",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 5,
+      "section": "The teaching: ego and selflessness",
+      "book_page": 181,
+      "source_quote": "As long as we feel we are the most important thing in the world, we cannot really appreciate the world around us.",
+      "stem": "What analogy does the author use to describe how humans behave when they are consumed by their own likes and dislikes?",
+      "options": [
+        "A horse with blinkers",
+        "A sculptor making replicas",
+        "A dry leaf in the wind",
+        "A dirt clod in the path"
+      ],
+      "answer": "A horse with blinkers",
+      "explanation": "The author uses the analogy of a horse with blinkers on page 181 to illustrate how, when we focus only on ourselves, we fail to see the world around us.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q24",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 5,
+      "section": "Amma's story and resolve",
+      "book_page": 184,
+      "source_quote": "When this leaf disintegrates into nothing, it becomes the fertilizer for the ripe fruits of the present moment.",
+      "stem": "In Amma's story, what does the dry leaf represent?",
+      "options": [
+        "The hard mass of negative tendencies",
+        "The desire for liberation",
+        "The fallen leaves of the past",
+        "The ego of strength"
+      ],
+      "answer": "The fallen leaves of the past",
+      "explanation": "Amma explains on page 184 that the dry leaf represents the fallen leaves of the past, which, when disintegrated, become fertilizer for the present.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q25",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 5,
+      "section": "The prayer: Asato mā sad gamaya",
+      "book_page": 176,
+      "source_quote": "It is a prayer to realize the truth that 'I am deathless since I was never born. I am not the body, not the mind, and not the intellect'",
+      "stem": "How does the chapter interpret the prayer 'mṛtyormā amṛtaṃ gamaya'?",
+      "options": [
+        "As a journey of knowledge to realize the eternal, blissful consciousness",
+        "As a plea to avoid the pain of the Mahāprasthānika journey",
+        "As a request for physical longevity",
+        "As a request to be reborn in heaven"
+      ],
+      "answer": "As a journey of knowledge to realize the eternal, blissful consciousness",
+      "explanation": "The text interprets the prayer as a journey of knowledge to realize one's true nature as the eternal, blissful consciousness, rather than a request for physical or worldly outcomes (p. 176).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q26",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 5,
+      "section": "The teaching: ego and selflessness",
+      "book_page": 180,
+      "source_quote": "The little imp of the doer self is claimed by death.",
+      "stem": "What is the core lesson regarding the 'doer self' in the story of the sculptor and Death?",
+      "options": [
+        "That one should make many replicas to confuse death",
+        "That talent can save one from death",
+        "That death is a messenger who can be bargained with",
+        "That the ego of being the 'doer' is what death ultimately claims"
+      ],
+      "answer": "That the ego of being the 'doer' is what death ultimately claims",
+      "explanation": "The story illustrates that the 'doer self' (the ego) is the specific flaw that allows death to claim an individual, regardless of their cleverness or talent (p. 180).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q27",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 5,
+      "section": "Amma's story and resolve",
+      "book_page": 183,
+      "source_quote": "When this leaf disintegrates into nothing, it becomes the fertilizer for the ripe fruits of the present moment.",
+      "stem": "What does the 'dry leaf' symbolize in Amma's teaching about the present moment?",
+      "options": [
+        "The fallen leaves of the past that fertilize the present",
+        "The ego that must be destroyed to reach heaven",
+        "The fear of death that prevents action",
+        "The burden of future karma"
+      ],
+      "answer": "The fallen leaves of the past that fertilize the present",
+      "explanation": "Amma explains that the dry leaf represents the past, which, when it disintegrates, provides the necessary foundation (fertilizer) for the fruits of the present moment (p. 183).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q28",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 2,
+      "section": "Why they fell",
+      "book_page": 177,
+      "source_quote": "But he held a view that there was no one equalling his beauty. O Vṛkodara, this led to his fall.",
+      "stem": "Which Pāṇḍava fell because of his pride in his own beauty?",
+      "options": [
+        "Arjuna",
+        "Nakula",
+        "Sahadeva",
+        "Bhīma"
+      ],
+      "answer": "Nakula",
+      "explanation": "Yudhiṣṭhira explicitly identifies Nakula's pride in his beauty as the cause of his fall (p. 177). The other brothers fell for different reasons related to their own specific egos.",
+      "verified": true
+    },
+    {
+      "id": "ch14-q29",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "Amma's story and resolve",
+      "book_page": 183,
+      "source_quote": "The leaf protected the seed from the sun, wind, snow, and rain and was finally powdered into nothing.",
+      "stem": "How did the dry leaf sacrifice itself for the tulasī seed?",
+      "options": [
+        "It asked the gopīs for help",
+        "It carried the seed to the pond",
+        "It covered the seed to protect it from the elements",
+        "It turned into a dirt clod"
+      ],
+      "answer": "It covered the seed to protect it from the elements",
+      "explanation": "The dry leaf sacrificed itself by covering the tiny tulasī seed to protect it from the sun, wind, snow, and rain, eventually disintegrating (p. 183).",
+      "verified": true
+    },
+    {
+      "id": "ch14-q30",
+      "chapter": 14,
+      "domain": "Philosophy & Mind",
+      "difficulty": 3,
+      "section": "The teaching: ego and selflessness",
+      "book_page": 180,
+      "source_quote": "The messenger of Death came but could not differentiate the real person from his creations, and so left without taking him.",
+      "stem": "In the story narrated by Rāma Tīrtha, why did the sculptor create a dozen replicas of himself?",
+      "options": [
+        "To fool the messenger of Death",
+        "To populate his workshop",
+        "To honor the God of Death",
+        "To show his artistic talent"
+      ],
+      "answer": "To fool the messenger of Death",
+      "explanation": "The sculptor made the replicas specifically to deceive the messenger of Death and avoid being taken (p. 180). The other options are not the purpose described in the text.",
+      "verified": true
     }
   ]
 }

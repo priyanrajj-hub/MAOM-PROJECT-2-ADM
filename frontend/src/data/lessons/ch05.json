@@ -1,91 +1,369 @@
 {
   "chapter": 5,
-  "theme": "Preparations for War",
-  "abstract": "Chapter 5 of the Mahabharata unveils Preparations for War — a moment that tests the moral, spiritual, and philosophical limits of its characters. Through vivid narrative and timeless wisdom, this chapter reveals the stakes of dharmic living.",
+  "theme": "The Unbroken Legacy",
+  "domain": "Culture & Continuity",
+  "book_page_range": "pp. 51–66",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 20,
+  "abstract": "This chapter explores the profound and enduring impact of the Mahābhārata on Indian culture, literature, and daily life. It demonstrates how the epic serves as a 'Kalpavṛkṣa' or wish-fulfilling tree, continuously inspiring regional retellings, performing arts, festivals, and architectural expressions across the subcontinent.",
+  "summary": "The Mahābhārata, composed by Maharṣi Veda Vyāsa, acts as a grand canvas reflecting the complexities of human life and the inevitable consequences of Karma (p. 51). Its influence is pervasive, bridging the gap between intellectuals and the common person through regional literary works, such as those by Thunchath Ezhuthachan in Malayalam and Sarala Dās in Odia (pp. 52–53). The epic serves as a moral guide, with characters facing inner conflicts that resonate with the lived experiences of generations (p. 53).\n\nBeyond literature, the Mahābhārata is woven into the fabric of Indian society through vibrant festivals like the Karaga in Karnataka and the Kuvakam festival in Tamil Nadu (pp. 54–55). It is also preserved through diverse performing arts—including Kathakali, Kūṭiyāṭṭam, and Chhau—and is immortalized in temple architecture from the Hoysaleśvara Temple to the rock-cut reliefs at Mahabalipuram (pp. 58–64). The chapter concludes that the Mahābhārata is an inexhaustible source of anthropological and cultural wisdom, deeply embedded in the psyche of the Indian subcontinent (p. 65).",
   "objectives": [
-    "Understand the key events and their moral significance in Preparations for War.",
-    "Analyse the choices made by Krishna and their consequences.",
-    "Connect the chapter's philosophical teachings to the Bhagavad Gita's framework.",
-    "Identify the central dharmic dilemma and its resolution."
+    "Identify the regional literary retellings of the Mahābhārata across different Indian languages.",
+    "Analyze the role of the Mahābhārata in shaping Indian festivals and ritualistic performances.",
+    "Recognize the influence of the epic on classical and folk performing arts.",
+    "Understand the anthropological significance of the 363 janas or jātis mentioned in the text.",
+    "Examine the connection between the Mahābhārata and Indian temple architecture.",
+    "Appreciate the Mahābhārata as a 'Kalpavṛkṣa' that provides a continuous source of inspiration for modern media and art."
   ],
   "highlights": [
-    "The epic serves as an anthropological registry, documenting 363 distinct janas and jātis across the length and breadth of the subcontinent.",
-    "Veneration is not reserved exclusively for the victors; temples and rituals dedicated to Duryodhana (Malanada), Gāndhārī (Thiruvananthapuram), and Karṇa (Naitwar) reveal an empathetic, multifaceted grasp of Dharma.",
-    "The Pañca Pāṇḍava temple circuit around Chengannur, Kerala, dictates an exact sequential pilgrimage mapped to the birth order of the five brothers: Yudhiṣṭhira, Bhīma, Arjuna, Nakula, and Sahadeva."
+    "The Mahābhārata lists 363 janas or jātis on different occasions (p. 62).",
+    "Three of the five Pañcamahākāvyas of Samskṛtam are rooted in the Mahābhārata (p. 52).",
+    "Bhāsa wrote seven plays based on the Mahābhārata, including Karṇabhāram and Ūrubhaṅgam (p. 53).",
+    "The Karaga festival in Karnataka is celebrated by the Tigala community, who consider themselves descendants of Draupadī (p. 54).",
+    "The Kuvakam festival in Tamil Nadu commemorates the sacrifice of Iravān, with Kṛṣṇa taking the form of Mohinī (p. 54).",
+    "Manali is the only place in India where Hiḍimbā Devī is worshipped as a goddess (p. 55).",
+    "The Pañca Pāṇḍava temples in Kerala are five distinct temples built by the five Pāṇḍavās (p. 56).",
+    "Kalamkāri art, centered in Andhra Pradesh, is believed to have originated with the depiction of the Hanumān flag on Arjuna's chariot (p. 57).",
+    "Chhau dance is a traditional performance popular in Bengal, Bihar, and Odisha (p. 61).",
+    "Amma (Mātā Amritānandamayī Devī) installed a sculpture of Arjuna and Kṛṣṇa in a charging chariot to symbolize the fight to re-establish Dharma (p. 64)."
   ],
   "characters": [
     {
-      "name": "Krishna",
-      "role": "Peace ambassador; chooses dharma over war repeatedly"
+      "name": "Maharṣi Veda Vyāsa",
+      "role": "The composer of the Mahābhārata whose genius created the foundational Itihāsa (p. 51)."
     },
     {
       "name": "Arjuna",
-      "role": "Supreme archer whose resolve will be tested"
+      "role": "A central figure who worships Śiva for the Pāśupatāstra and whose chariot is a recurring symbol of Dharma (pp. 53, 64)."
     },
     {
-      "name": "Duryodhana",
-      "role": "Chooses pride over peace, triggering the war"
+      "name": "Hiḍimbā Devī",
+      "role": "A Rākṣasī being married to Bhīma, worshipped as a goddess in Manali (p. 55)."
+    },
+    {
+      "name": "Iravān (Arāvāṇ)",
+      "role": "Son of Arjuna who sacrificed his life, central to the Kuvakam festival (p. 54)."
+    },
+    {
+      "name": "Bhāravi",
+      "role": "A 6th-century poet who wrote the Mahākāvya Kirātārjunīyam (p. 53)."
+    },
+    {
+      "name": "Śrīharṣa",
+      "role": "A 12th-century poet who wrote the Naiṣadha Cārithaṃ based on the story of King Nala (p. 53)."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "Impact on Indian Literature",
+      "book_pages": "pp. 51–53",
+      "points": [
+        "The Mahābhārata is a familiar narrative across all strata of Indian society, serving as a moral guide (p. 51).",
+        "Regional retellings exist in Malayalam, Tamil, Odia, Bengali, Hindi, and Assamese (p. 52).",
+        "Three of the Pañcamahākāvyas are rooted in the epic (p. 52).",
+        "Kālidāsa's Abhijñānaśākuntalam is based on the Ādi Parva (p. 53).",
+        "Bhāravi and Śrīharṣa wrote major Mahākāvyas based on Vana Parva episodes (p. 53)."
+      ]
+    },
+    {
+      "section_title": "Festivals Associated with Mahābhārata",
+      "book_pages": "pp. 54–55",
+      "points": [
+        "Karaga festival (Karnataka) involves the Tigala community and celebrates nature and water (p. 54).",
+        "Kuvakam festival (Tamil Nadu) focuses on the sacrifice of Iravān and Kṛṣṇa's role as Mohinī (p. 54).",
+        "Dhungrī Mela (Manali) celebrates the birthday of Hiḍimbā Devī (p. 55).",
+        "Bhīṣma Ekādaśī honors the great Bhīṣma Pitāmaha (p. 55).",
+        "Chṭha Pūja (Bihar) is dedicated to Sūrya Deva, with folklore linking it to Draupadī (p. 55)."
+      ]
+    },
+    {
+      "section_title": "Temples Associated with Mahābhārata",
+      "book_pages": "pp. 56–57",
+      "points": [
+        "The Pañca Pāṇḍava temples in Kerala are five temples built by the Pāṇḍavās (p. 56).",
+        "Pilgrimage starts at Tṛccittāṭṭ Mahāviṣṇu Temple (p. 56).",
+        "Numerous Draupadī temples exist in Tamil Nadu (p. 57).",
+        "Other notable temples include the Karṇā Temple in Uttarakhand and the Temple of Bhīṣma in Haryana (p. 57)."
+      ]
+    },
+    {
+      "section_title": "Art Forms and Performing Arts",
+      "book_pages": "pp. 58–62",
+      "points": [
+        "Pāṇḍav Līlā (Uttarakhand) is performed to offset bad omens (p. 58).",
+        "Terukūttu (Tamil Nadu) is a rural folk theatre based on Villiputtūrār's version (p. 58).",
+        "Kathakali and Kūṭiyāṭṭam are classical Kerala theatre forms drawing from the epic (p. 59).",
+        "Chākyār Kūthu is known for satire and social criticism (p. 60).",
+        "Chhau dance and Vēlakali are traditional martial and folk dance forms (pp. 61–62)."
+      ]
+    },
+    {
+      "section_title": "Anthropological Information",
+      "book_pages": "pp. 62–63",
+      "points": [
+        "The epic lists 363 janas or jātis (p. 62).",
+        "Jana refers to a people forming a state, while jāti refers to a community (p. 62).",
+        "The text categorizes janas by geographical regions: North, South, West, Northwest, and East (p. 63).",
+        "Kirātās are identified with the Indo-Mongoloids of the Northeast (p. 63)."
+      ]
+    },
+    {
+      "section_title": "Influence in Architecture",
+      "book_pages": "pp. 63–64",
+      "points": [
+        "Architectural carvings bridge the gap between scriptures and the masses (p. 63).",
+        "Key sites include Hoysaleśvara Temple, Mahabalipuram, and the Daśāvatāra Temple (p. 64).",
+        "Amma's Kālī temple features a sculpture of Arjuna and Kṛṣṇa in a charging chariot (p. 64)."
+      ]
     }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 5 — Preparations for War — begins with a pivotal moment that ripples through the entire epic. The characters involved are not merely actors in a tale; they are archetypes of the universal human condition, each embodying a fragment of cosmic truth."
-    },
-    {
-      "type": "sloka_translation",
-      "sanskrit": "नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन",
-      "english_translation": "No action here is untouched by consequence.",
-      "content": "This verse from Chapter 5 captures the essential teaching embedded in Preparations for War. Meditate on it as you study the events that follow."
+      "type": "key_concept",
+      "title": "Kalpavṛkṣa",
+      "content": "The Mahābhārata is described as a Kalpavṛkṣa (wish-fulfilling divine tree) because it provides an unlimited source of stories and sub-stories for artists, writers, and the entertainment industry (p. 62)."
     },
     {
       "type": "key_concept",
-      "content": "The central dharmic dilemma of Chapter 5: Krishna must choose between personal desire and universal duty. This choice — repeated throughout the Mahabharata — is the heartbeat of the epic's moral philosophy."
-    },
-    {
-      "type": "paragraph",
-      "content": "By the end of Preparations for War, the reader understands that the Mahabharata is not a story about war. It is a story about the war within — the battle between ego and truth, between attachment and liberation, between what we desire and what is right."
+      "title": "Jana and Jāti",
+      "content": "Both terms derive from the root 'ja' (born). Jana refers to a people forming a state, while jāti refers to a community or segment of a jana (p. 62)."
     },
     {
       "type": "key_concept",
-      "content": "Remember: the Mahabharata teaches that every action (karma) creates its ripple in time. What Krishna does in Chapter 5 echoes across every subsequent chapter of the epic."
+      "title": "Itihāsa as Livelihood",
+      "content": "The Mahābhārata itself states that the Itihāsa serves as a source of livelihood for artists and performers, cementing its role in the cultural economy (p. 62)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Total Janas/Jātis listed",
+      "value": "363"
+    },
+    {
+      "label": "Bhāsa's plays",
+      "value": "7"
+    },
+    {
+      "label": "Karaga festival duration",
+      "value": "11 days"
+    },
+    {
+      "label": "Pañca Pāṇḍava temples location",
+      "value": "Ceṅṅannūr, Kerala"
+    },
+    {
+      "label": "Kirātārjunīyam author",
+      "value": "Bhāravi"
+    },
+    {
+      "label": "Naiṣadha Cārithaṃ author",
+      "value": "Śrīharṣa"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Regional Retellings of Mahābhārata",
+      "headers": [
+        "Language",
+        "Work",
+        "Author"
+      ],
+      "rows": [
+        [
+          "Malayalam",
+          "Mahābhāratam Kilippāttu",
+          "Thunchath Ezhuthachan"
+        ],
+        [
+          "Tamil",
+          "Villibhāratham",
+          "Villiputhūrān"
+        ],
+        [
+          "Odia",
+          "Mahābhārata",
+          "Sarala Dās"
+        ],
+        [
+          "Bengali",
+          "Mahābhārata",
+          "Kabi Sañjay"
+        ],
+        [
+          "Hindi",
+          "Mahābhārata",
+          "Sabal Singh Chauhan"
+        ],
+        [
+          "Assamese",
+          "Mahābhārata",
+          "Rāma Saraswati"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Cultural Continuity",
+      "application": "Recognize that core values are preserved through diverse mediums; modern leaders should use storytelling to maintain organizational culture."
+    },
+    {
+      "principle": "Adaptability",
+      "application": "The Mahābhārata remains relevant by being retold in regional contexts; leaders should adapt their communication to the specific cultural context of their audience."
+    },
+    {
+      "principle": "Inner Conflict Resolution",
+      "application": "The epic focuses on inner conflicts rather than external ones; leaders should prioritize self-reflection and personal integrity as the primary drivers of success."
+    },
+    {
+      "principle": "Dharma in Action",
+      "application": "Amma's sculpture of the charging chariot symbolizes the need for active engagement to re-establish Dharma; leaders must be proactive in upholding ethical standards."
     }
   ],
   "glossary": [
     {
-      "term": "Dharma",
-      "definition": "Cosmic order, righteousness, and moral duty — the central axis around which the Mahabharata revolves.",
-      "context": "Tested relentlessly in Chapter 5: Preparations for War."
+      "term": "Itihāsa",
+      "definition": "A historical narrative or epic tradition.",
+      "context": "Used to describe the Mahābhārata's status as a foundational cultural text (p. 51)."
     },
     {
-      "term": "Karma",
-      "definition": "The law of cause and effect — every action generates a consequence that must be lived through.",
-      "context": "The actions of Krishna in this chapter create karma that shapes the epic's future."
+      "term": "Pañcamahākāvyas",
+      "definition": "The five great poems of Samskṛtam.",
+      "context": "Three of these are rooted in the Mahābhārata (p. 52)."
     },
     {
-      "term": "Moksha",
-      "definition": "Liberation from the cycle of birth, death, and rebirth — the ultimate aim of all dharmic action.",
-      "context": "The distant horizon that every character is unknowingly moving toward."
+      "term": "Kirāta",
+      "definition": "A hunter/gatherer form.",
+      "context": "The form taken by Bhagavān Parameśvara to test Arjuna (p. 53)."
+    },
+    {
+      "term": "Pāśupatāstra",
+      "definition": "A powerful arrow/weapon.",
+      "context": "Attained by Arjuna after worshipping Bhagavān Parameśvara (p. 53)."
+    },
+    {
+      "term": "Devālaya",
+      "definition": "Abode of a deity or temple.",
+      "context": "Used to describe the cultural and spiritual role of temples (p. 56)."
+    },
+    {
+      "term": "Vigraha",
+      "definition": "Idol or image of a deity.",
+      "context": "Refers to the idol of Śrī Pūrṇatrayīśa (p. 56)."
+    },
+    {
+      "term": "Kalpavṛkṣa",
+      "definition": "Wish-fulfilling divine tree.",
+      "context": "Metaphor for the Mahābhārata as an endless source of stories (p. 62)."
+    },
+    {
+      "term": "Jana",
+      "definition": "A people forming a state.",
+      "context": "One of the 363 groups listed in the Mahābhārata (p. 62)."
+    },
+    {
+      "term": "Jāti",
+      "definition": "A community or segment of a jana.",
+      "context": "Used alongside Jana to describe social structures (p. 62)."
+    },
+    {
+      "term": "Iṣṭa Devatā",
+      "definition": "Favourite deity.",
+      "context": "Refers to the Pāṇḍavās and Draupadī being worshipped by certain tribals (p. 63)."
     }
   ],
-  "summary": "Chapter 5, 'The Unbroken Legacy', explores how the Mahābhārata has profoundly shaped the civilisational, cultural, and spiritual landscape of the Indian subcontinent across millenia. The epic is not merely a static literary text but a living tradition manifested through six key dimensions: Literature, Festivals, Temples, Performing and Visual Arts, Anthropology, and Architecture (synthesised by the mnemonic L-F-T-A-A-A). It details regional vernacular retellings across India (such as Ezhuthachan in Malayalam, Villiputtūrār in Tamil, and Sarala Dās in Odia), classical Sanskrit masterpieces (Bhāsa's plays, Kālidāsa, Bhāravi's Kirātārjunīya, and Śrīharṣa's Naiṣadha Caritam), living sacred festivals (Bengaluru's Karaga, Koovagam in Tamil Nadu, and Manali's Dhungri Melā), and unique temple traditions honoring figures rarely enshrined elsewhere, including Duryodhana, Śakuni, Gāndhārī, Karṇa, and Hiḍimbā. Additionally, it highlights temple architecture, indigenous performance genres (such as Kathakali, Terukkūttu, and Chhau), and anthropological records enumerating 363 ancient janas and jātis.",
-  "in_depth_explanation": "### The Unbroken Legacy: Continuity Across Dynastic Crises — Point-by-Point Analysis\n\n#### 1. Institutional Resilience in Transition\n- The Kuru dynasty repeatedly faces biological extinction (Vicitravīrya's demise, Pāṇḍu's curse, Abhimanyu's death).\n- Through traditions like Niyoga and divine lineage invocation, the cultural and political continuity is rigorously sustained.\n- Adaptive leadership: Preserving core institutional purpose while adapting biological and procedural mechanisms.\n\n#### 2. The Cost of Dynasty-Centric Obsession\n- When lineage survival becomes an end in itself rather than a vessel for Dharma, it degenerates into toxic nepotism.\n- Dhṛtarāṣṭra's inability to distinguish between the welfare of the state and the entitlement of his son catalyzes the ultimate cataclysm.\n",
-  "mindmap_chart": "graph TD\n  A[The Unbroken Legacy of Mahābhārata] --> B[Literature]\n  A --> C[Festivals]\n  A --> D[Temples]\n  A --> E[Performing & Visual Arts]\n  A --> F[Anthropology & Architecture]\n  B --> B1[Vernacular Retellings: Ezhuthachan, Villiputtūrār, Sarala Dās]\n  B --> B2[Sanskrit Mahākāvyas & Plays: Bhāsa, Kālidāsa, Bhāravi, Śrīharṣa]\n  C --> C1[Karaga: Bengaluru Tigala community & Draupadī]\n  C --> C2[Koovagam: Iravān & Mohinī self-sacrifice]\n  C --> C3[Dhungri Melā & Chhath Pūjā]\n  D --> D1[Chengannur Pañca Pāṇḍava Pilgrimage]\n  D --> D2[Unconventional Shrines: Duryodhana, Gāndhārī, Karṇa, Hiḍimbā]\n  E --> E1[Kalamkari Art Tradition]\n  E --> E2[Folk & Classical: Kathakali, Kūṭiyāṭṭam, Terukkūttu, Chhau, Velakali]\n  F --> F1[363 Janas/Jātis: Kirātas, Kachari kingdom]\n  F --> F2[Stone Carvings: Ellora, Mahabalipuram, Amṛtapurī Chariot]",
-  "point_by_point_explanation": [
+  "exam_practice": [
     {
-      "section_title": "1. Institutional Resilience in Transition",
-      "points": [
-        "The Kuru dynasty repeatedly faces biological extinction (Vicitravīrya's demise, Pāṇḍu's curse, Abhimanyu's death).",
-        "Through traditions like Niyoga and divine lineage invocation, the cultural and political continuity is rigorously sustained.",
-        "Adaptive leadership: Preserving core institutional purpose while adapting biological and procedural mechanisms."
-      ]
+      "question": "How does the Mahābhārata serve as a 'Kalpavṛkṣa' for artists?",
+      "answer": "The Mahābhārata is an inexhaustible source of stories and sub-stories, providing the necessary material for writers, performers, and filmmakers to create new works, as noted on page 62."
     },
     {
-      "section_title": "2. The Cost of Dynasty-Centric Obsession",
-      "points": [
-        "When lineage survival becomes an end in itself rather than a vessel for Dharma, it degenerates into toxic nepotism.",
-        "Dhṛtarāṣṭra's inability to distinguish between the welfare of the state and the entitlement of his son catalyzes the ultimate cataclysm."
-      ]
+      "question": "What is the significance of the Kuvakam festival?",
+      "answer": "It is based on a regional version of the Mahābhārata in Tamil Nadu, focusing on the self-sacrifice of Iravān, Arjuna's son, and Kṛṣṇa's role as Mohinī (p. 54)."
+    },
+    {
+      "question": "Explain the anthropological value of the Mahābhārata.",
+      "answer": "The epic is a mine of anthropological information, listing 363 janas or jātis across various regions of India, providing insights into ancient social structures (p. 62)."
+    },
+    {
+      "question": "What does the sculpture in Amma's Kālī temple symbolize?",
+      "answer": "It depicts Arjuna in a chariot with Kṛṣṇa as the charioteer in a charging mode, symbolizing the 'rejuvenated Arjuna who fights to re-establish Dharma' (p. 64)."
+    },
+    {
+      "question": "Name the five Pañca Pāṇḍava temples in Kerala.",
+      "answer": "They are Tṛccittāṭṭ (Yudhiṣṭhira), Tṛppuliyūr (Bhīma), Āranmuḷa Pārthasārathy (Arjuna), Thiruvanvandoor (Nakula), and Tṛkoṭittānam (Sahadeva) (p. 56)."
     }
+  ],
+  "flashcards": [
+    {
+      "concept": "Regional Retelling",
+      "question": "Who wrote the Malayalam Mahābhāratam Kilippāttu?",
+      "answer": "Śrī. Thunchath Ezhuthachan (p. 52)."
+    },
+    {
+      "concept": "Sanskrit Literature",
+      "question": "Which play by Kālidāsa is based on the Ādi Parva?",
+      "answer": "Abhijñānaśākuntalam (p. 53)."
+    },
+    {
+      "concept": "Festival",
+      "question": "In which month is the Karaga festival celebrated?",
+      "answer": "Caitra (March/April) (p. 54)."
+    },
+    {
+      "concept": "Temple",
+      "question": "Where is the Hiḍimbā Devī temple located?",
+      "answer": "Manali, Himachal Pradesh (p. 55)."
+    },
+    {
+      "concept": "Performing Art",
+      "question": "Which art form uses satire and social criticism?",
+      "answer": "Chākyār Kūthu (p. 60)."
+    },
+    {
+      "concept": "Anthropology",
+      "question": "What does the term 'Jana' mean in the Mahābhārata?",
+      "answer": "A people forming a state (p. 62)."
+    },
+    {
+      "concept": "Architecture",
+      "question": "Where is the 'Arjuna's Penance' rock-cut relief located?",
+      "answer": "Mahabalipuram, Tamil Nadu (p. 64)."
+    },
+    {
+      "concept": "Literature",
+      "question": "Who wrote the Kirātārjunīyam?",
+      "answer": "Bhāravi (p. 53)."
+    },
+    {
+      "concept": "Festival",
+      "question": "Which deity is honored during Chṭha Pūja?",
+      "answer": "Sūrya Deva (p. 55)."
+    },
+    {
+      "concept": "Art",
+      "question": "What is the primary material used in Kalamkāri?",
+      "answer": "Cotton or silk fabric (p. 57)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"The Unbroken Legacy\"]\n  N2[\"Literature\"]\n  N3[\"Festivals\"]\n  N4[\"Temples\"]\n  N5[\"Performing Arts\"]\n  N6[\"Anthropology\"]\n  N7[\"Architecture\"]\n  N8[\"Regional Retellings\"]\n  N9[\"Sanskrit Mahākāvyas\"]\n  N10[\"Karaga\"]\n  N11[\"Kuvakam\"]\n  N12[\"Dhungri Mela\"]\n  N13[\"Kathakali\"]\n  N14[\"Chhau\"]\n  N15[\"363 Janas\"]\n  N16[\"Hoysaleśvara Temple\"]\n  N17[\"Arjuna Penance\"]\n  N1 --> N2\n  N1 --> N3\n  N1 --> N4\n  N1 --> N5\n  N1 --> N6\n  N1 --> N7\n  N2 --> N8\n  N2 --> N9\n  N3 --> N10\n  N3 --> N11\n  N3 --> N12\n  N5 --> N13\n  N5 --> N14\n  N6 --> N15\n  N7 --> N16\n  N7 --> N17",
+  "source_pages": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
   ]
 }

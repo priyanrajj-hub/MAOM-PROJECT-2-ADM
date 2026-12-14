@@ -28,8 +28,8 @@ function Navigation() {
                             </div>
                         </div>
                         <div>
-                            <span className="text-base font-black tracking-tight text-white font-cinzel">Mahabharata</span>
-                            <span className="text-xs block text-amber-400 font-semibold tracking-[0.15em] uppercase -mt-0.5">ADM Platform</span>
+                            <span className="text-base font-black tracking-tight text-white font-cinzel">Mahābhārata</span>
+                            <span className="text-xs block text-amber-400 font-semibold tracking-[0.15em] uppercase -mt-0.5">RAG • ADM Platform</span>
                         </div>
                     </Link>
 

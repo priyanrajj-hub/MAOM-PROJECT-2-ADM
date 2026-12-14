@@ -1,0 +1,17 @@
+{
+  "seq": 130,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 81,
+  "model": "gemini-flash-lite-latest",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 11,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "POPULAR REGIONAL\nTALES"
+  ],
+  "text": "Chapter 11\n\nPOPULAR REGIONAL\nTALES\n\nThere are so many stories based on Mahābhārata, that we find in the public spaces. And why Not? Being a rich and complex work, it has inspired countless retellings, reimaginings, and interpretations over the centuries. While some remain true to the essence and substance of Vyasa's original composition, others have dared creative liberties to offer their own unique perspective.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

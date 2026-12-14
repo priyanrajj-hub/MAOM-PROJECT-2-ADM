@@ -1,0 +1,15 @@
+{
+  "seq": 120,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 71,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 125,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "that the word Mahābhārata itself has become a meaningful expression. When a terrible fight takes place, even if verbal, most Indians present it as if a Mahābhārata war has passed.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

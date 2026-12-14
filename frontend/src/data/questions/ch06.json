@@ -1,652 +1,579 @@
 {
   "chapter": 6,
+  "theme": "A Timeless Itihāsa for Timely Needs",
+  "domain": "Modern Relevance",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q6d1n0",
+      "id": "ch06-q01",
       "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Samsara shape the choices of the characters?",
+      "section": "Itihāsa versus 'epic': core and periphery",
+      "book_page": 69,
+      "source_quote": "Mahābhārata is known as one of the national epics of India. When we say Itihāsa, it is something different from an epic.",
+      "stem": "According to the chapter, how is an Itihāsa fundamentally described in relation to an ordinary epic?",
       "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It promotes revenge and retaliation",
-        "It denies the importance of action",
-        "It encourages attachment to outcomes"
+        "It is a legal document defining property disputes between rival clans.",
+        "It is a huge body of literature with a historical core and a spiritual nucleus.",
+        "It is a westernised academic framework created during the last two hundred years.",
+        "It is a purely mythological collection of folklore with no historical basis."
       ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 6, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
+      "answer": "It is a huge body of literature with a historical core and a spiritual nucleus.",
+      "explanation": "The text explicitly states on page 69 that 'Itihāsa is a huge body of literature - an organic body of literature with a historical core, the sanctum, with a spiritual nucleus.' Thus, options suggesting mythology, western frameworks, or legal documents are incorrect distractors.",
+      "verified": true
     },
     {
-      "id": "q6d1n1",
+      "id": "ch06-q02",
       "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Bhakti shape the choices of the characters?",
+      "section": "The fox and the ocean",
+      "book_page": 70,
+      "source_quote": "The fox wanted to measure the depth of the ocean. One day the fox decided to go to the ocean.",
+      "stem": "In the fable presented in the chapter, which animal attempts to measure the depth of the ocean?",
       "options": [
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes",
-        "It transforms personal grief into universal understanding",
-        "It denies the importance of action"
+        "A deer",
+        "A monkey",
+        "A fox",
+        "A lion"
       ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 6, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
+      "answer": "A fox",
+      "explanation": "The fable on page 70 explicitly introduces 'a famous fable of a fox' that wanted to measure the depth of the ocean by dipping its tail.",
+      "verified": true
     },
     {
-      "id": "q6d1n2",
+      "id": "ch06-q03",
       "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Jnana shape the choices of the characters?",
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 72,
+      "source_quote": "Consider as an example, the problem of untouchability. What framework can we use here? What kind of things do we have to study here?",
+      "stem": "Which specific social problem is introduced in the text as an example of a disease of the mind requiring a healing auṣadha from the Bhagavadgītā?",
       "options": [
-        "It denies the importance of action",
-        "It reveals that ego is the root of all suffering",
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes"
+        "Untouchability",
+        "International maritime trade",
+        "Environmental deforestation",
+        "Global economic recession"
       ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 6, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
+      "answer": "Untouchability",
+      "explanation": "Page 72-73 explicitly introduces the problem of untouchability as a 'disease of the mind' and examines how a healing auṣadha can be taken from the Bhagavadgītā to address it.",
+      "verified": true
     },
     {
-      "id": "q6d2n0",
+      "id": "ch06-q04",
       "chapter": 6,
-      "difficulty": 2,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict",
-        "It causes paralysis through overthinking",
-        "It transforms personal grief into universal understanding"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 6, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d2n1",
-      "chapter": 6,
-      "difficulty": 2,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It strengthens blind loyalty to rulers",
-        "It reveals that ego is the root of all suffering",
-        "It causes paralysis through overthinking",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 6, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d2n2",
-      "chapter": 6,
-      "difficulty": 2,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It causes paralysis through overthinking",
-        "It inspires detachment from outcome while embracing duty",
-        "It advocates for withdrawal from all conflict",
-        "It strengthens blind loyalty to rulers"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 6, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d3n0",
-      "chapter": 6,
-      "difficulty": 3,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It dismisses the value of moral inquiry",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It reveals that ego is the root of all suffering"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 6, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d3n1",
-      "chapter": 6,
-      "difficulty": 3,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It argues that fate alone determines destiny",
-        "It promotes hedonism as the highest pursuit",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 6, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d3n2",
-      "chapter": 6,
-      "difficulty": 3,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It demands selfless action rooted in righteousness",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 6, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d4n0",
-      "chapter": 6,
-      "difficulty": 4,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It creates stronger bonds of ego and pride",
-        "It inspires detachment from outcome while embracing duty",
-        "It leads to the accumulation of material wealth",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 6, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d4n1",
-      "chapter": 6,
-      "difficulty": 4,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It creates stronger bonds of ego and pride",
-        "It has no meaningful impact on the characters",
-        "It demands selfless action rooted in righteousness",
-        "It leads to the accumulation of material wealth"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 6, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d4n2",
-      "chapter": 6,
-      "difficulty": 4,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It creates stronger bonds of ego and pride",
-        "It leads to the accumulation of material wealth",
-        "It guides the soul toward liberation through conscious choice",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 6, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d5n0",
-      "chapter": 6,
-      "difficulty": 5,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Samsara shape the choices of the characters?",
-      "options": [
-        "It reinforces caste hierarchy above all",
-        "It results in isolation and abandonment",
-        "It demands selfless action rooted in righteousness",
-        "It justifies selfish ambition and power-seeking"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 6, the principle of Samsara ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d5n1",
-      "chapter": 6,
-      "difficulty": 5,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It results in isolation and abandonment",
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 6, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q6d5n2",
-      "chapter": 6,
-      "difficulty": 5,
-      "stem": "In Chapter 6 (The Bhagavad Gita Begins): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 6, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Bhagavad Gita Begins."
-    },
-    {
-      "id": "q-6-1-0-048a",
-      "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Ahankara manifest?",
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 74,
+      "source_quote": "कीर्तिः श्रीर्वाक्च नारीणां स्मृतिर्मेधा धृतिः क्षमा ॥ “kīrtiḥ śrir vāk cha nārīṇāṃ smritir Medhā dhritiḥ Kṣamā” Bhagavadgītā 10.34",
+      "stem": "Which verse of the Bhagavadgītā is cited in the chapter to delineate the defining qualities of a woman in the Indian tradition?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Bhagavadgītā 2.47",
+        "Bhagavadgītā 16.18",
+        "Bhagavadgītā 10.34",
+        "Bhagavadgītā 13.31"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Bhagavadgītā 10.34",
+      "explanation": "Page 74 explicitly cites Bhagavadgītā 10.34 ('kīrtiḥ śrir vāk cha nārīṇāṃ...') as the source listing feminine qualities that are divine emanations.",
+      "verified": true
     },
     {
-      "id": "q-6-1-1-942b",
+      "id": "ch06-q05",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Prakriti manifest?",
+      "section": "Itihāsa versus 'epic': core and periphery",
+      "book_page": 69,
+      "source_quote": "Itihāsa is a huge body of literature - an organic body of literature with a historical core, the sanctum, with a spiritual nucleus.",
+      "stem": "How is the term 'Itihāsa' defined in the context of the Mahābhārata?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "A study of the chemical nature of ink",
+        "An organic body of literature with a historical core and spiritual nucleus",
+        "A historical epic of the West",
+        "A collection of myths"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "An organic body of literature with a historical core and spiritual nucleus",
+      "explanation": "The text explicitly defines Itihāsa as an organic body of literature containing a historical core and a spiritual nucleus (p. 69). The other options describe either western academic frameworks or incorrect interpretations of the text's nature.",
+      "verified": true
     },
     {
-      "id": "q-6-1-2-4864",
+      "id": "ch06-q06",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Dharma manifest?",
+      "section": "Good vs evil, and pluralism",
+      "book_page": 78,
+      "source_quote": "In India, there is no such thing as majoritarian culture. In India, there is one grand cultural matrix. And that matrix contains a lot of strands of different colours.",
+      "stem": "According to the chapter, how does India manage diversity?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Through a grand cultural matrix containing many strands",
+        "By subjugating it to a majoritarian culture",
+        "By ignoring the differences between communities",
+        "By enforcing a monoculture"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Through a grand cultural matrix containing many strands",
+      "explanation": "The text explicitly states that India does not have a majoritarian culture but rather a grand cultural matrix with many strands of different colors (p. 78). The other options describe methods of managing diversity that the author explicitly rejects for India.",
+      "verified": true
     },
     {
-      "id": "q-6-2-0-4e3a",
+      "id": "ch06-q07",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Ahankara manifest?",
+      "section": "Itihāsa versus 'epic': core and periphery",
+      "book_page": 69,
+      "source_quote": "Suppose there is another researcher who studies the chemical nature of Shakespeare's ink. That too is a study of the bard.",
+      "stem": "In the analogy comparing studies of Shakespeare, what does studying the 'chemical nature of Shakespeare's ink' represent?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "A comprehensive historical biography of the author",
+        "The spiritual nucleus of an Itihāsa",
+        "The ultimate internalization of Shakespeare's dramatic value system",
+        "A study of the periphery rather than the core value system"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "A study of the periphery rather than the core value system",
+      "explanation": "The text uses Shakespeare's ink to illustrate peripheral studies (p. 69-70), contrasting it with a scholar who internalises the value system of the dramas (the core). Therefore, studying the ink represents the periphery, not the core, biography, or spiritual nucleus.",
+      "verified": true
     },
     {
-      "id": "q-6-2-1-2c64",
+      "id": "ch06-q08",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Yoga manifest?",
+      "section": "The fox and the ocean",
+      "book_page": 70,
+      "source_quote": "It came and announced, “I know the depth of the ocean. It is only three-fourths the length of my tail.”",
+      "stem": "According to the fable of the fox, what absurd conclusion did the fox reach after dipping its tail in the water?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The ocean is deeper than the highest mountain range.",
+        "The ocean depth is only three-fourths the length of its tail.",
+        "The ocean depth is exactly equal to the length of its body.",
+        "The ocean is bottomless and entirely unmeasurable by any creature."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The ocean depth is only three-fourths the length of its tail.",
+      "explanation": "Page 70-71 details that after dipping its tail while standing on the shore, the fox proudly announced that the ocean depth was 'only three-fourths the length of my tail.'",
+      "verified": true
     },
     {
-      "id": "q-6-2-2-721d",
+      "id": "ch06-q09",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Vairagya manifest?",
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 73,
+      "source_quote": "Bhagavadgītā says very clearly that there are certain traits, asuric aspects in us. What are those aspects? Kṛṣṇa talks about five characteristics",
+      "stem": "According to Bhagavadgītā 16.18 cited in the chapter, how many asuric characteristics or traits does Śrī Kṛṣṇa enumerate?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Three characteristics",
+        "Ten characteristics",
+        "Seven characteristics",
+        "Five characteristics"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Five characteristics",
+      "explanation": "The text states on page 73 that 'Kṛṣṇa talks about five characteristics - Ahaṅkāra, Balaṁ, Darpaṁ, Kāmam, and Krodham' in Bhagavadgītā 16.18.",
+      "verified": true
     },
     {
-      "id": "q-6-3-0-e8ee",
+      "id": "ch06-q10",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
+      "difficulty": 2,
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 75,
+      "source_quote": "Śrī is not just wealth but auspicious wealth. What is auspicious wealth? Consider an example. If you look at the ordinary village accountants... ‘Śubh Lābḥ’",
+      "stem": "In explaining the feminine quality of 'Śrī' (auspicious wealth), what principle is illustrated by village shopkeepers writing 'Śubh Lābḥ'?",
+      "options": [
+        "Personal financial profit is the sole criterion for measuring societal success.",
+        "Commercial bookkeeping is entirely disconnected from traditional spiritual values.",
+        "The collective goodness of society (Śubham) always comes before profit (Lābham).",
+        "Wealth is accumulated purely through military power and aggressive expansion."
+      ],
+      "answer": "The collective goodness of society (Śubham) always comes before profit (Lābham).",
+      "explanation": "Page 75 explains that shopkeepers write 'Śubh Lābh' because 'Śubham always comes before the Lābham,' meaning profit is always tempered by the need for collective goodness.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q11",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 2,
+      "section": "The fox and the ocean",
+      "book_page": 71,
+      "source_quote": "The fox realised something. It came and announced, “I know the depth of the ocean. It is only three-fourths the length of my tail.”",
+      "stem": "In the fable of the fox, what does the fox's measurement of the ocean represent?",
+      "options": [
+        "The courage required to dive into the ocean",
+        "The limitation of scholars using narrow frameworks like Freudian or subaltern studies",
+        "The depth of the Mahābhārata's spiritual wisdom",
+        "The success of scientific exploration"
+      ],
+      "answer": "The limitation of scholars using narrow frameworks like Freudian or subaltern studies",
+      "explanation": "The text uses the fox's tail measurement as a metaphor for scholars who apply limited, external frameworks (like Freudian or postmodern) to the Mahābhārata, failing to grasp its true depth (p. 71). It is not a success story, nor does it represent the epic's wisdom.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q12",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 2,
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 75,
+      "source_quote": "The collective goodness of society comes before the profit. They want the profit, but the profit is always tempered by the need for collective goodness.",
+      "stem": "In the context of the feminine quality 'Śrī', what does the concept of 'Śubh-Lābh' signify?",
+      "options": [
+        "The rejection of all commercial activity",
+        "The accumulation of wealth through power",
+        "Profit at any cost",
+        "The priority of collective goodness over individual profit"
+      ],
+      "answer": "The priority of collective goodness over individual profit",
+      "explanation": "The text defines Śrī as auspicious wealth, where 'Śubham' (collective goodness) always precedes 'Lābham' (profit) (p. 75). This contradicts the idea of profit at any cost.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q13",
+      "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Karma manifest?",
+      "section": "Itihāsa versus 'epic': core and periphery",
+      "book_page": 70,
+      "source_quote": "In the case of India, our national epics were studied by scholars of the periphery. And they passed judgement as if they were the scholars of the core.",
+      "stem": "What major tragedy or mistake occurred in the study of India's national epics over the last two hundred years according to the author?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Traditional ślokas were translated exclusively into Shakespearean dramas.",
+        "Scholars of the periphery passed judgement as if they were authorities on the core.",
+        "Too many scholars focused intensely on internalizing the spiritual nucleus.",
+        "Indian sages and seers were appointed as university chairs in western institutions."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Scholars of the periphery passed judgement as if they were authorities on the core.",
+      "explanation": "The text notes on page 70 that epics were studied by periphery scholars who 'passed judgement as if they were the scholars of the core,' ignoring the genuine line of Indian sages and seers who lived the core.",
+      "verified": true
     },
     {
-      "id": "q-6-3-1-ef32",
+      "id": "ch06-q14",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Prakriti manifest?",
+      "section": "The fox and the ocean",
+      "book_page": 71,
+      "source_quote": "This is exactly the state of the scholars who apply the Freudian framework, the subaltern framework, or the postmodern framework to study Mahābhārata.",
+      "stem": "What point is the author illustrating by using the fable of the fox in relation to academic scholars?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Academic research into ancient epics requires rigorous statistical and chemical analysis.",
+        "Scholars applying narrow modern frameworks like Freudian or subaltern lenses grasp only a tiny, distorted fraction while claiming mastery.",
+        "Animals possess a better intuitive understanding of oceans than human researchers.",
+        "Scholars should completely avoid modern academic frameworks under all circumstances."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Scholars applying narrow modern frameworks like Freudian or subaltern lenses grasp only a tiny, distorted fraction while claiming mastery.",
+      "explanation": "The text equates scholars using Freudian, subaltern, or postmodern frameworks to the fox, who measures just a fraction of the ocean with its tail and claims full knowledge (p. 71).",
+      "verified": true
     },
     {
-      "id": "q-6-3-2-3d78",
+      "id": "ch06-q15",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Vairagya manifest?",
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 73,
+      "source_quote": "Ahaṅkāraṁ bālam darpaṁ kāma krodham ca saṁśritāḥ | māmātmaparadeheṣu pradviṣanto'bhyasūyakāḥ ||",
+      "stem": "In the context of Bhagavadgītā 16.18, what is the ultimate target of hatred for a person affected by the five asuric traits?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Such a person loves everyone equally while rejecting material wealth.",
+        "Such a person harbors hatred exclusively toward foreign invaders.",
+        "Such a person hates the Ātman in their own body and in the bodies of others.",
+        "Such a person hates only the physical environment and natural resources."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Such a person hates the Ātman in their own body and in the bodies of others.",
+      "explanation": "Page 73 notes that Bhagavān says the person affected by these traits 'hates me as the Ātmā in his own body and in others' bodies,' meaning hating others is ultimately hating the Ātman.",
+      "verified": true
     },
     {
-      "id": "q-6-4-0-41ca",
+      "id": "ch06-q16",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
+      "difficulty": 3,
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 75,
+      "source_quote": "Vāk – This is an interesting aspect. It is telling the truth. Telling the truth in a sweet way, and also in such a way that it harms nobody, but benefits all.",
+      "stem": "How is the feminine quality of 'Vāk' defined and distinguished in the text?",
+      "options": [
+        "Using persuasive rhetoric solely to gain political advantage over rivals.",
+        "Maintaining absolute silence in social gatherings to preserve domestic harmony.",
+        "Telling the truth in a sweet way that harms nobody and benefits all, as supported by Tiruvaḷḷuvar.",
+        "Uttering harsh truths aggressively to shatter the illusions of ignorant people."
+      ],
+      "answer": "Telling the truth in a sweet way that harms nobody and benefits all, as supported by Tiruvaḷḷuvar.",
+      "explanation": "Page 75-76 defines Vāk as telling the truth with sweetness so that it harms no one and benefits all, quoting Tiruvaḷḷuvar on speaking words that cannot be countered.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q17",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 3,
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 73,
+      "source_quote": "Bhagavadgītā says very clearly that there are certain traits, asuric aspects in us. What are those aspects? Kṛṣṇa talks about five characteristics",
+      "stem": "According to the Bhagavadgītā 16.18, which of the following is NOT one of the five asuric traits mentioned?",
+      "options": [
+        "Kāmam",
+        "Ahaṅkāra",
+        "Balaṁ",
+        "Kṣamā"
+      ],
+      "answer": "Kṣamā",
+      "explanation": "The five asuric traits listed in the text are Ahaṅkāra, Balaṁ, Darpaṁ, Kāmam, and Krodham (p. 73). Kṣamā is listed later in the chapter as a feminine quality (p. 74), not an asuric trait.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q18",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 3,
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 76,
+      "source_quote": "Jane Goodall was the person who discovered that chimpanzees could make tools. When she wrote her paper on chimpanzees, she referred to chimpanzees as individual personalities",
+      "stem": "Which feminine quality is exemplified by Jane Goodall's ability to recognize chimpanzees as personalities?",
+      "options": [
+        "Vāk",
+        "Dhṛti",
+        "Kīrti",
+        "Medhā"
+      ],
+      "answer": "Medhā",
+      "explanation": "The text identifies 'Medhā' as insightful genius and uses Jane Goodall's empathy and observation of chimpanzees as a prime example of this feminine quality (p. 76-77).",
+      "verified": true
+    },
+    {
+      "id": "ch06-q19",
+      "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Atman manifest?",
+      "section": "Itihāsa versus 'epic': core and periphery",
+      "book_page": 70,
+      "source_quote": "And to add to the misery and tragedy, we have ignored the long line of scholars in India who understood the periphery as well as the core",
+      "stem": "Why does the author consider it a 'misery and tragedy' regarding how Indians approached scholarship of their own texts?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Because society ignored indigenous scholars and sages who lived the core, accepting peripheral scholars instead.",
+        "Because traditional epics were mistaken for modern scientific research papers.",
+        "Because ancient manuscripts were completely destroyed by foreign invaders.",
+        "Because modern universities banned the teaching of Sanskrit grammar and vocabulary."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Because society ignored indigenous scholars and sages who lived the core, accepting peripheral scholars instead.",
+      "explanation": "Page 70 explicitly highlights that we ignored the long line of Indian scholars, sages, and seers who internalised and lived the core, instead accepting periphery scholars and flimsy frameworks.",
+      "verified": true
     },
     {
-      "id": "q-6-4-1-ee3a",
+      "id": "ch06-q20",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Atman manifest?",
+      "section": "The fox and the ocean",
+      "book_page": 72,
+      "source_quote": "And what do they do when standing before something so great and magnificent? They scribble their name there. That is the only response they can give.",
+      "stem": "How does the author metaphorically describe the behavior of certain academicians standing before a magnificent work like the Mahābhārata?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Like skilled pearl divers plunging into the deepest trenches of the sea.",
+        "Like young students standing before a great sculpture who merely scribble their name on it to deface and claim contribution.",
+        "Like seasoned archaeologists carefully excavating ancient temple ruins layer by layer.",
+        "Like master carpenters applying foundational principles to build durable furniture."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Like young students standing before a great sculpture who merely scribble their name on it to deface and claim contribution.",
+      "explanation": "Page 72 compares certain academicians to young students standing before a great sculpture who 'scribble their name there' to deface the work and announce they have contributed.",
+      "verified": true
     },
     {
-      "id": "q-6-4-2-0d50",
+      "id": "ch06-q21",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Ahankara manifest?",
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 73,
+      "source_quote": "One is Ahaṅkāra - egoism. Then Balaṁ, the comfort of power, just power without any moral value, power for the sake of power.",
+      "stem": "How are egoism (Ahaṅkāra) and power (Balaṁ) described in their interaction according to the strategic analysis of social conflicts?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Our ego and our power both reinforce each other, leading to flaunting and exploitation.",
+        "Power completely destroys ego, resulting in immediate spiritual liberation.",
+        "Ego and power operate independently without any psychological connection.",
+        "Ego neutralizes power, creating a peaceful and balanced social hierarchy."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Our ego and our power both reinforce each other, leading to flaunting and exploitation.",
+      "explanation": "Page 73-74 explains that 'Our ego and our power both reinforce each other. Then we flaunt that power (Darpam)... resulting in exploitation or violence.'",
+      "verified": true
     },
     {
-      "id": "q-6-5-0-d3e0",
+      "id": "ch06-q22",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
+      "difficulty": 4,
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 76,
+      "source_quote": "Jane Goodall was the person who discovered that chimpanzees could make tools... Her kind empathy, boldness and her keen ability to observe these traits in chimpanzees are inspiring.",
+      "stem": "Which scientific example is used in the chapter to illustrate 'Medhā' (insightful genius) as a defining feminine quality?",
+      "options": [
+        "Jane Goodall recognizing chimpanzees as individual personalities and discovering tool-making",
+        "Rosalind Franklin capturing X-ray diffraction images of DNA molecules",
+        "Erwin Schrödinger formulating wave equations for quantum mechanical systems",
+        "Marie Curie discovering radioactive elements through rigorous laboratory experimentation"
+      ],
+      "answer": "Jane Goodall recognizing chimpanzees as individual personalities and discovering tool-making",
+      "explanation": "Page 76 cites Jane Goodall—who saw chimpanzees as individual personalities ('he' or 'she') and discovered tool-making—as an prime example of Medhā or insightful feminine genius.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q23",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 4,
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 74,
+      "source_quote": "Whenever a person treats another person as untouchable, he / she is actually harming himself / herself, harming one's own realisation of the ātman.",
+      "stem": "Why does the author argue that treating someone as 'untouchable' is self-destructive?",
+      "options": [
+        "Because it leads to legal consequences",
+        "Because it prevents the accumulation of wealth",
+        "Because it expresses hatred for the Ātman in oneself and others",
+        "Because it violates the social contract of the village"
+      ],
+      "answer": "Because it expresses hatred for the Ātman in oneself and others",
+      "explanation": "The text explains that the five asuric traits lead to hatred of the Ātman in both the self and others; therefore, treating someone as untouchable is essentially harming one's own realization of the Ātman (p. 74). The other options are not the spiritual reasons cited.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q24",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 4,
+      "section": "Good vs evil, and pluralism",
+      "book_page": 79,
+      "source_quote": "The person who experiences the one becoming the many, and in the many the one, he is the one who gets to realise the Brahman.",
+      "stem": "What is the significance of Bhagavadgītā 13.31 in the context of Indian civilization?",
+      "options": [
+        "It explains the scientific process of nuclear fission",
+        "It encourages the rejection of the material world",
+        "It justifies the caste system",
+        "It provides the philosophical basis for unity in diversity"
+      ],
+      "answer": "It provides the philosophical basis for unity in diversity",
+      "explanation": "The text links the verse about the one becoming the many to the concept of 'unity in diversity', which it calls the civilizational cornerstone of India (p. 79). It does not relate to the other options.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q25",
+      "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Moksha manifest?",
+      "section": "The fox and the ocean",
+      "book_page": 72,
+      "source_quote": "Instead of standing on the shore and dipping our tails in the water, we should have the courage to dive into the ocean and pick the pearls from its depths.",
+      "stem": "What is the author's ultimate prescription for how students and researchers should approach the study of the Mahābhārata?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Apply exclusively postmodern and Freudian frameworks to decode hidden subtexts.",
+        "Focus strictly on the chemical composition of the ink and paper used in ancient manuscripts.",
+        "Have the courage to dive deep into the ocean of the text to pick pearls for our timely needs.",
+        "Treat the epic solely as a property dispute between two warring clans."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Have the courage to dive deep into the ocean of the text to pick pearls for our timely needs.",
+      "explanation": "The author advises (p. 72) that instead of standing on the shore dipping tails, we must 'have the courage to dive into the ocean and pick the pearls from its depths' to solve our timely needs while recognizing the text as Sanātana.",
+      "verified": true
     },
     {
-      "id": "q-6-5-1-f44c",
+      "id": "ch06-q26",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Prakriti manifest?",
+      "section": "Untouchability: Gītā 16.18",
+      "book_page": 74,
+      "source_quote": "Whenever a person treats another person as untouchable, he / she is actually harming himself / herself, harming one's own realisation of the ātman.",
+      "stem": "What is the profound psychological and spiritual conclusion drawn regarding a person who treats another as untouchable or exploits others?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The perpetrator purifies their inner ego by exercising absolute dominance.",
+        "The perpetrator is actually harming themselves and obstructing their own realization of the Ātman.",
+        "The perpetrator remains entirely unaffected spiritually while only injuring the victim.",
+        "The perpetrator successfully accumulates sustainable worldly power and divine grace."
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The perpetrator is actually harming themselves and obstructing their own realization of the Ātman.",
+      "explanation": "Page 74 states that whenever someone treats another as untouchable, 'he / she is actually harming himself / herself, harming one's own realisation of the ātman' because hating another is hating oneself.",
+      "verified": true
     },
     {
-      "id": "q-6-5-2-3404",
+      "id": "ch06-q27",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Modern Relevance",
       "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Bhagavad Gita Begins, how does Moksha manifest?",
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 77,
+      "source_quote": "She was strong-willed. She stood steady in her decision. She was told that Satyavān would die. Savitri replied, “I am going to stand by him.”",
+      "stem": "How does the story of Sāvitrī illustrate the feminine quality of 'Dhṛti' compared to the story of Ruru?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Sāvitrī represents memory, while Ruru represents forgiveness",
+        "Both stories show that women are dependent on their husbands' lives",
+        "Sāvitrī gave half her life to Yama, whereas Ruru fought him",
+        "Sāvitrī stood steady in her decision to save her husband, unlike Ruru who made a deal"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 6, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Sāvitrī stood steady in her decision to save her husband, unlike Ruru who made a deal",
+      "explanation": "The text contrasts Sāvitrī's steadfastness (Dhṛti) in fighting Yama to bring back her husband with Ruru's action of giving half his life to bring back Priyamvadā (p. 77). Sāvitrī's strength is the focus of the comparison.",
+      "verified": true
     },
     {
-      "id": "q-ch6-1",
+      "id": "ch06-q28",
       "chapter": 6,
-      "section": "1",
-      "concept_id": "epistemic_hermeneutics",
+      "domain": "Modern Relevance",
+      "difficulty": 5,
+      "section": "Good vs evil, and pluralism",
+      "book_page": 79,
+      "source_quote": "Schrödinger wrote a book called, ‘What is Life?’ He searched for the basic fundamental mechanism or the entity responsible for genetics and genetic diversity.",
+      "stem": "How does the author connect Schrödinger's 'What is Life?' to the Bhagavadgītā?",
+      "options": [
+        "The Gītā's insight on unity in diversity parallels the scientific discovery of genetic diversity",
+        "Schrödinger was a student of the Gītā",
+        "The Gītā provides the chemical formula for DNA",
+        "Schrödinger proved that the Gītā was a scientific text"
+      ],
+      "answer": "The Gītā's insight on unity in diversity parallels the scientific discovery of genetic diversity",
+      "explanation": "The author argues that the Gītā's principle of unity in diversity (one becoming many) is a fundamental insight that parallels the scientific search for the mechanism of life and genetic diversity (p. 79). It is a conceptual parallel, not a claim that Schrödinger studied the Gītā.",
+      "verified": true
+    },
+    {
+      "id": "ch06-q29",
+      "chapter": 6,
+      "domain": "Modern Relevance",
+      "difficulty": 5,
+      "section": "Feminine qualities: Gītā 10.34",
+      "book_page": 75,
+      "source_quote": "If the truth is really true, it will not hurt anyone. It may shake the beliefs of certain people but ultimately it will bring hitam – it will bring goodness to the self.",
+      "stem": "According to the author, what is the ultimate outcome of speaking the truth (Vāk)?",
+      "options": [
+        "It will bring goodness (hitam) to the self",
+        "It will ensure the speaker's fame",
+        "It will always hurt the listener",
+        "It will destroy the listener's beliefs forever"
+      ],
+      "answer": "It will bring goodness (hitam) to the self",
+      "explanation": "The text states that Vāk, when spoken with sweetness, will not hurt anyone and will ultimately bring 'hitam' (goodness) to the self, even if it shakes certain beliefs (p. 75).",
+      "verified": true
+    },
+    {
+      "id": "ch06-q30",
+      "chapter": 6,
+      "domain": "Modern Relevance",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the author's critique of modern scholarship on the Mahābhārata, what does the scholar studying the 'chemical composition of Shakespeare's ink' represent?",
-      "stem_variants": [
-        "What does the analogy of Shakespeare's ink illustrate regarding Mahābhārata scholarship?",
-        "According to Chapter 6, an analyst of Shakespeare's ink represents which type of scholar?"
-      ],
+      "section": "Itihāsa versus 'epic': core and periphery",
+      "book_page": 72,
+      "source_quote": "They are also like students standing before a great sculpture, not knowing what to do. They have never been taught to appreciate it. And what do they do when standing before something so great and magnificent? They scribble their name there.",
+      "stem": "What does the author compare academicians who 'deface' the Mahābhārata with their frameworks to?",
       "options": [
-        "A core scholar who deeply understands the poet's value system",
-        "A periphery scholar who obsesses over external technicalities while missing the spiritual essence",
-        "A traditional commentator preserving oral transmission",
-        "An enlightened seer discovering the hidden allegories of the text"
+        "Students scribbling their names on a great sculpture",
+        "Scientists discovering DNA",
+        "Carpenter building a house",
+        "Foxes measuring the ocean"
       ],
-      "distractor_pool": [
-        "A revisionist historian uncovering political facts",
-        "A linguist translating ancient Sanskrit meters"
-      ],
-      "answer": "A periphery scholar who obsesses over external technicalities while missing the spiritual essence",
-      "accepted_answers": [
-        "A periphery scholar who obsesses over external technicalities while missing the spiritual essence"
-      ],
-      "explanation": "The book compares scholars who analyze peripheral, subaltern, or purely material aspects to someone testing the chemistry of Shakespeare's ink—they study an external physical facet without comprehending the core spiritual or ethical values of the work.",
-      "page_ref": "69-70",
-      "source_quote": "Both study Shakespeare, but only one is entitled to speak on his values. Likewise, Indian epics were studied by periphery scholars who judged as if they were core scholars...",
-      "tags": [
-        "hermeneutics",
-        "scholarship",
-        "itihasa"
-      ],
-      "angle": "analogy_interpretation"
-    },
-    {
-      "id": "q-ch6-2",
-      "chapter": 6,
-      "section": "1",
-      "concept_id": "asuric_qualities_gita16_18",
-      "difficulty": 2,
-      "type": "mcq",
-      "stem": "According to Gītā 16.18 as discussed in the text, which of the following is NOT one of the five asuric traits that drive oppression and social prejudice?",
-      "stem_variants": [
-        "Which trait is absent from the five asuric characteristics identified in Gītā 16.18?",
-        "Gītā 16.18 names five negative qualities forming the mental disease of untouchability; which is NOT among them?"
-      ],
-      "options": [
-        "Darpa (showing off/flaunting power)",
-        "Krodha (anger and hostility)",
-        "Moha (delusion/attachment)",
-        "Ahaṅkāra (egoism)"
-      ],
-      "distractor_pool": [
-        "Bala (power without moral value)",
-        "Kāma (lust for resources and control)"
-      ],
-      "answer": "Moha (delusion/attachment)",
-      "accepted_answers": [
-        "Moha (delusion/attachment)"
-      ],
-      "explanation": "Gītā 16.18 specifically lists the five mutually reinforcing asuric traits as Ahaṅkāra (egoism), Bala (raw power), Darpa (flaunting power), Kāma (lust/craving for control), and Krodha (anger). Moha is a general vice but not one of the five listed in this specific formula (A-B-D-K-K).",
-      "page_ref": "71-72",
-      "source_quote": "Gītā 16.18 names five asuric traits: ahaṅkāra (egoism), bala (power without moral value, for its own sake), darpa (showing off that power), kāma (lust for resources and control of others) and krodha (anger).",
-      "tags": [
-        "gita_16_18",
-        "ethics",
-        "social_philosophy"
-      ],
-      "angle": "textual_factual"
-    },
-    {
-      "id": "q-ch6-3",
-      "chapter": 6,
-      "section": "1",
-      "concept_id": "feminine_virtues_gita10_34",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "How does the text contrast Sāvitrī's demonstration of 'dhṛti' (steadfastness) with Ruru's action regarding Priyamvadā?",
-      "stem_variants": [
-        "In the discussion of Gītā 10.34, what distinguishes Sāvitrī's actions from Ruru's?",
-        "Why is Sāvitrī cited as an exemplar of dhṛti in contrast to Ruru?"
-      ],
-      "options": [
-        "Sāvitrī engaged Yama in philosophical discourse and steadfast resolve to reclaim Satyavān, whereas Ruru passively gave up half his own lifespan",
-        "Sāvitrī took up arms against Yama, whereas Ruru surrendered peacefully",
-        "Sāvitrī abandoned her kingdom to mourn, whereas Ruru performed penance to Brahma",
-        "Sāvitrī accepted fate without questioning, whereas Ruru cursed the gods"
-      ],
-      "distractor_pool": [
-        "Sāvitrī sacrificed half her longevity, whereas Ruru outsmarted Yama with riddles",
-        "Sāvitrī relied on her father's boons, while Ruru challenged the serpent world"
-      ],
-      "answer": "Sāvitrī engaged Yama in philosophical discourse and steadfast resolve to reclaim Satyavān, whereas Ruru passively gave up half his own lifespan",
-      "accepted_answers": [
-        "Sāvitrī engaged Yama in philosophical discourse and steadfast resolve to reclaim Satyavān, whereas Ruru passively gave up half his own lifespan"
-      ],
-      "explanation": "Sāvitrī exemplified dhṛti by standing unwavering in her decision, following Yama and debating him until she won Satyavān back whole. Ruru, on the other hand, merely bartered away half of his own life to restore Priyamvadā. This contrast is why Sri Aurobindo wrote a brief poem on Ruru but a monumentally profound epic on Savitri.",
-      "page_ref": "73-74",
-      "source_quote": "dhṛti (steadfastness: Sāvitrī stood by her decision and won Satyavān back from Yama, whereas Ruru gave half his life to Yama for Priyamvadā; Sri Aurobindo wrote a long poem on Ruru-Priyamvadā but a full epic on Savitri)...",
-      "tags": [
-        "gita_10_34",
-        "savitri",
-        "dhriti",
-        "narrative_comparison"
-      ],
-      "angle": "comparative_analysis"
-    },
-    {
-      "id": "q-ch6-4",
-      "chapter": 6,
-      "section": "1",
-      "concept_id": "pluralism_and_science",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "How does Chapter 6 link Gītā 13.31's metaphysical vision to Erwin Schrödinger's seminal work 'What is Life?'?",
-      "stem_variants": [
-        "What philosophical synthesis is made between Gītā 13.31 and Schrödinger's scientific inquiries?",
-        "Why does the author cite Schrödinger's 'What is Life?' alongside Gītā 13.31?"
-      ],
-      "options": [
-        "Both argue that physical matter is entirely an illusion with no underlying atomic order",
-        "Both identify a fundamental principle where a unified foundational mechanism maintains its identity while manifesting as vast, organized diversity",
-        "Both claim that genetic mutations are purely random reactions against monocultural forces",
-        "Both assert that biological consciousness terminates at physical death without spiritual residue"
-      ],
-      "distractor_pool": [
-        "Both propose that multi-cellular life forms violate the second law of thermodynamics",
-        "Both reject empirical biology in favor of strict theological determinism"
-      ],
-      "answer": "Both identify a fundamental principle where a unified foundational mechanism maintains its identity while manifesting as vast, organized diversity",
-      "accepted_answers": [
-        "Both identify a fundamental principle where a unified foundational mechanism maintains its identity while manifesting as vast, organized diversity"
-      ],
-      "explanation": "Gītā 13.31 describes realizing Brahman by seeing the One manifest as the many and the many resting in the One. Schrödinger similarly searched for a mechanism that retains its unity while generating rich diversity (which pointed modern science toward the aperiodic crystal of DNA). The text uses this to validate Indian civilisational pluralism and scientific insight.",
-      "page_ref": "76-77",
-      "source_quote": "Gītā 13.31 says one who sees the One become the many and the many rest in the One realises Brahman. This unity in diversity is the civilisational cornerstone. The book links it to Schrödinger's 'What is Life?', which looked for a mechanism that keeps itself while producing diversity and led toward DNA...",
-      "tags": [
-        "gita_13_31",
-        "schroedinger",
-        "science_and_vedanta",
-        "pluralism"
-      ],
-      "angle": "cross_disciplinary_synthesis"
-    },
-    {
-      "id": "q-ch6-5",
-      "chapter": 6,
-      "section": "1",
-      "concept_id": "moksha_shastra_nature",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "Why does the author insist that treating the Mahābhārata primarily as an ethnological, subaltern, or clan property dispute commits a category error?",
-      "stem_variants": [
-        "What fundamental philosophical distortion occurs when the Mahābhārata is reduced to a sociopolitical clan conflict?",
-        "Why is reducing the Kurukshetra war to a property dispute rejected by the author?"
-      ],
-      "options": [
-        "It ignores the archaeological radiocarbon dating confirming the antiquity of Hastinapura",
-        "It mistakes an incidental historical setting for the text's primary teleological purpose as a Mokṣa Śāstra aimed at spiritual liberation",
-        "It fails to recognize that the Pandavas were politically illegitimate claimants under Kuru law",
-        "It contradicts the strictly pacifist doctrine taught by Krishna in the outer parvas"
-      ],
-      "distractor_pool": [
-        "It overlooks the linguistic differences between the Jaya, Bharata, and Mahabharata compositional layers",
-        "It dismisses the role of non-Kshatriya warriors who fought in the 18 Akshauhinis"
-      ],
-      "answer": "It mistakes an incidental historical setting for the text's primary teleological purpose as a Mokṣa Śāstra aimed at spiritual liberation",
-      "accepted_answers": [
-        "It mistakes an incidental historical setting for the text's primary teleological purpose as a Mokṣa Śāstra aimed at spiritual liberation"
-      ],
-      "explanation": "The text concludes that the Mahābhārata is fundamentally a Mokṣa Śāstra (a sacred scripture directed toward spiritual liberation). While it has historical and sociopolitical peripheries, treating it merely as a land dispute or an ethnological artifact is akin to mistaking the chemical ink for Shakespeare's dramatic genius; it empties the work of its transcendent teleology.",
-      "page_ref": "78-80",
-      "source_quote": "Finally, Mahābhārata is a timely and timeless sacred text aimed at Mokṣa, a Mokṣa Śāstra. If we concentrate only on social, political or ethnological aspects, we are discussing the chemical composition of Shakespeare's ink and not the play.",
-      "tags": [
-        "moksha_shastra",
-        "teleology",
-        "philosophical_hermeneutics"
-      ],
-      "angle": "conceptual_evaluation"
+      "answer": "Students scribbling their names on a great sculpture",
+      "explanation": "The author uses the analogy of students who, not knowing how to appreciate a great sculpture, simply scribble their names on it to claim contribution, comparing this to academicians defacing the Mahābhārata (p. 72).",
+      "verified": true
     }
   ]
 }

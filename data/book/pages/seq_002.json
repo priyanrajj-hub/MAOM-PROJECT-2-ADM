@@ -1,0 +1,19 @@
+{
+  "seq": 2,
+  "source_pdf": "book_full",
+  "source_page": 3,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": 4,
+  "running_header": "A Preamble to the Grand Itihāsa",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "all its vastness and completeness that is comparable to the Vedas, the title best suits Mahābhārata.\n\nThe name Mahābhārata itself underlines the story of weighing knowledge, ‘Mahatvāt bhāravatvāt cha mahābhāratam uchyate’. Because of the huge size and weight of this Itihāsa, it was named Mahābhārata⁷. Even if taken literally, Mahābhārata is great in size and weight, with eighteen lakh words or one lakh ślokas. That means it is four times bigger than the first Itihāsa, Rāmāyaṇa, one of the foremost works of poetry⁸. Even the Greek epics ‘Iliad’ and ‘Odyssey’ combined level to only one-tenth of Mahābhārata. Briefly put, Mahābhārata is the biggest literary work in the history of mankind⁹. In addition to its size and weight, the magnificence and greatness of Mahābhārata lies in its philosophical, spiritual, and devotional treatises, complex discussions on Dharma - Adharma, political strategies, warfare, history, geography, aesthetics, and a lot more.\n\nAlongside the ten Upaniṣads and Brahmasūtra, Śrī Ādi Śaṅkarācārya considered Śrīmad Bhagavadgītā of Mahābhārata, for laying the foundations of his darśana. He described Bhagavadgītā as the quintessence of all the Vedas¹⁰,\n\nगीता-शस्त्रम् समस्त-वेदार्थ-सार-सङ्ग्रह-भूतम्।\n\ngītā-śastram samasta-vedārtha-sāra-saṅgraha-bhūtam¹¹.\n\nJust like Śrī Ādi Śaṅkarācārya, Ācāryas like Śrī Abhinavagupta¹² (Proponent of Kāśmīraśaiva philosophy), Śrī Mādhvācārya¹³ (Dvaita philosophy), Śrī Rāmānujācārya (Viśiṣṭādvaita philosophy) among several others, have",
+  "sanskrit_slokas": [
+    "‘Mahatvāt bhāravatvāt cha mahābhāratam uchyate’",
+    "गीता-शस्त्रम् समस्त-वेदार्थ-सार-सङ्ग्रह-भूतम्।",
+    "gītā-śastram samasta-vedārtha-sāra-saṅgraha-bhūtam¹¹."
+  ],
+  "footnotes": []
+}

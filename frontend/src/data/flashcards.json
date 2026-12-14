@@ -1,0 +1,1355 @@
+{
+  "total": 150,
+  "flashcards": [
+    {
+      "id": "fc-ch01-01",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Itihāsa",
+      "question": "What is the literal meaning of Itihāsa?",
+      "answer": "So indeed it was (p. 5)."
+    },
+    {
+      "id": "fc-ch01-02",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Vyāsa",
+      "question": "Who is the author of the Mahābhārata?",
+      "answer": "Maharṣi Veda Vyāsa (p. 9)."
+    },
+    {
+      "id": "fc-ch01-03",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Fifth Veda",
+      "question": "What is another name for the Mahābhārata?",
+      "answer": "Pañcamaveda (p. 3)."
+    },
+    {
+      "id": "fc-ch01-04",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Puruṣārthas",
+      "question": "What are the four goals of life?",
+      "answer": "Dharma, Artha, Kāma, Mokṣa (p. 7)."
+    },
+    {
+      "id": "fc-ch01-05",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Gītārahasyam",
+      "question": "Who wrote Gītārahasyam?",
+      "answer": "Lokmānya Tilak (p. 5)."
+    },
+    {
+      "id": "fc-ch01-06",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Scribe",
+      "question": "Who wrote the Mahābhārata as Vyāsa dictated?",
+      "answer": "Bhagavān Gaṇeśa (p. 10)."
+    },
+    {
+      "id": "fc-ch01-07",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Scale",
+      "question": "What was weighed against the Vedas?",
+      "answer": "The Mahābhārata (p. 3)."
+    },
+    {
+      "id": "fc-ch01-08",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Alpaśruta",
+      "question": "What does the Veda fear?",
+      "answer": "People with half-knowledge (p. 8)."
+    },
+    {
+      "id": "fc-ch01-09",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Tree Metaphor",
+      "question": "Who is the tree of Dharma?",
+      "answer": "Yudhiṣṭhira (p. 11)."
+    },
+    {
+      "id": "fc-ch01-10",
+      "chapter": 1,
+      "chapterLabel": "Ch 1: A Preamble to the Grand Itihāsa",
+      "domain": "Dharma & Itihāsa",
+      "concept": "Maṅgalācaraṇa",
+      "question": "What is the first step before studying the Mahābhārata?",
+      "answer": "Chanting the maṅgalācaraṇa (p. 13)."
+    },
+    {
+      "id": "fc-ch02-01",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Bhīṣma Pratijñā",
+      "question": "What is the 'Bhīṣma Pratijñā'?",
+      "answer": "A vow of lifelong celibacy taken by Devavrata (p. 20)."
+    },
+    {
+      "id": "fc-ch02-02",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Kaurava Birth",
+      "question": "How were the 100 Kauravas born?",
+      "answer": "Vyāsa divided a lump of flesh into 101 parts, which were kept in mud pots (p. 22)."
+    },
+    {
+      "id": "fc-ch02-03",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Draupadī's Marriage",
+      "question": "Why did Draupadī marry all five Pāṇḍavas?",
+      "answer": "Due to a stroke of destiny connected to a previous birth (p. 24)."
+    },
+    {
+      "id": "fc-ch02-04",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Bhagavadgītā",
+      "question": "When does the Bhagavadgītā occur?",
+      "answer": "At the start of the war when Arjuna faces a dilemma of attachment (p. 27)."
+    },
+    {
+      "id": "fc-ch02-05",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Aśvatthāmā's Curse",
+      "question": "Why was Aśvatthāmā cursed?",
+      "answer": "For his reckless act of redirecting the Brahmaśira weapon to the womb of Uttarā (p. 29)."
+    },
+    {
+      "id": "fc-ch02-06",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Mausala Parva",
+      "question": "What does 'Mausala' mean?",
+      "answer": "It means pestle, referring to the weapons that destroyed the Yādavas (p. 30)."
+    },
+    {
+      "id": "fc-ch02-07",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Mahāprasthānika",
+      "question": "What does 'Mahāprasthānika' mean?",
+      "answer": "Great departure or death (p. 31)."
+    },
+    {
+      "id": "fc-ch02-08",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Drupada's Revenge",
+      "question": "Who was born from Drupada's sacrificial fire?",
+      "answer": "Dhṛṣṭadyumna and Draupadī (p. 24)."
+    },
+    {
+      "id": "fc-ch02-09",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Kuntī's Mantra",
+      "question": "Who gave Kuntī the divine mantra?",
+      "answer": "Mahārṣi Durvāsa (p. 21)."
+    },
+    {
+      "id": "fc-ch02-10",
+      "chapter": 2,
+      "chapterLabel": "Ch 2: Mahābhārata: A Brief Summary",
+      "domain": "Narrative & Karma",
+      "concept": "Dice Game",
+      "question": "Who was the mastermind behind the dice game?",
+      "answer": "Śakuni (p. 22)."
+    },
+    {
+      "id": "fc-ch03-01",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Itihāsa",
+      "question": "What is an Itihāsa?",
+      "answer": "A narrative conveying universal truth through stories of humans and non-humans (p. 35)."
+    },
+    {
+      "id": "fc-ch03-02",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Mantra-draṣṭā",
+      "question": "Who are the mantra-draṣṭās?",
+      "answer": "Ṛṣis who experienced truths in meditation (p. 35)."
+    },
+    {
+      "id": "fc-ch03-03",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Praśasti Vākya",
+      "question": "What is a Praśasti Vākya?",
+      "answer": "A decorative statement of fame or infamy based on likes and dislikes (p. 36)."
+    },
+    {
+      "id": "fc-ch03-04",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Jñāna Vākya",
+      "question": "What is a Jñāna Vākya?",
+      "answer": "An order-independent statement of truth, like an equation (p. 37)."
+    },
+    {
+      "id": "fc-ch03-05",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Fifth Veda",
+      "question": "Why is Mahābhārata the fifth Veda?",
+      "answer": "It provides the technology of Vedānta for those who are eligible but not competent for Vedic study (p. 37)."
+    },
+    {
+      "id": "fc-ch03-06",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Mokṣa",
+      "question": "Is heaven the final destination in Indian thought?",
+      "answer": "No, it is impermanent; mokṣa is the ultimate purpose (p. 38)."
+    },
+    {
+      "id": "fc-ch03-07",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Niṣkāma Karma",
+      "question": "What is Niṣkāma Karma?",
+      "answer": "Performing action without karmic attachment (p. 38)."
+    },
+    {
+      "id": "fc-ch03-08",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Inaction",
+      "question": "Is inaction possible?",
+      "answer": "No, because the human body is dynamic and must act (p. 39)."
+    },
+    {
+      "id": "fc-ch03-09",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Veda Vyāsa",
+      "question": "Why is Kṛṣṇa Dvaipāyana called Veda Vyāsa?",
+      "answer": "Because he compiled, classified, and edited the Vedas (p. 35)."
+    },
+    {
+      "id": "fc-ch03-10",
+      "chapter": 3,
+      "chapterLabel": "Ch 3: Mahābhārata: What's and What Nots",
+      "domain": "Dharma & Ethics",
+      "concept": "Bhagavadgītā",
+      "question": "What is the role of the Bhagavadgītā?",
+      "answer": "It is the technology that applies Vedic lessons in real-life circumstances (p. 37)."
+    },
+    {
+      "id": "fc-ch04-01",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Vyādha Gītā",
+      "question": "What is the Vyādha Gītā?",
+      "answer": "A philosophical discourse delivered by a butcher, explaining Advaita and Karma Yoga (p. 43)."
+    },
+    {
+      "id": "fc-ch04-02",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Ascetic's Sin",
+      "question": "Why was the ascetic considered sinful?",
+      "answer": "He killed a crane in anger, showing he lacked control over his mind (p. 46)."
+    },
+    {
+      "id": "fc-ch04-03",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Housewife's Lesson",
+      "question": "What did the housewife teach the ascetic?",
+      "answer": "That duty to family comes first and he knew nothing of true spirituality (p. 45)."
+    },
+    {
+      "id": "fc-ch04-04",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Dharmavyādha's Trade",
+      "question": "What was the butcher's profession?",
+      "answer": "He was a butcher who sold meat (p. 43)."
+    },
+    {
+      "id": "fc-ch04-05",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Karma Yoga",
+      "question": "How is Karma Yoga defined in this chapter?",
+      "answer": "Considering work as worship and performing it without expecting rewards (p. 47)."
+    },
+    {
+      "id": "fc-ch04-06",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Renunciation",
+      "question": "What is true renunciation according to the chapter?",
+      "answer": "An internal state of detachment, not necessarily leaving home (p. 47)."
+    },
+    {
+      "id": "fc-ch04-07",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Vana Parva",
+      "question": "Where is the Vyādha Gītā story located?",
+      "answer": "In the Vana Parva of the Mahābhārata (p. 47)."
+    },
+    {
+      "id": "fc-ch04-08",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "King Janaka",
+      "question": "Who is cited as an example of Karma Yoga?",
+      "answer": "King Janaka, who attained supremacy through his actions (p. 47)."
+    },
+    {
+      "id": "fc-ch04-09",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Amma's Advice",
+      "question": "What did Amma advise the woman seeking enlightenment?",
+      "answer": "To continue doing what she was doing (p. 49)."
+    },
+    {
+      "id": "fc-ch04-10",
+      "chapter": 4,
+      "chapterLabel": "Ch 4: Dharmic Insights of a Butcher",
+      "domain": "Karma & Duty",
+      "concept": "Crane Incident",
+      "question": "What happened to the crane?",
+      "answer": "It was burned to ashes by the ascetic's anger (p. 44)."
+    },
+    {
+      "id": "fc-ch05-01",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Regional Retelling",
+      "question": "Who wrote the Malayalam Mahābhāratam Kilippāttu?",
+      "answer": "Śrī. Thunchath Ezhuthachan (p. 52)."
+    },
+    {
+      "id": "fc-ch05-02",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Sanskrit Literature",
+      "question": "Which play by Kālidāsa is based on the Ādi Parva?",
+      "answer": "Abhijñānaśākuntalam (p. 53)."
+    },
+    {
+      "id": "fc-ch05-03",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Festival",
+      "question": "In which month is the Karaga festival celebrated?",
+      "answer": "Caitra (March/April) (p. 54)."
+    },
+    {
+      "id": "fc-ch05-04",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Temple",
+      "question": "Where is the Hiḍimbā Devī temple located?",
+      "answer": "Manali, Himachal Pradesh (p. 55)."
+    },
+    {
+      "id": "fc-ch05-05",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Performing Art",
+      "question": "Which art form uses satire and social criticism?",
+      "answer": "Chākyār Kūthu (p. 60)."
+    },
+    {
+      "id": "fc-ch05-06",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Anthropology",
+      "question": "What does the term 'Jana' mean in the Mahābhārata?",
+      "answer": "A people forming a state (p. 62)."
+    },
+    {
+      "id": "fc-ch05-07",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Architecture",
+      "question": "Where is the 'Arjuna's Penance' rock-cut relief located?",
+      "answer": "Mahabalipuram, Tamil Nadu (p. 64)."
+    },
+    {
+      "id": "fc-ch05-08",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Literature",
+      "question": "Who wrote the Kirātārjunīyam?",
+      "answer": "Bhāravi (p. 53)."
+    },
+    {
+      "id": "fc-ch05-09",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Festival",
+      "question": "Which deity is honored during Chṭha Pūja?",
+      "answer": "Sūrya Deva (p. 55)."
+    },
+    {
+      "id": "fc-ch05-10",
+      "chapter": 5,
+      "chapterLabel": "Ch 5: The Unbroken Legacy",
+      "domain": "Culture & Continuity",
+      "concept": "Art",
+      "question": "What is the primary material used in Kalamkāri?",
+      "answer": "Cotton or silk fabric (p. 57)."
+    },
+    {
+      "id": "fc-ch06-01",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Itihāsa",
+      "question": "What is the definition of Itihāsa?",
+      "answer": "An organic body of literature with a historical core and spiritual nucleus (p. 69)."
+    },
+    {
+      "id": "fc-ch06-02",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Gītā 16.18",
+      "question": "What are the five asuric traits?",
+      "answer": "Ahaṅkāra, Bala, Darpa, Kāma, Krodha (p. 73)."
+    },
+    {
+      "id": "fc-ch06-03",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Gītā 10.34",
+      "question": "What does this verse define?",
+      "answer": "Seven divine feminine qualities (p. 74)."
+    },
+    {
+      "id": "fc-ch06-04",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Fox Fable",
+      "question": "What does the fox represent?",
+      "answer": "Scholars who use superficial frameworks to study the Mahābhārata (p. 70)."
+    },
+    {
+      "id": "fc-ch06-05",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Medhā",
+      "question": "Which scientist is used as an example of Medhā?",
+      "answer": "Jane Goodall (p. 76)."
+    },
+    {
+      "id": "fc-ch06-06",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Dhṛti",
+      "question": "Who is the Mahābhārata example of Dhṛti?",
+      "answer": "Sāvitrī (p. 77)."
+    },
+    {
+      "id": "fc-ch06-07",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Śubh-Lābh",
+      "question": "What does this principle mean?",
+      "answer": "Collective good comes before profit (p. 75)."
+    },
+    {
+      "id": "fc-ch06-08",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Gītā 13.31",
+      "question": "What is the core message of this verse?",
+      "answer": "Unity in diversity (p. 79)."
+    },
+    {
+      "id": "fc-ch06-09",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Mokṣa Śāstra",
+      "question": "What is the ultimate aim of the Mahābhārata?",
+      "answer": "Mokṣa (liberation) (p. 80)."
+    },
+    {
+      "id": "fc-ch06-10",
+      "chapter": 6,
+      "chapterLabel": "Ch 6: A Timeless Itihāsa for Timely Needs",
+      "domain": "Modern Relevance",
+      "concept": "Shakespeare Analogy",
+      "question": "What does the ink represent?",
+      "answer": "The periphery/superficial study of the Mahābhārata (p. 69)."
+    },
+    {
+      "id": "fc-ch07-01",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Bhīṣma's Archetype",
+      "question": "What is Bhīṣma the archetype of?",
+      "answer": "Brahmacarya (p. 87)."
+    },
+    {
+      "id": "fc-ch07-02",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Kṛṣṇa's Archetype",
+      "question": "What is Kṛṣṇa the archetype of?",
+      "answer": "Pratijñā (p. 94)."
+    },
+    {
+      "id": "fc-ch07-03",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Aṇīmāṇḍavya's Lesson",
+      "question": "What did Aṇīmāṇḍavya teach about Dharmadeva?",
+      "answer": "Even Dharmadeva is not above Dharma (p. 84)."
+    },
+    {
+      "id": "fc-ch07-04",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Gāndhārī's Vow",
+      "question": "What was Gāndhārī's vow?",
+      "answer": "To remain blindfolded to mirror her husband (p. 88)."
+    },
+    {
+      "id": "fc-ch07-05",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Arjuna's Vow",
+      "question": "What was Arjuna's vow regarding Jayadratha?",
+      "answer": "To kill him before sunset (p. 89)."
+    },
+    {
+      "id": "fc-ch07-06",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Bhīma's Vows",
+      "question": "What were Bhīma's two main vows?",
+      "answer": "To kill Duḥśāsana and break Duryodhana's thigh (p. 91)."
+    },
+    {
+      "id": "fc-ch07-07",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Sudarśanacakra",
+      "question": "How did Kṛṣṇa help Arjuna fulfill his vow?",
+      "answer": "By masking the sun to create the illusion of sunset (p. 90)."
+    },
+    {
+      "id": "fc-ch07-08",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Vow Evaluation",
+      "question": "What are the two questions to test a vow?",
+      "answer": "Was it made in clarity/outburst? Is it still beneficial? (p. 93)."
+    },
+    {
+      "id": "fc-ch07-09",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Bhīṣma's Vow Origin",
+      "question": "Why did Bhīṣma take his vow?",
+      "answer": "To satisfy his father's desire (kāma) for Satyavatī (p. 84)."
+    },
+    {
+      "id": "fc-ch07-10",
+      "chapter": 7,
+      "chapterLabel": "Ch 7: Pratijñā",
+      "domain": "Dharma & Ethics",
+      "concept": "Kṛṣṇa's Vow",
+      "question": "What was Kṛṣṇa's vow during the war?",
+      "answer": "Not to take up arms (p. 93)."
+    },
+    {
+      "id": "fc-ch08-01",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Karṇa's Birth",
+      "question": "Who were Karṇa's biological parents?",
+      "answer": "Kuntī and Sūrya (p. 98)."
+    },
+    {
+      "id": "fc-ch08-02",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Karṇa's Foster Parents",
+      "question": "Who raised Karṇa?",
+      "answer": "Adhiratha and Rādhā (p. 98)."
+    },
+    {
+      "id": "fc-ch08-03",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Paraśurāma's Curse",
+      "question": "Why did Paraśurāma curse Karṇa?",
+      "answer": "Because Karṇa deceived him by posing as a Brāhmaṇa (p. 100)."
+    },
+    {
+      "id": "fc-ch08-04",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Duryodhana's Gift",
+      "question": "What title did Duryodhana give Karṇa?",
+      "answer": "King of Aṅga (p. 101)."
+    },
+    {
+      "id": "fc-ch08-05",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Brahmin's Curse",
+      "question": "What caused the Brahmin to curse Karṇa?",
+      "answer": "Karṇa killed the Brahmin's calf (p. 104)."
+    },
+    {
+      "id": "fc-ch08-06",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Arjuna's Disguise",
+      "question": "What was Arjuna's name during his incognito year?",
+      "answer": "Bṛhannalā (p. 102)."
+    },
+    {
+      "id": "fc-ch08-07",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Karṇa's Betrayal",
+      "question": "Which Gandharva caused Karṇa to flee?",
+      "answer": "Citrasena (p. 102)."
+    },
+    {
+      "id": "fc-ch08-08",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Dharma Principle",
+      "question": "What does Amma compare the conscience to?",
+      "answer": "A well-balanced needle on a measuring scale (p. 104)."
+    },
+    {
+      "id": "fc-ch08-09",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Karṇa's Motivation",
+      "question": "What was Karṇa's primary motivation for staying with the Kauravas?",
+      "answer": "To destroy Arjuna and maintain his power (p. 101)."
+    },
+    {
+      "id": "fc-ch08-10",
+      "chapter": 8,
+      "chapterLabel": "Ch 8: Karṇa: The Maestro Who Went Wide of the Mark",
+      "domain": "Leadership & Character",
+      "concept": "Abhimanyu's Death",
+      "question": "What was Karṇa's role in Abhimanyu's death?",
+      "answer": "He suggested attacking him collectively inside the Cakravyūha (p. 102)."
+    },
+    {
+      "id": "fc-ch09-01",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Dharma root",
+      "question": "What is the root of the word Dharma?",
+      "answer": "dhṛ-dhāraṇe, meaning to uphold (p. 111)."
+    },
+    {
+      "id": "fc-ch09-02",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Ideal Republic",
+      "question": "What characterizes Bhīṣma's ideal republic?",
+      "answer": "People protect each other by Dharma, requiring no king or punishment (p. 111)."
+    },
+    {
+      "id": "fc-ch09-03",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Spy structure",
+      "question": "How should spies be organized?",
+      "answer": "In groups of three who do not know one another (p. 112)."
+    },
+    {
+      "id": "fc-ch09-04",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Tīrthas",
+      "question": "How many tīrthas should be monitored?",
+      "answer": "18 on the enemy side and 15 on one's own (p. 113)."
+    },
+    {
+      "id": "fc-ch09-05",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Economic goal",
+      "question": "What is the king's economic duty to traders?",
+      "answer": "To ensure their yoga and kṣema (prosperity) (p. 113)."
+    },
+    {
+      "id": "fc-ch09-06",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Begging",
+      "question": "What is the policy on begging?",
+      "answer": "It should be prohibited except in times of disaster (p. 115)."
+    },
+    {
+      "id": "fc-ch09-07",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Kṛṣṇa's lesson",
+      "question": "When is adharma justified?",
+      "answer": "As a last resort against enemies who have already resorted to adharma (p. 117)."
+    },
+    {
+      "id": "fc-ch09-08",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Janaka's realization",
+      "question": "What did Janaka renounce?",
+      "answer": "Mamatā (attachment) (p. 118)."
+    },
+    {
+      "id": "fc-ch09-09",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "King and Time",
+      "question": "Who creates the age?",
+      "answer": "The king (p. 119)."
+    },
+    {
+      "id": "fc-ch09-10",
+      "chapter": 9,
+      "chapterLabel": "Ch 9: Kingship and Polity Acumen",
+      "domain": "Statecraft & Polity",
+      "concept": "Teachers of polity",
+      "question": "Who are the two main teachers of polity in the Mahābhārata?",
+      "answer": "Bhīṣma and Nārada (p. 113)."
+    },
+    {
+      "id": "fc-ch10-01",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Jaya",
+      "question": "What was the original name of the Mahābhārata?",
+      "answer": "Jaya (p. 126)."
+    },
+    {
+      "id": "fc-ch10-02",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Supreme Court",
+      "question": "Which adage is on the Supreme Court of India's emblem?",
+      "answer": "Yato dharmas tato jayaḥ (p. 127)."
+    },
+    {
+      "id": "fc-ch10-03",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Ati-dāna",
+      "question": "Who is the example of ati-dāna (excessive charity)?",
+      "answer": "Karṇa (p. 128)."
+    },
+    {
+      "id": "fc-ch10-04",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Ati-lobha",
+      "question": "Who is the example of ati-lobha (excessive greed)?",
+      "answer": "Duryodhana (p. 128)."
+    },
+    {
+      "id": "fc-ch10-05",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Yakṣa Praśna",
+      "question": "Where did the Yakṣa Praśna incident occur?",
+      "answer": "Dvaita forest (p. 129)."
+    },
+    {
+      "id": "fc-ch10-06",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "105",
+      "question": "What does 'vayaṃ pañcādhikaṃ śatam' mean?",
+      "answer": "We are 105 (unity against outsiders) (p. 130)."
+    },
+    {
+      "id": "fc-ch10-07",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Nyāya",
+      "question": "Who compiled 'A Handful of Popular Maxims'?",
+      "answer": "Colonel G. A. Jacob (p. 132)."
+    },
+    {
+      "id": "fc-ch10-08",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Kūrmāṅga",
+      "question": "What does Kūrmāṅga Nyāya represent?",
+      "answer": "The withdrawal of senses like a tortoise (p. 133)."
+    },
+    {
+      "id": "fc-ch10-09",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Sundopasunda",
+      "question": "What does Sundopasunda Nyāya describe?",
+      "answer": "Mutual destruction (p. 133)."
+    },
+    {
+      "id": "fc-ch10-10",
+      "chapter": 10,
+      "chapterLabel": "Ch 10: Mahābhārata in Adages",
+      "domain": "Applied Wisdom",
+      "concept": "Dharma Deva",
+      "question": "Who was the Yakṣa in the Vana Parva?",
+      "answer": "Dharma Deva (p. 130)."
+    },
+    {
+      "id": "fc-ch11-01",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Arāvan",
+      "question": "Who were the parents of Arāvan?",
+      "answer": "Arjuna and the Nāga princess Ulūpī (p. 138)."
+    },
+    {
+      "id": "fc-ch11-02",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Kūvāgam",
+      "question": "What is the primary ritual performed by Arāvanis at Kūvāgam?",
+      "answer": "They marry Arāvan and then mourn his death (p. 139)."
+    },
+    {
+      "id": "fc-ch11-03",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Śakuntalā",
+      "question": "What is the source of the curse in Kālidāsa's version of Śakuntalā?",
+      "answer": "Sage Durvāsā (p. 140)."
+    },
+    {
+      "id": "fc-ch11-04",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Malanada",
+      "question": "Which deity is Duryodhana worshipped alongside at Malanada?",
+      "answer": "Bhagavān Śiva (p. 143)."
+    },
+    {
+      "id": "fc-ch11-05",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Barbarīka",
+      "question": "What boon did Barbarīka receive from Goddess Durgā?",
+      "answer": "Three infallible arrows (p. 145)."
+    },
+    {
+      "id": "fc-ch11-06",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Pārata Venpa",
+      "question": "Who wrote the 9th-century Pārata Venpa?",
+      "answer": "Pēruntevaṇār (p. 138)."
+    },
+    {
+      "id": "fc-ch11-07",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Malakkuda",
+      "question": "When is the Malakkuda festival celebrated?",
+      "answer": "On the second Friday of the Malayalam month Mīnam (p. 144)."
+    },
+    {
+      "id": "fc-ch11-08",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Khāṭūśyām",
+      "question": "In which text is the story of Barbarīka detailed?",
+      "answer": "The Skanda Purāṇa (p. 147)."
+    },
+    {
+      "id": "fc-ch11-09",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Arjuna's Exile",
+      "question": "Why did Arjuna go into exile?",
+      "answer": "He broke a privacy agreement with his brothers (p. 138)."
+    },
+    {
+      "id": "fc-ch11-10",
+      "chapter": 11,
+      "chapterLabel": "Ch 11: Popular Regional Tales",
+      "domain": "Living Traditions",
+      "concept": "Duryodhana's Offering",
+      "question": "What was Duryodhana offered by the Kuruva woman?",
+      "answer": "Toddy (p. 143)."
+    },
+    {
+      "id": "fc-ch12-01",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Udyoga",
+      "question": "What does Udyoga mean?",
+      "answer": "Effort or active preparation (p. 152)."
+    },
+    {
+      "id": "fc-ch12-02",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Akṣauhiṇī",
+      "question": "What is an Akṣauhiṇī?",
+      "answer": "A large battle unit of chariots, horses, elephants, cavalry, and infantry (p. 152)."
+    },
+    {
+      "id": "fc-ch12-03",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Mahārathī",
+      "question": "How many warriors can a Mahārathī fight?",
+      "answer": "Seven lakh warriors simultaneously (p. 160)."
+    },
+    {
+      "id": "fc-ch12-04",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Kṛṣṇa's Host",
+      "question": "Who hosted Kṛṣṇa in Hastināpura?",
+      "answer": "Vidura (p. 154)."
+    },
+    {
+      "id": "fc-ch12-05",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Duryodhana's Refusal",
+      "question": "How much land did Duryodhana refuse to give?",
+      "answer": "Even the land covered by the point of a sharp needle (p. 156)."
+    },
+    {
+      "id": "fc-ch12-06",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Viśvarūpa",
+      "question": "What did Kṛṣṇa reveal in the court?",
+      "answer": "His Viśvarūpa (universal form) (p. 158)."
+    },
+    {
+      "id": "fc-ch12-07",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Sātyaki",
+      "question": "Who alerted Kṛṣṇa to the capture plot?",
+      "answer": "Sātyaki (p. 157)."
+    },
+    {
+      "id": "fc-ch12-08",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Hierarchy",
+      "question": "What is the final sacrifice in the hierarchy?",
+      "answer": "The world for the soul (p. 161)."
+    },
+    {
+      "id": "fc-ch12-09",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Modern Parallel",
+      "question": "What modern parallel is used for Kṛṣṇa's security?",
+      "answer": "Indian Naval Ships docking at strategic locations during diplomatic talks (p. 160)."
+    },
+    {
+      "id": "fc-ch12-10",
+      "chapter": 12,
+      "chapterLabel": "Ch 12: Strategical Silhouette of an Extraordinary Peace Mission",
+      "domain": "Strategy & Diplomacy",
+      "concept": "Kaurava Army",
+      "question": "How many Akṣauhiṇīs did the Kauravas have?",
+      "answer": "Eleven (p. 152)."
+    },
+    {
+      "id": "fc-ch13-01",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Pañca-kanyā",
+      "question": "Name the five women in the pañca-kanyā verse.",
+      "answer": "Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī (p. 167)."
+    },
+    {
+      "id": "fc-ch13-02",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Vipatti-dhairya",
+      "question": "What does vipatti-dhairya mean?",
+      "answer": "Courage in crisis (p. 169)."
+    },
+    {
+      "id": "fc-ch13-03",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Draupadī's Managerial Skill",
+      "question": "How did Draupadī manage the Pāṇḍavas' household?",
+      "answer": "She managed thousands of servants and knew the king's revenue and expenditure (p. 167)."
+    },
+    {
+      "id": "fc-ch13-04",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Nārada's Rule",
+      "question": "What rule did Nārada give for Draupadī's marriage?",
+      "answer": "She should live with one husband at a time (p. 167)."
+    },
+    {
+      "id": "fc-ch13-05",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Amma's Eagle",
+      "question": "What is the moral of the eagle and chicken story?",
+      "answer": "Realize your true potential and discard the thought that you are powerless (p. 171)."
+    },
+    {
+      "id": "fc-ch13-06",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Vidura's Praise",
+      "question": "What did Vidura call Draupadī?",
+      "answer": "Dharmārtha-kuśalā dharmacāriṇī (p. 171)."
+    },
+    {
+      "id": "fc-ch13-07",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Karṇa's Insult",
+      "question": "What did Karṇa call Draupadī?",
+      "answer": "A veṣya (courtesan) (p. 168)."
+    },
+    {
+      "id": "fc-ch13-08",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Draupadī's Boon",
+      "question": "How did Draupadī get five husbands?",
+      "answer": "She asked for a husband with all qualities five times in a previous birth (p. 168)."
+    },
+    {
+      "id": "fc-ch13-09",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Kīcaka's End",
+      "question": "Who killed Kīcaka?",
+      "answer": "Bhīma, at Draupadī's urging (p. 170)."
+    },
+    {
+      "id": "fc-ch13-10",
+      "chapter": 13,
+      "chapterLabel": "Ch 13: Yājñasenī: A Woman from Fire",
+      "domain": "Justice & Agency",
+      "concept": "Progressive Society",
+      "question": "What defines a progressive society according to the chapter?",
+      "answer": "A society where women are safe, free, and flourishing (p. 172)."
+    },
+    {
+      "id": "fc-ch14-01",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Mahāprasthānika Parva",
+      "question": "What does this Parva describe?",
+      "answer": "The great departure of the Pāṇḍavas to the Himalayas (p. 176)."
+    },
+    {
+      "id": "fc-ch14-02",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Draupadī's Fall",
+      "question": "Why did Draupadī fall?",
+      "answer": "Because of her great partiality for Arjuna (p. 177)."
+    },
+    {
+      "id": "fc-ch14-03",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Sahadeva's Fall",
+      "question": "Why did Sahadeva fall?",
+      "answer": "Because he thought no one equaled his wisdom (p. 177)."
+    },
+    {
+      "id": "fc-ch14-04",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Nakula's Fall",
+      "question": "Why did Nakula fall?",
+      "answer": "Because he thought no one equaled his beauty (p. 177)."
+    },
+    {
+      "id": "fc-ch14-05",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Arjuna's Fall",
+      "question": "Why did Arjuna fall?",
+      "answer": "Because he boasted of his valour and disrespected other warriors (p. 178)."
+    },
+    {
+      "id": "fc-ch14-06",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Bhīma's Fall",
+      "question": "Why did Bhīma fall?",
+      "answer": "Because he ate too much, boasted of his strength, and disrespected others (p. 178)."
+    },
+    {
+      "id": "fc-ch14-07",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Mama vs Na Mama",
+      "question": "Which leads to death and which to immortality?",
+      "answer": "'Mama' (mine) leads to death; 'na mama' (not mine) leads to immortality (p. 180)."
+    },
+    {
+      "id": "fc-ch14-08",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "The Dog",
+      "question": "Who was the dog that followed Yudhiṣṭhira?",
+      "answer": "Dharma Deva, testing Yudhiṣṭhira's steadfastness in Dharma (p. 179)."
+    },
+    {
+      "id": "fc-ch14-09",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Sculptor Story",
+      "question": "What was the sculptor's error?",
+      "answer": "The 'doer-self' or ego (p. 180)."
+    },
+    {
+      "id": "fc-ch14-10",
+      "chapter": 14,
+      "chapterLabel": "Ch 14: Death and Deathlessness",
+      "domain": "Philosophy & Mind",
+      "concept": "Dirt Clod",
+      "question": "What does the dirt clod represent?",
+      "answer": "A hard mass of vāsanās that dissolves in the water of love (p. 183)."
+    },
+    {
+      "id": "fc-ch15-01",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Avāhanti Homa",
+      "question": "What are the four goals of the Avāhanti homa?",
+      "answer": "Dhana-prāpti, Citta-śuddhi, Jñānaprāpti, and Śiṣyaprāpti (p. 187)."
+    },
+    {
+      "id": "fc-ch15-02",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Puruṣārthas",
+      "question": "What are the four aims of human life?",
+      "answer": "Dharma, Artha, Kāma, and Mokṣa (p. 190)."
+    },
+    {
+      "id": "fc-ch15-03",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Bhārata Sāvitrī",
+      "question": "How many verses are in the Bhārata Sāvitrī?",
+      "answer": "Four (p. 192)."
+    },
+    {
+      "id": "fc-ch15-04",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Mokṣa",
+      "question": "How is Mokṣa defined in this chapter?",
+      "answer": "Inner independence, peace, and happiness (p. 191)."
+    },
+    {
+      "id": "fc-ch15-05",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Tato me śriyam āvaha",
+      "question": "What does this phrase mean?",
+      "answer": "Bring prosperity after gaining intelligence (p. 188)."
+    },
+    {
+      "id": "fc-ch15-06",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Modern Success",
+      "question": "What are the common yardsticks of success today?",
+      "answer": "Money, material possessions, and fame (p. 190)."
+    },
+    {
+      "id": "fc-ch15-07",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Dharma",
+      "question": "What is the eternal value according to the Bhārata Sāvitrī?",
+      "answer": "Dharma (p. 193)."
+    },
+    {
+      "id": "fc-ch15-08",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Wealth",
+      "question": "Is Sanātana Dharma against wealth?",
+      "answer": "No, it is not against wealth, business, or fame (p. 187)."
+    },
+    {
+      "id": "fc-ch15-09",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Pocket Money",
+      "question": "Why is excess pocket money for children dangerous?",
+      "answer": "They lack the maturity to spend it purposefully and may fall into harmful habits (p. 189)."
+    },
+    {
+      "id": "fc-ch15-10",
+      "chapter": 15,
+      "chapterLabel": "Ch 15: The Goal of Life",
+      "domain": "Mokṣa & Purpose",
+      "concept": "Vyāsa",
+      "question": "Who summarized the Mahābhārata in four verses?",
+      "answer": "Maharṣi Vyāsa (p. 192)."
+    }
+  ]
+}

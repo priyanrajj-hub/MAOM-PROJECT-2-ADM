@@ -1,0 +1,20 @@
+{
+  "seq": 128,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 79,
+  "model": "gemini-flash-lite-latest",
+  "status": "ok",
+  "book_page": 133,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "kūrmāṅga Nyāya",
+    "Sundopasunda Nyāya"
+  ],
+  "text": "kūrmāṅga Nyāya\nJacob translates it as \"The maxim of limbs of a tortoise\". kūrma means Tortoise and Aṅga means organs. The Gītā says that a devotee should withdraw his senses from the sense objects, just as a tortoise withdraws its limbs into its shell (Bhagavadgītā 2.58). This Nyāya represents many such things that can be withdrawn and re-manifested. Mādhavācārya uses this logical reasoning in Samkhya Prakarana in Sarvadarshana Sangraha to indicate the effect arising from a cause (Sāmkhya Darśan 18). It is also used by Vācaspati Miśra in Samkhyatattvā Kaumudī (Chapter 9).\n\nSundopasunda Nyāya\nThis is used to describe mutual destruction. Jacob quotes that 'Laukika - Nyāya - Saṅgraha' by Raghunathavarma explains the story behind it.\n\n\"Anyonya Nāshya nāshaka bhāva vivakhshāyām Sundopasunda Nyāya. Yatha hi Sundopasundasanjaya Sahodaravasura Thilothamārtham Vadhyaghatakabhavena Ubhau Api Nashtana Iti Bhārathe Prasidham\", A handful of proverbs (Page 85). The foundation story of this Nyāya appears in chapters 209 to 212 of the Mahābhārata Ādi Parva. The asuras Sunda and Upasunda were invincible brothers. They conquered the three worlds. Brahma asked Viśvakarma to find a way to destroy them. Viśvakarma created the beautiful apsarā Thilothamā. Brahmā sent her to the Sundopasundas and the two fought and died trying to own the charming lady. In the 13th commentary on",
+  "sanskrit_slokas": [
+    "Anyonya Nāshya nāshaka bhāva vivakhshāyām Sundopasunda Nyāya. Yatha hi Sundopasundasanjaya Sahodaravasura Thilothamārtham Vadhyaghatakabhavena Ubhau Api Nashtana Iti Bhārathe Prasidham"
+  ],
+  "footnotes": []
+}

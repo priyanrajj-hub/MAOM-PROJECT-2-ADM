@@ -1,0 +1,18 @@
+{
+  "seq": 180,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 131,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 192,
+  "running_header": "The Goal of Life",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "you justify whatever means you follow. You pursue and say that it is all Dharma these days. For example, you take bribes and say that it is Dharma these days as everyone else does it. So, what's wrong? Though people don't realise, there is a consequence to adharma. Enjoyment, happiness, peace, or the mokṣa we defined, has completely gone out the door.\n\nHere is where Mahābhārata becomes relevant. No literary work ever in the history of mankind can be compared to this glorious text. It exposes us to every aspect of Dharma. Every aspect of life. How to live. What is victory? What is failure? Who are you? What is the goal? The Itihāsa shows us that all that you win in life, all the victories, all the accomplishments ultimately account to nothing. Maharṣi Vyāsa summarizes the essence of this great itihasa in four verses at the end. These verses are known as ‘Bhārata Sāvitrī’. It is traditionally hailed that reading these verses have the same benefit as reading the entire Mahābhārata.",
+  "sanskrit_slokas": [
+    "मातापितृसहस्राणि पुत्रदारशतानि च\nसंसारेष्वनुभूतानि यान्ति यास्यन्ति चापरे\nहर्षस्थानसहस्राणि भयस्थानशतानि च\nदिवसे दिवसे मूढमाविशन्ति न पण्डितम्\nऊर्ध्वबाहुर्विरौम्येष न च कश्चिच्छृणोति मे\nधर्मादर्थश्च कामश्च स किमर्थं न सेव्यते\nन जातु कामान्न भयान्न लोभा;द्धर्मं त्यजेज्जीवितस्यापि हेतोः\nनित्यो धर्मः सुखदुःखे त्वनित्ये; जीवो नित्यो हेतुरस्य त्वनित्यः",
+    "mātāpitṛsahasrāṇi putradāraśatāni ca\nsaṃsāreṣvanubhūtāni yānti yāsyanti cāpare"
+  ],
+  "footnotes": []
+}

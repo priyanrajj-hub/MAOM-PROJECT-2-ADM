@@ -1,0 +1,20 @@
+{
+  "seq": 153,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 104,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 161,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "References"
+  ],
+  "text": "3. As the peace mission concludes without any positive outcome, Śrī Kṛṣṇa tells Dhṛtarāṣṭra,\n\ntyajetkulārthe puruṣaṃ grāmasyārthe kulaṃ tyajet\ngrāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet\n\nMahābhārata 05.126.48\n\n“A person may be abandoned for the sake of the family, a family may be sacrificed for the sake of a village, and a village may be sacrificed for the sake of a Nation. For the sake of one’s soul, the entire world may be forsaken.”\n\nFamily prevails over the individual; Village over family; Nation over Village; When the emptiness of worldly pleasures is comprehended through experience and wisdom, one may give them up.\n\nKṛṣṇa is not the first person who advocates this idea in Mahābhārata. More than twice, the same śloka is recited in different instances, implying that the underlying idea could be a bedrock philosophy during Mahābhārata times.\n\nA careful glance would show the essence of Indian Culture in this verse. The Dharmic view of a greater good allows one to denounce relatively minor things and the spiritual view of complete renunciation leads one to Divinity.\n\nReferences\n1. Bibek Debroy. “The Mahabharata, 10 vols.” In: Gurgaon: Penguin (2015)",
+  "sanskrit_slokas": [
+    "त्यजेत्कुलार्थे पुरुषं ग्रामस्यार्थे कुलं त्यजेत्\nग्रामं जनपदस्यार्थे आत्मार्थे पृथिवीं त्यजेत्",
+    "tyajetkulārthe puruṣaṃ grāmasyārthe kulaṃ tyajet\ngrāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet"
+  ],
+  "footnotes": []
+}

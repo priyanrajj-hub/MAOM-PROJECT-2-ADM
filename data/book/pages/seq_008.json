@@ -1,0 +1,18 @@
+{
+  "seq": 8,
+  "source_pdf": "book_full",
+  "source_page": 9,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": 8,
+  "running_header": "A Preamble to the Grand Itihāsa",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "Anyone who has even the slightest idea about Mahābhārata will testify that there is no exaggeration in these words. This śloka proudly proclaims the timeless relevance and importance of Mahābhārata. The puruṣārthā, Kāma, means desire. In worldly life, an individual desires a number of things. All of those can be called kāma. To fulfil any desire, one has to put in the right kind of effort, working hard enough to match the value of what is desired. The puruṣārthā, Artha, represents this effort (effort translates to wealth). In the quest to acquire artha and fulfil kāma, care must be taken to not disrupt the existing balance towards nature and fellow beings. This care may be considered as the Dharma. Mokṣa is the ultimate freedom from our confinement to this bondage of Artha and Kāma. The culture of Bharat celebrates the idea that one must acquire Artha in accordance with Dharma and experience Kāma also in accordance with Dharma. Living this way, all beings walk toward their final goal, which is Mokṣa. Itihāsas sketch this ultimate vedic truth.\n\nइतिहास पुराणाभ्यां वेदं समुपबृंहयेत।\nबिभेत्यल्पश्रुताद् वेदो मामयं प्रहरिष्यतीति।।\n\nitihāsa purāṇābhyāṃ vedaṃ samupabṛṃhayeta.\nbibhetyalpaśrutād vedo māmayaṃ prahariṣyatīti.\n\nMahābhārata 1.1.205\n\nMahābhārata proclaims that, since Vedas themselves are afraid of people with half knowledge (alpaśruta), because they may interpret Vedas wrongly, the essence of Vedas have to be explained with the help of Itihāsas and purāṇās²⁴.",
+  "sanskrit_slokas": [
+    "इतिहास पुराणाभ्यां वेदं समुपबृंहयेत।\nबिभेत्यल्पश्रुताद् वेदो मामयं प्रहरिष्यतीति।।",
+    "itihāsa purāṇābhyāṃ vedaṃ samupabṛṃhayeta.\nbibhetyalpaśrutād vedo māmayaṃ prahariṣyatīti."
+  ],
+  "footnotes": []
+}

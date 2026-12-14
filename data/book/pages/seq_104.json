@@ -1,0 +1,17 @@
+{
+  "seq": 104,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 55,
+  "model": "gemini-flash-lite-latest",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 9,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "KINGSHIP AND POLITY\nACUMEN"
+  ],
+  "text": "Chapter 9\n\nKINGSHIP AND POLITY\nACUMEN\n\nTake charge of your life, your family, your\ncompany, or your nation! Mahābhārata holds\ngems of wisdom to shape you into a true leader.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

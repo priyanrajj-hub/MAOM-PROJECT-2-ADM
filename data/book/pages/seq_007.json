@@ -1,0 +1,20 @@
+{
+  "seq": 7,
+  "source_pdf": "book_full",
+  "source_page": 8,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": 7,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "धर्मार्थकाममोक्षाणाम् पूर्ववृत्तं कथायुक्तं इतिहास प्रचक्ष्यते\n\ndharmārtha kāmamokṣāṇām pūrvavritham\nkadhayuktham itihāsa prachakshyathe\n\nItihāsas explain the four puruṣārthas, dharma, artha, kāma, and mokṣa by narrating historic events in the form of stories²¹. This purpose and nature of Itihāsas are clearly visible in Mahābhārata, from head to toe.\n\nIt would be a grievous error to consider the literary genre of a particular language as universal and equate unique literary genres of other languages to it. This would make for a huge categorical blunder. And such is the case if we classify an Itihāsa as an Epic. Swāmi Vivekānanda describes Itihāsas as the encyclopedia of knowledge and Āryasaṃskṛti. He further added that Itihāsas envisage an ideal culture that our civilisation is yet to achieve²².\n\nBorrowing Maharṣi Veda Vyāsa’s own verses on Mahābhārata²³,\n\nधर्मे चार्थे च कामे च मोक्षे च भरतर्षभ\nयदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्\n\ndharme cārthe ca kāme ca mokṣe ca bharatarṣabha\nyadihāsti tadanyatra yannehāsti na tatkvacit\n\nMahābhārata 1.56.33\n\nO Bharatarṣabha! (the best among the Bharatas), whatever is found in Mahābhārata about dharma, artha, kāma, and mokṣa, may be found elsewhere. But, what is not in this Itihāsa, cannot be found anywhere else?",
+  "sanskrit_slokas": [
+    "धर्मार्थकाममोक्षाणाम् पूर्ववृत्तं कथायुक्तं इतिहास प्रचक्ष्यते",
+    "dharmārtha kāmamokṣāṇām pūrvavritham kadhayuktham itihāsa prachakshyathe",
+    "धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ\nयदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्",
+    "dharme cārthe ca kāme ca mokṣe ca bharatarṣabha\nyadihāsti tadanyatra yannehāsti na tatkvacit"
+  ],
+  "footnotes": []
+}

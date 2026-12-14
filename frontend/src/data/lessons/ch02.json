@@ -1,103 +1,355 @@
 {
   "chapter": 2,
-  "theme": "The Royal Assembly",
-  "abstract": "Chapter 2 of the Mahabharata unveils The Royal Assembly — a moment that tests the moral, spiritual, and philosophical limits of its characters. Through vivid narrative and timeless wisdom, this chapter reveals the stakes of dharmic living.",
+  "theme": "Mahābhārata: A Brief Summary",
+  "domain": "Narrative & Karma",
+  "book_page_range": "pp. 19–32",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 20,
+  "abstract": "This chapter provides a comprehensive overview of the Mahābhārata, tracing the lineage of the Kuru dynasty and the unfolding of the great war. It highlights the central role of Dharma and the inevitable consequences of karma that drive the narrative from the birth of the Pāṇḍavas to the final departure of the heroes.",
+  "summary": "The Mahābhārata, traditionally attributed to Mahārṣi Veda Vyāsa, is a grand chronicle structured into 100 Parvas, later classified into 18 main Parvas by Ugraśravas (p. 19). The narrative begins with the lineage of King Bharata and the tragic vow of Devavrata (Bhīṣma), whose celibacy and boon of choosing his time of death set the stage for the dynastic struggle (p. 20). The birth of the Pāṇḍavas and the Kauravas, fueled by divine intervention and the machinations of Śakuni, leads to the inevitable conflict between the cousins (pp. 21–22).\n\nThe narrative moves through the humiliation of the Pāṇḍavas in the dice game, the dishonoring of Draupadī, and their subsequent exile (pp. 25–26). The Udyoga Parva marks the failure of Kṛṣṇa’s peace mission, leading to the Kurukṣetra war (p. 26). The war chapters detail the fall of great commanders like Bhīṣma, Droṇa, and Karṇa, culminating in the brutal night massacre by Aśvatthāmā (pp. 27–28). The final chapters address the aftermath, the lamentations of the survivors, and the eventual departure of the Pāṇḍavas to the Himālayas, emphasizing the eternal nature of Dharma over transient worldly gains (pp. 29–31).",
   "objectives": [
-    "Understand the key events and their moral significance in The Royal Assembly.",
-    "Analyse the choices made by Dhritarashtra and their consequences.",
-    "Connect the chapter's philosophical teachings to the Bhagavad Gita's framework.",
-    "Identify the central dharmic dilemma and its resolution."
+    "Understand the structural classification of the Mahābhārata into 100 and 18 Parvas.",
+    "Trace the lineage from King Bharata to the Pāṇḍavas and Kauravas.",
+    "Identify the pivotal role of key figures like Bhīṣma, Kṛṣṇa, and Draupadī in the unfolding of the narrative.",
+    "Analyze the sequence of events leading to the Kurukṣetra war, including the dice game and exile.",
+    "Recognize the philosophical significance of the final Parvas regarding Dharma and the Ātman."
   ],
   "highlights": [
-    "Vyāsa's 100-Parva archetype classified into 18 Parvas by Ugraśravas at Naimiṣāraṇya",
-    "The dialectic between personal righteousness and systemic chaos initiated by the Bhīṣma Pratijñā",
-    "Droṇa's pedagogical demand for gurudakṣiṇā as the structural catalyst for Dhṛṣṭadyumna and Draupadī's birth",
-    "The deployment of the Brahmaśira astra and Kṛṣṇa's resurrection of the unborn Parīkṣit",
-    "Vyāsa's ultimate exclamation on the ontological supremacy of Dharma over Artha and Kāma"
+    "The Mahābhārata is traditionally believed to be composed of 100 Parvas (p. 19).",
+    "Devavrata earned the name Bhīṣma after taking a 'terrible vow' of celibacy (p. 20).",
+    "Kuntī invoked Sūrya to bear Karṇa, who was born with divine armor and earrings (p. 21).",
+    "Gāndhārī bandaged her eyes for life to share her husband Dhṛtarāṣṭra's blindness (p. 22).",
+    "Droṇa demanded Drupada's capture as gurudakṣiṇā, leading to the birth of Dhṛṣṭadyumna and Draupadī (p. 23).",
+    "Arjuna won Draupadī in a svayaṃvara while disguised as a Brahmin (p. 24).",
+    "Kṛṣṇa first enters the narrative to settle the dispute after the svayaṃvara (p. 24).",
+    "The Bhagavadgītā occurs at the start of the war when Arjuna faces a dilemma of attachment (p. 27).",
+    "Aśvatthāmā was cursed by Kṛṣṇa and Vyāsa for his reckless use of the Brahmaśira weapon (p. 29).",
+    "Yudhiṣṭhira ascended to heaven in his physical body at the end of the Mahāprasthānika Parva (p. 31)."
   ],
   "characters": [
     {
-      "name": "Dhritarashtra",
-      "role": "Blind king swayed by attachment to his son"
+      "name": "Veda Vyāsa",
+      "role": "The author of the Mahābhārata who also plays a role in the lineage by fathering Dhṛtarāṣṭra, Pāṇḍu, and Vidura."
+    },
+    {
+      "name": "Bhīṣma",
+      "role": "The patriarch who took a vow of celibacy and served as the chief commander of the Kaurava army."
+    },
+    {
+      "name": "Kṛṣṇa",
+      "role": "The divine guide who acts as Arjuna's charioteer and provides the Bhagavadgītā to resolve the war's moral dilemma."
+    },
+    {
+      "name": "Draupadī",
+      "role": "The wife of the five Pāṇḍavas whose dishonoring in the court serves as a major catalyst for the war."
     },
     {
       "name": "Duryodhana",
-      "role": "Crown prince driven by envy and arrogance"
+      "role": "The eldest Kaurava whose jealousy and deceit drive the conflict against the Pāṇḍavas."
     },
     {
-      "name": "Shakuni",
-      "role": "Devious schemer who engineers the downfall"
+      "name": "Karṇa",
+      "role": "The son of Kuntī and Sūrya who becomes the sturdiest opponent of the Pāṇḍavas and a close ally of Duryodhana."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "The Frame of Narration",
+      "book_pages": "p. 19",
+      "points": [
+        "The Mahābhārata is traditionally organized into 100 Parvas (episodes).",
+        "Vaiśampāyana narrates the work to King Janamejaya during the Sarpa Satra.",
+        "Ugraśravas later re-narrated the story at Naimiṣāraṇya, classifying it into 18 main Parvas.",
+        "The initial Parvas serve as an 'admit card' to the reader, summarizing the work and its purpose."
+      ]
+    },
+    {
+      "section_title": "Origins and the Seeds of Conflict",
+      "book_pages": "pp. 20–22",
+      "points": [
+        "King Bharata, son of Śakuntalā and Duṣyanta, is the namesake of India (Bhārat).",
+        "Bhīṣma takes the 'Bhīṣma Pratijñā' to ensure his father Śantanu can marry Satyavatī.",
+        "Vyāsa fathers Dhṛtarāṣṭra, Pāṇḍu, and Vidura to continue the Kuru lineage.",
+        "Kuntī uses a divine mantra to bear the five Pāṇḍavas, while Gāndhārī gives birth to the 100 Kauravas."
+      ]
+    },
+    {
+      "section_title": "The Droṇa-Drupada Rivalry",
+      "book_pages": "pp. 23–24",
+      "points": [
+        "Droṇa and Drupada were childhood friends, but Drupada later insulted Droṇa for his poverty.",
+        "Droṇa demands Drupada's capture as gurudakṣiṇā from his students.",
+        "The Pāṇḍavas succeed in capturing Drupada, leading to a humiliated Drupada performing a sacrifice.",
+        "This sacrifice results in the birth of Dhṛṣṭadyumna and Draupadī."
+      ]
+    },
+    {
+      "section_title": "The Dice Game and Exile",
+      "book_pages": "pp. 25–26",
+      "points": [
+        "Duryodhana, jealous of the Pāṇḍavas' wealth, invites them to a rigged dice game.",
+        "Yudhiṣṭhira loses everything, including Draupadī, who is then dishonored in the court.",
+        "Kṛṣṇa intervenes to save Draupadī's honor through divine grace.",
+        "A second game results in a 13-year exile (12 years in the forest, 1 year in disguise)."
+      ]
+    },
+    {
+      "section_title": "The War Parvas",
+      "book_pages": "pp. 26–28",
+      "points": [
+        "Kṛṣṇa’s peace mission fails, and he reveals his Viśvarūpa to Duryodhana.",
+        "The war begins with Bhīṣma leading the Kauravas and Dhṛṣṭadyumna the Pāṇḍavas.",
+        "The Bhagavadgītā is delivered at the start of the war to resolve Arjuna's attachment.",
+        "Key commanders like Droṇa, Karṇa, and Śalya fall during the intense fighting."
+      ]
+    },
+    {
+      "section_title": "Aftermath and Final Departure",
+      "book_pages": "pp. 29–31",
+      "points": [
+        "Aśvatthāmā commits a night massacre, killing the Pāṇḍavas' sons.",
+        "The Strī Parva records the lamentations of the widows and Gāndhārī.",
+        "Bhīṣma teaches the duties of a king and the path to Mokṣa in the Śānti and Anuśāsana Parvas.",
+        "The Pāṇḍavas eventually depart for the Himālayas, and Yudhiṣṭhira ascends to heaven."
+      ]
     }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 2 — The Royal Assembly — begins with a pivotal moment that ripples through the entire epic. The characters involved are not merely actors in a tale; they are archetypes of the universal human condition, each embodying a fragment of cosmic truth."
-    },
-    {
       "type": "sloka_translation",
-      "sanskrit": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः",
-      "english_translation": "Where there is Krishna and Arjuna, there shall be victory.",
-      "content": "This verse from Chapter 2 captures the essential teaching embedded in The Royal Assembly. Meditate on it as you study the events that follow."
+      "sanskrit": "Bharatasya deśam Bhāratam",
+      "english_translation": "The land of Bharata is Bhārat.",
+      "content": "Ādiparva (p. 20)"
     },
     {
       "type": "key_concept",
-      "content": "The central dharmic dilemma of Chapter 2: Dhritarashtra must choose between personal desire and universal duty. This choice — repeated throughout the Mahabharata — is the heartbeat of the epic's moral philosophy."
-    },
-    {
-      "type": "paragraph",
-      "content": "By the end of The Royal Assembly, the reader understands that the Mahabharata is not a story about war. It is a story about the war within — the battle between ego and truth, between attachment and liberation, between what we desire and what is right."
+      "title": "Bhīṣma Pratijñā",
+      "content": "A 'terrible vow' of lifelong celibacy taken by Devavrata to allow his father Śantanu to marry Satyavatī, earning him the name Bhīṣma (p. 20)."
     },
     {
       "type": "key_concept",
-      "content": "Remember: the Mahabharata teaches that every action (karma) creates its ripple in time. What Dhritarashtra does in Chapter 2 echoes across every subsequent chapter of the epic."
+      "title": "Viśvarūpa",
+      "content": "The all-encompassing divine form revealed by Bhagavān Kṛṣṇa to Duryodhana when the latter attempted to capture him during the peace mission (p. 26)."
+    },
+    {
+      "type": "key_concept",
+      "title": "Mahāprasthānam",
+      "content": "Literally 'great journey', it refers to the final departure of the Pāṇḍavas from the world towards the Himālayas (p. 31)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Total Parvas (Classification)",
+      "value": "18 main Parvas"
+    },
+    {
+      "label": "Kaurava brothers",
+      "value": "100"
+    },
+    {
+      "label": "Pāṇḍava brothers",
+      "value": "5"
+    },
+    {
+      "label": "Exile duration",
+      "value": "13 years (12 forest + 1 disguise)"
+    },
+    {
+      "label": "Bhīṣma's leadership duration",
+      "value": "10 days"
+    },
+    {
+      "label": "Aśvatthāmā's weapon",
+      "value": "Brahmaśira"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Pāṇḍava Birth Origins",
+      "headers": [
+        "Pāṇḍava",
+        "Divine Father"
+      ],
+      "rows": [
+        [
+          "Yudhiṣṭhira",
+          "Yamadharma Deva"
+        ],
+        [
+          "Bhīma",
+          "Vāyu Deva"
+        ],
+        [
+          "Arjuna",
+          "Indra Deva"
+        ],
+        [
+          "Nakula & Sahadeva",
+          "Aśvinī Devās"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Dharma over Artha and Kāma",
+      "application": "Vyāsa’s final message emphasizes that one should not abandon Dharma for desire, fear, or greed, as Dharma is eternal."
+    },
+    {
+      "principle": "Diplomacy before Conflict",
+      "application": "Kṛṣṇa’s peace mission in the Udyoga Parva illustrates the necessity of exhausting all diplomatic avenues before resorting to war."
+    },
+    {
+      "principle": "The Power of Vows",
+      "application": "Bhīṣma’s commitment to his vow demonstrates the weight of personal integrity, even when it leads to difficult life paths."
+    },
+    {
+      "principle": "Consequences of Adharma",
+      "application": "The destruction of the Kauravas serves as a warning that actions rooted in jealousy and deceit inevitably lead to ruin."
     }
   ],
   "glossary": [
     {
-      "term": "Dharma",
-      "definition": "Cosmic order, righteousness, and moral duty — the central axis around which the Mahabharata revolves.",
-      "context": "Tested relentlessly in Chapter 2: The Royal Assembly."
+      "term": "Itihāsa",
+      "definition": "A historical chronicle or narrative.",
+      "context": "Used to describe the Mahābhārata (p. 19)."
     },
     {
-      "term": "Karma",
-      "definition": "The law of cause and effect — every action generates a consequence that must be lived through.",
-      "context": "The actions of Dhritarashtra in this chapter create karma that shapes the epic's future."
+      "term": "Parva",
+      "definition": "An episode or section of a grand chronicle.",
+      "context": "The Mahābhārata is divided into 18 Parvas (p. 19)."
     },
     {
-      "term": "Moksha",
-      "definition": "Liberation from the cycle of birth, death, and rebirth — the ultimate aim of all dharmic action.",
-      "context": "The distant horizon that every character is unknowingly moving toward."
+      "term": "Svayaṃvara",
+      "definition": "A ceremony where a princess chooses her husband from a group of suitors.",
+      "context": "Draupadī's svayaṃvara (p. 20)."
+    },
+    {
+      "term": "Gurudakṣiṇā",
+      "definition": "A fee or gift offered to a teacher by a student.",
+      "context": "Droṇa demanded Drupada's capture as his fee (p. 23)."
+    },
+    {
+      "term": "Rājasūya Yajña",
+      "definition": "A royal sacrifice performed by a king to establish his sovereignty.",
+      "context": "Performed by the Pāṇḍavas (p. 24)."
+    },
+    {
+      "term": "Adharma",
+      "definition": "Lack of righteousness or violation of moral law.",
+      "context": "The dishonoring of Draupadī was an act of adharma (p. 25)."
+    },
+    {
+      "term": "Astra",
+      "definition": "A divine weapon.",
+      "context": "Arjuna and Aśvatthāmā used the Brahmaśira astra (p. 28)."
+    },
+    {
+      "term": "Mokṣa",
+      "definition": "Liberation from the cycle of birth and death.",
+      "context": "Described in the Śānti Parva (p. 29)."
+    },
+    {
+      "term": "Avatāra",
+      "definition": "An incarnation of the Divine.",
+      "context": "Kṛṣṇa's avatāra lakṣya (p. 30)."
+    },
+    {
+      "term": "Ātman",
+      "definition": "The eternal self or soul.",
+      "context": "Vyāsa notes the Ātman is eternal (p. 31)."
     }
   ],
-  "summary": "Chapter 2 provides a comprehensive structural and narrative overview of the Mahābhārata, spanning its meta-narrative framing down to the 18 Parvas. Originally conceived in 100 Parvas by Vyāsa, it is framed through narrations from Vaiśampāyana to King Janamejaya at the Sarpa Satra, and later consolidated into 18 Parvas by Ugraśravas at Naimiṣāraṇya. The chronicle begins in Ādi Parva with the Kuru lineage, Bharata, Bhīṣma's supreme vow of celibacy, and the divine origins of the Pāṇḍavas and Kauravas. Escalating hostilities—seeded by the Droṇa-Drupada feud and the wax palace conspiracy—culminate in the fateful dice matches of Sabhā Parva, leading to the disrobing of Draupadī and the exile of the Pāṇḍavas through Āraṇya and Virāṭa Parvas. Diplomatic failure in Udyoga Parva triggers the Kurukṣetra War. The war Parvas (Bhīṣma through Sauptika) detail the Bhagavadgītā, the tactical falls of great marshals, and Aśvatthāmā's nocturnal massacre. The epic concludes through profound pedagogical discourses on statecraft and liberation in Śānti and Anuśāsana Parvas, the destruction of the Yādavas in Mausala Parva, the solitary ascent in Mahāprasthānika Parva, and Vyāsa's concluding aphorism on the supremacy of eternal Dharma in Svargārohaṇa Parva.",
-  "in_depth_explanation": "### Mahābhārata: A Brief Summary & Structural Overview — Point-by-Point Analysis\n\n#### 1. Multi-Generational Karmic Cascade\n- The conflict of Kurukṣetra is not an isolated border skirmish but the convergence of multi-generational moral compromises beginning with Śantanu and Satyavatī.\n- Each generation attempts short-term political fixes that seed catastrophic long-term institutional vulnerabilities.\n- Strategic leadership requires anticipating how today's expediency becomes tomorrow's generational curse.\n\n#### 2. The Three Concentric Layers of the Text\n- Jaya (24,000 verses): The original core focusing on victory and divine will composed by Vyāsa.\n- Bhārata (24,000–60,000 verses): Recited by Vaiśampāyana at Janamejaya's snake sacrifice.\n- Mahābhārata (100,000 verses): The expansive oral tradition recited by Sūta Ugraśravas to the sages in Naimiṣāraṇya.\n- The triadic expansion reflects how local clan history matures into universal human philosophy.\n\n#### 3. The Paradox of Virtuous Flaws and Righteous Failures\n- Righteous figures (Yudhiṣṭhira, Bhīṣma, Droṇa) exhibit fatal blind spots: gambling addiction, excessive literalism, and state subordination.\n- Villainous figures (Karṇa, Duryodhana) exhibit exceptional loyalty, martial brilliance, and indomitable courage.\n- The narrative deliberately rejects naive moral dichotomies to train students in real-world nuanced ethical discernment.\n",
-  "mindmap_chart": "graph TD\n  A[Sanātana Dharma & Destiny] --> B[Framing & Origins: Ādi Parva]\n  B --> C[Seeds of Hostility: Droṇa-Drupada & Wax Palace]\n  C --> D[Sabhā Parva: The Dice Game & Draupadī's Humiliation]\n  D --> E[Exile & Preparation: Āraṇya & Virāṭa]\n  E --> F[Udyoga Parva: Failed Peace & Viśvarūpa]\n  F --> G[Kurukṣetra War: Bhīṣma to Sauptika]\n  G --> H[Reconstruction & Wisdom: Śānti & Anuśāsana]\n  H --> I[Dissolution & Ascent: Mausala to Svargārohaṇa]\n  I --> J[Final Realisation: Dharma is Eternal, Pleasures Transient]",
-  "point_by_point_explanation": [
+  "exam_practice": [
     {
-      "section_title": "1. Multi-Generational Karmic Cascade",
-      "points": [
-        "The conflict of Kurukṣetra is not an isolated border skirmish but the convergence of multi-generational moral compromises beginning with Śantanu and Satyavatī.",
-        "Each generation attempts short-term political fixes that seed catastrophic long-term institutional vulnerabilities.",
-        "Strategic leadership requires anticipating how today's expediency becomes tomorrow's generational curse."
-      ]
+      "question": "What is the significance of the first few Parvas in the 100-Parva classification?",
+      "answer": "They serve as an 'admit card' to the reader, summarizing the work, hinting at its purpose, and using metaphors to unveil hidden messages."
     },
     {
-      "section_title": "2. The Three Concentric Layers of the Text",
-      "points": [
-        "Jaya (24,000 verses): The original core focusing on victory and divine will composed by Vyāsa.",
-        "Bhārata (24,000–60,000 verses): Recited by Vaiśampāyana at Janamejaya's snake sacrifice.",
-        "Mahābhārata (100,000 verses): The expansive oral tradition recited by Sūta Ugraśravas to the sages in Naimiṣāraṇya.",
-        "The triadic expansion reflects how local clan history matures into universal human philosophy."
-      ]
+      "question": "Why did Bhīṣma take his famous vow?",
+      "answer": "He took the vow of lifelong celibacy to ensure his father, King Śantanu, could marry Satyavatī."
     },
     {
-      "section_title": "3. The Paradox of Virtuous Flaws and Righteous Failures",
-      "points": [
-        "Righteous figures (Yudhiṣṭhira, Bhīṣma, Droṇa) exhibit fatal blind spots: gambling addiction, excessive literalism, and state subordination.",
-        "Villainous figures (Karṇa, Duryodhana) exhibit exceptional loyalty, martial brilliance, and indomitable courage.",
-        "The narrative deliberately rejects naive moral dichotomies to train students in real-world nuanced ethical discernment."
-      ]
+      "question": "How did the Pāṇḍavas escape the wax palace?",
+      "answer": "They were warned by Vidura and escaped through a hidden tunnel, leaving the impression that they had perished."
+    },
+    {
+      "question": "What was the outcome of the peace mission led by Kṛṣṇa?",
+      "answer": "It failed because Duryodhana refused to give even a pinch of land and attempted to capture Kṛṣṇa, who then revealed his Viśvarūpa."
+    },
+    {
+      "question": "What is the final message of the Mahābhārata according to Vyāsa?",
+      "answer": "Dharma is eternal, while happiness and unhappiness are transient; one should never abandon Dharma for the sake of desire, fear, or greed."
     }
+  ],
+  "flashcards": [
+    {
+      "concept": "Bhīṣma Pratijñā",
+      "question": "What is the 'Bhīṣma Pratijñā'?",
+      "answer": "A vow of lifelong celibacy taken by Devavrata (p. 20)."
+    },
+    {
+      "concept": "Kaurava Birth",
+      "question": "How were the 100 Kauravas born?",
+      "answer": "Vyāsa divided a lump of flesh into 101 parts, which were kept in mud pots (p. 22)."
+    },
+    {
+      "concept": "Draupadī's Marriage",
+      "question": "Why did Draupadī marry all five Pāṇḍavas?",
+      "answer": "Due to a stroke of destiny connected to a previous birth (p. 24)."
+    },
+    {
+      "concept": "Bhagavadgītā",
+      "question": "When does the Bhagavadgītā occur?",
+      "answer": "At the start of the war when Arjuna faces a dilemma of attachment (p. 27)."
+    },
+    {
+      "concept": "Aśvatthāmā's Curse",
+      "question": "Why was Aśvatthāmā cursed?",
+      "answer": "For his reckless act of redirecting the Brahmaśira weapon to the womb of Uttarā (p. 29)."
+    },
+    {
+      "concept": "Mausala Parva",
+      "question": "What does 'Mausala' mean?",
+      "answer": "It means pestle, referring to the weapons that destroyed the Yādavas (p. 30)."
+    },
+    {
+      "concept": "Mahāprasthānika",
+      "question": "What does 'Mahāprasthānika' mean?",
+      "answer": "Great departure or death (p. 31)."
+    },
+    {
+      "concept": "Drupada's Revenge",
+      "question": "Who was born from Drupada's sacrificial fire?",
+      "answer": "Dhṛṣṭadyumna and Draupadī (p. 24)."
+    },
+    {
+      "concept": "Kuntī's Mantra",
+      "question": "Who gave Kuntī the divine mantra?",
+      "answer": "Mahārṣi Durvāsa (p. 21)."
+    },
+    {
+      "concept": "Dice Game",
+      "question": "Who was the mastermind behind the dice game?",
+      "answer": "Śakuni (p. 22)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Mahābhārata\"]\n  N2[\"Frame of Narration\"]\n  N3[\"100 Parvas\"]\n  N4[\"18 Parvas\"]\n  N5[\"Ādi Parva\"]\n  N6[\"Bhīṣma Pratijñā\"]\n  N7[\"Births\"]\n  N8[\"Sabhā Parva\"]\n  N9[\"Dice Game\"]\n  N10[\"Exile\"]\n  N11[\"War Parvas\"]\n  N12[\"Bhagavadgītā\"]\n  N13[\"Fall of Commanders\"]\n  N14[\"Final Parvas\"]\n  N15[\"Mausala Parva\"]\n  N16[\"Mahāprasthānika\"]\n  N17[\"Svargārohaṇa\"]\n  N1 --> N2\n  N2 --> N3\n  N2 --> N4\n  N1 --> N5\n  N5 --> N6\n  N5 --> N7\n  N1 --> N8\n  N8 --> N9\n  N8 --> N10\n  N1 --> N11\n  N11 --> N12\n  N11 --> N13\n  N1 --> N14\n  N14 --> N15\n  N14 --> N16\n  N14 --> N17",
+  "source_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
   ]
 }

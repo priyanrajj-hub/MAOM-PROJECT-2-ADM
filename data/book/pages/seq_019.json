@@ -1,0 +1,17 @@
+{
+  "seq": 19,
+  "source_pdf": "book_full",
+  "source_page": 20,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 19,
+  "running_header": null,
+  "chapter_marker": 2,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "MAHĀBHĀRATA - A BRIEF SUMMARY"
+  ],
+  "text": "It is believed that the great Mahārṣi Veda Vyāsa recited Mahābhārata in the form of one hundred Parvas. Parvas can be considered equivalent to episodes of a grand chronicle. Vaiśampāyana narrates the Mahābhārata to King Janamejaya at the Sarpa Satra conducted by the king. The majority of the text is presented as a conversation between King Janamejaya and Vaiśampāyana. Later, Ugraśravas re-narrated the complete story at Naimiṣa forest (Naimiṣāraṇya) and classified them into main eighteen Parvas, the first being known as Ādiparva. Certain present-day scholars who do extensive research on this work believe that the first few Parvas of the 100 Parva classification serve the purpose of granting an admit card to the reader to enter the itihāsa. It summarizes the whole work, gives subtle hints on the purpose of this itihāsa, employs metaphors and tropes to unveil hidden messages, and so on.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

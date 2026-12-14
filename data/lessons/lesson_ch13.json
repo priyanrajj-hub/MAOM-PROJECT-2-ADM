@@ -1,52 +1,358 @@
 {
   "chapter": 13,
-  "theme": "Aftermath and Grief",
-  "abstract": "This chapter dives deeply into the complexities of Aftermath and Grief, providing crucial context for the epic's narrative.",
+  "theme": "Yājñasenī: A Woman from Fire",
+  "domain": "Justice & Agency",
+  "book_page_range": "pp. 166–172",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 15,
+  "abstract": "This chapter explores the life of Draupadī as a model of managerial excellence, unwavering courage in crisis, and profound devotion. It reframes her polyandrous marriage as a divine destiny while highlighting her role as a beacon of strength and wisdom for both men and women.",
+  "summary": "The chapter begins by emphasizing that self-confidence is the key to unlocking the infinite potential in women. It introduces the tradition of the 'pañca-kanyā'—Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī—whose morning remembrance is said to destroy great sins (p. 167). Draupadī is presented as a master manager who, as revealed in her conversation with Satyabhāmā in the Āraṇya Parva, oversaw thousands of servants and understood the intricate details of the kingdom's revenue and expenditure (p. 167).\n\nAddressing the misconception regarding her polyandry, the text clarifies that her marriage was a result of a divine boon and followed the strict guidance of Maharṣi Nārada, who advised her to live with one husband at a time. Her conduct remained exemplary even under the insults of Karṇa, who wrongly labeled her a 'veṣya' (p. 168). The chapter highlights her 'vipatti-dhairya' (courage in crisis), citing her resilience during the abduction by Jayadratha, the harassment by Kīcaka, and the humiliation in the Kaurava court (pp. 169–170).\n\nFinally, the chapter draws on the teachings of Amma, using the metaphor of an eagle raised among chickens to illustrate that women must shed the belief that they are powerless. Draupadī’s life serves as a lesson for all, validated by Vidura’s description of her as 'dharmārtha-kuśalā dharmacāriṇī' (p. 171).",
   "objectives": [
-    "Understand the core principle behind Karma.",
-    "Analyze the character motivations impacting the events of Aftermath and Grief.",
-    "Apply the philosophical teachings to real-world ethical dilemmas."
+    "Understand the significance of the pañca-kanyā tradition.",
+    "Analyze Draupadī's managerial skills as a model for modern work-life balance.",
+    "Clarify the nature of Draupadī's marriage and the concept of pātivratyam.",
+    "Define and apply the concept of vipatti-dhairya in personal life.",
+    "Examine the role of faith and devotion in overcoming extreme adversity.",
+    "Identify the lessons Draupadī's life offers for building a progressive society."
   ],
-  "content_blocks": [
-    {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 13 centers around the profound concept of Purusha. As the epic unfolds, characters are forced to make decisions that balance their personal desires with universal duties."
-    },
-    {
-      "type": "sloka_translation",
-      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।",
-      "english_translation": "You have a right to perform your prescribed duty, but you are not entitled to the fruits of action.",
-      "content": "This foundational verse reminds us that action itself is our responsibility, not the outcome."
-    },
-    {
-      "type": "key_concept",
-      "content": "Focusing on the alignment of Bhakti reveals the deeper spiritual undertone of horizontal actions."
-    },
-    {
-      "type": "paragraph",
-      "content": "Ultimately, the events described in 'Aftermath and Grief' serve as a metaphorical battlefield for the human soul, urging the reader toward self-realization."
-    }
+  "highlights": [
+    "Remembering the five women (Ahalya, Draupadī, Kuntī, Tārā, Maṇḍodarī) daily destroys great sins (p. 167).",
+    "Draupadī managed thousands of servants and knew every detail of the king's revenue and expenditure (p. 167).",
+    "Maharṣi Nārada advised the Pāṇḍavas that Draupadī should live with one husband per year (p. 167).",
+    "Draupadī’s five husbands were the result of a divine boon she requested five times in a previous birth (p. 168).",
+    "Karṇa’s insult calling her a 'veṣya' ignored her adherence to Dharma and divine destiny (p. 168).",
+    "Vipatti-dhairya is the essential life skill of maintaining courage during a crisis (p. 169).",
+    "Draupadī faced Kīcaka alone when even Queen Sudeṣṇā sided with him (p. 170).",
+    "Amma teaches that women's compassion is often misinterpreted as weakness (p. 170).",
+    "Vidura described Draupadī as dharmārtha-kuśalā dharmacāriṇī, meaning skilled in Dharma and Artha (p. 171)."
   ],
-  "glossary": [
+  "characters": [
     {
-      "term": "Bhakti",
-      "definition": "A fundamental philosophical concept in Vedic literature.",
-      "context": "Used prominently during the discussions in Aftermath and Grief."
+      "name": "Draupadī (Yājñasenī)",
+      "role": "The central figure, a model of managerial skill, courage, and devotion who serves as an inspiration for self-growth."
     },
     {
-      "term": "Jnana",
-      "definition": "Action, work, or deed; also refers to the spiritual principle of cause and effect.",
-      "context": "The driving force behind character choices."
+      "name": "Amma (Śrī Mātā Amṛtanandamayi Devī)",
+      "role": "A spiritual voice who provides insights on women's potential and the eagle-chicken metaphor."
+    },
+    {
+      "name": "Satyabhāmā",
+      "role": "The interlocutor who asks Draupadī how she manages the Pāṇḍavas."
+    },
+    {
+      "name": "Maharṣi Nārada",
+      "role": "The sage who provided the rule for Draupadī's marriage to ensure her pātivratyam."
+    },
+    {
+      "name": "Karṇa",
+      "role": "The antagonist who insulted Draupadī in the Kaurava court, misinterpreting her Dharma."
+    },
+    {
+      "name": "Vidura",
+      "role": "The wise counselor who validated Draupadī's deep knowledge of Dharma and Artha."
+    },
+    {
+      "name": "Jayadratha",
+      "role": "The abductor who was warned by Draupadī of her husbands' strength."
+    },
+    {
+      "name": "Kīcaka",
+      "role": "The harasser in King Virāta's palace who was ultimately killed by Bhīma at Draupadī's urging."
     }
   ],
   "point_by_point_explanation": [
     {
-      "section_title": "1. The Legal and Moral Cross-Examination in the Dyūta Sabhā",
+      "section_title": "The Infinite Potential of Women",
+      "book_pages": "pp. 166–167",
       "points": [
-        "Draupadī challenges the Kuru elders with an unanswerable jurisprudence question: Did Yudhiṣṭhira lose himself first before staking her?",
-        "Her interrogation shatters the moral authority of Bhīṣma, Droṇa, and Dhṛtarāṣṭra, exposing legalistic hypocrisy in patriarchal power structures."
+        "Self-confidence is the primary key to unlocking potential in all spheres of life (p. 166).",
+        "Amma highlights historical icons like Rāni Padminī and Mīrābai as examples of valour (p. 166).",
+        "The pañca-kanyā verse is a traditional invocation to remember five heroic women (p. 167).",
+        "Remembering these women daily is said to protect one from great sins (p. 167)."
+      ]
+    },
+    {
+      "section_title": "Draupadī as a Manager",
+      "book_pages": "p. 167",
+      "points": [
+        "Satyabhāmā inquires about Draupadī's ability to manage the Pāṇḍavas (p. 167).",
+        "Draupadī demonstrates deep administrative knowledge, including managing thousands of servants (p. 167).",
+        "She maintained detailed records of the king's revenue and expenditure (p. 167).",
+        "Her ability to balance household duties and state affairs is presented as a model for modern life (p. 167)."
+      ]
+    },
+    {
+      "section_title": "Pativratyam and the Polyandry Misconception",
+      "book_pages": "pp. 167–168",
+      "points": [
+        "Draupadī followed Maharṣi Nārada's advice to live with one husband at a time (p. 167).",
+        "She upheld her pātivratyam by dedicating herself fully to the husband she was with (p. 168).",
+        "Karṇa’s insult in the court was based on a misunderstanding of her Dharma (p. 168).",
+        "Her marriage was a result of a divine boon, not a personal choice (p. 168).",
+        "She remained loyal to the Pāṇḍavas even after the game of dice (p. 168)."
+      ]
+    },
+    {
+      "section_title": "Vipatti-dhairya: Courage in Crisis",
+      "book_pages": "pp. 169–170",
+      "points": [
+        "Vipatti-dhairya is defined as the essential life skill of maintaining courage during trauma (p. 169).",
+        "Draupadī faced abduction by Jayadratha without losing her composure (p. 169).",
+        "She dealt with Kīcaka’s harassment alone, even when the Queen sided with him (p. 170).",
+        "She persuaded Bhīma to kill Kīcaka when no other protection was available (p. 170).",
+        "She maintained her dignity in the Kaurava court despite the humiliation (p. 170)."
+      ]
+    },
+    {
+      "section_title": "Amma’s Teachings on Empowerment",
+      "book_pages": "pp. 170–171",
+      "points": [
+        "Compassion and sympathy are often misinterpreted as weakness (p. 170).",
+        "The story of the eagle raised among chickens illustrates the need to realize one's true nature (p. 170).",
+        "Women must eliminate the thought that they are powerless (p. 171).",
+        "Freedom requires steady effort and self-preparation (p. 171)."
+      ]
+    },
+    {
+      "section_title": "Faith and Wisdom",
+      "book_pages": "p. 171",
+      "points": [
+        "Draupadī’s intense faith in Bhagavān Śrī Kṛṣṇa led to her rescue in the court (p. 171).",
+        "Vidura praised her as dharmārtha-kuśalā, skilled in Dharma and Artha (p. 171).",
+        "Her life serves as a guide for both men and women (p. 172).",
+        "A progressive society is defined by the safety and freedom of its women (p. 172)."
       ]
     }
   ],
-  "in_depth_explanation": "### Yājñasenī: A Woman Born from Sacrificial Fire — Point-by-Point Analysis\n\n#### 1. The Legal and Moral Cross-Examination in the Dyūta Sabhā\n- Draupadī challenges the Kuru elders with an unanswerable jurisprudence question: Did Yudhiṣṭhira lose himself first before staking her?\n- Her interrogation shatters the moral authority of Bhīṣma, Droṇa, and Dhṛtarāṣṭra, exposing legalistic hypocrisy in patriarchal power structures.\n"
+  "content_blocks": [
+    {
+      "type": "sloka_translation",
+      "sanskrit": "अहल्या द्रौपदी कुन्ती तारा मन्दोदरी तथा । पञ्च कन्याः स्मरेन्नित्यं महापातक नाशनम् ॥",
+      "english_translation": "Ahalya, Draupadī, Kuntī, Tārā and Maṇḍodarī. Invoking the memory of these five women every morning before dawn, protects one from great sins.",
+      "content": "p. 167"
+    },
+    {
+      "type": "key_concept",
+      "title": "Vipatti-dhairya",
+      "content": "The courage to remain steady and clear-headed during a crisis. Draupadī exemplified this by not falling into depression or holding grudges after traumatic events like abduction or public humiliation (p. 169)."
+    },
+    {
+      "type": "key_concept",
+      "title": "Pativratyam",
+      "content": "Chaste devotion to one's husband. Draupadī upheld this by following Nārada's rule of dedicating herself to one husband at a time, despite the complexity of her marriage (p. 168)."
+    },
+    {
+      "type": "key_concept",
+      "title": "Dharmārtha-kuśalā",
+      "content": "A term used by Vidura to describe Draupadī, meaning she is skilled in the ways of Dharma (righteousness) and Artha (material/worldly affairs) (p. 171)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Number of pañca-kanyās",
+      "value": "5"
+    },
+    {
+      "label": "Number of times Draupadī asked for a husband in her previous birth",
+      "value": "5"
+    },
+    {
+      "label": "Number of husbands",
+      "value": "5"
+    },
+    {
+      "label": "Key crises mentioned",
+      "value": "3 (Jayadratha, Kīcaka, Dice Game)"
+    },
+    {
+      "label": "Vidura's description of Draupadī",
+      "value": "dharmārtha-kuśalā dharmacāriṇī"
+    },
+    {
+      "label": "Amma's eagle metaphor",
+      "value": "Eagle raised among chickens"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Draupadī's Crises and Responses",
+      "headers": [
+        "Crisis",
+        "Response",
+        "Outcome"
+      ],
+      "rows": [
+        [
+          "Jayadratha Abduction",
+          "Warned him of husband's strength",
+          "Released/Saved"
+        ],
+        [
+          "Kīcaka Harassment",
+          "Escaped and persuaded Bhīma",
+          "Kīcaka killed"
+        ],
+        [
+          "Dice Game",
+          "Addressed court and prayed",
+          "Rescued by Kṛṣṇa"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Vipatti-dhairya (Courage in Crisis)",
+      "application": "Maintain composure and clarity during professional or personal setbacks instead of succumbing to dejection."
+    },
+    {
+      "principle": "Managerial Excellence",
+      "application": "Effective leadership requires knowing the details of one's operations and people, as Draupadī knew her servants."
+    },
+    {
+      "principle": "Work-Life Balance",
+      "application": "Integrate professional responsibilities with personal commitments without compromising either, as Draupadī did as Queen."
+    },
+    {
+      "principle": "Self-Empowerment",
+      "application": "Recognize one's inherent potential and discard limiting beliefs, as illustrated by the eagle metaphor."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Yājñasenī",
+      "definition": "Another name for Draupadī, born from the yajña fire.",
+      "context": "Chapter title (p. 166)."
+    },
+    {
+      "term": "Pañca-kanyā",
+      "definition": "The five women whose memory destroys sins.",
+      "context": "Verse on p. 167."
+    },
+    {
+      "term": "Prātaḥ smaraṇīya",
+      "definition": "One to be remembered in the morning.",
+      "context": "Used for Draupadī (p. 167)."
+    },
+    {
+      "term": "Pātivratyam",
+      "definition": "Chaste devotion to one's husband.",
+      "context": "Draupadī's conduct (p. 168)."
+    },
+    {
+      "term": "Niyoga",
+      "definition": "Destiny or divine will.",
+      "context": "Regarding her five husbands (p. 168)."
+    },
+    {
+      "term": "Vipatti-dhairya",
+      "definition": "Courage in crisis.",
+      "context": "Essential life skill (p. 169)."
+    },
+    {
+      "term": "Dharmārtha-kuśalā",
+      "definition": "Skilled in Dharma and Artha.",
+      "context": "Vidura's praise (p. 171)."
+    },
+    {
+      "term": "Veṣya",
+      "definition": "Courtesan.",
+      "context": "Insult used by Karṇa (p. 168)."
+    },
+    {
+      "term": "Parameśvara",
+      "definition": "Lord Śiva.",
+      "context": "The deity she prayed to for a boon (p. 168)."
+    },
+    {
+      "term": "Dharmacāriṇī",
+      "definition": "One who follows the path of Dharma.",
+      "context": "Vidura's praise (p. 171)."
+    }
+  ],
+  "exam_practice": [
+    {
+      "question": "Who are the pañca-kanyās and why is it important to remember them?",
+      "answer": "They are Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī. Remembering them every morning before dawn is said to protect one from great sins (p. 167)."
+    },
+    {
+      "question": "How did Draupadī demonstrate managerial capability in the Āraṇya Parva?",
+      "answer": "She managed thousands of servants, knowing their names and work, and maintained detailed knowledge of the king's revenue and expenditure (p. 167)."
+    },
+    {
+      "question": "How does the book refute the accusation that Draupadī was a 'veṣya'?",
+      "answer": "It explains that she followed Nārada's rule of living with one husband at a time, her marriage was a divine destiny (niyoga) from a boon, and she remained loyal to the Pāṇḍavas (p. 168)."
+    },
+    {
+      "question": "What is the moral of Amma's eagle story?",
+      "answer": "It teaches that women have the potential to soar like eagles but must first eliminate the limiting belief that they are powerless (p. 171)."
+    },
+    {
+      "question": "What does Vidura mean by calling Draupadī 'dharmārtha-kuśalā'?",
+      "answer": "He means she is skilled in the ways of both Dharma (righteousness) and Artha (material affairs) and consistently follows the path of Dharma (p. 171)."
+    }
+  ],
+  "flashcards": [
+    {
+      "concept": "Pañca-kanyā",
+      "question": "Name the five women in the pañca-kanyā verse.",
+      "answer": "Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī (p. 167)."
+    },
+    {
+      "concept": "Vipatti-dhairya",
+      "question": "What does vipatti-dhairya mean?",
+      "answer": "Courage in crisis (p. 169)."
+    },
+    {
+      "concept": "Draupadī's Managerial Skill",
+      "question": "How did Draupadī manage the Pāṇḍavas' household?",
+      "answer": "She managed thousands of servants and knew the king's revenue and expenditure (p. 167)."
+    },
+    {
+      "concept": "Nārada's Rule",
+      "question": "What rule did Nārada give for Draupadī's marriage?",
+      "answer": "She should live with one husband at a time (p. 167)."
+    },
+    {
+      "concept": "Amma's Eagle",
+      "question": "What is the moral of the eagle and chicken story?",
+      "answer": "Realize your true potential and discard the thought that you are powerless (p. 171)."
+    },
+    {
+      "concept": "Vidura's Praise",
+      "question": "What did Vidura call Draupadī?",
+      "answer": "Dharmārtha-kuśalā dharmacāriṇī (p. 171)."
+    },
+    {
+      "concept": "Karṇa's Insult",
+      "question": "What did Karṇa call Draupadī?",
+      "answer": "A veṣya (courtesan) (p. 168)."
+    },
+    {
+      "concept": "Draupadī's Boon",
+      "question": "How did Draupadī get five husbands?",
+      "answer": "She asked for a husband with all qualities five times in a previous birth (p. 168)."
+    },
+    {
+      "concept": "Kīcaka's End",
+      "question": "Who killed Kīcaka?",
+      "answer": "Bhīma, at Draupadī's urging (p. 170)."
+    },
+    {
+      "concept": "Progressive Society",
+      "question": "What defines a progressive society according to the chapter?",
+      "answer": "A society where women are safe, free, and flourishing (p. 172)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Ch 13: Yājñasenī\"]\n  N2[\"Women's Potential\"]\n  N3[\"Self-Confidence\"]\n  N4[\"Pañca-kanyā Verse\"]\n  N5[\"Managerial Skills\"]\n  N6[\"Servant Management\"]\n  N7[\"Revenue Knowledge\"]\n  N8[\"Pativratyam\"]\n  N9[\"Nārada's Rule\"]\n  N10[\"Divine Boon\"]\n  N11[\"Vipatti-dhairya\"]\n  N12[\"Jayadratha\"]\n  N13[\"Kīcaka\"]\n  N14[\"Dice Game\"]\n  N15[\"Amma's Teachings\"]\n  N16[\"Eagle Metaphor\"]\n  N17[\"Faith and Wisdom\"]\n  N18[\"Dharmārtha-kuśalā\"]\n  N1 --> N2\n  N2 --> N3\n  N2 --> N4\n  N1 --> N5\n  N5 --> N6\n  N5 --> N7\n  N1 --> N8\n  N8 --> N9\n  N8 --> N10\n  N1 --> N11\n  N11 --> N12\n  N11 --> N13\n  N11 --> N14\n  N1 --> N15\n  N15 --> N16\n  N1 --> N17\n  N17 --> N18",
+  "source_pages": [
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172
+  ]
 }

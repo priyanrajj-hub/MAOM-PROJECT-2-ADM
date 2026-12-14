@@ -1,94 +1,308 @@
 {
   "chapter": 3,
-  "theme": "The Dice Game",
-  "abstract": "Chapter 3 of the Mahabharata unveils The Dice Game — a moment that tests the moral, spiritual, and philosophical limits of its characters. Through vivid narrative and timeless wisdom, this chapter reveals the stakes of dharmic living.",
+  "theme": "Mahābhārata: What's and What Nots",
+  "domain": "Dharma & Ethics",
+  "book_page_range": "pp. 35–39",
+  "isMock": false,
+  "grounded": true,
+  "estimated_read_minutes": 15,
+  "abstract": "This chapter defines the Mahābhārata as an Itihāsa that serves as the fifth Veda, translating abstract Vedic truths into practical life technology. It explores the nature of truth, the hierarchy of Vedic statements, and the essence of Dharma as Niṣkāma Karma.",
+  "summary": "The Mahābhārata is introduced as an Itihāsa, a narrative of universal truths experienced by Ṛṣis (mantra-draṣṭās) and compiled by Kṛṣṇa Dvaipāyana, known as Veda Vyāsa (p. 35). The chapter distinguishes between three types of Vedic statements: Praśasti Vākyas (decorative statements of fame/infamy), Vidhi Vākyas (context-dependent dos and don'ts), and Jñāna Vākyas (immutable statements of truth) (pp. 36–37). \n\nVyāsa positions the Mahābhārata as the 'fifth Veda' because it acts as a technology for those who are eligible for mokṣa but lack the competence for the rigorous training required by traditional Vedic study (pp. 37–38). By illustrating Dharma through multifaceted life experiences, the text makes lofty ideas accessible. The essence of this Dharma is identified as Niṣkāma Karma—performing actions without karmic attachment while controlling the senses and mind—which is the central theme of every anecdote in the epic (pp. 38–39).",
   "objectives": [
-    "Understand the key events and their moral significance in The Dice Game.",
-    "Analyse the choices made by Yudhishthira and their consequences.",
-    "Connect the chapter's philosophical teachings to the Bhagavad Gita's framework.",
-    "Identify the central dharmic dilemma and its resolution."
+    "Understand the definition and purpose of an Itihāsa.",
+    "Differentiate between Praśasti, Vidhi, and Jñāna Vākyas.",
+    "Explain the relationship between Vedas, Brahma Sūtra, and the Bhagavadgītā.",
+    "Distinguish between eligibility and competence regarding Vedic study and mokṣa.",
+    "Define Niṣkāma Karma and its role as the essence of Dharma."
   ],
   "highlights": [
-    "Ṛṣis are mantra-draṣṭās who experienced truth in meditation rather than inventing aphorisms.",
-    "Saṃhitā statements are categorized as Praśasti Vākyas because praise and blame reflect personal bias and affect veracity.",
-    "Vedas are sourcebooks, Brahma Sūtra is the text, and the Bhagavadgītā is the operational technology of Vedānta.",
-    "While all beings are eligible for mokṣa, not all possess the competence for rigorous Vedic vratas.",
-    "Niṣkāma Karma is not isolated to the Bhagavadgītā but forms the operational core of every anecdote across the Mahābhārata."
+    "Ṛṣis are mantra-draṣṭās, meaning those who have experienced the truth (p. 35).",
+    "Kṛṣṇa Dvaipāyana is known as Veda Vyāsa because he edited the Vedas (p. 35).",
+    "Praśasti Vākyas are based on likes and dislikes and lack the veracity of truth (p. 36).",
+    "Vidhi Vākyas are context-dependent dos and don'ts (p. 36).",
+    "Jñāna Vākyas are like equations; their meaning remains constant regardless of word order (p. 37).",
+    "The Bhagavadgītā is the technology that enacts Vedic lessons in real-life circumstances (p. 37).",
+    "All beings are eligible for mokṣa, but not all are competent for rigorous Vedic study (p. 37).",
+    "Heaven is not a permanent destination in Indian thought (p. 38).",
+    "Niṣkāma Karma is the essence of Dharma and the central topic of every Mahābhārata anecdote (p. 38).",
+    "Inaction is logically inconceivable because the human body is dynamic (p. 39)."
   ],
   "characters": [
     {
-      "name": "Yudhishthira",
-      "role": "Righteous king undone by dharmic confusion"
+      "name": "Veda Vyāsa (Kṛṣṇa Dvaipāyana)",
+      "role": "The editor of the Vedas and the author of the Mahābhārata, who classified Vedic knowledge and created the fifth Veda."
     },
     {
-      "name": "Draupadi",
-      "role": "Victim of injustice; her question changes everything"
+      "name": "Ṛṣis",
+      "role": "Mantra-draṣṭās who experienced universal truths through meditation and verbalized them."
+    }
+  ],
+  "point_by_point_explanation": [
+    {
+      "section_title": "The Nature of Itihāsa and Ṛṣis",
+      "book_pages": "p. 35",
+      "points": [
+        "An Itihāsa conveys universal truth through stories of humans and non-humans (p. 35).",
+        "The Mahābhārata aims to narrate eternal truths about human nature (p. 35).",
+        "Ṛṣis are called mantra-draṣṭā, meaning those who have experienced the truth (p. 35).",
+        "They are not creators of aphorisms but verbalize their meditative experiences (p. 35).",
+        "Kṛṣṇa Dvaipāyana compiled and edited these truths, earning the title Veda Vyāsa (p. 35)."
+      ]
     },
     {
-      "name": "Shakuni",
-      "role": "Engineer of the loaded dice and moral destruction"
+      "section_title": "Three Types of Vedic Statements",
+      "book_pages": "pp. 36–37",
+      "points": [
+        "Praśasti Vākya: Decorative statements of fame or infamy based on personal likes/dislikes (p. 36).",
+        "Vidhi Vākya: Context-dependent dos and don'ts that vary by situation (p. 36).",
+        "Jñāna Vākya: Statements of truth that function like mathematical equations (p. 37).",
+        "Truth statements are order-independent, such as 'Aham Brahmāsmi' or 'Brahma aham asmi' (p. 37).",
+        "Saṃhitā statements are classified as Praśasti Vākyas, not statements of truth (p. 36)."
+      ]
+    },
+    {
+      "section_title": "The Hierarchy of Knowledge",
+      "book_pages": "p. 37",
+      "points": [
+        "Vedas and Upaniṣads serve as the sourcebooks (p. 37).",
+        "Brahma Sūtra is the systematic text of the Vedānta system (p. 37).",
+        "The Bhagavadgītā acts as the technology to apply Vedic lessons (p. 37).",
+        "Mahābhārata contains this technology, justifying its status as the fifth Veda (p. 37)."
+      ]
+    },
+    {
+      "section_title": "Eligibility vs. Competence",
+      "book_pages": "pp. 37–38",
+      "points": [
+        "Eligibility is the right to attain a goal; competence is the ability to perform the required tasks (p. 37).",
+        "All beings are eligible for mokṣa, but heaven is not a permanent destination (p. 38).",
+        "Vedic study requires rigorous vratas and training that many humans cannot sustain (p. 38).",
+        "Mahābhārata makes these lofty ideas accessible to those who are eligible but incompetent (p. 38)."
+      ]
+    },
+    {
+      "section_title": "The Essence of Dharma: Niṣkāma Karma",
+      "book_pages": "pp. 38–39",
+      "points": [
+        "Niṣkāma Karma is the performance of action without karmic attachment (p. 38).",
+        "It involves serving others while controlling the sense organs and mind (p. 39).",
+        "It is a universal principle, not confined solely to the Bhagavadgītā (p. 39).",
+        "Inaction is inconceivable because the human body is inherently dynamic (p. 39).",
+        "One must take responsibility for actions and avoid blaming external forces (p. 39)."
+      ]
     }
   ],
   "content_blocks": [
     {
-      "type": "paragraph",
-      "content": "The narrative of Chapter 3 — The Dice Game — begins with a pivotal moment that ripples through the entire epic. The characters involved are not merely actors in a tale; they are archetypes of the universal human condition, each embodying a fragment of cosmic truth."
-    },
-    {
       "type": "sloka_translation",
-      "sanskrit": "अधर्मेणैधते तावत् ततो भद्राणि पश्यति",
-      "english_translation": "Unrighteousness may flourish for a time; but good ultimately prevails.",
-      "content": "This verse from Chapter 3 captures the essential teaching embedded in The Dice Game. Meditate on it as you study the events that follow."
+      "sanskrit": "Ahaṃ Brahma asmi",
+      "english_translation": "I am Brahman",
+      "content": "Example of a Jñāna Vākya where word order does not change the meaning (p. 37)."
     },
     {
       "type": "key_concept",
-      "content": "The central dharmic dilemma of Chapter 3: Yudhishthira must choose between personal desire and universal duty. This choice — repeated throughout the Mahabharata — is the heartbeat of the epic's moral philosophy."
-    },
-    {
-      "type": "paragraph",
-      "content": "By the end of The Dice Game, the reader understands that the Mahabharata is not a story about war. It is a story about the war within — the battle between ego and truth, between attachment and liberation, between what we desire and what is right."
+      "title": "Mantra-draṣṭā",
+      "content": "A term for Ṛṣis who have directly experienced universal truths through meditation, rather than creating them (p. 35)."
     },
     {
       "type": "key_concept",
-      "content": "Remember: the Mahabharata teaches that every action (karma) creates its ripple in time. What Yudhishthira does in Chapter 3 echoes across every subsequent chapter of the epic."
+      "title": "Niṣkāma Karma",
+      "content": "The essence of Dharma: performing actions without karmic attachment, serving others while maintaining control over the mind and senses (p. 38)."
+    }
+  ],
+  "key_facts": [
+    {
+      "label": "Vedic texts per Veda",
+      "value": "4 (Saṃhitā, Āraṇyaka, Brāhmaṇa, Upaniṣad)"
+    },
+    {
+      "label": "Types of Vedic statements",
+      "value": "3 (Praśasti, Vidhi, Jñāna)"
+    },
+    {
+      "label": "Status of Heaven",
+      "value": "Impermanent; not the final destination"
+    },
+    {
+      "label": "Meaning of Itihāsa",
+      "value": "Universal truth conveyed through stories"
+    },
+    {
+      "label": "Editor of Vedas",
+      "value": "Kṛṣṇa Dvaipāyana (Veda Vyāsa)"
+    },
+    {
+      "label": "Core theme of Mahābhārata",
+      "value": "Niṣkāma Karma"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Vedic Statement Types",
+      "headers": [
+        "Type",
+        "Nature",
+        "Basis"
+      ],
+      "rows": [
+        [
+          "Praśasti Vākya",
+          "Decorative",
+          "Likes/Dislikes"
+        ],
+        [
+          "Vidhi Vākya",
+          "Dos and Don'ts",
+          "Context"
+        ],
+        [
+          "Jñāna Vākya",
+          "Truth",
+          "Equation-like"
+        ]
+      ]
+    }
+  ],
+  "adm_takeaways": [
+    {
+      "principle": "Niṣkāma Karma",
+      "application": "Perform professional duties selflessly, focusing on the benefit of all rather than personal gain."
+    },
+    {
+      "principle": "Responsibility",
+      "application": "Own your actions and reactions; do not blame external forces for outcomes."
+    },
+    {
+      "principle": "Contextual Decision Making",
+      "application": "Recognize that rules (Vidhi) are context-dependent and require discretion."
+    },
+    {
+      "principle": "Self-Control",
+      "application": "Maintain control over sense organs and the mind to ensure actions remain aligned with Dharma."
     }
   ],
   "glossary": [
     {
-      "term": "Dharma",
-      "definition": "Cosmic order, righteousness, and moral duty — the central axis around which the Mahabharata revolves.",
-      "context": "Tested relentlessly in Chapter 3: The Dice Game."
+      "term": "Itihāsa",
+      "definition": "A narrative conveying universal truth through stories of humans and non-humans.",
+      "context": "Used to describe the nature of the Mahābhārata (p. 35)."
     },
     {
-      "term": "Karma",
-      "definition": "The law of cause and effect — every action generates a consequence that must be lived through.",
-      "context": "The actions of Yudhishthira in this chapter create karma that shapes the epic's future."
+      "term": "Mantra-draṣṭā",
+      "definition": "One who has experienced the truth through meditation.",
+      "context": "Refers to the Ṛṣis who perceived Vedic truths (p. 35)."
     },
     {
-      "term": "Moksha",
-      "definition": "Liberation from the cycle of birth, death, and rebirth — the ultimate aim of all dharmic action.",
-      "context": "The distant horizon that every character is unknowingly moving toward."
+      "term": "Praśasti Vākya",
+      "definition": "Decorative statements of fame or infamy.",
+      "context": "Describes Saṃhitā statements based on likes and dislikes (p. 36)."
+    },
+    {
+      "term": "Vidhi Vākya",
+      "definition": "Statements concerning dos and don'ts.",
+      "context": "Variable statements found in Brāhmaṇas and Āraṇyakas (p. 36)."
+    },
+    {
+      "term": "Jñāna Vākya",
+      "definition": "Statements of truth that are order-independent.",
+      "context": "The core of the Upaniṣads (p. 37)."
+    },
+    {
+      "term": "Mokṣa",
+      "definition": "The ultimate purpose of every living being.",
+      "context": "The final goal in Indian thought, distinct from heaven (p. 38)."
+    },
+    {
+      "term": "Niṣkāma Karma",
+      "definition": "Performance of action without karmic attachment.",
+      "context": "The essence of Dharma and central theme of the Mahābhārata (p. 38)."
+    },
+    {
+      "term": "Manas",
+      "definition": "The mind.",
+      "context": "Must be controlled to perform Niṣkāma Karma (p. 39)."
     }
   ],
-  "summary": "Chapter 3 explores the epistemological and structural foundations of the Mahābhārata as an Itihāsa and the 'Fifth Veda'. It outlines how Ṛṣis acted as mantra-draṣṭās (seers who experienced universal truths in deep meditation) rather than authors, while Kṛṣṇa Dvaipāyana (Veda Vyāsa) systematically classified these insights into the fourfold Vedic corpus (Saṃhitā, Brāhmaṇa, Āraṇyaka, Upaniṣad). The Vedic statements are categorized into three types: Praśasti Vākyas (eulogistic or depreciative statements colored by personal bias), Vidhi Vākyas (context-dependent dos and don'ts), and Jñāna Vākyas (immutable statements of truth that function like mathematical equations). The chapter introduces the functional hierarchy of philosophical literature: the Vedas/Upaniṣads serve as the sourcebook, the Brahma Sūtra organizes them into systematic text, and the Bhagavadgītā/Mahābhārata acts as the practical 'technology' of living. Vyāsa composed the Mahābhārata to bridge the gap between universal eligibility for liberation (mokṣa) and the rare competence required for Vedic ascetic disciplines. Finally, it demonstrates that Niṣkāma Karma (desireless, selfless action with mastery over senses and mind) is the operational core of Dharma pulsating through every anecdote of the epic, asserting that dynamic embodiment makes inaction impossible and personal accountability mandatory.",
-  "in_depth_explanation": "### Mahābhārata What's and Whatnots: Hermeneutic Pitfalls — Point-by-Point Analysis\n\n#### 1. Avoiding Decontextualized Modern Moral Imperialism\n- Judging Bronze-age Vedic civilization strictly through 21st-century secular lenses distorts the epic's core messages.\n- Every character's actions must be analyzed within their Svadharma (individual duty), Kuladharma (lineage duty), and Āpaddharma (emergency ethics).\n- Premature judgment without historical and spiritual empathy prevents deep cognitive transformation.\n\n#### 2. Narrative Polyphony vs. Single Author Dogma\n- The epic refuses to offer single-line simplistic maxims; instead, it juxtaposes opposing philosophical debates in open council.\n- Yudhiṣṭhira's pacificism is challenged by Draupadī's kṣatriya pragmatism and Bhīma's muscular realism.\n- Leadership lesson: True wisdom emerges from cognitive synthesis of opposing viewpoints rather than ideological echo chambers.\n",
-  "mindmap_chart": "graph TD\n  A[Universal Truth in Itihāsa] --> B[Mantra-draṣṭās: Ṛṣis]\n  B --> C[Veda Vyāsa: Classification]\n  C --> D[Four Vedic Divisions]\n  D --> E1[Praśasti Vākyas: Eulogy/Blame]\n  D --> E2[Vidhi Vākyas: Contextual Injunctions]\n  D --> E3[Jñāna Vākyas: Invariant Truths]\n  E3 --> F[Hierarchy of Vedānta]\n  F --> G1[Sourcebook: Vedas & Upaniṣads]\n  F --> G2[Systematic Text: Brahma Sūtra]\n  F --> G3[Technology: Bhagavadgītā & Mahābhārata]\n  G3 --> H[The Fifth Veda]\n  H --> I1[Eligibility vs. Competence]\n  H --> I2[Heaven Impermanent vs. Mokṣa Permanent]\n  H --> I3[Niṣkāma Karma: Dynamic Essence of Dharma]",
-  "point_by_point_explanation": [
+  "exam_practice": [
     {
-      "section_title": "1. Avoiding Decontextualized Modern Moral Imperialism",
-      "points": [
-        "Judging Bronze-age Vedic civilization strictly through 21st-century secular lenses distorts the epic's core messages.",
-        "Every character's actions must be analyzed within their Svadharma (individual duty), Kuladharma (lineage duty), and Āpaddharma (emergency ethics).",
-        "Premature judgment without historical and spiritual empathy prevents deep cognitive transformation."
-      ]
+      "question": "Why is the Mahābhārata called the fifth Veda?",
+      "answer": "It acts as a technology for those who are eligible for mokṣa but lack the competence for rigorous Vedic study, illustrating Dharma through life experiences (p. 37)."
     },
     {
-      "section_title": "2. Narrative Polyphony vs. Single Author Dogma",
-      "points": [
-        "The epic refuses to offer single-line simplistic maxims; instead, it juxtaposes opposing philosophical debates in open council.",
-        "Yudhiṣṭhira's pacificism is challenged by Draupadī's kṣatriya pragmatism and Bhīma's muscular realism.",
-        "Leadership lesson: True wisdom emerges from cognitive synthesis of opposing viewpoints rather than ideological echo chambers."
-      ]
+      "question": "What is the difference between eligibility and competence in Vedic study?",
+      "answer": "Eligibility is the right to attain mokṣa, which all beings possess; competence is the ability to follow the rigorous training and vratas required for Vedic study (p. 37)."
+    },
+    {
+      "question": "Why are Saṃhitā statements not considered statements of truth?",
+      "answer": "They are Praśasti Vākyas, which narrate fame or infamy based on personal likes and dislikes, thus lacking the veracity of objective truth (p. 36)."
+    },
+    {
+      "question": "How does the Mahābhārata define the essence of Dharma?",
+      "answer": "The essence is Niṣkāma Karma, which is performing actions without karmic attachment while serving others and controlling the senses and mind (p. 38)."
+    },
+    {
+      "question": "Why is inaction considered inconceivable?",
+      "answer": "The human body is dynamic; it must engage in action and reaction, making total inactivity impossible (p. 39)."
     }
+  ],
+  "flashcards": [
+    {
+      "concept": "Itihāsa",
+      "question": "What is an Itihāsa?",
+      "answer": "A narrative conveying universal truth through stories of humans and non-humans (p. 35)."
+    },
+    {
+      "concept": "Mantra-draṣṭā",
+      "question": "Who are the mantra-draṣṭās?",
+      "answer": "Ṛṣis who experienced truths in meditation (p. 35)."
+    },
+    {
+      "concept": "Praśasti Vākya",
+      "question": "What is a Praśasti Vākya?",
+      "answer": "A decorative statement of fame or infamy based on likes and dislikes (p. 36)."
+    },
+    {
+      "concept": "Jñāna Vākya",
+      "question": "What is a Jñāna Vākya?",
+      "answer": "An order-independent statement of truth, like an equation (p. 37)."
+    },
+    {
+      "concept": "Fifth Veda",
+      "question": "Why is Mahābhārata the fifth Veda?",
+      "answer": "It provides the technology of Vedānta for those who are eligible but not competent for Vedic study (p. 37)."
+    },
+    {
+      "concept": "Mokṣa",
+      "question": "Is heaven the final destination in Indian thought?",
+      "answer": "No, it is impermanent; mokṣa is the ultimate purpose (p. 38)."
+    },
+    {
+      "concept": "Niṣkāma Karma",
+      "question": "What is Niṣkāma Karma?",
+      "answer": "Performing action without karmic attachment (p. 38)."
+    },
+    {
+      "concept": "Inaction",
+      "question": "Is inaction possible?",
+      "answer": "No, because the human body is dynamic and must act (p. 39)."
+    },
+    {
+      "concept": "Veda Vyāsa",
+      "question": "Why is Kṛṣṇa Dvaipāyana called Veda Vyāsa?",
+      "answer": "Because he compiled, classified, and edited the Vedas (p. 35)."
+    },
+    {
+      "concept": "Bhagavadgītā",
+      "question": "What is the role of the Bhagavadgītā?",
+      "answer": "It is the technology that applies Vedic lessons in real-life circumstances (p. 37)."
+    }
+  ],
+  "mindmap_chart": "flowchart TD\n  N1[\"Mahābhārata: What's and What Nots\"]\n  N2[\"Itihāsa and Truth\"]\n  N3[\"Ṛṣis as Mantra-draṣṭā\"]\n  N4[\"Veda Vyāsa as Editor\"]\n  N5[\"Vedic Statements\"]\n  N6[\"Praśasti Vākya\"]\n  N7[\"Vidhi Vākya\"]\n  N8[\"Jñāna Vākya\"]\n  N9[\"Hierarchy of Knowledge\"]\n  N10[\"Vedas and Upaniṣads as Source\"]\n  N11[\"Brahma Sūtra as Text\"]\n  N12[\"Gītā as Technology\"]\n  N13[\"Eligibility vs Competence\"]\n  N14[\"Niṣkāma Karma as Essence of Dharma\"]\n  N1 --> N2\n  N2 --> N3\n  N2 --> N4\n  N1 --> N5\n  N5 --> N6\n  N5 --> N7\n  N5 --> N8\n  N1 --> N9\n  N9 --> N10\n  N9 --> N11\n  N9 --> N12\n  N1 --> N13\n  N1 --> N14",
+  "source_pages": [
+    35,
+    36,
+    37,
+    38,
+    39
   ]
 }

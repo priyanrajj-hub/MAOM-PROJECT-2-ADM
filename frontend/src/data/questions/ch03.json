@@ -1,643 +1,579 @@
 {
   "chapter": 3,
+  "theme": "Mahābhārata: What's and What Nots",
+  "domain": "Dharma & Ethics",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q3d1n0",
+      "id": "ch03-q01",
       "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "stem": "In Chapter 3 (The Dice Game): how does Yoga shape the choices of the characters?",
+      "section": "What an Itihāsa conveys",
+      "book_page": 35,
+      "source_quote": "An Itihāsa is an effort to convey the universal truth as stories related to humans and non-humans.",
+      "stem": "According to the text, what is the primary purpose of an Itihāsa?",
       "options": [
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry",
-        "It reveals that ego is the root of all suffering"
+        "To list the lineage of the Vedic sages",
+        "To provide a manual for ritualistic worship",
+        "To convey universal truth through stories",
+        "To record historical dates of ancient kings"
       ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 3, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
+      "answer": "To convey universal truth through stories",
+      "explanation": "The text explicitly defines Itihāsa as an effort to convey universal truth as stories related to humans and non-humans (p. 35). The other options are not mentioned as the primary purpose of an Itihāsa in the provided text.",
+      "verified": true
     },
     {
-      "id": "q3d1n1",
+      "id": "ch03-q02",
       "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "stem": "In Chapter 3 (The Dice Game): how does Brahman shape the choices of the characters?",
+      "section": "What is the essence of Dharma?",
+      "book_page": 38,
+      "source_quote": "Vyāsa says that the essence of Dharma is Niṣkāma Karma which is the central topic explained in every anecdote of Mahābhārata.",
+      "stem": "What does Vyāsa identify as the essence of Dharma?",
       "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry"
+        "Niṣkāma Karma",
+        "The performance of rigorous vratas",
+        "The study of the four Vedas",
+        "The attainment of heaven"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 3, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
+      "answer": "Niṣkāma Karma",
+      "explanation": "The text explicitly states that Vyāsa identifies Niṣkāma Karma as the essence of Dharma (p. 38).",
+      "verified": true
     },
     {
-      "id": "q3d1n2",
+      "id": "ch03-q03",
       "chapter": 3,
-      "difficulty": 1,
-      "stem": "In Chapter 3 (The Dice Game): how does Atman shape the choices of the characters?",
-      "options": [
-        "It argues that fate alone determines destiny",
-        "It promotes hedonism as the highest pursuit",
-        "It dismisses the value of moral inquiry",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 3, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d2n0",
-      "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "stem": "In Chapter 3 (The Dice Game): how does Yoga shape the choices of the characters?",
+      "section": "What an Itihāsa conveys",
+      "book_page": 35,
+      "source_quote": "The Ṛṣis are often called ‘Mantra dṛṣṭākkal’. ‘Dṛṣṭākkal’ means one who has experienced it.",
+      "stem": "What is the literal meaning of the term 'Dṛṣṭākkal' as used in the context of Ṛṣis?",
       "options": [
-        "It has no meaningful impact on the characters",
-        "It inspires detachment from outcome while embracing duty",
-        "It creates stronger bonds of ego and pride",
-        "It leads to the accumulation of material wealth"
+        "One who has experienced it",
+        "One who has taught the students",
+        "One who has written the Vedas",
+        "One who has memorized the aphorisms"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 3, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
+      "answer": "One who has experienced it",
+      "explanation": "The text clarifies that Ṛṣis are called 'Mantra dṛṣṭākkal', and explicitly defines 'Dṛṣṭākkal' as 'one who has experienced it' (p. 35). The other options misinterpret the role of the Ṛṣis as creators or teachers rather than experiencers.",
+      "verified": true
     },
     {
-      "id": "q3d2n1",
+      "id": "ch03-q04",
       "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "stem": "In Chapter 3 (The Dice Game): how does Brahman shape the choices of the characters?",
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "The decorative statements that narrate the fame or infamy of a deity, an incident, a person, or an experience are called Praśasti Vākya.",
+      "stem": "Which term describes decorative statements that narrate the fame or infamy of a person or incident?",
       "options": [
-        "It has no meaningful impact on the characters",
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride",
-        "It demands selfless action rooted in righteousness"
+        "Jñāna Vākya",
+        "Praśasti Vākya",
+        "Vidhi Vākya",
+        "Brahma Sūtra"
       ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 3, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
+      "answer": "Praśasti Vākya",
+      "explanation": "The text defines Praśasti Vākya as decorative statements narrating fame or infamy (p. 36). Jñāna Vākya refers to truth statements, and Vidhi Vākya refers to dos and don'ts.",
+      "verified": true
     },
     {
-      "id": "q3d2n2",
+      "id": "ch03-q05",
       "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "stem": "In Chapter 3 (The Dice Game): how does Atman shape the choices of the characters?",
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "Mahābhārata is a text that contains the technology of the Vedānta system. That’s why Vyāsa called Mahābhārata the fifth Veda.",
+      "stem": "Why is the Mahābhārata referred to as the 'fifth Veda'?",
       "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It leads to the accumulation of material wealth",
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride"
+        "Because it was written by five different sages",
+        "Because it is longer than the other four Vedas",
+        "Because it has five distinct sections of truth",
+        "Because it contains the technology of the Vedānta system"
       ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 3, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
+      "answer": "Because it contains the technology of the Vedānta system",
+      "explanation": "The text states that Mahābhārata is called the fifth Veda because it contains the technology of the Vedānta system (p. 37).",
+      "verified": true
     },
     {
-      "id": "q3d3n0",
+      "id": "ch03-q06",
       "chapter": 3,
-      "difficulty": 3,
-      "stem": "In Chapter 3 (The Dice Game): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It demands selfless action rooted in righteousness",
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 3, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d3n1",
-      "chapter": 3,
-      "difficulty": 3,
-      "stem": "In Chapter 3 (The Dice Game): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It reinforces caste hierarchy above all",
-        "It results in isolation and abandonment",
-        "It justifies selfish ambition and power-seeking"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 3, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d3n2",
-      "chapter": 3,
-      "difficulty": 3,
-      "stem": "In Chapter 3 (The Dice Game): how does Atman shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 3, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d4n0",
-      "chapter": 3,
-      "difficulty": 4,
-      "stem": "In Chapter 3 (The Dice Game): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It denies the importance of action",
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes",
-        "It guides the soul toward liberation through conscious choice"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 3, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d4n1",
-      "chapter": 3,
-      "difficulty": 4,
-      "stem": "In Chapter 3 (The Dice Game): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It promotes revenge and retaliation",
-        "It denies the importance of action",
-        "It transforms personal grief into universal understanding",
-        "It encourages attachment to outcomes"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 3, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d4n2",
-      "chapter": 3,
-      "difficulty": 4,
-      "stem": "In Chapter 3 (The Dice Game): how does Atman shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It promotes revenge and retaliation",
-        "It denies the importance of action",
-        "It reveals that ego is the root of all suffering"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 3, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d5n0",
-      "chapter": 3,
-      "difficulty": 5,
-      "stem": "In Chapter 3 (The Dice Game): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It strengthens blind loyalty to rulers",
-        "It transforms personal grief into universal understanding",
-        "It causes paralysis through overthinking",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 3, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d5n1",
-      "chapter": 3,
-      "difficulty": 5,
-      "stem": "In Chapter 3 (The Dice Game): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It strengthens blind loyalty to rulers",
-        "It reveals that ego is the root of all suffering",
-        "It causes paralysis through overthinking",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 3, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q3d5n2",
-      "chapter": 3,
-      "difficulty": 5,
-      "stem": "In Chapter 3 (The Dice Game): how does Atman shape the choices of the characters?",
-      "options": [
-        "It causes paralysis through overthinking",
-        "It inspires detachment from outcome while embracing duty",
-        "It advocates for withdrawal from all conflict",
-        "It strengthens blind loyalty to rulers"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 3, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Dice Game."
-    },
-    {
-      "id": "q-3-1-0-2ce9",
-      "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Samsara manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-3-1-1-4c37",
-      "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-3-1-2-0100",
-      "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-3-2-0-e656",
-      "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Prakriti manifest?",
+      "section": "What is the essence of Dharma?",
+      "book_page": 38,
+      "source_quote": "A person's act of serving others by controlling his sense organs and mind is called Niṣkāma Karma.",
+      "stem": "How does the text define Niṣkāma Karma?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Serving others by controlling sense organs and mind",
+        "Performing actions without any desire for results",
+        "Strictly following the dos and don'ts of the Vedas",
+        "Avoiding all actions to remain in a state of inactivity"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Serving others by controlling sense organs and mind",
+      "explanation": "The text defines Niṣkāma Karma as a person's act of serving others by controlling his sense organs and mind (p. 38).",
+      "verified": true
     },
     {
-      "id": "q-3-2-1-cffa",
+      "id": "ch03-q07",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Dharma manifest?",
+      "section": "What an Itihāsa conveys",
+      "book_page": 35,
+      "source_quote": "All the aphorisms expressed by the great Ṛṣis based on their experiences have been combined, classified, and edited by the great sage named Kṛṣṇa Dvaipāyana.",
+      "stem": "Who is the sage responsible for editing the Vedas?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The authors of the Upaniṣads",
+        "The Mantra dṛṣṭākkal",
+        "The authors of the Brahma Sūtra",
+        "Veda Vyāsa (Kṛṣṇa Dvaipāyana)"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Veda Vyāsa (Kṛṣṇa Dvaipāyana)",
+      "explanation": "The text identifies Kṛṣṇa Dvaipāyana as the one who combined, classified, and edited the Vedas, earning him the name Veda Vyāsa (p. 35).",
+      "verified": true
     },
     {
-      "id": "q-3-2-2-189b",
+      "id": "ch03-q08",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Yoga manifest?",
+      "section": "What an Itihāsa conveys",
+      "book_page": 35,
+      "source_quote": "The Ṛṣis are often called ‘Mantra dṛṣṭākkal’. ‘Dṛṣṭākkal’ means one who has experienced it.",
+      "stem": "What does the term 'Mantra dṛṣṭākkal' signify regarding the Ṛṣis?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "They are those who have experienced the truth",
+        "They are editors of the Vedas",
+        "They are those who perform rituals",
+        "They are creators of aphorisms"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "They are those who have experienced the truth",
+      "explanation": "The text clarifies that Ṛṣis are called 'Mantra dṛṣṭākkal', meaning those who have experienced the truth, and explicitly states they are not the creators of aphorisms (p. 35).",
+      "verified": true
     },
     {
-      "id": "q-3-3-0-0fac",
+      "id": "ch03-q09",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Prakriti manifest?",
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "Vidhi Vākyas are generally concerned with the dos and don'ts in a person's life.",
+      "stem": "Why are Vidhi Vākyas considered variable entities?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Because they are only found in the Upaniṣads",
+        "Because they are written in reverse syntactic order",
+        "Because they depend on individual contexts and situations",
+        "Because they are based on the likes and dislikes of the speaker"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Because they depend on individual contexts and situations",
+      "explanation": "The text states that Vidhi Vākyas are variable because deciding factors depend on the situation, and what is expected in one context may differ in another (p. 36). Likes and dislikes define Praśasti Vākyas, not Vidhi Vākyas.",
+      "verified": true
     },
     {
-      "id": "q-3-3-1-a797",
+      "id": "ch03-q10",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Dharma manifest?",
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 37,
+      "source_quote": "The syntactic order of the statements can't change in the structure or the meaning of the statements.",
+      "stem": "What characterizes a 'statement of truth' (Jñāna Vākya) in the Vedic system?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "It is context-dependent and variable",
+        "It is like an equation where word order does not change the meaning",
+        "It is a set of dos and don'ts for daily life",
+        "It is based on the fame or infamy of the subject"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "It is like an equation where word order does not change the meaning",
+      "explanation": "The text explains that a statement of truth is like an equation where the meaning remains unchanged regardless of the word order (p. 37). The other options describe Praśasti or Vidhi Vākyas.",
+      "verified": true
     },
     {
-      "id": "q-3-3-2-d443",
+      "id": "ch03-q11",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Jnana manifest?",
+      "section": "Eligibility vs competence",
+      "book_page": 37,
+      "source_quote": "For instance, those who pass a degree course are eligible to become civil servants. But they are not all competent to become civil servants.",
+      "stem": "What is the distinction between 'eligibility' and 'competence' as explained in the text?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Eligibility is a formal qualification, while competence is the actual ability to perform",
+        "Eligibility is for Mokṣa, while competence is for heaven",
+        "Eligibility is the ability to learn, competence is the ability to perform",
+        "Eligibility is for humans, competence is for non-humans"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Eligibility is a formal qualification, while competence is the actual ability to perform",
+      "explanation": "The text uses the civil servant analogy to show that while many may be eligible (like passing a degree), not all are competent to perform the role (p. 37).",
+      "verified": true
     },
     {
-      "id": "q-3-4-0-0316",
+      "id": "ch03-q12",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "The human body is dynamic. Anything dynamic must undertake some action as well as undergo some reactions. So, inaction or inactivity is logically an inconceivable term.",
+      "stem": "Why does the text argue that total inaction is impossible?",
+      "options": [
+        "Because the human body is dynamic and must undertake actions",
+        "Because external forces compel us to act",
+        "Because we must always serve others to reach Mokṣa",
+        "Because the Vedas command us to act"
+      ],
+      "answer": "Because the human body is dynamic and must undertake actions",
+      "explanation": "The text explains that because the human body is dynamic, it must undertake actions and undergo reactions, making total inaction logically inconceivable (p. 39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q13",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "These two types of statements have been compiled in Brāhmaṇās and Āraṇyakās.",
+      "stem": "Which two types of Vedic statements are compiled in the Brāhmaṇas and Āraṇyakas?",
+      "options": [
+        "Praśasti Vākya and Jñāna Vākya",
+        "Jñāna Vākya and Vidhi Vākya",
+        "Brahma Sūtra and Upaniṣads",
+        "Praśasti Vākya and Vidhi Vākya"
+      ],
+      "answer": "Praśasti Vākya and Vidhi Vākya",
+      "explanation": "The text explicitly states that Praśasti Vākya and Vidhi Vākya are the two types of statements compiled in the Brāhmaṇas and Āraṇyakas (p. 36).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q14",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 37,
+      "source_quote": "The syntactic order of the statements can't change in the structure or the meaning of the statements.",
+      "stem": "Which type of Vedic statement is characterized by being order-independent, similar to an equation?",
+      "options": [
+        "Saṃhitā Vākya",
+        "Jñāna Vākya",
+        "Praśasti Vākya",
+        "Vidhi Vākya"
+      ],
+      "answer": "Jñāna Vākya",
+      "explanation": "The text describes Jñāna Vākyas (statements of truth) as being like equations where the syntactic order does not change the meaning, such as 'Ahaṃ Brahma asmi' (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q15",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Bhakti manifest?",
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "Since it involves the components of fame and infamy, there must be an act of commission and omission based on the likes and dislikes of the concerned person.",
+      "stem": "Why does the text argue that Saṃhitā statements are not 'statements of truth'?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Because they are Praśasti Vākyas based on personal likes and dislikes",
+        "Because they are written in a language that is no longer understood",
+        "Because they are only meant for non-human beings",
+        "Because they are too short to contain truth"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Because they are Praśasti Vākyas based on personal likes and dislikes",
+      "explanation": "The text states that Saṃhitā statements are Praśasti Vākyas, which involve fame/infamy and are based on the likes and dislikes of the person, thus lacking the veracity of a statement of truth (p. 36).",
+      "verified": true
     },
     {
-      "id": "q-3-4-1-0d3b",
+      "id": "ch03-q16",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Bhakti manifest?",
+      "section": "Eligibility vs competence",
+      "book_page": 38,
+      "source_quote": "Unlike other religious notions, heaven is not the final destination in Indian thought. It is not a permanent destination.",
+      "stem": "According to the text, why is heaven not considered the final destination in Indian thought?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Because it is only for the gods",
+        "Because Mokṣa is only available to those who never go to heaven",
+        "Because it is an impermanent state and one may return to earth",
+        "Because heaven is a myth created by the Ṛṣis"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Because it is an impermanent state and one may return to earth",
+      "explanation": "The text explains that heaven is not a permanent destination, and once one's time is over, they may have to return to earth, making Mokṣa the true ultimate purpose (p. 38).",
+      "verified": true
     },
     {
-      "id": "q-3-4-2-0247",
+      "id": "ch03-q17",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Karma manifest?",
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "One must be responsible for their actions / dormancy and cannot blame any external force for its results.",
+      "stem": "According to the text, who is responsible for the results of one's actions?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The Ṛṣis who wrote the aphorisms",
+        "The external forces of the universe",
+        "The society in which one lives",
+        "The individual performing the action"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The individual performing the action",
+      "explanation": "The text emphasizes that one must be responsible for their actions or dormancy and cannot blame external forces (p. 39).",
+      "verified": true
     },
     {
-      "id": "q-3-5-0-ad92",
+      "id": "ch03-q18",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "Vedas or the Upaniṣads are the sourcebooks, Brahma Sūtra is the text and Bhagavadgītā is the technology",
+      "stem": "In the hierarchy of Vedic knowledge, what role does the Bhagavadgītā play?",
+      "options": [
+        "It is the sourcebook",
+        "It is the editor of the Vedas",
+        "It is the systematic text",
+        "It is the technology for enacting lessons"
+      ],
+      "answer": "It is the technology for enacting lessons",
+      "explanation": "The text explicitly categorizes the Bhagavadgītā as the 'technology' with which Vedic lessons are enacted, while the Vedas are sourcebooks and Brahma Sūtra is the text (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q19",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Eligibility vs competence",
+      "book_page": 38,
+      "source_quote": "Mahābhārata offers a distinctive means for them through the multifaceted life experiences illustrated in it.",
+      "stem": "How does the Mahābhārata assist those who are eligible for Mokṣa but lack the competence to study the Vedas?",
+      "options": [
+        "By providing simple rules for heaven",
+        "By forcing them to become Ṛṣis",
+        "By teaching them rigorous vratas",
+        "By illustrating multifaceted life experiences"
+      ],
+      "answer": "By illustrating multifaceted life experiences",
+      "explanation": "The text explains that for those who are eligible but incompetent to follow the rigorous Vedic training, the Mahābhārata offers a means through its multifaceted life experiences (p. 38).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q20",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "So, inaction or inactivity is logically an inconceivable term. The human body must inevitably be engaged in some activities.",
+      "stem": "Why does the text argue that inaction is inconceivable?",
+      "options": [
+        "Because it is a type of Praśasti Vākya",
+        "Because it prevents one from attaining heaven",
+        "Because the Vedas forbid it",
+        "Because the human body is dynamic and must act"
+      ],
+      "answer": "Because the human body is dynamic and must act",
+      "explanation": "The text argues that because the human body is dynamic, it must undertake actions and undergo reactions, making total inaction logically inconceivable (p. 39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q21",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Yoga manifest?",
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "the Upanisads are the sourcebooks, Brahma Siitra the text and Bhagavadgita is the technology",
+      "stem": "How does the text categorize the relationship between the Upaniṣads, Brahma Sūtra, and Bhagavadgītā?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Upaniṣads as technology, Brahma Sūtra as source, Gītā as text",
+        "Upaniṣads as text, Brahma Sūtra as technology, Gītā as source",
+        "Upaniṣads as sourcebooks, Brahma Sūtra as text, Gītā as technology",
+        "Upaniṣads as technology, Brahma Sūtra as text, Gītā as source"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Upaniṣads as sourcebooks, Brahma Sūtra as text, Gītā as technology",
+      "explanation": "The text explicitly defines the hierarchy: Upaniṣads are sourcebooks, Brahma Sūtra is the text, and Bhagavadgītā is the technology (p. 37).",
+      "verified": true
     },
     {
-      "id": "q-3-5-1-df6d",
+      "id": "ch03-q22",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Ahankara manifest?",
+      "section": "Eligibility vs competence",
+      "book_page": 38,
+      "source_quote": "Mahābhārata offers a distinctive means for them through the multifaceted life experiences illustrated in it.",
+      "stem": "How does the Mahābhārata serve those who are eligible for Mokṣa but incompetent to study the Vedas?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "By granting them automatic Mokṣa through reading",
+        "By illustrating Dharma through multifaceted life experiences",
+        "By teaching them the rigorous vratas of the Ṛṣis",
+        "By providing a simplified list of dos and don'ts"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "By illustrating Dharma through multifaceted life experiences",
+      "explanation": "The text states that for those who are eligible but incompetent, the Mahābhārata offers a means to Mokṣa by illustrating how Dharma operates through multifaceted life experiences (p. 38).",
+      "verified": true
     },
     {
-      "id": "q-3-5-2-ac59",
+      "id": "ch03-q23",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Dice Game, how does Samsara manifest?",
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "Niṣkāma Karma is widely misunderstood by the presumed intelligentsia as a confined term, discussed and elaborated only in the Bhagavadgītā.",
+      "stem": "What is the common misconception regarding Niṣkāma Karma mentioned in the text?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "That it is impossible to achieve in the modern world",
+        "That it is discussed and elaborated only in the Bhagavadgītā",
+        "That it is only for the Ṛṣis",
+        "That it is the same as Praśasti Vākya"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 3, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "That it is discussed and elaborated only in the Bhagavadgītā",
+      "explanation": "The text notes that the 'presumed intelligentsia' wrongly believe Niṣkāma Karma is confined only to the Bhagavadgītā, whereas it is actually found everywhere (p. 39).",
+      "verified": true
     },
     {
-      "id": "q-ch3-1",
+      "id": "ch03-q24",
       "chapter": 3,
-      "section": "1",
-      "concept_id": "mantra_drasta_definition",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "According to Chapter 3, why are the ancient Ṛṣis referred to as 'mantra-draṣṭās'?",
-      "stem_variants": [
-        "What is the precise meaning and role of a mantra-draṣṭā described in the text?"
-      ],
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "One must be responsible for their actions / dormancy and cannot blame any external force for its results.",
+      "stem": "According to the text, what is the individual's responsibility regarding their actions?",
       "options": [
-        "They authored and invented poetic philosophical meters.",
-        "They experienced universal truths directly in meditation and verbalized them.",
-        "They enforced religious laws across ancient kingdoms.",
-        "They memorized texts composed by Veda Vyāsa."
+        "They are not responsible for their actions",
+        "They must take responsibility for actions and dormancy",
+        "They should only act when told by a Ṛṣi",
+        "They can blame external forces for results"
       ],
-      "distractor_pool": [
-        "They authored and invented poetic philosophical meters.",
-        "They enforced religious laws across ancient kingdoms.",
-        "They memorized texts composed by Veda Vyāsa."
-      ],
-      "answer": "They experienced universal truths directly in meditation and verbalized them.",
-      "accepted_answers": [],
-      "explanation": "The text states that Ṛṣis are called mantra-draṣṭās because they are those who have directly experienced the truth in meditation; they did not invent the aphorisms, but merely verbalized what they witnessed.",
-      "page_ref": "35",
-      "source_quote": "These truths come from thousands of years of observation, study and analysis by Ṛṣis, who are called mantra-draṣṭās: those who have experienced the truth. They did not create the aphorisms; they verbalised what they experienced in meditation.",
-      "tags": [
-        "epistemology",
-        "mantra-drasta",
-        "vedic-tradition"
-      ],
-      "angle": "factual_definition"
+      "answer": "They must take responsibility for actions and dormancy",
+      "explanation": "The text emphasizes that one must take responsibility for their actions or dormancy and cannot blame external forces for the results (p. 39).",
+      "verified": true
     },
     {
-      "id": "q-ch3-2",
+      "id": "ch03-q25",
       "chapter": 3,
-      "section": "2",
-      "concept_id": "vedic_statements_classification",
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "The Vedic aphorisms are actualized in the Gītā in accordance with real-life circumstances.",
+      "stem": "What is the relationship between Vedic aphorisms and the Gītā?",
+      "options": [
+        "The Gītā ignores the aphorisms",
+        "The Gītā actualizes the aphorisms in real-life circumstances",
+        "The Gītā replaces the aphorisms with new rules",
+        "The Gītā creates the aphorisms"
+      ],
+      "answer": "The Gītā actualizes the aphorisms in real-life circumstances",
+      "explanation": "The text states that the Gītā serves as the technology that actualizes Vedic aphorisms in accordance with real-life circumstances (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q26",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "Which category of Vedic statements is characterized as having the invariance of a mathematical equation, where reversing the order of words leaves the meaning unaltered?",
-      "stem_variants": [
-        "Statements of truth like 'Aham Brahmāsmi' and 'tat tvam asi' belong to which classification?"
-      ],
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "The decorative statements that narrate the fame or infamy of a deity, an incident, a person, or an experience are called Praśasti Vākya.",
+      "stem": "What are 'Praśasti Vākyas' primarily concerned with?",
       "options": [
-        "Praśasti Vākyas",
-        "Vidhi Vākyas",
-        "Jñāna Vākyas",
-        "Saṃhitā Vākyas"
+        "Decorative statements of fame or infamy",
+        "Statements of absolute truth",
+        "Rules for daily conduct",
+        "Mathematical equations"
       ],
-      "distractor_pool": [
-        "Praśasti Vākyas",
-        "Vidhi Vākyas",
-        "Saṃhitā Vākyas"
-      ],
-      "answer": "Jñāna Vākyas",
-      "accepted_answers": [],
-      "explanation": "Jñāna Vākyas are statements of truth found predominantly in the Upaniṣads. Like 2+2=4 or 'Aham Brahmāsmi', their truth value is invariant regardless of phrasing order, unlike subjective Praśasti or contextual Vidhi statements.",
-      "page_ref": "35-36",
-      "source_quote": "The third kind, the statement of truth, is like an equation: changing the word order does not change the meaning... The Upaniṣads mainly consist of such statements.",
-      "tags": [
-        "vedic-statements",
-        "hermeneutics",
-        "jnana-vakya"
-      ],
-      "angle": "classification"
+      "answer": "Decorative statements of fame or infamy",
+      "explanation": "The text defines Praśasti Vākyas as decorative statements narrating fame or infamy, which are based on personal likes and dislikes (p. 36).",
+      "verified": true
     },
     {
-      "id": "q-ch3-3",
+      "id": "ch03-q27",
       "chapter": 3,
-      "section": "2",
-      "concept_id": "vedanta_triad_analogy",
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "A person's act of serving others by controlling his sense organs and mind is called Niṣkāma Karma.",
+      "stem": "How is Niṣkāma Karma defined in the text?",
+      "options": [
+        "Performing actions for fame",
+        "Serving others while controlling sense organs and mind",
+        "Following Vidhi Vākyas",
+        "Avoiding all actions"
+      ],
+      "answer": "Serving others while controlling sense organs and mind",
+      "explanation": "The text defines Niṣkāma Karma as serving others while maintaining control over one's sense organs and mind (p. 39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q28",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the epistemological framework comparing ancient texts to modern disciplines, what role does the Bhagavadgītā play in relation to the Upaniṣads and the Brahma Sūtra?",
-      "stem_variants": [
-        "In the triad of Source, Text, and Technology, which component corresponds to the Bhagavadgītā?"
-      ],
+      "section": "Eligibility vs competence",
+      "book_page": 37,
+      "source_quote": "For instance, those who pass a degree course are eligible to become civil servants. But they are not all competent to become civil servants.",
+      "stem": "What is the primary distinction between 'eligibility' and 'competence' as used in the chapter?",
       "options": [
-        "It acts as the raw sourcebook.",
-        "It serves as the systematic theoretical text.",
-        "It is the practical technology applying the lessons to real-world dilemmas.",
-        "It is a decorative commentary of praśasti statements."
+        "Eligibility is for Mokṣa, competence is for heaven",
+        "Eligibility is for Ṛṣis, competence is for humans",
+        "Eligibility is a status, competence is the ability to perform",
+        "There is no distinction between them"
       ],
-      "distractor_pool": [
-        "It acts as the raw sourcebook.",
-        "It serves as the systematic theoretical text.",
-        "It is a decorative commentary of praśasti statements."
-      ],
-      "answer": "It is the practical technology applying the lessons to real-world dilemmas.",
-      "accepted_answers": [],
-      "explanation": "According to Chapter 3, the Vedas and Upaniṣads are the sourcebooks, the Brahma Sūtra is the systematic text, and the Bhagavadgītā is the 'technology' that practically enacts these principles in lived circumstances.",
-      "page_ref": "36",
-      "source_quote": "So the Vedas and Upaniṣads are the sourcebooks, Brahma Sūtra is the text, and the Bhagavadgītā is the technology by which the lessons are enacted.",
-      "tags": [
-        "gita",
-        "brahma-sutra",
-        "vedanta",
-        "analogy"
-      ],
-      "angle": "conceptual_mapping"
+      "answer": "Eligibility is a status, competence is the ability to perform",
+      "explanation": "The text uses the civil servant analogy to show that while many may be eligible (like passing a degree), they may lack the specific competence required for the task (p. 37).",
+      "verified": true
     },
     {
-      "id": "q-ch3-4",
+      "id": "ch03-q29",
       "chapter": 3,
-      "section": "2",
-      "concept_id": "eligibility_vs_competence",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "How does Chapter 3 resolve the necessity of the Mahābhārata as a 'Fifth Veda' using the distinction between eligibility and competence?",
-      "stem_variants": [
-        "Why was the Mahābhārata composed as the Fifth Veda despite the existing four Vedas?"
-      ],
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "What is the essence of Dharma?",
+      "book_page": 39,
+      "source_quote": "Niṣkāma Karma is widely misunderstood by the presumed intelligentsia as a confined term, discussed and elaborated only in the Bhagavadgītā.",
+      "stem": "What is a common misconception regarding Niṣkāma Karma?",
       "options": [
-        "Because Vedic wisdom had been corrupted and needed to be rewritten entirely.",
-        "Because all beings are eligible for mokṣa, yet many lack the competence to follow strict Vedic training and rituals.",
-        "Because the older Vedas did not acknowledge the concept of heaven and rebirth.",
-        "Because only members of the civil service were permitted to read the original Saṃhitās."
+        "That it is only for Ṛṣis",
+        "That it is a type of Praśasti Vākya",
+        "That it is only found in the Bhagavadgītā",
+        "That it is impossible to achieve"
       ],
-      "distractor_pool": [
-        "Because Vedic wisdom had been corrupted and needed to be rewritten entirely.",
-        "Because the older Vedas did not acknowledge the concept of heaven and rebirth.",
-        "Because only members of the civil service were permitted to read the original Saṃhitās."
-      ],
-      "answer": "Because all beings are eligible for mokṣa, yet many lack the competence to follow strict Vedic training and rituals.",
-      "accepted_answers": [],
-      "explanation": "The text explains that all beings possess universal eligibility for mokṣa, but lack the competence (discipline, strict vratas, linguistic training) required to master the Vedas. The Mahābhārata conveys these profound truths through relatable human narratives.",
-      "page_ref": "36-37",
-      "source_quote": "Likewise, in Indian thought all beings, human and non-human, are eligible for mokṣa, the ultimate aim... But not all humans are competent to learn the Vedas, which demands strict rules, vratas and systematic training. Mahābhārata expresses lofty ideas in simple language...",
-      "tags": [
-        "adhikara",
-        "samarthya",
-        "fifth-veda",
-        "moksha"
-      ],
-      "angle": "philosophical_rationale"
+      "answer": "That it is only found in the Bhagavadgītā",
+      "explanation": "The text notes that the 'presumed intelligentsia' wrongly believe Niṣkāma Karma is confined only to the Bhagavadgītā, whereas it is found everywhere (p. 39).",
+      "verified": true
     },
     {
-      "id": "q-ch3-5",
+      "id": "ch03-q30",
       "chapter": 3,
-      "section": "2",
-      "concept_id": "niskama_karma_nature",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "Based on the philosophical rationale presented in the chapter, why is absolute inaction considered an impossibility for human beings?",
-      "stem_variants": [
-        "Why can an individual not choose total physical inaction according to Vyāsa's discourse on Niṣkāma Karma?"
-      ],
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "If someone praises something, it does not necessarily mean that they have made a statement based on an authentic evaluation of their experience.",
+      "stem": "Why does the text suggest that Saṃhitā statements lack veracity?",
       "options": [
-        "Because societal pressures inevitably force individuals to seek public validation.",
-        "Because rituals in the Brāhmaṇas mandate continuous sacrifice without pause.",
-        "Because the human body is inherently dynamic, making action and reaction continuous and inescapable.",
-        "Because divine intervention supersedes personal volition in every context."
+        "Because they are too short",
+        "Because they are written in a foreign language",
+        "Because they are based on personal likes and dislikes",
+        "Because they are not in the Upaniṣads"
       ],
-      "distractor_pool": [
-        "Because societal pressures inevitably force individuals to seek public validation.",
-        "Because rituals in the Brāhmaṇas mandate continuous sacrifice without pause.",
-        "Because divine intervention supersedes personal volition in every context."
-      ],
-      "answer": "Because the human body is inherently dynamic, making action and reaction continuous and inescapable.",
-      "accepted_answers": [],
-      "explanation": "Chapter 3 emphasizes that the human physical organism is fundamentally dynamic. Because dynamism continually entails action and reaction, complete inaction is inconceivable; hence, duty lies in directing inevitable actions selflessly (Niṣkāma Karma) for the collective good.",
-      "page_ref": "37",
-      "source_quote": "The human body is dynamic, so action and reaction are unavoidable and complete inaction is inconceivable. One should act with the benefit of all in mind.",
-      "tags": [
-        "niskama-karma",
-        "dharma",
-        "existential-ethics",
-        "metaphysics"
-      ],
-      "angle": "deep_philosophical_insight"
+      "answer": "Because they are based on personal likes and dislikes",
+      "explanation": "The text explains that Saṃhitā statements are Praśasti Vākyas, which involve fame or infamy based on personal likes and dislikes, thus lacking authentic veracity (p. 36).",
+      "verified": true
     }
   ]
 }

@@ -1,470 +1,579 @@
 {
   "chapter": 13,
+  "theme": "Yājñasenī: A Woman from Fire",
+  "domain": "Justice & Agency",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q13d1n0",
+      "id": "ch13-q01",
       "chapter": 13,
+      "domain": "Justice & Agency",
       "difficulty": 1,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Yoga shape the choices of the characters?",
+      "section": "Women's potential and the pañca-kanyā verse",
+      "book_page": 167,
+      "source_quote": "Ahalya, Draupadī, Kuntī, Tārā and Maṇḍodarī. Invoking the memory of these five women every morning before dawn, protects one from great sins.",
+      "stem": "According to the text, what is the primary benefit of invoking the memory of the five women (pañca-kanyā) every morning?",
       "options": [
-        "It promotes hedonism as the highest pursuit",
-        "It dismisses the value of moral inquiry",
-        "It argues that fate alone determines destiny",
-        "It reveals that ego is the root of all suffering"
+        "It grants infinite wealth",
+        "It provides wisdom in statecraft",
+        "It protects one from great sins",
+        "It ensures success in battle"
       ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 13, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
+      "answer": "It protects one from great sins",
+      "explanation": "The text explicitly states that invoking the memory of these five women before dawn 'protects one from great sins' (p. 167). The other options are not mentioned in the context of this specific verse.",
+      "verified": true
     },
     {
-      "id": "q13d1n1",
+      "id": "ch13-q02",
       "chapter": 13,
+      "domain": "Justice & Agency",
       "difficulty": 1,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Brahman shape the choices of the characters?",
+      "section": "Amma's teaching",
+      "book_page": 170,
+      "source_quote": "Ammā says, “Women are not weak. Her natural compassion and sympathy have too often been misinterpreted as weakness.”",
+      "stem": "According to Ammā, what is often misinterpreted as weakness in women?",
       "options": [
-        "It dismisses the value of moral inquiry",
-        "It promotes hedonism as the highest pursuit",
-        "It inspires detachment from outcome while embracing duty",
-        "It argues that fate alone determines destiny"
+        "Their silence",
+        "Their natural compassion and sympathy",
+        "Their devotion to family",
+        "Their lack of physical strength"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 13, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
+      "answer": "Their natural compassion and sympathy",
+      "explanation": "The text quotes Ammā directly stating that compassion and sympathy are often misinterpreted as weakness (p. 170). The other options are not cited as the source of this misinterpretation.",
+      "verified": true
     },
     {
-      "id": "q13d1n2",
+      "id": "ch13-q03",
       "chapter": 13,
+      "domain": "Justice & Agency",
       "difficulty": 1,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Atman shape the choices of the characters?",
+      "section": "Faith, wisdom and lessons",
+      "book_page": 172,
+      "source_quote": "A truly progressive society is said to be one where women are safe, where they are free, and where they flourish and prosper.",
+      "stem": "According to the chapter, what defines a truly progressive society?",
       "options": [
-        "It dismisses the value of moral inquiry",
-        "It argues that fate alone determines destiny",
-        "It demands selfless action rooted in righteousness",
-        "It promotes hedonism as the highest pursuit"
+        "A society where women are safe, free, and flourish",
+        "A society with strong military power",
+        "A society with high GDP",
+        "A society with advanced technology"
       ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 13, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
+      "answer": "A society where women are safe, free, and flourish",
+      "explanation": "The text explicitly defines a progressive society as one where women are safe, free, and flourish (p. 172). The other options are not mentioned as criteria for progress.",
+      "verified": true
     },
     {
-      "id": "q13d2n0",
+      "id": "ch13-q04",
       "chapter": 13,
-      "difficulty": 2,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It inspires detachment from outcome while embracing duty",
-        "It creates stronger bonds of ego and pride",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 13, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d2n1",
-      "chapter": 13,
-      "difficulty": 2,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It has no meaningful impact on the characters",
-        "It demands selfless action rooted in righteousness",
-        "It creates stronger bonds of ego and pride"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 13, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d2n2",
-      "chapter": 13,
-      "difficulty": 2,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Atman shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It creates stronger bonds of ego and pride",
-        "It has no meaningful impact on the characters",
-        "It leads to the accumulation of material wealth"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 13, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d3n0",
-      "chapter": 13,
-      "difficulty": 3,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all",
-        "It demands selfless action rooted in righteousness",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 13, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d3n1",
-      "chapter": 13,
-      "difficulty": 3,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 13, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d3n2",
-      "chapter": 13,
-      "difficulty": 3,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Atman shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment",
-        "It transforms personal grief into universal understanding",
-        "It reinforces caste hierarchy above all"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 13, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d4n0",
-      "chapter": 13,
-      "difficulty": 4,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It denies the importance of action",
-        "It promotes revenge and retaliation",
-        "It guides the soul toward liberation through conscious choice"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 13, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d4n1",
-      "chapter": 13,
-      "difficulty": 4,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It denies the importance of action",
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes",
-        "It transforms personal grief into universal understanding"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 13, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d4n2",
-      "chapter": 13,
-      "difficulty": 4,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Atman shape the choices of the characters?",
-      "options": [
-        "It denies the importance of action",
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes",
-        "It reveals that ego is the root of all suffering"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 13, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d5n0",
-      "chapter": 13,
-      "difficulty": 5,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Yoga shape the choices of the characters?",
-      "options": [
-        "It advocates for withdrawal from all conflict",
-        "It causes paralysis through overthinking",
-        "It transforms personal grief into universal understanding",
-        "It strengthens blind loyalty to rulers"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 13, the principle of Yoga ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d5n1",
-      "chapter": 13,
-      "difficulty": 5,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Brahman shape the choices of the characters?",
-      "options": [
-        "It reveals that ego is the root of all suffering",
-        "It causes paralysis through overthinking",
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 13, the principle of Brahman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q13d5n2",
-      "chapter": 13,
-      "difficulty": 5,
-      "stem": "In Chapter 13 (Aftermath and Grief): how does Atman shape the choices of the characters?",
-      "options": [
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict",
-        "It inspires detachment from outcome while embracing duty",
-        "It causes paralysis through overthinking"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 13, the principle of Atman ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Aftermath and Grief."
-    },
-    {
-      "id": "q-13-1-0-4e38",
-      "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Samsara manifest?",
+      "section": "Women's potential and the pañca-kanyā verse",
+      "book_page": 167,
+      "source_quote": "Invoking the memory of these five women every morning before dawn, protects one from great sins.",
+      "stem": "According to the text, what is the spiritual benefit of remembering the 'pañca-kanyā' every morning?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "It provides eternal youth",
+        "It protects one from great sins",
+        "It grants material wealth",
+        "It ensures victory in battle"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "It protects one from great sins",
+      "explanation": "The text explicitly states that invoking the memory of the five women (Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī) protects one from great sins (p. 167). The other options are not mentioned in the context of this verse.",
+      "verified": true
     },
     {
-      "id": "q-13-1-1-e081",
+      "id": "ch13-q05",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Purusha manifest?",
+      "section": "Women's potential and the pañca-kanyā verse",
+      "book_page": 166,
+      "source_quote": "Self-confidence is indisputably the one key that unlocks this infinite potential in them.",
+      "stem": "According to the chapter, what is the 'one key' that unlocks the infinite potential in women?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Wealth",
+        "Political power",
+        "External security",
+        "Self-confidence"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Self-confidence",
+      "explanation": "The text explicitly identifies self-confidence as the key that unlocks the infinite potential in women, allowing them to accomplish great deeds (p. 166).",
+      "verified": true
     },
     {
-      "id": "q-13-1-2-8268",
+      "id": "ch13-q06",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Prakriti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-13-2-0-2419",
-      "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Bhakti manifest?",
+      "section": "Draupadī the manager",
+      "book_page": 167,
+      "source_quote": "She manages thousands of servants and knows each one by name, the work they do, and the garments they wore.",
+      "stem": "In the Āraṇya Parva, what specific detail does Draupadī share with Satyabhāmā to demonstrate her managerial capability regarding the household staff?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "She knows their salary details",
+        "She knows each one by name and their work",
+        "She knows their family history",
+        "She knows their place of origin"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "She knows each one by name and their work",
+      "explanation": "The text highlights her managerial prowess by noting she knows 'each one by name, the work they do, and the garments they wore' (p. 167). The other options are not cited as evidence of her management style.",
+      "verified": true
     },
     {
-      "id": "q-13-2-1-bc3a",
+      "id": "ch13-q07",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Prakriti manifest?",
+      "section": "Vipatti-dhairya (courage in crisis)",
+      "book_page": 169,
+      "source_quote": "Another astounding quality of Draupadī is her vipatti-dhairya, courage in crisis. This is a hard to obtain yet essential life skill.",
+      "stem": "What is the definition of 'vipatti-dhairya' as described in the chapter?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Courage in crisis",
+        "The power of speech",
+        "The ability to lead an army",
+        "The skill of managing wealth"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Courage in crisis",
+      "explanation": "The text explicitly defines 'vipatti-dhairya' as 'courage in crisis' (p. 169). The other options are unrelated to this specific term.",
+      "verified": true
     },
     {
-      "id": "q-13-2-2-07ab",
+      "id": "ch13-q08",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Dharma manifest?",
+      "section": "Faith, wisdom and lessons",
+      "book_page": 171,
+      "source_quote": "When all hope died, she still did not give in. Instead, she closed her eyes and prayed to her dear Bhagavān Śrī Kṛṣṇa.",
+      "stem": "During the game of dice, when Draupadī felt all hope was lost, to whom did she turn for help?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Bhagavān Śrī Kṛṣṇa",
+        "Vidura",
+        "Bhīma",
+        "Yudhiṣṭhira"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Bhagavān Śrī Kṛṣṇa",
+      "explanation": "The text describes that in the Kaurava court, she closed her eyes and prayed to Bhagavān Śrī Kṛṣṇa (p. 171). The other options were present but were not the ones she prayed to for rescue.",
+      "verified": true
     },
     {
-      "id": "q-13-3-0-fa01",
+      "id": "ch13-q09",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "Women's potential and the pañca-kanyā verse",
+      "book_page": 166,
+      "source_quote": "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni represent such valour and purity.",
+      "stem": "Which historical figures does Ammā mention as icons of valour and purity?",
+      "options": [
+        "Kuntī, Tārā, and Mandodarī",
+        "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni",
+        "Sītā, Sāvitrī, and Draupadī",
+        "Various queens of the Gupta dynasty"
+      ],
+      "answer": "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni",
+      "explanation": "The text lists these four specific women as icons of valour and purity (p. 166). The other options are either not mentioned in this list or are from different contexts.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q10",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "Draupadī the manager",
+      "book_page": 167,
+      "source_quote": "Draupadī’s response here reveals her managerial capabilities. She relates to Satyabhāmā her life routines, the hard work in the household, the responsibilities she manages, and the virtues she follows.",
+      "stem": "To whom does Draupadī explain her managerial routines and household responsibilities?",
+      "options": [
+        "Vidura",
+        "Satyabhāmā",
+        "Kṛṣṇa",
+        "Yudhiṣṭhira"
+      ],
+      "answer": "Satyabhāmā",
+      "explanation": "The text explicitly states that in the Āraṇya Parva, Satyabhāmā asks Draupadī about her management, and Draupadī responds to her (p. 167). The other options are not the recipient of this explanation.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q11",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "Draupadī the manager",
+      "book_page": 167,
+      "source_quote": "She manages thousands of servants and knows each one by name, the work they do, and the garments they wore.",
+      "stem": "When Satyabhāmā asked how she kept the Pāṇḍavas in check, what specific detail did Draupadī provide about her management of the household?",
+      "options": [
+        "She knew the name, work, and garments of thousands of servants",
+        "She relied on the Pāṇḍavas to manage servants",
+        "She delegated all tasks to ministers",
+        "She focused only on the king's revenue"
+      ],
+      "answer": "She knew the name, work, and garments of thousands of servants",
+      "explanation": "Draupadī explains her managerial capabilities by noting her intimate knowledge of the household staff, including their names, tasks, and clothing (p. 167). The other options contradict her direct involvement described in the text.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q12",
+      "chapter": 13,
+      "domain": "Justice & Agency",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Ahankara manifest?",
+      "section": "Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "He told the Pāṇḍavās that Draupadī should live with one husband per year. Draupadī strictly followed this advice.",
+      "stem": "Who provided the specific advice to the Pāṇḍavas regarding how Draupadī should manage her time with her five husbands?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Bhagavān Śrī Kṛṣṇa",
+        "King Drupada",
+        "Vidura",
+        "Maharṣi Nārada"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Maharṣi Nārada",
+      "explanation": "The text states that Maharṣi Nārada visited the Pāṇḍavas at Khāṇḍavaprastha and advised that Draupadī should live with one husband per year (p. 167-168). The other figures are not credited with this specific instruction.",
+      "verified": true
     },
     {
-      "id": "q-13-3-1-fa61",
+      "id": "ch13-q13",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Moksha manifest?",
+      "section": "Vipatti-dhairya (courage in crisis)",
+      "book_page": 169,
+      "source_quote": "Be it when Jayadradha abducted her from their home in Kāmākhyā forest, or when Kīcaka approached her in King Virāta's palace, Draupadī did not shudder",
+      "stem": "Which two specific incidents are cited in the text to illustrate Draupadī's composure during life-threatening experiences?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Jayadradha's abduction and Kīcaka's approach",
+        "The birth of her children and the dice game",
+        "The Swayamvara and the dice game",
+        "The forest exile and the war"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Jayadradha's abduction and Kīcaka's approach",
+      "explanation": "The text mentions these two specific events as examples where she did not shudder or lose her composure (p. 169). The other options include events not mentioned in this specific context of crisis management.",
+      "verified": true
     },
     {
-      "id": "q-13-3-2-9ecb",
+      "id": "ch13-q14",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Brahman manifest?",
+      "section": "Faith, wisdom and lessons",
+      "book_page": 171,
+      "source_quote": "Draupadī is dharmārthakuśalā dharmacāriṇī” meaning, “Draupadī always follows the path of Dharma and is skilled in the ways of Dharma and Artha”.",
+      "stem": "Who described Draupadī as 'dharmārthakuśalā dharmacāriṇī'?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Vidura",
+        "Bhagavān Śrī Kṛṣṇa",
+        "Maharṣi Nārada",
+        "Yudhiṣṭhira"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Vidura",
+      "explanation": "The text identifies Vidura, who is described as Dharmadeva born, as the one who spoke these words to Yudhiṣṭhira (p. 171). The other figures are not the source of this specific praise.",
+      "verified": true
     },
     {
-      "id": "q-13-4-0-02cd",
+      "id": "ch13-q15",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "Faith, wisdom and lessons",
+      "book_page": 172,
+      "source_quote": "It reveals the shamelessness, naivety, and sheer lack of morals in a man who misbehaves with women, and what happens in the end to such men.",
+      "stem": "What lesson does Draupadī's life offer to men?",
+      "options": [
+        "How to accumulate wealth",
+        "How to be a king",
+        "How to win a game of dice",
+        "How men should behave and the consequences of immorality"
+      ],
+      "answer": "How men should behave and the consequences of immorality",
+      "explanation": "The text states that her life reveals how men should and should not be, specifically regarding their behavior toward women and the resulting consequences (p. 172). The other options are not the primary lessons for men mentioned.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q16",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "When Bhagavān offered her a boon, she asked for a husband with all qualities. But, she repeated this five times, out of overflowing desire",
+      "stem": "According to the text, why did Draupadī have five husbands?",
+      "options": [
+        "She was forced into it by her father",
+        "It was a result of a boon she asked for five times in a previous birth",
+        "She chose five men for their different skills",
+        "It was a social custom of her time"
+      ],
+      "answer": "It was a result of a boon she asked for five times in a previous birth",
+      "explanation": "The text explains that her polyandry was a 'niyoga' or divine will resulting from her repeating a request for a husband with all qualities five times in a previous birth (p. 168).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q17",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "Vipatti-dhairya (courage in crisis)",
+      "book_page": 169,
+      "source_quote": "She did not bow down in shame or out of fear. When Jayadradha abducted her, she kept warning him about the strength and courage of her husband.",
+      "stem": "How did Draupadī respond when she was abducted by Jayadratha?",
+      "options": [
+        "She remained silent and waited for rescue",
+        "She warned him of her husband's strength and urged him to seek forgiveness",
+        "She tried to fight him physically alone",
+        "She begged for mercy"
+      ],
+      "answer": "She warned him of her husband's strength and urged him to seek forgiveness",
+      "explanation": "The text states that she did not bow down in fear; instead, she warned Jayadratha of the consequences and advised him to release her and beg for forgiveness (p. 169).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q18",
+      "chapter": 13,
+      "domain": "Justice & Agency",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Brahman manifest?",
+      "section": "Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "She did not have a husband in her previous birth; hence she meditated on Bhagavān Parameśwara. When Bhagavān offered her a boon, she asked for a husband with all qualities.",
+      "stem": "Why did Draupadī end up with five husbands according to the explanation of her niyoga (destiny)?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "She wanted to unite five kingdoms",
+        "She was cursed by a sage",
+        "She asked for a husband with all qualities five times",
+        "She was forced by her father"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "She asked for a husband with all qualities five times",
+      "explanation": "The text explains that in a previous birth, she meditated on Bhagavān Parameśwara and repeated her request for a husband with all qualities five times, resulting in the boon of five husbands (p. 168). The other options are incorrect interpretations of her divine will.",
+      "verified": true
     },
     {
-      "id": "q-13-4-1-1511",
+      "id": "ch13-q19",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Atman manifest?",
+      "section": "Vipatti-dhairya (courage in crisis)",
+      "book_page": 170,
+      "source_quote": "When she had no choice left, Draupadī convinced Bhīma to kill him, as Kīcaka rightly deserved.",
+      "stem": "How did Draupadī handle the threat posed by Kīcaka when she found no protection from Queen Sudeṣṇā?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "She fought Kīcaka herself",
+        "She fled the kingdom",
+        "She appealed to King Virāta",
+        "She convinced Bhīma to kill him"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "She convinced Bhīma to kill him",
+      "explanation": "The text states that when she had no choice left and no protection, she convinced Bhīma to kill Kīcaka (p. 170). The other options are incorrect as she did not flee or appeal to the King.",
+      "verified": true
     },
     {
-      "id": "q-13-4-2-3853",
+      "id": "ch13-q20",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Justice & Agency",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Prakriti manifest?",
+      "section": "Draupadī the manager",
+      "book_page": 167,
+      "source_quote": "She knew every fine detail about the king’s revenue and expenditure. In this manner, she knew everything about the Pāṇḍavas.",
+      "stem": "How did Draupadī's knowledge of the king's revenue and expenditure contribute to her role?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "It made her a minister",
+        "It allowed her to control the treasury",
+        "It helped her manage the Pāṇḍavas' affairs",
+        "It helped her gain popularity"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "It helped her manage the Pāṇḍavas' affairs",
+      "explanation": "The text links her knowledge of revenue and expenditure directly to her ability to know everything about the Pāṇḍavas and manage their household effectively (p. 167). The other options are not supported by the text.",
+      "verified": true
     },
     {
-      "id": "q-13-5-0-32cd",
+      "id": "ch13-q21",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Ahankara manifest?",
+      "domain": "Justice & Agency",
+      "difficulty": 4,
+      "section": "Vipatti-dhairya (courage in crisis)",
+      "book_page": 170,
+      "source_quote": "When she had no choice left, Draupadī convinced Bhīma to kill him, as Kīcaka rightly deserved.",
+      "stem": "How did Draupadī handle the situation with Kīcaka when Queen Sudeṣṇā failed to protect her?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "She accepted Kīcaka's proposal to save her life",
+        "She appealed to the King of Virāta directly",
+        "She convinced Bhīma to kill him",
+        "She fled the palace immediately"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "She convinced Bhīma to kill him",
+      "explanation": "After escaping Kīcaka's force and finding no other protection, Draupadī took the initiative to persuade Bhīma to eliminate the threat (p. 170).",
+      "verified": true
     },
     {
-      "id": "q-13-5-1-1fda",
+      "id": "ch13-q22",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Samsara manifest?",
+      "domain": "Justice & Agency",
+      "difficulty": 4,
+      "section": "Draupadī the manager",
+      "book_page": 169,
+      "source_quote": "Is it not admirable that amidst all her tasks as Queen, she never went back on her responsibilities as a life partner",
+      "stem": "What modern challenge does the author highlight by using Draupadī as an example?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The lack of education for women",
+        "The difficulty of managing a kingdom",
+        "The struggle to balance home and career",
+        "The decline of traditional rituals"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The struggle to balance home and career",
+      "explanation": "The text notes that in modern times, people often compromise family life while chasing career success, and it presents Draupadī's ability to manage both as an 'awe-inspiring' model (p. 169).",
+      "verified": true
     },
     {
-      "id": "q-13-5-2-bb1a",
+      "id": "ch13-q23",
       "chapter": 13,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Aftermath and Grief, how does Prakriti manifest?",
+      "domain": "Justice & Agency",
+      "difficulty": 4,
+      "section": "Faith, wisdom and lessons",
+      "book_page": 172,
+      "source_quote": "It reveals the shamelessness, naivety, and sheer lack of morals in a man who misbehaves with women, and what happens in the end to such men.",
+      "stem": "According to the chapter, what is the lesson Draupadī's life offers to men?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "That men should be wary of women's power",
+        "That men are the only ones who can provide security",
+        "That men should always control women",
+        "That men should respect women and understand the consequences of immoral behavior"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 13, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "That men should respect women and understand the consequences of immoral behavior",
+      "explanation": "The text explains that her life serves as a lesson for men regarding how they should behave and warns of the moral failure and ultimate fate of those who mistreat women (p. 172).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q24",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "If Karṇa was right about Draupadī, she would have left the Pāṇḍavas after the game of dice and joined Duryodhana to enjoy the pleasures of life",
+      "stem": "What argument does the author use to refute Karṇa's insult that Draupadī was a 'veṣya' (courtesan) unworthy of a queen's Dharma?",
+      "options": [
+        "She was protected by Kṛṣṇa",
+        "She was a princess by birth",
+        "She stayed with the Pāṇḍavas after the dice game",
+        "She was a devotee of Shiva"
+      ],
+      "answer": "She stayed with the Pāṇḍavas after the dice game",
+      "explanation": "The author argues that if Karṇa's accusation were true, she would have abandoned the Pāṇḍavas for Duryodhana after the game of dice; instead, she remained a devoted wife (p. 168). The other options do not address the logic of her conduct regarding the accusation.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q25",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "Amma's teaching",
+      "book_page": 170,
+      "source_quote": "The eagle thought itself a mere chicken, ignorant of its ability to fly and soar into the air.",
+      "stem": "What is the central lesson of the story of the eagle raised among chicks?",
+      "options": [
+        "One must realize their true potential and discard limiting thoughts",
+        "One should always seek protection from others",
+        "One should never leave their home",
+        "One must always follow the crowd"
+      ],
+      "answer": "One must realize their true potential and discard limiting thoughts",
+      "explanation": "The story illustrates that the eagle only soared once it realized its true nature, serving as a metaphor for women to eliminate the thought that they are powerless (p. 170-171). The other options contradict the moral of the story.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q26",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "Amma's teaching",
+      "book_page": 171,
+      "source_quote": "But before this freedom can become a reality, women must prepare themselves through steady effort.",
+      "stem": "According to Ammā, what is the prerequisite for women to achieve the freedom to soar?",
+      "options": [
+        "Preparing themselves through steady effort",
+        "Changing the laws of the land",
+        "Waiting for divine intervention",
+        "Gaining political power"
+      ],
+      "answer": "Preparing themselves through steady effort",
+      "explanation": "The text emphasizes that before freedom becomes a reality, women must prepare themselves through steady effort and eliminate the thought of powerlessness (p. 171). The other options are not the primary prerequisite mentioned.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q27",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "Amma's teaching",
+      "book_page": 170,
+      "source_quote": "The eagle thought itself a mere chicken, ignorant of its ability to fly and soar into the air.",
+      "stem": "What is the primary lesson Amma intends to convey through the story of the eagle raised among chicks?",
+      "options": [
+        "Chickens are incapable of learning to fly",
+        "Women must realize their inherent potential and discard the belief that they are powerless",
+        "One should always look for their reflection in a lake",
+        "Eagles should not associate with chickens"
+      ],
+      "answer": "Women must realize their inherent potential and discard the belief that they are powerless",
+      "explanation": "The story serves as an allegory for women who, like the eagle, are unaware of their own strength. Amma uses this to emphasize that women must eliminate the self-limiting thought that they are powerless (p. 171).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q28",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "Faith, wisdom and lessons",
+      "book_page": 171,
+      "source_quote": "When all hope died, she still did not give in. Instead, she closed her eyes and prayed to her dear Bhagavān Śrī Kṛṣṇa.",
+      "stem": "What does Draupadī's action in the Kaurava court reveal about her character during moments of total despair?",
+      "options": [
+        "She sought help from the elders of the court",
+        "She gave up on life",
+        "She relied on her own physical strength",
+        "She turned to her faith and devotion to Bhagavān Śrī Kṛṣṇa"
+      ],
+      "answer": "She turned to her faith and devotion to Bhagavān Śrī Kṛṣṇa",
+      "explanation": "The text emphasizes that when all hope was lost, she did not give in but instead relied on her intense faith and devotion to Kṛṣṇa, who then came to her aid (p. 171).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q29",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "Faith, wisdom and lessons",
+      "book_page": 172,
+      "source_quote": "A truly progressive society is said to be one where women are safe, where they are free, and where they flourish and prosper.",
+      "stem": "Based on the concluding section of the chapter, what defines a 'truly progressive society'?",
+      "options": [
+        "A society with strong military defense",
+        "A society that follows the ancient traditions strictly",
+        "A society with high economic growth",
+        "A society where women are safe, free, and flourishing"
+      ],
+      "answer": "A society where women are safe, free, and flourishing",
+      "explanation": "The chapter concludes by defining a progressive society as one where women are safe, free, and able to flourish and prosper, emphasizing that everyone has a role in achieving this (p. 172).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q30",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "When she is with one husband, she dedicates herself to him only and does not even think of the others.",
+      "stem": "How did Draupadī maintain her pātivratyam while having five husbands?",
+      "options": [
+        "By ignoring the husbands she was not currently with",
+        "By choosing one husband as her primary partner",
+        "By following Maharṣi Nārada's advice to live with one husband per year",
+        "By living with all of them simultaneously"
+      ],
+      "answer": "By following Maharṣi Nārada's advice to live with one husband per year",
+      "explanation": "The text clarifies that Draupadī followed Maharṣi Nārada's advice to live with one husband per year, dedicating herself fully to that specific husband during that time (p. 168).",
+      "verified": true
     }
   ]
 }

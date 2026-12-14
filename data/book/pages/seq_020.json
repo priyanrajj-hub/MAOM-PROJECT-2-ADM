@@ -1,0 +1,17 @@
+{
+  "seq": 20,
+  "source_pdf": "book_full",
+  "source_page": 21,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 20,
+  "running_header": "Mahābhārata · A Brief Summary",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "Our humble attempt here will be to take a trail walk through the important incidents of this itihāsa.\n\nIn the first Parva, known as Ādiparva, apart from such a summarization, most markedly, the story of Bhārat is narrated. ‘Bharatasya deśam Bhāratam’. It is believed that Bhārat (the traditional name of India) derived its name from this valiant King Bharat, who was born in a forest to Śakuntalā and King Duṣyanta. Interestingly, the story of the birth of author Kṛṣṇadvaipāyana Vyāsa is also recounted in Ādiparva.\n\nThe main thread starts when the powerful King Śāntanu of Bharata lineage begets a son Devavrata through Gaṅgā Devī. To allow for his father’s desire to marry a fisherwoman, Satyavatī, Devavrata took a stern vow that he would never marry and dedicated himself to a life of unbroken chastity. This challenging feat, the ‘Bhīṣma Pratijñā’, which means ‘terrible vow’, earned him the name ‘Bhīṣma’. This name remained the celebrated epithet henceforth. Later, his father blessed him with a boon that he would die only when he wished to.\n\nKing Śāntanu and Satyavatī had two sons, Citrāṅgada and Vicitravīrya. They were very courageous and ruled the kingdom one after the other. Citrāṅgada died at the hands of a Gandharva in a fierce battle. Later, Bhīṣma abducts Ambā, Ambikā and Ambālikā as brides for Vicitravīrya. He abducts these Kāśī princesses, exhibiting his valour and might, at a Svayaṃvara function in Kāśī King’s palace, in accordance",
+  "sanskrit_slokas": [
+    "Bharatasya deśam Bhāratam"
+  ],
+  "footnotes": []
+}

@@ -1,0 +1,17 @@
+{
+  "seq": 80,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 31,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 80,
+  "running_header": null,
+  "chapter_marker": 7,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "PRATIJÑĀ"
+  ],
+  "text": "PRATIJÑĀ\n\nA brilliant example of the timely relevance.\n\nAs Bhīṣma, Bhīma, Gāndhārī, Arjuna, and numerous other characters gave their solemn vows, so too have we. Was their commitment worthwhile? It is worth crying out. These vows serve as a beacon of light, illuminating our fleeting existence.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

@@ -1,0 +1,22 @@
+{
+  "seq": 51,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 2,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 52,
+  "running_header": "The Unbroken Legacy",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [
+    "Malayālam",
+    "Tamil",
+    "Odia",
+    "Beṅgāli",
+    "Hiṇdi",
+    "Assamese"
+  ],
+  "text": "this grand Itihāsa in a natural yet meaningful way. One reason for this popularity is the presence of different regional retellings of Mahābhārata, and the literary works that have been inspired by the Itihāsa.\n\nSome of the regional versions of Mahābhārata are,\n\nMalayālam\nMahābhāratam Kilippāttu by Śrī. Thunchath Ezhuthachan.\n\nCherusseri Bhāratam by Cherusseri\n\nBhāratmāla by Niranath Sankara Panicker.\n\nTamil\nMahābhārata by Peruntevanār and Villibhāratham by Villiputhūrān.\n\nOdia\nMahābhārata by Sarala Dās.\n\nBeṅgāli\nMahābhārata by Kabi Sañjay.\n\nHiṇdi\nMahābhārata by Sabal Singh Chauhan.\n\nAssamese\nMahābhārata by Rāma Saraswati.\n\nBesides these, Mahābhārata has been the focal centre for many literary works in various languages and literary genres. Three of the Pañcamahākāvyās (Five great poems) of Samskṛtam are rooted in Mahābhārata. Further, Kālidāsā’s",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

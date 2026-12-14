@@ -1,0 +1,19 @@
+{
+  "seq": 122,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 73,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 127,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "Today this message is inscribed on the emblem of the Supreme Court of India, our highest judicial body. This in itself is an indicator of how much it has influenced the children of India. The popular writer Śrī Narendra Kohli, who touched the heart of India through his writings on Itihāsas, Bhāgavatam, Life of Swāmi Vivekānanda, etc. titled his analysis of Mahābhārata as ‘Yato Dharmastato Jayaha’.\n\nIt is no wonder everyone in India from the Himālayas in the North to Kanyākumari in the South knows this adage. We can see millions of people who can quote this phrase as it is, in their life instances. For centuries, this adage has been used plentifully from laymen to intellectuals alike. There are also people who use this in their own colloquial way rather than quoting it as it is. This is the most popular adage given by Mahābhārata, ‘Yato Dharmastato Jayaha’.\n\nअति सर्वत्र वर्जयेत्\n\nAti sarvatra varjayet\nExcess of Anything has to be Forsaken\n\nThis is another popular adage associated with Mahābhārata. This is not a verse from the textual Mahābhārata rather it is part of a famous Subhāṣita (‘well-spoken verses’). The complete Subhāṣita is,\n\nअतिदानाद्धतः कर्णस्त्व अतिलोभात् सुयोधनः ।\nअतिकामाद्दशग्रीवस्त्व अति सर्वत्र वर्जयेत् ॥\n\natidānāddhataḥ karṇastu atilobhāt suyodhanaḥ |\natikāmāddaśagrīvastv ati sarvatra varjayet ||",
+  "sanskrit_slokas": [
+    "अति सर्वत्र वर्जयेत्",
+    "अतिदानाद्धतः कर्णस्त्व अतिलोभात् सुयोधनः ।\nअतिकामाद्दशग्रीवस्त्व अति सर्वत्र वर्जयेत् ॥",
+    "atidānāddhataḥ karṇastu atilobhāt suyodhanaḥ |\natikāmāddaśagrīvastv ati sarvatra varjayet ||"
+  ],
+  "footnotes": []
+}

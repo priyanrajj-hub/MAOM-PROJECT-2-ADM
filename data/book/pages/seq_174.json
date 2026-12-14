@@ -1,0 +1,17 @@
+{
+  "seq": 174,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 125,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 15,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "THE GOAL OF LIFE"
+  ],
+  "text": "As individuals, we often set for ourselves a\nmultitude of goals, pursuing them with relentless\nfervour. But have we ever stopped to ponder the\ndeeper meaning and purpose of our pursuits?\nIsn't it high time to do that?",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

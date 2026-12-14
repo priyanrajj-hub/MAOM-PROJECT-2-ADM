@@ -48,3 +48,9 @@ jobs:
           python-version: "3.12"
       - name: Run data audit
         run: python scripts/audit_data.py
+      - name: Setup Node.js for RAG tests
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run RAG anti-hallucination tests
+        run: node scripts/test_rag.mjs

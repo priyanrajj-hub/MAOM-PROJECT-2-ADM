@@ -1,0 +1,17 @@
+{
+  "seq": 79,
+  "source_pdf": "chapter5_to_end",
+  "source_page": 30,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": null,
+  "running_header": null,
+  "chapter_marker": 7,
+  "is_divider_or_blank": true,
+  "section_headings": [
+    "PRATIJÑĀ"
+  ],
+  "text": "A brilliant example of the timely relevance! Just as Bhīṣma, Bhīma, Gāndhārī, Arjuna, and numerous other characters gave their solemn words, so too have we. Was their commitment worthwhile? Is it worth clinging onto? These archetypes serve as a beacon of light, illuminating our fleeting existence.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

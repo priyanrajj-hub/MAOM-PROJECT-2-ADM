@@ -1,470 +1,579 @@
 {
   "chapter": 8,
+  "theme": "Karṇa: The Maestro Who Went Wide of the Mark",
+  "domain": "Leadership & Character",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q8d1n0",
+      "id": "ch08-q01",
       "chapter": 8,
+      "domain": "Leadership & Character",
       "difficulty": 1,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Jnana shape the choices of the characters?",
+      "section": "Karṇa: The Maestro Who Went Wide of the Mark",
+      "book_page": 97,
+      "source_quote": "Karṇa has been one of the most debated characters in Mahābhārata.",
+      "stem": "According to the chapter, how is Karṇa primarily regarded in terms of his character discussion?",
       "options": [
-        "It dismisses the value of moral inquiry",
-        "It reveals that ego is the root of all suffering",
-        "It argues that fate alone determines destiny",
-        "It promotes hedonism as the highest pursuit"
+        "A minor character with very few mentions in the epic",
+        "One of the most debated characters in Mahābhārata",
+        "An undisputed champion of uncompromised dharma",
+        "A universally condemned figure with no redeeming qualities"
       ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 8, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
+      "answer": "One of the most debated characters in Mahābhārata",
+      "explanation": "The text explicitly states on page 97 that \"Karṇa has been one of the most debated characters in Mahābhārata,\" which directly confirms that he is primarily regarded as one of the most debated figures rather than a minor character, an undisputed champion of uncompromised dharma, or a universally condemned villain.",
+      "verified": true
     },
     {
-      "id": "q8d1n1",
+      "id": "ch08-q02",
       "chapter": 8,
+      "domain": "Leadership & Character",
       "difficulty": 1,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Vairagya shape the choices of the characters?",
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "There, it was found by Rādhā, a charioteer's wife. She took the baby to her husband, Adhīratā Nandana.",
+      "stem": "Who found the floating basket containing the infant Karṇa and raised him as their own?",
       "options": [
-        "It dismisses the value of moral inquiry",
-        "It promotes hedonism as the highest pursuit",
-        "It inspires detachment from outcome while embracing duty",
-        "It argues that fate alone determines destiny"
+        "Droṇa and Kṛpī",
+        "Paraśurāma and his disciples",
+        "Rādhā and Adhīratā Nandana",
+        "King Śūrasena and Pṛta"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 8, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
+      "answer": "Rādhā and Adhīratā Nandana",
+      "explanation": "Page 98 states that the basket was found by \"Rādhā, a charioteer's wife. She took the baby to her husband, Adhīratā Nandana\" who raised him.",
+      "verified": true
     },
     {
-      "id": "q8d1n2",
+      "id": "ch08-q03",
       "chapter": 8,
+      "domain": "Leadership & Character",
       "difficulty": 1,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Dharma shape the choices of the characters?",
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "There, it was found by Rādhā, a charioteer's wife. She took the baby to her husband, Adhīratā Nandana.",
+      "stem": "Who discovered the infant Karṇa floating in the basket and subsequently raised him?",
       "options": [
-        "It demands selfless action rooted in righteousness",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry"
+        "Sūrya Deva",
+        "Rādhā and Adhīratā Nandana",
+        "Ṛṣi Durvāsā",
+        "King Śūrasena"
       ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 8, the principle of Dharma ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
+      "answer": "Rādhā and Adhīratā Nandana",
+      "explanation": "The text explicitly states that the basket reached the kingdom of Aṅga where it was found by Rādhā, who took the baby to her husband, Adhīratā Nandana (p. 98). The other options are incorrect as they were either the biological parents or the sage who provided the mantra.",
+      "verified": true
     },
     {
-      "id": "q8d2n0",
+      "id": "ch08-q04",
       "chapter": 8,
-      "difficulty": 2,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride",
-        "It leads to the accumulation of material wealth",
-        "It inspires detachment from outcome while embracing duty"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 8, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d2n1",
-      "chapter": 8,
-      "difficulty": 2,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It demands selfless action rooted in righteousness",
-        "It creates stronger bonds of ego and pride",
-        "It leads to the accumulation of material wealth",
-        "It has no meaningful impact on the characters"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 8, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d2n2",
-      "chapter": 8,
-      "difficulty": 2,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Dharma shape the choices of the characters?",
-      "options": [
-        "It has no meaningful impact on the characters",
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride",
-        "It guides the soul toward liberation through conscious choice"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 8, the principle of Dharma ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d3n0",
-      "chapter": 8,
-      "difficulty": 3,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It demands selfless action rooted in righteousness",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 8, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d3n1",
-      "chapter": 8,
-      "difficulty": 3,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It results in isolation and abandonment",
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 8, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d3n2",
-      "chapter": 8,
-      "difficulty": 3,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Dharma shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all",
-        "It transforms personal grief into universal understanding",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 8, the principle of Dharma ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d4n0",
-      "chapter": 8,
-      "difficulty": 4,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It denies the importance of action",
-        "It encourages attachment to outcomes",
-        "It guides the soul toward liberation through conscious choice",
-        "It promotes revenge and retaliation"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 8, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d4n1",
-      "chapter": 8,
-      "difficulty": 4,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It encourages attachment to outcomes",
-        "It denies the importance of action",
-        "It promotes revenge and retaliation"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 8, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d4n2",
-      "chapter": 8,
-      "difficulty": 4,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Dharma shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It denies the importance of action",
-        "It promotes revenge and retaliation",
-        "It reveals that ego is the root of all suffering"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 8, the principle of Dharma ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d5n0",
-      "chapter": 8,
-      "difficulty": 5,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It causes paralysis through overthinking",
-        "It transforms personal grief into universal understanding",
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 8, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d5n1",
-      "chapter": 8,
-      "difficulty": 5,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It reveals that ego is the root of all suffering",
-        "It advocates for withdrawal from all conflict",
-        "It causes paralysis through overthinking",
-        "It strengthens blind loyalty to rulers"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 8, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q8d5n2",
-      "chapter": 8,
-      "difficulty": 5,
-      "stem": "In Chapter 8 (The Cosmic Vision): how does Dharma shape the choices of the characters?",
-      "options": [
-        "It causes paralysis through overthinking",
-        "It inspires detachment from outcome while embracing duty",
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 8, the principle of Dharma ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through The Cosmic Vision."
-    },
-    {
-      "id": "q-8-1-0-acab",
-      "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Dharma manifest?",
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He sought the help of Paraśurāma - the guru of Droṇācārya - to excel Arjuna in archery.",
+      "stem": "Whose help did Karṇa seek to excel over Arjuna in archery?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Śalya",
+        "Bhīṣma",
+        "Droṇācārya",
+        "Paraśurāma"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Paraśurāma",
+      "explanation": "The text states Karṇa sought the help of Paraśurāma, the guru of Droṇācārya, to excel Arjuna in archery (p. 100). Droṇācārya is mentioned as the one who refused him the Brahmāstra, not the one he sought for training.",
+      "verified": true
     },
     {
-      "id": "q-8-1-1-a574",
+      "id": "ch08-q05",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Moksha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-8-1-2-30db",
-      "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Jnana manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-8-2-0-2fcd",
-      "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Brahman manifest?",
+      "section": "Karṇa: The Maestro Who Went Wide of the Mark",
+      "book_page": 97,
+      "source_quote": "Literary works like Bhāsā's Karṇabhāram, Mṛtyunjaya by Śivajī Sawanth and other writers",
+      "stem": "Which literary works are specifically cited as pieces that piece together segments where Karṇa becomes the main character?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Bhāsā's Karṇabhāram and Śivajī Sawanth's Mṛtyunjaya",
+        "Kālidāsa's Abhijñānaśākuntalam and Meghadūta",
+        "Valmiki's Rāmāyaṇa and Bhāsa's Svapnavāsavadattam",
+        "Vyāsa's original Mahābhārata and Bhagavad Gītā"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Bhāsā's Karṇabhāram and Śivajī Sawanth's Mṛtyunjaya",
+      "explanation": "Page 97 explicitly names Bhāsā's Karṇabhāram and Śivajī Sawanth's Mṛtyunjaya as literary works that focus on Karṇa as the main character.",
+      "verified": true
     },
     {
-      "id": "q-8-2-1-fc85",
+      "id": "ch08-q06",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Vairagya manifest?",
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "Once, Ṛṣi Durvāsā visited the king for a prolonged stay as a guest. Śūrasena asked Pṛta to ensure that Durvāsā's stay was comfortable.",
+      "stem": "Why did Ṛṣi Durvāsā give Pṛta a special mantra?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "She successfully protected him from a forest fire",
+        "He was delighted with her stay and her assiduous services",
+        "He wanted to test the loyalty of King Śūrasena's court",
+        "She defeated him in a philosophical debate"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "He was delighted with her stay and her assiduous services",
+      "explanation": "Page 98 explains that Durvāsā gave her the mantra because he was \"Delighted with his stay and her assiduous services\" during his prolonged visit.",
+      "verified": true
     },
     {
-      "id": "q-8-2-2-5c5b",
+      "id": "ch08-q07",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Vairagya manifest?",
+      "section": "The Birth of Karṇa",
+      "book_page": 100,
+      "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
+      "stem": "What do the etymological roots of the names Karṇa and Vaikarta signify?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Charioteer lineage",
+        "Supreme archery",
+        "Cutting off",
+        "Divine protection"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Cutting off",
+      "explanation": "Page 100 states that the words come from roots meaning \"cutting off\", referring to Karṇa cutting off his armor and earrings.",
+      "verified": true
     },
     {
-      "id": "q-8-3-0-b94b",
+      "id": "ch08-q08",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 99,
+      "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
+      "stem": "What is the etymological meaning of the names 'Karṇa' and 'Vaikarta' as described in the chapter?",
+      "options": [
+        "Cutting off",
+        "Sun-born",
+        "Charioteer's son",
+        "Invincible warrior"
+      ],
+      "answer": "Cutting off",
+      "explanation": "The text clarifies that the names originate from 'Karṇa' and 'kṛtī', which both signify the act of 'cutting off' the armor and earrings from his body (p. 99-100). The other options are misinterpretations of his titles.",
+      "verified": true
+    },
+    {
+      "id": "ch08-q09",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā.",
+      "stem": "Why did Droṇācārya refuse to teach Karṇa the Brahmāstra?",
+      "options": [
+        "Because Karṇa was a charioteer's son",
+        "Because Karṇa lied about his identity",
+        "Because Karṇa was uninvited to the tournament",
+        "Because it was already given to Arjuna and Aśvatthāmā"
+      ],
+      "answer": "Because it was already given to Arjuna and Aśvatthāmā",
+      "explanation": "The text explains that the refusal was not a general rejection of Karṇa as a student, but specifically regarding the Brahmāstra, which had already been granted to Arjuna and Aśvatthāmā (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q10",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "For instance, when Karṇa and Kauravas were attacked by Gāndharva Citrasenā, Karṇa fled from the battlefield leaving Duryodhana high and dry.",
+      "stem": "Which incident is cited as evidence of Karṇa's lack of faithfulness in his friendship with Duryodhana?",
+      "options": [
+        "The attack by Gāndharva Citrasenā",
+        "The Virāṭa Parva cow theft",
+        "The Game of Dice",
+        "The killing of Abhimanyu"
+      ],
+      "answer": "The attack by Gāndharva Citrasenā",
+      "explanation": "The text explicitly mentions that Karṇa fled the battlefield during the attack by Gāndharva Citrasenā, leaving Duryodhana alone, which demonstrates his lack of loyalty (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q11",
+      "chapter": 8,
+      "domain": "Leadership & Character",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Samsara manifest?",
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "King Śūrasena of Yādava dynasty, had a beautiful young daughter named Pṛta (later called Kuntī).",
+      "stem": "What was the original name of King Śūrasena's daughter before she came to be known as Kuntī?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Pṛta",
+        "Draupadī",
+        "Rādhā",
+        "Bṛhannalā"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Pṛta",
+      "explanation": "Page 98 states that King Śūrasena had a daughter named \"Pṛta (later called Kuntī)\", while Rādhā was a charioteer's wife, Draupadī was the Pāṇḍavas' wife, and Bṛhannalā was Arjuna's disguise.",
+      "verified": true
     },
     {
-      "id": "q-8-3-1-3704",
+      "id": "ch08-q12",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Jnana manifest?",
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "They named him Vasuṣeṇa and decided to raise him as their own child. Later, he received names like Karṇa, Rādheya and Vaikarta too.",
+      "stem": "What was the initial name given to the baby by his adoptive parents Rādhā and Adhīratā Nandana?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Vasuṣeṇa",
+        "Vaikarta",
+        "Karṇa",
+        "Rādheya"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Vasuṣeṇa",
+      "explanation": "Page 98 notes that his adoptive parents \"named him Vasuṣeṇa\" first, and he only later received names like Karṇa, Rādheya, and Vaikarta.",
+      "verified": true
     },
     {
-      "id": "q-8-3-2-6b19",
+      "id": "ch08-q13",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Ahankara manifest?",
+      "section": "The Birth of Karṇa",
+      "book_page": 99,
+      "source_quote": "During the Pāṇḍavas' twelfth year of exile, Lord Indra came to Karṇa (formerly known as Vasuṣeṇa) to ask for his Kavaca-Kuṇḍala",
+      "stem": "During which specific period of the Pāṇḍavas' exile did Lord Indra approach Karṇa to ask for his Kavaca-Kuṇḍala?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "First year of exile",
+        "Thirteenth year of exile (Ajñātavāsam)",
+        "Twelfth year of exile",
+        "Immediately after the dice game"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Twelfth year of exile",
+      "explanation": "Page 99 clearly specifies that \"During the Pāṇḍavas' twelfth year of exile, Lord Indra came to Karṇa... to ask for his Kavaca-Kuṇḍala\".",
+      "verified": true
     },
     {
-      "id": "q-8-4-0-0498",
+      "id": "ch08-q14",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He approached Paraśurāma disguised as a Brāhmaṇa because Paraśurāma had taken a vow not to teach archery to Kṣatriyas.",
+      "stem": "Under what guise did Karṇa approach Paraśurāma, and why was this disguise necessary?",
+      "options": [
+        "Disguised as a celestial being because Paraśurāma only accepted divine students",
+        "Disguised as a charioteer's son because Paraśurāma only taught low-caste students",
+        "Disguised as a Brāhmaṇa because Paraśurāma vowed not to teach Kṣatriyas",
+        "Disguised as a sage because Paraśurāma refused to teach royal princes"
+      ],
+      "answer": "Disguised as a Brāhmaṇa because Paraśurāma vowed not to teach Kṣatriyas",
+      "explanation": "Page 100 states Karṇa \"approached Paraśurāma disguised as a Brāhmaṇa because Paraśurāma had taken a vow not to teach archery to Kṣatriyas\".",
+      "verified": true
+    },
+    {
+      "id": "ch08-q15",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "Droṇa held a tournament in Hāstinapura after his students graduated, where his disciples exhibited their dexterity and mastery of various skills.",
+      "stem": "Where did Droṇa hold the tournament for his students to exhibit their mastery of skills upon graduation?",
+      "options": [
+        "Hāstinapura",
+        "Aṅga",
+        "Indraprastha",
+        "Viraṭa"
+      ],
+      "answer": "Hāstinapura",
+      "explanation": "Page 100 states that \"Droṇa held a tournament in Hāstinapura after his students graduated\".",
+      "verified": true
+    },
+    {
+      "id": "ch08-q16",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "Just as Arjuna displayed his preeminent archery skills, Karṇa stepped forward and surpassed all of Arjuna’s accomplishments. Being an uninvited participant in the ceremony",
+      "stem": "What was notable about Karṇa's participation in Droṇa's graduation tournament at Hāstinapura?",
+      "options": [
+        "He arrived as a representative of King Śūrasena to challenge the Kuru princes",
+        "He participated openly as a recognized royal prince of Aṅga",
+        "He was an uninvited participant who stepped forward to surpass Arjuna's accomplishments",
+        "He was formally invited by Droṇa as the guest of honor to judge the tournament"
+      ],
+      "answer": "He was an uninvited participant who stepped forward to surpass Arjuna's accomplishments",
+      "explanation": "Page 100-101 states he was \"an uninvited participant in the ceremony\" whose sole intention was to transcend Arjuna's reputation.",
+      "verified": true
+    },
+    {
+      "id": "ch08-q17",
+      "chapter": 8,
+      "domain": "Leadership & Character",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Ahankara manifest?",
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "The story of Droṇa refusing Karṇa as a student is gravely misconstrued. He only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā.",
+      "stem": "According to the text, why did Droṇa refuse Karṇa when Karṇa sought instruction from him?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Droṇa discovered that Karṇa was secretly allied with Duryodhana against the Pāṇḍavas",
+        "Droṇa only refused to give him the Brahmāstra because it was already given to Arjuna and Aśvatthāmā",
+        "Droṇa had taken a strict vow never to teach students from the kingdom of Aṅga",
+        "Droṇa completely refused to teach Karṇa any archery skills whatsoever because of his low birth"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Droṇa only refused to give him the Brahmāstra because it was already given to Arjuna and Aśvatthāmā",
+      "explanation": "Page 100 clarifies that Droṇa's refusal is misconstrued; he \"only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā\", not a total refusal of tutelage.",
+      "verified": true
     },
     {
-      "id": "q-8-4-1-2a30",
+      "id": "ch08-q18",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Ahankara manifest?",
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "Paraśurāma eventually found out the truth and he cursed Karṇa, because of which he couldn’t use the knowledge he gained to save himself in war.",
+      "stem": "What was the consequence of Paraśurāma discovering Karṇa's true identity?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Paraśurāma cursed Karṇa so he couldn't use the acquired knowledge to save himself in war",
+        "Paraśurāma stripped Karṇa of all his physical strength and armor permanently",
+        "Paraśurāma banished Karṇa from the heavenly abodes forever",
+        "Paraśurāma forced Karṇa to become a humble charioteer for the rest of his life"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Paraśurāma cursed Karṇa so he couldn't use the acquired knowledge to save himself in war",
+      "explanation": "Page 100 notes that Paraśurāma \"found out the truth and he cursed Karṇa, because of which he couldn't use the knowledge he gained to save himself in war\".",
+      "verified": true
     },
     {
-      "id": "q-8-4-2-c8d5",
+      "id": "ch08-q19",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Leadership & Character",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Vairagya manifest?",
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "Even though they joined hands to oppose the Pāṇḍavas, Karṇa betrayed and ditched Duryodhana during several crucial situations.",
+      "stem": "How does the author characterize Karṇa's practical loyalty to Duryodhana during critical crises?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "He stood by Duryodhana with unwavering ethical commitment and selfless sacrifice",
+        "He acted solely under the direct orders of Dhṛtarāṣṭra without personal agency",
+        "He consistently mediated peace treaties behind Duryodhana's back to save him",
+        "He betrayed and ditched Duryodhana during several crucial situations, showing a lack of faithfulness"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "He betrayed and ditched Duryodhana during several crucial situations, showing a lack of faithfulness",
+      "explanation": "Page 102 states that \"Karṇa betrayed and ditched Duryodhana during several crucial situations... showing not only his lack of ethical and moral principles... but also his lack of faithfulness in his friendship\".",
+      "verified": true
     },
     {
-      "id": "q-8-5-0-1971",
+      "id": "ch08-q20",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Purusha manifest?",
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 102,
+      "source_quote": "Karṇa also participated in many scheming acts against Pāṇḍavas out of his own will. Hence, the friendship between Karṇa and Duryodhana was purely for mutual benefit.",
+      "stem": "How does the author characterize the friendship between Karṇa and Duryodhana?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "A sacred bond of brotherhood",
+        "A friendship based on shared moral values",
+        "A forced alliance by the elders",
+        "A relationship based on mutual benefit"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "A relationship based on mutual benefit",
+      "explanation": "The author argues that the friendship was not based on commitment but on mutual goals, specifically Karṇa's desire to defeat Arjuna and Duryodhana's need for an archer (p. 101-103).",
+      "verified": true
     },
     {
-      "id": "q-8-5-1-91d5",
+      "id": "ch08-q21",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Dharma manifest?",
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 103,
+      "source_quote": "You are the eldest son of Queen Kuntī. You are supposed to fight on the side of Dharma. Don't stick with the side for the benefits you get.",
+      "stem": "What was the core of the final appeal Kṛṣṇa made to Karṇa before the battle?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "To apologize to Draupadī",
+        "To join the side of Dharma",
+        "To surrender his weapons",
+        "To leave the battlefield"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "To join the side of Dharma",
+      "explanation": "Kṛṣṇa urged Karṇa to abandon his selfish benefits and fight for Dharma, acknowledging his true identity as Kuntī's eldest son (p. 103).",
+      "verified": true
     },
     {
-      "id": "q-8-5-2-45c1",
+      "id": "ch08-q22",
       "chapter": 8,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of The Cosmic Vision, how does Atman manifest?",
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 104,
+      "source_quote": "The same Karṇa who sat high and mighty, much before, denying Dharma to Arjuna's wife Draupadī. The same Karṇa who sat in his chariot denying Dharma to Abhimanyu",
+      "stem": "Why did Kṛṣṇa refuse to show remorse when Karṇa asked for time to pull out his chariot wheel?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Because Arjuna was already winning",
+        "Because he wanted to kill him quickly",
+        "Because the war had already ended",
+        "Because Karṇa had denied Dharma to others throughout his life"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 8, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Because Karṇa had denied Dharma to others throughout his life",
+      "explanation": "Kṛṣṇa reminded Karṇa that he could not seek the protection of Dharma in his final moments because he had consistently violated it, specifically regarding Draupadī and Abhimanyu (p. 104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q23",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 101,
+      "source_quote": "The only person impressed by this was Duryodhana, who subsequently crowned Karṇa as the King of Aṅga, sealing a strong alliance against Pāṇḍavas.",
+      "stem": "How did Duryodhana react to Karṇa's uninvited performance at Droṇa's graduation tournament?",
+      "options": [
+        "He remained neutral and refused to take sides between Karṇa and Arjuna",
+        "He was the only person impressed and crowned Karṇa as the King of Aṅga",
+        "He was deeply offended and ordered Karṇa to be banished from Hāstinapura",
+        "He immediately challenged Karṇa to a duel over protocol violations"
+      ],
+      "answer": "He was the only person impressed and crowned Karṇa as the King of Aṅga",
+      "explanation": "Page 101 notes that \"The only person impressed by this was Duryodhana, who subsequently crowned Karṇa as the King of Aṅga, sealing a strong alliance against Pāṇḍavas\".",
+      "verified": true
+    },
+    {
+      "id": "ch08-q24",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 101,
+      "source_quote": "In a conversation with Śrī Kṛṣṇa, Karṇa reveals that it is not his moral obligation to Duryodhana but rather his own will to destroy Arjuna and maintain his power, that made him stay with the Kauravas.",
+      "stem": "In his conversation with Śrī Kṛṣṇa quoted in the text, what does Karṇa reveal as the true reason for staying with the Kauravas?",
+      "options": [
+        "A strict lifelong oath of absolute fealty sworn to King Dhṛtarāṣṭra",
+        "His profound gratitude for the kingdom of Aṅga as a sacred moral duty",
+        "Fear of divine retribution if he ever abandoned Duryodhana's side",
+        "His own will to destroy Arjuna and maintain his power, rather than moral obligation"
+      ],
+      "answer": "His own will to destroy Arjuna and maintain his power, rather than moral obligation",
+      "explanation": "Page 101 explicitly quotes Karṇa revealing to Kṛṣṇa that it is \"not his moral obligation to Duryodhana but rather his own will to destroy Arjuna and maintain his power, that made him stay with the Kauravas\".",
+      "verified": true
+    },
+    {
+      "id": "ch08-q25",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 104,
+      "source_quote": "Amma says, 'Dharma is the root principle of Life. Our conscience should always be like a well-balanced needle on the measuring scale'.",
+      "stem": "According to the quote by Amma in the chapter, what is the essential quality of a person's conscience?",
+      "options": [
+        "It should be like a well-balanced needle on a scale",
+        "It should be firm and unyielding",
+        "It should follow the path of the majority",
+        "It should prioritize personal success"
+      ],
+      "answer": "It should be like a well-balanced needle on a scale",
+      "explanation": "The text uses Amma's quote to emphasize that Dharma requires a balanced conscience, which Karṇa failed to maintain, leading to his downfall (p. 104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q26",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Conclusion",
+      "book_page": 105,
+      "source_quote": "He failed to use the knowledge he had acquired with great effort at the right moment. He couldn't contain and control his envy and hatred towards Arjuna.",
+      "stem": "What does the author identify as the primary reason for Karṇa's failure despite his great effort and skill?",
+      "options": [
+        "Lack of divine weapons",
+        "Betrayal by his teachers",
+        "Inability to control envy and hatred",
+        "Lack of physical strength"
+      ],
+      "answer": "Inability to control envy and hatred",
+      "explanation": "The author concludes that Karṇa's downfall was internal; he was consumed by envy and hatred, which prevented him from using his skills effectively or finding happiness (p. 105).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q27",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Conclusion",
+      "book_page": 105,
+      "source_quote": "Nevertheless, as Hiltebeitel points out '[...] Karṇa inspires admiration, affection, and a wish for things to have gone otherwise, as is ultimately expressed by Kuntī and Yudhiṣṭhira.'",
+      "stem": "According to Hiltebeitel, why does Karṇa remain an appealing character despite his flaws?",
+      "options": [
+        "Because he defeated Arjuna",
+        "Because he was a victim of society",
+        "Because of his inherent goodness",
+        "Because he was the strongest warrior"
+      ],
+      "answer": "Because of his inherent goodness",
+      "explanation": "The text notes that despite his adharmic actions, Karṇa's inherent goodness makes him a character who inspires affection and a desire for a different outcome (p. 105).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q28",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 103,
+      "source_quote": "Once, he killed a Brahmin's calf for eating up flowers from his garden. The brahmin cursed him, 'The wheels of your chariot would be dragged in the soil during the time of the war'.",
+      "stem": "What was the specific cause of the curse that led to Karṇa's chariot wheel getting stuck in the soil?",
+      "options": [
+        "He refused to give charity",
+        "He killed a Brahmin's calf",
+        "He lied to his teacher",
+        "He insulted a sage"
+      ],
+      "answer": "He killed a Brahmin's calf",
+      "explanation": "The text links the mechanical failure of his chariot during the war to the curse placed upon him by a Brahmin whose calf he had killed (p. 103-104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q29",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 101,
+      "source_quote": "Karṇa's friendship with Duryodhana is a much-discussed alliance in Mahābhārata. Karṇa was indebted to Duryodhana for elevating him from a charioteer's son to the King of Aṅga.",
+      "stem": "Why did Karṇa feel initially indebted to Duryodhana according to the text?",
+      "options": [
+        "For arranging his marriage to a noble princess of Hāstinapura",
+        "For saving his life during the war against Paraśurāma",
+        "For helping him recover his stolen Kavaca-Kuṇḍala from Indra",
+        "For elevating him from a charioteer's son to the King of Aṅga"
+      ],
+      "answer": "For elevating him from a charioteer's son to the King of Aṅga",
+      "explanation": "Page 101 states that \"Karṇa was indebted to Duryodhana for elevating him from a charioteer's son to the King of Aṅga\".",
+      "verified": true
+    },
+    {
+      "id": "ch08-q30",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 101,
+      "source_quote": "Karṇa associated with Duryodhana's evil schemes against Pāṇḍavas not out of compulsion but out of his resentment towards Arjuna.",
+      "stem": "According to the text, what was the primary motivation for Karṇa's alliance with Duryodhana?",
+      "options": [
+        "Fear of the Pāṇḍavas",
+        "Resentment towards Arjuna and desire for power",
+        "A vow taken to his parents",
+        "Moral obligation to the King of Aṅga"
+      ],
+      "answer": "Resentment towards Arjuna and desire for power",
+      "explanation": "The text clarifies that Karṇa's association was not out of compulsion or moral duty, but his own will to destroy Arjuna and maintain his sovereignty (p. 101).",
+      "verified": true
     }
   ]
 }

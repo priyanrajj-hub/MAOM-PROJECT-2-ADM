@@ -1,0 +1,15 @@
+{
+  "seq": 6,
+  "source_pdf": "book_full",
+  "source_page": 7,
+  "model": "gemini-3-flash-preview",
+  "status": "ok",
+  "book_page": 6,
+  "running_header": "A Preamble to the Grand Itihāsa",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "Itihāsa is not merely history or a description of history. It is not a myth or an epic.\n\nHistory is the analysis and interpretation of the past¹⁸. History becomes historical fiction when imagination and literary tools are added to it. Myths are stories that revolve around the divine or people with divine powers, even though it discusses ideologies, morality, and righteousness¹⁹. Aristotle observed that an epic is a narrative that revolves around a particular incident discussing its origin, progress, and consequences²⁰. However, Itihāsas do not have any of these characteristics.",
+  "sanskrit_slokas": [],
+  "footnotes": []
+}

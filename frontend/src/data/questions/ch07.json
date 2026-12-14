@@ -1,649 +1,579 @@
 {
   "chapter": 7,
+  "theme": "Pratijñā",
+  "domain": "Dharma & Ethics",
+  "grounded": true,
+  "total_verified": 30,
   "questions": [
     {
-      "id": "q7d1n0",
+      "id": "ch07-q01",
       "chapter": 7,
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Bhakti shape the choices of the characters?",
+      "section": "Introduction: Dharma is complex",
+      "book_page": 84,
+      "source_quote": "Even Dharmadeva himself is not above Dharma.",
+      "stem": "Which figure in the opening section of the chapter curses Yamadeva for misinterpreting Dharma?",
       "options": [
-        "It advocates for withdrawal from all conflict",
-        "It causes paralysis through overthinking",
-        "It transforms personal grief into universal understanding",
-        "It strengthens blind loyalty to rulers"
+        "Bhārgavarāma",
+        "Maharṣi Animāndavyā",
+        "Maharṣi Kṛṣṇa Dvaipāyana Vyāsa",
+        "Devavrata-Bhīṣma"
       ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 7, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
+      "answer": "Maharṣi Animāndavyā",
+      "explanation": "The text explicitly states that Animāndavyā Muni, after being wrongly impaled, reaches the abode of Yama-Dharma and curses him for misinterpreting Dharma (p. 84). The other figures mentioned are present in the chapter but did not perform this specific action.",
+      "verified": true
     },
     {
-      "id": "q7d1n1",
+      "id": "ch07-q02",
       "chapter": 7,
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Jnana shape the choices of the characters?",
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 84,
+      "source_quote": "The Pratijñā only catered to his father’s kāma.",
+      "stem": "What was the primary motivation for Devavrata's decision to take his lifelong vow?",
       "options": [
-        "It causes paralysis through overthinking",
-        "It reveals that ego is the root of all suffering",
-        "It strengthens blind loyalty to rulers",
-        "It advocates for withdrawal from all conflict"
+        "To protect the kingdom from invasion",
+        "To ensure the Pāṇḍavas' future",
+        "To fulfill a prophecy by the Gods",
+        "To cater to his father’s kāma"
       ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 7, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
+      "answer": "To cater to his father’s kāma",
+      "explanation": "The text notes that Devavrata's vow did not depend on the kingdom or his father's life, but specifically catered to his father Śāntanu's kāma (p. 84). The other options are incorrect as the text explicitly denies these as the reasons for his vow.",
+      "verified": true
     },
     {
-      "id": "q7d1n2",
+      "id": "ch07-q03",
       "chapter": 7,
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Vairagya shape the choices of the characters?",
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "If we took the Pratijñā as an emotional retort, then the second question after comprehending the bigger picture is whether there is any use in sticking to that Pratijñā.",
+      "stem": "According to the chapter, what is the first question one should ask when contemplating a vow?",
       "options": [
-        "It strengthens blind loyalty to rulers",
-        "It causes paralysis through overthinking",
-        "It inspires detachment from outcome while embracing duty",
-        "It advocates for withdrawal from all conflict"
+        "Whether it is easy to keep",
+        "Whether it was taken out of intellectual clarity or a spontaneous emotional outburst",
+        "Whether it will make me famous",
+        "Whether my friends will support it"
       ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 7, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
+      "answer": "Whether it was taken out of intellectual clarity or a spontaneous emotional outburst",
+      "explanation": "The text advises that one should contemplate whether the vow was taken from intellectual clarity or as a spontaneous outburst in a demanding situation (p. 93). The other options are not the primary questions suggested.",
+      "verified": true
     },
     {
-      "id": "q7d2n0",
+      "id": "ch07-q04",
       "chapter": 7,
-      "difficulty": 2,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It promotes hedonism as the highest pursuit",
-        "It reveals that ego is the root of all suffering",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 7, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d2n1",
-      "chapter": 7,
-      "difficulty": 2,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It promotes hedonism as the highest pursuit",
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 7, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d2n2",
-      "chapter": 7,
-      "difficulty": 2,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It argues that fate alone determines destiny",
-        "It dismisses the value of moral inquiry",
-        "It promotes hedonism as the highest pursuit",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 7, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d3n0",
-      "chapter": 7,
-      "difficulty": 3,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It inspires detachment from outcome while embracing duty",
-        "It has no meaningful impact on the characters",
-        "It creates stronger bonds of ego and pride",
-        "It leads to the accumulation of material wealth"
-      ],
-      "answer": "It inspires detachment from outcome while embracing duty",
-      "explanation": "In Chapter 7, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d3n1",
-      "chapter": 7,
-      "difficulty": 3,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride",
-        "It has no meaningful impact on the characters",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 7, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d3n2",
-      "chapter": 7,
-      "difficulty": 3,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It has no meaningful impact on the characters",
-        "It leads to the accumulation of material wealth",
-        "It creates stronger bonds of ego and pride"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 7, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d4n0",
-      "chapter": 7,
-      "difficulty": 4,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It reinforces caste hierarchy above all",
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment",
-        "It demands selfless action rooted in righteousness"
-      ],
-      "answer": "It demands selfless action rooted in righteousness",
-      "explanation": "In Chapter 7, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d4n1",
-      "chapter": 7,
-      "difficulty": 4,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It justifies selfish ambition and power-seeking",
-        "It results in isolation and abandonment",
-        "It reinforces caste hierarchy above all",
-        "It guides the soul toward liberation through conscious choice"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 7, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d4n2",
-      "chapter": 7,
-      "difficulty": 4,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It transforms personal grief into universal understanding",
-        "It justifies selfish ambition and power-seeking",
-        "It reinforces caste hierarchy above all",
-        "It results in isolation and abandonment"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 7, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d5n0",
-      "chapter": 7,
-      "difficulty": 5,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Bhakti shape the choices of the characters?",
-      "options": [
-        "It guides the soul toward liberation through conscious choice",
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes",
-        "It denies the importance of action"
-      ],
-      "answer": "It guides the soul toward liberation through conscious choice",
-      "explanation": "In Chapter 7, the principle of Bhakti ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d5n1",
-      "chapter": 7,
-      "difficulty": 5,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Jnana shape the choices of the characters?",
-      "options": [
-        "It encourages attachment to outcomes",
-        "It promotes revenge and retaliation",
-        "It denies the importance of action",
-        "It transforms personal grief into universal understanding"
-      ],
-      "answer": "It transforms personal grief into universal understanding",
-      "explanation": "In Chapter 7, the principle of Jnana ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q7d5n2",
-      "chapter": 7,
-      "difficulty": 5,
-      "stem": "In Chapter 7 (Dharma in Crisis): how does Vairagya shape the choices of the characters?",
-      "options": [
-        "It denies the importance of action",
-        "It reveals that ego is the root of all suffering",
-        "It promotes revenge and retaliation",
-        "It encourages attachment to outcomes"
-      ],
-      "answer": "It reveals that ego is the root of all suffering",
-      "explanation": "In Chapter 7, the principle of Vairagya ultimately guides the characters toward spiritual clarity over personal attachment. This is the central teaching that runs through Dharma in Crisis."
-    },
-    {
-      "id": "q-7-1-0-57ea",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Prakriti manifest?",
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 84,
+      "source_quote": "To make this happen he takes a lifelong vow of Brahmacarya and renounces his claim to the throne.",
+      "stem": "What specific conditions did Devavrata accept to facilitate his father Śāntanu's marriage to Satyavatī?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "A lifelong vow of Brahmacarya and renouncing his claim to the throne",
+        "A vow to remain a celibate advisor to the future king",
+        "A vow to marry Satyavatī's daughter and secure the lineage",
+        "A vow to protect the kingdom while his father retired to the forest"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "A lifelong vow of Brahmacarya and renouncing his claim to the throne",
+      "explanation": "The text explicitly states that to fulfill the conditions for his father's marriage, Devavrata took a lifelong vow of Brahmacarya and renounced his claim to the throne (p. 84). The other options are fabrications not supported by the text.",
+      "verified": true
     },
     {
-      "id": "q-7-1-1-5c0d",
+      "id": "ch07-q05",
       "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Bhakti manifest?",
+      "section": "Gāndhārī’s Pratijñā",
+      "book_page": 88,
+      "source_quote": "Gāndhārī, on hearing that her parents had arranged her marriage to the blind Dhṛtarāṣṭra, picked up a piece of cloth and blindfolded herself.",
+      "stem": "What action did Gāndhārī take upon learning she was to marry the blind Dhṛtarāṣṭra?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "She blindfolded herself",
+        "She asked her father to reconsider",
+        "She asked for a divorce",
+        "She refused to marry him"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "She blindfolded herself",
+      "explanation": "The text states that Gāndhārī resolved never to experience more than her husband and subsequently blindfolded herself (p. 88).",
+      "verified": true
     },
     {
-      "id": "q-7-1-2-a64e",
+      "id": "ch07-q06",
       "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 1,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Bhakti manifest?",
+      "section": "Bhīma's Pratijñā",
+      "book_page": 91,
+      "source_quote": "Bhīma, infuriated, made a second Pratijñā that he would break Duryodhana’s thigh in battle.",
+      "stem": "What was the cause of Bhīma's second Pratijñā?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The death of his brother Pāṇḍu",
+        "Duryodhana's refusal to return the kingdom",
+        "Duryodhana's gesture inviting Draupadī to sit on his thigh",
+        "The humiliation of his mother Kuntī"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Duryodhana's gesture inviting Draupadī to sit on his thigh",
+      "explanation": "The text notes that after Duryodhana taunted Draupadī by gesturing for her to sit on his thigh, an infuriated Bhīma vowed to break that thigh in battle (p. 91).",
+      "verified": true
     },
     {
-      "id": "q-7-2-0-aa8b",
+      "id": "ch07-q07",
       "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Bhakti manifest?",
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 84,
+      "source_quote": "He earns the name Bhīṣma, ‘the one of the Terrible Vow’, and the power to choose the time of his death.",
+      "stem": "What specific boon did Devavrata receive as a result of his 'Terrible Vow'?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "The ability to see the future",
+        "The power to choose the time of his death",
+        "The strength of ten thousand elephants",
+        "The protection of the Sudarśanacakra"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "The power to choose the time of his death",
+      "explanation": "The text states that by taking the vow of Brahmacarya and renouncing the throne, he earned the name Bhīṣma and the power to choose the time of his death (p. 84). The other options are not mentioned as consequences of his vow.",
+      "verified": true
     },
     {
-      "id": "q-7-2-1-a433",
+      "id": "ch07-q08",
       "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Karma manifest?",
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 85,
+      "source_quote": "The younger son, Vicitravīrya, died leaving behind two widows, Ambikā and Ambālikā.",
+      "stem": "Who were the two widows left behind by Vicitravīrya?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Satyavatī and Gaṅgā",
+        "Ambikā and Ambālikā",
+        "Gāndhārī and Kuntī",
+        "Subhadrā and Draupadī"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Ambikā and Ambālikā",
+      "explanation": "The text clearly identifies the two widows of Vicitravīrya as Ambikā and Ambālikā (p. 85). The other names are either not widows of Vicitravīrya or are not mentioned in this context.",
+      "verified": true
     },
     {
-      "id": "q-7-2-2-ee15",
+      "id": "ch07-q09",
       "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Jnana manifest?",
+      "section": "Bhīma's Pratijñā",
+      "book_page": 91,
+      "source_quote": "Bhīma, infuriated, made a second Pratijñā that he would break Duryodhana’s thigh in battle.",
+      "stem": "What was the cause of Bhīma's second vow to break Duryodhana's thigh?",
       "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
+        "Duryodhana gestured for Draupadī to sit on his thigh",
+        "Duryodhana insulted his mother",
+        "Duryodhana killed his brother",
+        "Duryodhana stole his mace"
       ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
+      "answer": "Duryodhana gestured for Draupadī to sit on his thigh",
+      "explanation": "The text explains that Bhīma made the vow to break Duryodhana's thigh after Duryodhana taunted Draupadī by gesturing for her to sit on his thigh (p. 91). The other options are not the cause mentioned.",
+      "verified": true
     },
     {
-      "id": "q-7-3-0-c90b",
+      "id": "ch07-q10",
       "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Moksha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-3-1-3f92",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Vairagya manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-3-2-3372",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 3,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Dharma manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-4-0-cfa0",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Brahman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-4-1-d464",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Yoga manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-4-2-6fec",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 4,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Purusha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-5-0-80cc",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Prakriti manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-5-1-66bf",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Moksha manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-7-5-2-c5fe",
-      "chapter": 7,
-      "section": "1",
-      "concept_id": "concept_1",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "In the context of Dharma in Crisis, how does Atman manifest?",
-      "options": [
-        "Op A (Correct)",
-        "Op B",
-        "Op C",
-        "Op D"
-      ],
-      "answer": "Op A (Correct)",
-      "explanation": "In Chapter 7, it is explicitly detailed that option A represents the correct interpretation of the text."
-    },
-    {
-      "id": "q-ch7-1",
-      "chapter": 7,
-      "section": "A",
-      "concept_id": "animandavya_curse",
-      "difficulty": 1,
-      "type": "mcq",
-      "stem": "Why did Maharṣi Aṇīmāṇḍavya curse Yama-Dharma?",
-      "stem_variants": [
-        "What was the reason behind Sage Aṇīmāṇḍavya placing a curse on Yama?"
-      ],
-      "options": [
-        "For misinterpreting and disproportionately executing Dharma",
-        "For refusing to let him enter heaven",
-        "For causing the death of his disciples",
-        "For failing to punish the king who impaled him"
-      ],
-      "distractor_pool": [
-        "For ignoring the theft in his hermitage",
-        "For delaying his reincarnation"
-      ],
-      "answer": "For misinterpreting and disproportionately executing Dharma",
-      "accepted_answers": [
-        "For misinterpreting and disproportionately executing Dharma"
-      ],
-      "explanation": "Aṇīmāṇḍavya lived on the spear and later cursed Yama-Dharma for misinterpreting Dharma by punishing a child's innocent actions disproportionately, demonstrating that even Dharmadeva is not above Dharma.",
-      "page_ref": "83",
-      "source_quote": "When he reached Yama's abode, he cursed Yama-Dharma for misinterpreting Dharma. Even Dharmadeva is not above Dharma.",
-      "tags": [
-        "animandavya",
-        "dharma",
-        "adi-parva"
-      ],
-      "angle": "textual_fact"
-    },
-    {
-      "id": "q-ch7-2",
-      "chapter": 7,
-      "section": "B",
-      "concept_id": "bhisma_critique",
+      "domain": "Dharma & Ethics",
       "difficulty": 2,
-      "type": "mcq",
-      "stem": "According to the critique presented in the chapter, what fundamental flaw characterized Devavrata's vow?",
-      "stem_variants": [
-        "Why does the text criticize Bhīṣma's renunciation and vow of celibacy?"
-      ],
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "Bhagavān Śrī Kṛṣṇa took a vow to not take up arms in the Kurukṣetra war.",
+      "stem": "What was the vow taken by Bhagavān Śrī Kṛṣṇa regarding the Kurukṣetra war?",
       "options": [
-        "It was taken without counsel and served only his father's personal desire (kāma) rather than state survival",
-        "It directly violated the explicit commands of the sage Vasiṣṭha",
-        "It was coerced by Satyavatī's father under threat of war",
-        "It prevented him from gaining the boon of choosing his time of death"
+        "To not take up arms",
+        "To not fight on either side",
+        "To not leave Arjuna's side",
+        "To not speak to the Kauravas"
       ],
-      "distractor_pool": [
-        "It caused the immediate death of King Śantanu",
-        "It led to the abandonment of the ancestral capital of Hastināpura"
-      ],
-      "answer": "It was taken without counsel and served only his father's personal desire (kāma) rather than state survival",
-      "accepted_answers": [
-        "It was taken without counsel and served only his father's personal desire (kāma) rather than state survival"
-      ],
-      "explanation": "The text notes that neither the king's life nor the security of the realm was threatened; the vow was enacted without counsel to satisfy Śantanu's kāma, ultimately leaving the throne vulnerable and unstable.",
-      "page_ref": "84-85",
-      "source_quote": "The book questions it: his father's life, the kingdom and his own life did not depend on it; it only served his father's kāma.",
-      "tags": [
-        "bhisma",
-        "pratijna",
-        "ethics",
-        "kama"
-      ],
-      "angle": "critical_analysis"
+      "answer": "To not take up arms",
+      "explanation": "The text explicitly states that Kṛṣṇa took a vow not to carry or use weapons in the battle (p. 93). The other options are incorrect.",
+      "verified": true
     },
     {
-      "id": "q-ch7-3",
+      "id": "ch07-q11",
       "chapter": 7,
-      "section": "C",
-      "concept_id": "gandhari_critique",
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 86,
+      "source_quote": "In the end, 18 akṣauhiṇīs of soldiers died in battle.",
+      "stem": "How many akṣauhiṇīs of soldiers died in the Kurukṣetra war according to the chapter?",
+      "options": [
+        "10",
+        "12",
+        "18",
+        "20"
+      ],
+      "answer": "18",
+      "explanation": "The text explicitly mentions that 18 akṣauhiṇīs of soldiers died in the battle (p. 86). The other numbers are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q12",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Gāndhārī’s Pratijñā",
+      "book_page": 88,
+      "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
+      "stem": "What is the 'inner connotation' of Gāndhārī's decision to remain blindfolded?",
+      "options": [
+        "It symbolized her deep love for her husband",
+        "It was a sign of her spiritual enlightenment",
+        "It was a way to avoid seeing the horrors of war",
+        "It represented her turning a blind eye to her sons' actions"
+      ],
+      "answer": "It represented her turning a blind eye to her sons' actions",
+      "explanation": "The text explicitly links her physical blindfolding to the metaphorical 'turning a blind eye' to the activities of her sons (p. 88).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q13",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
       "difficulty": 3,
-      "type": "mcq",
-      "stem": "How does the text evaluate Gāndhārī's decision to blindfold herself throughout her marital life?",
-      "stem_variants": [
-        "What strategic and moral flaw is attributed to Gāndhārī's vow of lifelong blindfolding?"
-      ],
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 87,
+      "source_quote": "Hence there is no doubt that Bhīṣma is the Brahmacarya archetype of Mahābhārata.",
+      "stem": "Why is Bhīṣma considered the 'Brahmacarya archetype' of the Mahābhārata?",
       "options": [
-        "It was an emotional impulse that disabled her ability to perceive and correct Duryodhana's growing adharma",
-        "It was an act of explicit rebellion against the Kuru elders that divided the court",
-        "It breached the Vedic injunctions governing the duties of a kṣatriya queen",
-        "It was done solely to express contempt toward Bhīṣma for arranging the marriage"
+        "Because he was born from a divine union",
+        "Because he maintained his vow despite the failure of others like Arjuna",
+        "Because he was the only one who never married",
+        "Because he was the teacher of all Brahmacārīs"
       ],
-      "distractor_pool": [
-        "It compelled Dhṛtarāṣṭra to abdicate the throne in favor of Pāṇḍu",
-        "It prevented her from participating in state sacrifices"
-      ],
-      "answer": "It was an emotional impulse that disabled her ability to perceive and correct Duryodhana's growing adharma",
-      "accepted_answers": [
-        "It was an emotional impulse that disabled her ability to perceive and correct Duryodhana's growing adharma"
-      ],
-      "explanation": "Rather than being her blind husband's vision and guiding her sons, Gāndhārī's hasty vow resulted in turning a blind eye to Duryodhana's ego and misconduct, failing the true role of maternal influence.",
-      "page_ref": "86-87",
-      "source_quote": "The hasty vow blinded her to Duryodhana's stubbornness and ego... Had she instead been her husband's eyes, things might differ.",
-      "tags": [
-        "gandhari",
-        "parenting",
-        "dharma",
-        "pratijna"
-      ],
-      "angle": "philosophical_interpretation"
+      "answer": "Because he maintained his vow despite the failure of others like Arjuna",
+      "explanation": "The text contrasts Bhīṣma's strength with Arjuna's inability to keep his twelve-year vow, establishing Bhīṣma as the archetype due to his unwavering commitment (p. 87). The other options are not the reasons provided in the text.",
+      "verified": true
     },
     {
-      "id": "q-ch7-4",
+      "id": "ch07-q14",
       "chapter": 7,
-      "section": "E",
-      "concept_id": "bhima_vows",
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Gāndhārī’s Pratijñā",
+      "book_page": 88,
+      "source_quote": "As her husband was blind, she decided resolutely that she would never experience more than her husband could.",
+      "stem": "What was the underlying reason for Gāndhārī's decision to blindfold herself?",
+      "options": [
+        "To avoid seeing the destruction of the Kurus",
+        "To follow the advice of her brother Śakuni",
+        "To show her devotion by not experiencing more than her blind husband",
+        "To punish her parents for the marriage"
+      ],
+      "answer": "To show her devotion by not experiencing more than her blind husband",
+      "explanation": "The text explains that Gāndhārī blindfolded herself because she decided she would never experience more than her husband, who was blind (p. 88). The other options are incorrect interpretations of her motive.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q15",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 91,
+      "source_quote": "Surprisingly, Bhīma approved of peace rather than war, just like his elder brother Yudhiṣṭira.",
+      "stem": "What does Bhīma's stance in the Udyoga Parva reveal about his vows?",
+      "options": [
+        "That he was afraid of war",
+        "That he was willing to prioritize Dharma over his personal vows",
+        "That he had forgotten his vows",
+        "That he was manipulated by Kṛṣṇa"
+      ],
+      "answer": "That he was willing to prioritize Dharma over his personal vows",
+      "explanation": "The text highlights that Bhīma was willing to forgo his vows for the sake of peace, showing that he did not let his vows cloud his dharmic judgment (p. 91). The other options contradict the text's analysis.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q16",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Lessons and the archetype",
+      "book_page": 94,
+      "source_quote": "Bhaagavān himself is the Pratijñā archetype in Mahābhārata, revealing to us much more about Bhīṣma who trapped himself with his Pratijñā.",
+      "stem": "How does Kṛṣṇa differ from Bhīṣma regarding their vows?",
+      "options": [
+        "Kṛṣṇa was not trapped by his vow and acted for Dharma, unlike Bhīṣma",
+        "Kṛṣṇa's vows were more important than Bhīṣma's",
+        "Bhīṣma was more committed to his vow than Kṛṣṇa",
+        "Kṛṣṇa never made vows"
+      ],
+      "answer": "Kṛṣṇa was not trapped by his vow and acted for Dharma, unlike Bhīṣma",
+      "explanation": "The text contrasts them by stating that Kṛṣṇa was not tied by his vow and acted with clarity for Dharma, whereas Bhīṣma trapped himself (p. 94). The other options are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q17",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 87,
+      "source_quote": "Even Arjuna couldn’t keep to his twelve year Brahmacarya, when he was exiled for walking in on Yudhiṣṭira and Draupadī.",
+      "stem": "Why does the author use Arjuna's failure to keep his Brahmacarya as a comparison to Bhīṣma?",
+      "options": [
+        "To highlight that Bhīṣma's feat of Brahmacarya was exceptionally difficult",
+        "To prove that Arjuna was not a true student of Dharma",
+        "To show that Arjuna was a better warrior than Bhīṣma",
+        "To suggest that Brahmacarya is impossible for all humans"
+      ],
+      "answer": "To highlight that Bhīṣma's feat of Brahmacarya was exceptionally difficult",
+      "explanation": "The text notes that Bhīṣma's vow was a 'tremendous feat, impossible for most men,' and uses Arjuna's failure as a contrast to emphasize the magnitude of Bhīṣma's discipline (p. 87).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q18",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Gāndhārī’s Pratijñā",
+      "book_page": 89,
+      "source_quote": "Her Pratijñā to remain blindfolded arose not from the clarity of thinking but more from an instantaneous emotional response.",
+      "stem": "Why does the author suggest Gāndhārī's vow was problematic?",
+      "options": [
+        "Because her husband did not want her to do it",
+        "Because she was too young to understand marriage",
+        "Because it was based on an emotional response rather than clarity",
+        "Because it was against the customs of her kingdom"
+      ],
+      "answer": "Because it was based on an emotional response rather than clarity",
+      "explanation": "The text critiques the vow as arising from an 'instantaneous emotional response' at a young age, lacking the 'clarity of thinking' required for such a significant life decision (p. 89).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q19",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
       "difficulty": 4,
-      "type": "mcq",
-      "stem": "In what crucial manner did Bhīma's relationship with his vows differ from that of Bhīṣma or Arjuna?",
-      "stem_variants": [
-        "Why does the text argue that Bhīma's vows did not cloud his judgment during the conflict?"
-      ],
+      "section": "Gāndhārī’s Pratijñā",
+      "book_page": 88,
+      "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
+      "stem": "According to the chapter, what was a negative consequence of Gāndhārī's vow?",
       "options": [
-        "He remained open to abandoning his vows for peace during diplomatic consultations and struck Duryodhana upon Kṛṣṇa's tactical instruction",
-        "He systematically broke all his oaths prior to the commencement of the Kurukṣetra war",
-        "He sought formal expiation through a rājasūya yajña before confronting Duḥśāsana",
-        "He allowed Yudhiṣṭhira to fulfill his vows on his behalf to preserve ritual purity"
+        "It caused the Pāṇḍavas to lose the war",
+        "It made her husband resent her",
+        "It led to the death of King Subala",
+        "It prevented her from influencing her children for the better"
       ],
-      "distractor_pool": [
-        "He refused to fight until Kṛṣṇa absolved him of his previous declarations",
-        "He replaced martial retaliation with spiritual austerities in the forest"
-      ],
-      "answer": "He remained open to abandoning his vows for peace during diplomatic consultations and struck Duryodhana upon Kṛṣṇa's tactical instruction",
-      "accepted_answers": [
-        "He remained open to abandoning his vows for peace during diplomatic consultations and struck Duryodhana upon Kṛṣṇa's tactical instruction"
-      ],
-      "explanation": "During the Udyoga Parva peace mission, Bhīma favored peace even if it meant foregoing his vows. Furthermore, his decisive action in the mace duel followed Kṛṣṇa's real-time guidance rather than blind vengeance.",
-      "page_ref": "88-89",
-      "source_quote": "Yet in Udyoga Parva, when Kṛṣṇa consulted all the Pāṇḍavas... Bhīma favoured peace, willing to forgo his vows... Bhīma tired and Kṛṣṇa signalled him to strike the thigh; so the thigh-blow followed Kṛṣṇa's instruction, not merely his vow.",
-      "tags": [
-        "bhima",
-        "krsna",
-        "udyoga-parva",
-        "dharma"
-      ],
-      "angle": "comparative_analysis"
+      "answer": "It prevented her from influencing her children for the better",
+      "explanation": "The text argues that her vow resulted in her turning a blind eye to her sons' activities, which meant she failed to influence them for the better (p. 88). The other options are not supported by the text.",
+      "verified": true
     },
     {
-      "id": "q-ch7-5",
+      "id": "ch07-q20",
       "chapter": 7,
-      "section": "F",
-      "concept_id": "archetype_of_pratijna",
-      "difficulty": 5,
-      "type": "mcq",
-      "stem": "Why does the author designate Śrī Kṛṣṇa, rather than Bhīṣma, as the true archetype of Pratijñā (The Vow)?",
-      "stem_variants": [
-        "What defines Kṛṣṇa as the genuine archetype of Pratijñā compared to Bhīṣma's tragic archetype?"
-      ],
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Arjuna’s Pratijñā",
+      "book_page": 89,
+      "source_quote": "Arjuna’s Pratijñā was to kill Jayadratha before sunset.",
+      "stem": "What event triggered Arjuna's vow to kill Jayadratha?",
       "options": [
-        "Kṛṣṇa treated vows dynamically as instruments of universal Dharma, refusing to let a personal pledge obstruct the destruction of adharma",
-        "Kṛṣṇa never made any verbal commitments, thereby remaining immune to ethical compromises",
-        "Kṛṣṇa strictly observed every minor austerity without changing his stance under any battle condition",
-        "Kṛṣṇa coerced both sides into adopting identical rules of engagement prior to the war"
+        "The humiliation of Draupadī",
+        "The betrayal by Droṇācārya",
+        "The death of his son Abhimanyu",
+        "The theft of his Gāṇḍīva bow"
       ],
-      "distractor_pool": [
-        "Kṛṣṇa passed his vows onto Arjuna through the teachings of the Bhagavad Gītā",
-        "Kṛṣṇa's vows were sanctioned by the devas through celestial showers of flowers"
+      "answer": "The death of his son Abhimanyu",
+      "explanation": "The text states that Arjuna's vow was made after his son Abhimanyu was killed on the thirteenth day of the war (p. 89). The other events are significant but did not trigger this specific vow.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q21",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Lessons and the archetype",
+      "book_page": 94,
+      "source_quote": "With a chariot wheel in hand, Kṛṣṇa dashed towards Bhīṣma.",
+      "stem": "Why did Kṛṣṇa break his vow of not taking up arms?",
+      "options": [
+        "Because Bhīṣma's counter-vow and Arjuna's hesitation forced him to act for Dharma",
+        "Because he wanted to kill Bhīṣma",
+        "Because he wanted to show his power",
+        "Because he was angry at the Kauravas"
       ],
-      "answer": "Kṛṣṇa treated vows dynamically as instruments of universal Dharma, refusing to let a personal pledge obstruct the destruction of adharma",
-      "accepted_answers": [
-        "Kṛṣṇa treated vows dynamically as instruments of universal Dharma, refusing to let a personal pledge obstruct the destruction of adharma"
+      "answer": "Because Bhīṣma's counter-vow and Arjuna's hesitation forced him to act for Dharma",
+      "explanation": "The text explains that Kṛṣṇa acted because Bhīṣma's determination to destroy the Pāṇḍavas and Arjuna's reverence for Bhīṣma required him to intervene for the sake of Dharma (p. 93-94). The other options are not the primary reason.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q22",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 87,
+      "source_quote": "Bound by his Pratijñā, Bhīṣma became powerless even before a blind king and his son.",
+      "stem": "What is the primary ethical critique of Bhīṣma's Pratijñā in the context of his role in the Kuru dynasty?",
+      "options": [
+        "It forced him to marry against his will",
+        "It made him too powerful for the king to control",
+        "It caused him to lose his skill in archery",
+        "It prevented him from acting against adharma, rendering him powerless"
       ],
-      "explanation": "While Bhīṣma was trapped and rendered helpless by his inflexible vow, Kṛṣṇa showed that an oath must yield to higher Dharma when necessary—demonstrated when he charged at Bhīṣma with a chariot wheel despite having pledged not to bear arms.",
-      "page_ref": "90-91",
-      "source_quote": "Kṛṣṇa was not held back by his vow and acted with clarity for Dharma: the true Pratijñā archetype, unlike Bhīṣma who trapped himself.",
-      "tags": [
-        "krsna",
-        "bhisma",
-        "dharma",
-        "pratijna_archetype"
+      "answer": "It prevented him from acting against adharma, rendering him powerless",
+      "explanation": "The text argues that while the vow was a feat of willpower, it ultimately bound Bhīṣma in a way that made him powerless to stop the adharma of the blind king and his son (p. 87).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q23",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "The first one is whether we took the vow out of intellectual clarity or whether it was a spontaneous outburst in a demanding situation.",
+      "stem": "What is the first question the author suggests we ask ourselves when we make a vow?",
+      "options": [
+        "Will this vow make me famous?",
+        "Did I make this vow in front of witnesses?",
+        "Was the vow taken out of intellectual clarity or a spontaneous outburst?",
+        "Will this vow hurt my enemies?"
       ],
-      "angle": "synthesis_and_evaluation"
+      "answer": "Was the vow taken out of intellectual clarity or a spontaneous outburst?",
+      "explanation": "The text suggests that to evaluate our own vows, we must first determine if they were born from clarity or an emotional, spontaneous outburst (p. 93).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q24",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 86,
+      "source_quote": "In the end, 18 akṣauhiṇīs of soldiers died in battle.",
+      "stem": "How many akṣauhiṇīs of soldiers died in the Kurukṣetra war, according to the text?",
+      "options": [
+        "100 akṣauhiṇīs",
+        "25 akṣauhiṇīs",
+        "10 akṣauhiṇīs",
+        "18 akṣauhiṇīs"
+      ],
+      "answer": "18 akṣauhiṇīs",
+      "explanation": "The text explicitly mentions that 18 akṣauhiṇīs of soldiers died in the battle, highlighting the tragic consequences of the continued kinglessness and the war (p. 86).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q25",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Arjuna’s Pratijñā",
+      "book_page": 90,
+      "source_quote": "Bhagavān sent his Sudarśanacakra to mask the sun and create the illusion of sunset.",
+      "stem": "How did Bhagavān Śrī Kṛṣṇa assist Arjuna in fulfilling his vow?",
+      "options": [
+        "By giving Arjuna a new weapon",
+        "By convincing Droṇācārya to step aside",
+        "By creating an illusion of sunset to trick Jayadratha",
+        "By fighting Jayadratha himself"
+      ],
+      "answer": "By creating an illusion of sunset to trick Jayadratha",
+      "explanation": "The text describes how Kṛṣṇa used his Sudarśanacakra to mask the sun, creating the illusion of sunset so that Jayadratha would emerge and Arjuna could kill him (p. 90). The other options are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q26",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 92,
+      "source_quote": "Bhīma followed Bhagavān’s instructions and defeated Duryodhana.",
+      "stem": "When Bhīma finally broke Duryodhana's thigh, what was his primary motivation?",
+      "options": [
+        "To follow Bhagavān’s instruction",
+        "To show his superior strength",
+        "To fulfill his personal vow",
+        "To avenge his brothers"
+      ],
+      "answer": "To follow Bhagavān’s instruction",
+      "explanation": "The text clarifies that Bhīma's action was in adherence to Kṛṣṇa's instruction rather than just fulfilling his own vow, demonstrating his dharmic acumen (p. 92). The other options are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q27",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Gāndhārī’s Pratijñā",
+      "book_page": 89,
+      "source_quote": "Amma says, “The principle of motherhood is as vast and powerful as the universe. With the power of motherhood within her, a woman can influence the entire world”.",
+      "stem": "What does the quote from Amma suggest about Gāndhārī's role?",
+      "options": [
+        "That her blindness was a divine gift",
+        "That she failed to use her power of motherhood to influence her children for the better",
+        "That she was a perfect mother",
+        "That she should have been a queen"
+      ],
+      "answer": "That she failed to use her power of motherhood to influence her children for the better",
+      "explanation": "The text uses Amma's quote to highlight that Gāndhārī, despite having the vast power of motherhood, failed to influence her children for the better due to her vow (p. 89). The other options are not supported by the text.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q28",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 85,
+      "source_quote": "The Pratijñā only catered to his father’s kāma.",
+      "stem": "According to the author, what was the underlying motivation for Devavrata's initial decision to take the vow?",
+      "options": [
+        "To ensure the long-term stability of the kingdom",
+        "To follow the direct command of the Gods",
+        "To prove his superiority over other princes",
+        "To fulfill his father's desire (kāma)"
+      ],
+      "answer": "To fulfill his father's desire (kāma)",
+      "explanation": "The author critically observes that the vow did not depend on the kingdom's future or his own life, but rather served his father's personal desire (kāma) (p. 84).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q29",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Arjuna’s Pratijñā",
+      "book_page": 90,
+      "source_quote": "Bhagavān sent his Sudarśanacakra to mask the sun and create the illusion of sunset.",
+      "stem": "How did Arjuna ultimately succeed in fulfilling his vow to kill Jayadratha?",
+      "options": [
+        "By fighting with superior strength alone",
+        "By Kṛṣṇa's intervention creating the illusion of sunset",
+        "By waiting for the actual sunset to occur",
+        "By using a secret weapon given by Droṇācārya"
+      ],
+      "answer": "By Kṛṣṇa's intervention creating the illusion of sunset",
+      "explanation": "The text explains that Arjuna would not have succeeded on his own; Kṛṣṇa intervened by using his Sudarśanacakra to mask the sun, allowing Arjuna to kill Jayadratha (p. 90).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q30",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Lessons and the archetype",
+      "book_page": 94,
+      "source_quote": "Bhagavān himself is the Pratijñā archetype in Mahābhārata, revealing to us much more about Bhīṣma who trapped himself with his Pratijñā.",
+      "stem": "Why is Bhagavān Kṛṣṇa considered the 'Pratijñā archetype' in contrast to Bhīṣma?",
+      "options": [
+        "Because he was the only one who could break a vow",
+        "Because he forced others to keep their vows",
+        "Because he never made any vows",
+        "Because he was not held back by his vow and acted with clarity for Dharma"
+      ],
+      "answer": "Because he was not held back by his vow and acted with clarity for Dharma",
+      "explanation": "The text explains that while Bhīṣma trapped himself with his vow, Kṛṣṇa was not tied by his, allowing him to act with clarity in the service of Dharma (p. 94).",
+      "verified": true
     }
   ]
 }

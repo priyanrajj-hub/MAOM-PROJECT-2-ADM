@@ -1,145 +1,76 @@
-# 🏛️ Mahābhārata: Adaptive Digital Mastery (ADM) Platform
+# Mahābhārata: Adaptive Digital Mastery (ADM) & Grounded RAG Platform
 
 [![CI Pipeline](https://github.com/priyanrajj-hub/MAOM-PROJECT-2-ADM/actions/workflows/ci.yml/badge.svg)](https://github.com/priyanrajj-hub/MAOM-PROJECT-2-ADM/actions/workflows/ci.yml)
 [![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-success?logo=vercel&logoColor=white)](https://maom-project-2-adm.vercel.app)
-[![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react&logoColor=black)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.2-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Vite](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.3-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 
-An interactive, research-grade e-learning platform and digital humanities pipeline exploring the strategic, ethical, and leadership dimensions of the **Mahābhārata** through modern pedagogical frameworks.
+An interactive, **source-grounded** learning platform and reproducible RAG content pipeline built directly from the book ***Strategic Lessons from Mahābhārata*** (Chapters 1–15, book pages 3–193) and companion revision manuscripts.
 
 ---
 
-## 🌟 Key Highlights
+## Key Capabilities
 
-- **📖 Complete 15-Chapter Scholarship**: Authentic curriculum titles and deep-dive synopses derived directly from core manuscripts (e.g., *Vyādha Gītā*, *Pratijñā*, *Karṇa*, *Rājadharma*, *Extraordinary Peace Mission*, *Sanatsujātīya*, *Svargārohaṇa*).
-- **🔍 Point-by-Point In-Depth Explanations**: Structured card breakdowns for each chapter featuring thematic section titles, detailed bullet analyses, Sanskrit ethical dilemmas, and strategic leadership takeaways.
-- **🤖 24/7 Resilient AI Tutor**: Integrated Gemini-powered pedagogical assistant with deterministic, knowledge-grounded fallback mechanisms—ensuring uninterrupted uptime even under 429 quota exhaustion.
-- **🗺️ Interactive Flowcharts & Mindmaps**: Dynamic Mermaid.js conceptual graphs illustrating ethical conflicts, systemic chain reactions, and dharmic decision matrices.
-- **🎯 Adaptive Assessment & Spaced Repetition**:
-  - Randomized multiple-choice quizzes with distractor explanations and difficulty ratings.
-  - Flashcard-based active recall drilling weak concepts (*Review Mode*).
-  - Learning analytics tracking multidimensional proficiency across Dharma, Strategy, Karma, and Statecraft.
-
----
-
-## 🏗️ Project Architecture
-
-```
-MAOM-PROJECT-2-ADM/
-├── .github/
-│   └── workflows/
-│       └── ci.yml             # GitHub Actions CI (Type check, lint, build, data audit)
-├── data/
-│   ├── chapters/              # Chapter master data schemas (15 chapters)
-│   ├── concepts/              # Core philosophical & Vedic concept definitions
-│   ├── lessons/               # Full enriched lessons with point-by-point breakdowns
-│   └── questions/             # Comprehensive question pools with explanations
-├── frontend/                  # React 18 + TypeScript + Vite Web Application
-│   ├── api/
-│   │   └── chat.js            # Serverless AI tutor endpoint with resilient fallback
-│   ├── src/
-│   │   ├── components/        # Chatbot, Mindmap, Navigation, Header, Layout
-│   │   ├── data/              # Synced lesson, chapter, and question JSONs
-│   │   ├── lib/               # QuizEngine (Fisher-Yates) and spaced repetition helpers
-│   │   └── pages/             # Dashboard, Lesson, Quiz, Review, Analytics
-│   ├── package.json           # Frontend dependencies & npm scripts
-│   ├── vercel.json            # Production routing, security headers & rewrites
-│   └── vite.config.ts         # Vite configuration & dev server chat middleware
-├── manuscripts/               # Original chapter Word documents (.docx) & teaching decks (.pptx)
-└── scripts/                   # Data pipeline and content enrichment automation
-    ├── audit_data.py          # Schema and data integrity validator for CI
-    ├── generate_content.py    # Pipeline to parse manuscripts and extract curriculum
-    ├── sync_to_frontend.py    # Synchronizes datasets between pipeline and frontend
-    └── tools/                 # Auxiliary transcription and PDF parsing utilities
-```
+- **Book-Verified 15-Chapter Curriculum**: Canonical chapter titles, exact printed book page ranges, executive summaries, highlights, learning objectives, character/text spotlights, point-by-point complete explanations, Sanskrit ślokas, key facts/numbers, comparison tables, ADM takeaways, glossaries, exam practice Q&As, and Mermaid concept maps.
+- **Verified Zero-Error Quiz Banks**: 450 MCQs (30 per chapter) balanced evenly across difficulties 1–5 and option positions A–D. Every question carries a `book_page` citation, verbatim `source_quote`, and multi-sentence explanation — verified via both programmatic quote-containment checks and an independent LLM fact/ambiguity auditor.
+- **Zero-Hallucination RAG AI Tutor (`/api/chat`)**:
+  - Hybrid Sanskrit-normalized BM25 retrieval (`frontend/api/_rag/retriever.js`) over indexed verbatim book pages and structured revision notes (`frontend/api/_rag/rag_index.json`).
+  - Handles IAST diacritics and transliteration variants (`Bhīṣma` ↔ `Bhishma`, `Kṛṣṇa` ↔ `Krishna`, `Pratijñā` ↔ `Pratijna`, `Vyādha` ↔ `Vyadha`).
+  - Confidence gate automatically **abstains** on out-of-scope queries instead of hallucinating.
+  - Post-generation citation validator strips any `[Ch. X, p. Y]` reference not present in the retrieved source passages.
+  - Automatic fallback to deterministic **extractive RAG** excerpts if live LLM keys are absent or rate-limited.
+- **Real Client-Side Persistence**: `localStorage`-backed reading progress, quiz history, missed-question retries, SM-2 spaced repetition flashcards across all 15 chapters, and live domain Analytics.
 
 ---
 
-## 🚀 Quick Start
+## Reproducible Content & RAG Pipeline (`scripts/pipeline/`)
 
-### Prerequisites
+| Script | Purpose |
+| :--- | :--- |
+| `01_transcribe_book.py` | Vision-OCR transcribes scanned book PDF pages (`book_full.pdf` + `chapter5 to end.pdf`) into `data/book/` with exact page numbers, ślokas, and footnotes. |
+| `02_extract_manuscripts.py` | Extracts all 15 `.docx` revision manuscripts and `.pptx` teaching decks into `data/manuscripts/`. |
+| `03_build_rag_index.py` | Chunks book pages + revision notes with provenance and compiles `frontend/api/_rag/rag_index.json`. |
+| `04_build_lessons.py` | Generates in-depth, cited lesson JSONs and flashcards grounded strictly in each chapter's text. |
+| `05_generate_and_verify_mcqs.py` | Generates 30 MCQs/chapter with dual anti-hallucination verification (quote containment + independent LLM audit). |
+| `06_sync_and_audit.py` | Cleanly syncs verified lessons, questions, chapter metadata, and flashcards into `frontend/src/data/`. |
 
-- **Node.js**: v18.0.0 or higher
-- **npm**: v9.0.0 or higher
-- **Python**: 3.10+ (for data pipeline scripts)
+---
 
-### 1. Clone & Install
+## Environment Variables (No Hardcoded Secrets)
+
+Configure any of these in Vercel Environment Variables or a local `.env` (never committed to git):
 
 ```bash
-git clone https://github.com/priyanrajj-hub/MAOM-PROJECT-2-ADM.git
-cd MAOM-PROJECT-2-ADM/frontend
-npm install
+GEMINI_API_KEY="your_primary_gemini_key"
+GEMINI_API_KEY_2="optional_secondary_gemini_key"
+OPENAI_API_KEY="optional_openai_fallback_key"
 ```
 
-### 2. Run Local Development Server
+When no LLM key is set (or quota is exhausted), `/api/chat` remains online in **Extractive RAG mode**, returning verbatim cited passages from the book and abstaining on out-of-scope queries.
+
+---
+
+## Local Development & Verification
 
 ```bash
+# Install frontend dependencies
+cd frontend && npm ci
+
+# Run dev server (includes live /api/chat RAG middleware)
 npm run dev
-```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-### 3. Production Build & Quality Check
-
-```bash
-# Type check and build production bundle
+# Type-check & production build
+npm run lint
 npm run build
 
-# Run TypeScript linting
-npm run lint
+# Strict data, citation, RAG index, and secret scan audit
+cd ..
+python3 scripts/audit_data.py
+
+# RAG retrieval, abstention, and citation-validation tests
+node scripts/test_rag.mjs
 ```
 
 ---
 
-## 🤖 AI Tutor & Resilience Engine
+## Security Note
 
-The AI Tutor is engineered for high availability and scholarly accuracy:
-
-1. **Primary Provider**: Google Gemini API (`gemini-flash-latest`) via serverless function or Vite dev middleware.
-2. **Quota Resilience (429 Fallback)**: If rate limits or API key constraints are encountered, the engine switches to a deterministic knowledge-grounded response engine covering the 15 chapters, characters, and decision frameworks.
-3. **Environment Setup**: Set `GEMINI_API_KEY` in your environment or Vercel Settings to activate live model generation:
-
-   ```bash
-   GEMINI_API_KEY="your_google_ai_key"
-   ```
-
----
-
-## 📜 Curriculum Overview
-
-| Ch # | Chapter Title | Core Philosophical Focus |
-| :---: | :--- | :--- |
-| **01** | *A Preamble to the Grand Itihāsa* | Historical context, cosmic scale, authorship of Vyāsa |
-| **02** | *Mahābhārata: A Brief Summary* | Structural narrative arc from Genesis to Great War |
-| **03** | *Mahābhārata: What's and Whatnots* | Distinguishing cosmic Dharma from rigid dogmatism |
-| **04** | *Dharmic Insights of a Butcher (Vyādha Gītā)* | Svadharma, humility, and filial piety over ascetic pride |
-| **05** | *The Unbroken Legacy* | Cultural continuity and timeless transmission of wisdom |
-| **06** | *A Timeless Itihāsa for Timely Needs* | Relevance of the epic in modern ethical leadership |
-| **07** | *Pratijñā: The Ethics of Vows* | Teleological ethics, Bhīṣma's oath, and systemic fallout |
-| **08** | *Karṇa: The Maestro Who Went Wide of the Mark* | Gratitude vs. righteousness, toxic loyalty, and hubris |
-| **09** | *Kingship and Polity Acumen (Rājadharma)* | Governance, statecraft, justice, and the welfare state |
-| **10** | *Mahābhārata in Adages* | Distilled aphorisms and practical worldly maxims |
-| **11** | *Popular Regional Tales* | Folk traditions and cultural retellings across India |
-| **12** | *Extraordinary Peace Mission* | Diplomacy, strategic exhaustion of peaceful recourse |
-| **13** | *Yājñasenī: A Woman Born from Fire* | Draupadī's agency, justice, dignity, and resistance |
-| **14** | *Death and Deathlessness (Sanatsujātīya)* | Overcoming spiritual heedlessness (*Pramāda*) and ego |
-| **15** | *The Goal of Life (Mokṣa & Svargārohaṇa)* | Transcending the four Puruṣārthas, final liberation |
-
----
-
-## 🧪 Continuous Integration & Verification
-
-The repository runs automated GitHub Actions on every push to `main`:
-
-- **TypeScript Typecheck**: Validates strict typing across all components.
-- **Lint Check**: Enforces static code quality.
-- **Production Build**: Ensures zero bundling errors.
-- **Data Audit (`scripts/audit_data.py`)**: Asserts schema validity and question completeness across all 15 chapters.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the repository for details.
+Hardcoded API keys previously present in older revisions have been removed from source code and replaced with environment variables. If any API key was previously shared publicly or committed in git history, **rotate/revoke it** in your provider console.

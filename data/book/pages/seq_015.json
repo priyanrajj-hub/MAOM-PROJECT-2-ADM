@@ -1,0 +1,31 @@
+{
+  "seq": 15,
+  "source_pdf": "book_full",
+  "source_page": 16,
+  "model": "gemini-3.1-flash-lite",
+  "status": "ok",
+  "book_page": 15,
+  "running_header": "Strategic Lessons from Mahābhārata",
+  "chapter_marker": null,
+  "is_divider_or_blank": false,
+  "section_headings": [],
+  "text": "19 https://www.britannica.com/topic/myth]\n\n20 http://www.literary-articles.com/2013/12/aristotles-definition-of-epic-in.html Or Hainsworth, John Bryan. The Idea of Epic. Vol. 3. Univ of California Press, 1991.\n\n21 Dharmarthakamamoksanam upadesa-samanvitam, purvavrtthakathayuktam Itihāsam pracaksate, Mahābhārata, Chitrasala Press Edn. The śloka has been quoted in V.S. Apte's The Practical Sanskrit-English Dictionary, Revised and enlarged edn., Prasad Prakasan, Puna, 1957, under the entry Itihāsa, and the above reference has been provided there. It appears also in Visnu-dharma, 3/15/1.\n\n22 The Complete Works of Swami Vivekananda/Volume 4/Lectures and Discourses/The Mahābhārata\n\n23 Mahābhārata 1.56.33\n\n24 Mahābhārata 1.1.205\n\n25 cf. Brahmāṇḍapurāṇa II.32.21, Varāhapurāṇa 1.60.21 and Viṣṇupurāṇa 6.15\n\n26 Tagare, G. V., & Shastri, J. L. (Eds.). (1976). The Bhagavata-Purana. Motilal Banarsidass Publ. Canto 1: 3:21\n\n27 Chapter 10, Verse 37 Swarupananda, Swami. Srimad bhagavad gita. Advaita Ashrama (A publication branch of Ramakrishna Math, Belur Math), 2016\n\n28 1:74 Bhashabharatam, Malayalam, Kunjikkuttan Thampuran\n\n29 Anukramanika Parva, ādi Parva, Mahābhārata\n\n30 313.117, Vana-parva, Mahābhārata\n\n31 Anukramanika Parva, ādi Parva, Mahābhārata",
+  "sanskrit_slokas": [
+    "Dharmarthakamamoksanam upadesa-samanvitam, purvavrtthakathayuktam Itihāsam pracaksate"
+  ],
+  "footnotes": [
+    "19 https://www.britannica.com/topic/myth]",
+    "20 http://www.literary-articles.com/2013/12/aristotles-definition-of-epic-in.html Or Hainsworth, John Bryan. The Idea of Epic. Vol. 3. Univ of California Press, 1991.",
+    "21 Dharmarthakamamoksanam upadesa-samanvitam, purvavrtthakathayuktam Itihāsam pracaksate, Mahābhārata, Chitrasala Press Edn. The śloka has been quoted in V.S. Apte's The Practical Sanskrit-English Dictionary, Revised and enlarged edn., Prasad Prakasan, Puna, 1957, under the entry Itihāsa, and the above reference has been provided there. It appears also in Visnu-dharma, 3/15/1.",
+    "22 The Complete Works of Swami Vivekananda/Volume 4/Lectures and Discourses/The Mahābhārata",
+    "23 Mahābhārata 1.56.33",
+    "24 Mahābhārata 1.1.205",
+    "25 cf. Brahmāṇḍapurāṇa II.32.21, Varāhapurāṇa 1.60.21 and Viṣṇupurāṇa 6.15",
+    "26 Tagare, G. V., & Shastri, J. L. (Eds.). (1976). The Bhagavata-Purana. Motilal Banarsidass Publ. Canto 1: 3:21",
+    "27 Chapter 10, Verse 37 Swarupananda, Swami. Srimad bhagavad gita. Advaita Ashrama (A publication branch of Ramakrishna Math, Belur Math), 2016",
+    "28 1:74 Bhashabharatam, Malayalam, Kunjikkuttan Thampuran",
+    "29 Anukramanika Parva, ādi Parva, Mahābhārata",
+    "30 313.117, Vana-parva, Mahābhārata",
+    "31 Anukramanika Parva, ādi Parva, Mahābhārata"
+  ]
+}
