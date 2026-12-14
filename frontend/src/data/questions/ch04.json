@@ -2,8 +2,9 @@
   "chapter": 4,
   "theme": "Dharmic Insights of a Butcher",
   "domain": "Karma & Duty",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch04-q01",
@@ -34,10 +35,10 @@
       "source_quote": "Bhagavadgītā was delivered by Bhagavān Śrī Kṛṣṇa to Arjuna, and Uddhava Gīta by Bhagavān Śrī Kṛṣṇa to Uddhava",
       "stem": "To whom was the Uddhava Gīta delivered by Bhagavān Śrī Kṛṣṇa?",
       "options": [
-        "Arjuna",
-        "Uddhava",
         "The young Brahmin",
-        "Dharmavyādha"
+        "Arjuna",
+        "Dharmavyādha",
+        "Uddhava"
       ],
       "answer": "Uddhava",
       "explanation": "Page 43 states that the Uddhava Gīta was delivered by Kṛṣṇa to his long-standing friend and disciple, Uddhava. Arjuna received the Bhagavadgītā, not the Uddhava Gīta.",
@@ -53,10 +54,10 @@
       "source_quote": "Vyādha stands for ‘butcher’, therefore, Vyādha Gīta is the Gīta delivered by a butcher.",
       "stem": "What is the literal meaning of the term 'Vyādha' as used in the context of the Vyādha Gīta?",
       "options": [
-        "Warrior",
-        "Ascetic",
         "Disciple",
-        "Butcher"
+        "Warrior",
+        "Butcher",
+        "Ascetic"
       ],
       "answer": "Butcher",
       "explanation": "The text explicitly defines Vyādha as 'butcher' on page 43. The other options are incorrect as they do not match the definition provided in the source text.",
@@ -91,9 +92,9 @@
       "source_quote": "Bhagavadgītā was delivered by Bhagavān Śrī Kṛṣṇa to Arjuna, and Uddhava Gīta by Bhagavān Śrī Kṛṣṇa to Uddhava",
       "stem": "To whom was the Uddhava Gīta delivered?",
       "options": [
+        "Dharmavyādha",
         "King Janaka",
         "Arjuna",
-        "Dharmavyādha",
         "Uddhava"
       ],
       "answer": "Uddhava",
@@ -110,8 +111,8 @@
       "source_quote": "In fact, this happens at the time when the Pāṇḍavas are in the forest.",
       "stem": "During which period of the Mahābhārata does the story of the young Brahmin boy take place?",
       "options": [
-        "After the reign of King Janaka",
         "During the birth of Gautama Buddhā",
+        "After the reign of King Janaka",
         "During the Kurukṣetra war",
         "When the Pāṇḍavas are in the forest"
       ],
@@ -131,8 +132,8 @@
       "options": [
         "He heard the voice of Dharmavyādha",
         "A lady called out for bhikṣā",
-        "A crane sat on the tree and evacuated on his head",
-        "He realized his parents were suffering"
+        "He realized his parents were suffering",
+        "A crane sat on the tree and evacuated on his head"
       ],
       "answer": "A crane sat on the tree and evacuated on his head",
       "explanation": "Page 44 describes the crane evacuating on the Yogi's head, which broke his concentration. The other options are events that happen later in the narrative.",
@@ -148,10 +149,10 @@
       "source_quote": "This story actually comes in the Vana Parva, when the Pāṇḍavas are in the forest.",
       "stem": "In which Parva of the Mahābhārata does the story of the Vyādha Gīta appear?",
       "options": [
+        "Bhishma Parva",
         "Adi Parva",
-        "Vana Parva",
         "Virata Parva",
-        "Bhishma Parva"
+        "Vana Parva"
       ],
       "answer": "Vana Parva",
       "explanation": "Page 47 explicitly states the story comes in the Vana Parva. The other Parvas are not mentioned in this context.",
@@ -167,10 +168,10 @@
       "source_quote": "The Brāhmaṇa in the story was undergoing the so-called spiritual austerities and was doing so with the ego that ended up pushing him into the pit of ignorance.",
       "stem": "What was the primary flaw in the Brahmin's spiritual austerities?",
       "options": [
-        "He did not read the Vedas",
-        "He performed them with ego",
         "He was not a Brahmin by birth",
-        "He did not perform enough tapas"
+        "He did not read the Vedas",
+        "He did not perform enough tapas",
+        "He performed them with ego"
       ],
       "answer": "He performed them with ego",
       "explanation": "Page 49 states the Brahmin's austerities were done with ego, which pushed him into the pit of ignorance. The other options are not cited as the cause of his failure.",
@@ -186,10 +187,10 @@
       "source_quote": "My Son, I prioritised my duty, which is to feed my tired husband.",
       "stem": "Why did the housewife ask the Brahmacāri to wait when he came for bhikṣā?",
       "options": [
-        "She was busy reading the Vedas",
         "She was preparing for a ritual",
         "She was cleaning her house",
-        "She was serving her tired husband"
+        "She was serving her tired husband",
+        "She was busy reading the Vedas"
       ],
       "answer": "She was serving her tired husband",
       "explanation": "The text on page 45 clarifies that she prioritized her duty to feed her husband who had just returned from work. The other options are distractors not supported by the text.",
@@ -205,10 +206,10 @@
       "source_quote": "Finally, he reached Dharmavyādha's place and was astounded to see a butcher.",
       "stem": "Where did the young Brahmacāri go to seek guidance after speaking with the housewife?",
       "options": [
-        "To a forest monastery",
-        "To a temple of Kṛṣṇa",
+        "To the Pāṇḍavas' camp",
         "To the next village",
-        "To the Pāṇḍavas' camp"
+        "To a forest monastery",
+        "To a temple of Kṛṣṇa"
       ],
       "answer": "To the next village",
       "explanation": "Page 46 states that the young man went to the 'next village' to find Dharmavyādha as suggested by the lady. The other locations are not mentioned in this context.",
@@ -224,10 +225,10 @@
       "source_quote": "He went to one house where a lady was preparing food. She was busy taking care of her husband",
       "stem": "Why did the housewife ask the young Brahmacāri to wait?",
       "options": [
-        "She was reading the Vedas",
+        "She was waiting for Dharmavyādha",
         "She was busy taking care of her husband",
         "She wanted to test his patience",
-        "She was waiting for Dharmavyādha"
+        "She was reading the Vedas"
       ],
       "answer": "She was busy taking care of her husband",
       "explanation": "Page 44 explains that the lady was busy attending to her husband who had just returned from work. The other options are not supported by the text.",
@@ -243,10 +244,10 @@
       "source_quote": "I prioritised my duty, which is to feed my tired husband. You don't seem to know anything about yoga",
       "stem": "What was the housewife's primary justification for her actions?",
       "options": [
-        "She was afraid of the Brahmin's powers",
-        "She wanted to teach the Brahmin about the Vedas",
         "She prioritized her duty to her husband",
-        "She was a disciple of the crane"
+        "She wanted to teach the Brahmin about the Vedas",
+        "She was a disciple of the crane",
+        "She was afraid of the Brahmin's powers"
       ],
       "answer": "She prioritized her duty to her husband",
       "explanation": "On page 45, the lady explicitly states she prioritized her duty to feed her tired husband. She does not mention being a disciple of the crane or fearing the Brahmin.",
@@ -262,10 +263,10 @@
       "source_quote": "People like King Janaka have attained supremacy through karma yoga - by considering their actions as worship.",
       "stem": "Who is cited as an example of someone who attained supremacy through Karma Yoga?",
       "options": [
-        "King Janaka",
-        "The young Brahmin",
         "The crane",
-        "King Dakṣa"
+        "The young Brahmin",
+        "King Dakṣa",
+        "King Janaka"
       ],
       "answer": "King Janaka",
       "explanation": "Page 47 mentions King Janaka as an example of someone who attained supremacy through Karma Yoga. King Dakṣa is mentioned later in the chapter in a different context.",
@@ -281,9 +282,9 @@
       "source_quote": "Ramaṇa Maharṣi says that one can change from a householder to an ascetic. But the point is to find out who the \"I\" is",
       "stem": "What does Ramaṇa Maharṣi identify as the essential point in spiritual practice?",
       "options": [
-        "To become a householder",
         "To read the Vedas",
         "To find out who the 'I' is and go beyond it",
+        "To become a householder",
         "To perform tapas in the forest"
       ],
       "answer": "To find out who the 'I' is and go beyond it",
@@ -300,9 +301,9 @@
       "source_quote": "The butcher replied, 'My son, you thought running into a forest and acquiring powers through meditation can make you an accomplished man! Well, you are wrong.'",
       "stem": "According to Dharmavyādha, why was the Brahmacāri's spiritual path flawed?",
       "options": [
-        "He lacked control over his mind and actions",
         "He failed to perform animal sacrifices",
         "He did not read the Vedas",
+        "He lacked control over his mind and actions",
         "He did not travel far enough"
       ],
       "answer": "He lacked control over his mind and actions",
@@ -320,8 +321,8 @@
       "stem": "Which historical figure is cited as having attained supremacy through karma yoga?",
       "options": [
         "Arjuna",
-        "Uddhava",
         "King Janaka",
+        "Uddhava",
         "Dharmavyādha"
       ],
       "answer": "King Janaka",
@@ -339,9 +340,9 @@
       "stem": "What was the initial impression of Dharmavyādha's place of work?",
       "options": [
         "A peaceful hermitage",
-        "A temple of learning",
         "An ordinary slaughterhouse",
-        "A royal palace"
+        "A royal palace",
+        "A temple of learning"
       ],
       "answer": "An ordinary slaughterhouse",
       "explanation": "Page 46 describes the place as looking like an ordinary slaughterhouse with the stench of blood and meat. The other options are incorrect descriptions of the butcher's shop.",
@@ -357,10 +358,10 @@
       "source_quote": "He then saw Dharmavyādha busy with attending to his parents.",
       "stem": "What was Dharmavyādha doing when the Brahmacārī first arrived at his home?",
       "options": [
-        "Attending to his parents",
-        "Selling meat to villagers",
         "Meditating in the forest",
-        "Reading the Vedas"
+        "Reading the Vedas",
+        "Selling meat to villagers",
+        "Attending to his parents"
       ],
       "answer": "Attending to his parents",
       "explanation": "Page 46 notes that the Brahmacārī saw the butcher busy attending to his parents. He was not meditating or selling meat at that specific moment.",
@@ -376,10 +377,10 @@
       "source_quote": "A lady once requested Ammā to give her \"enlightenment\" or realisation. Ammā smiled at her and said, \"Continue doing whatever you are doing\"",
       "stem": "What was Ammā's advice to the lady who requested enlightenment?",
       "options": [
-        "To renounce her family",
-        "To go to the forest and perform tapas",
         "To become a student of the butcher",
-        "To continue doing whatever she was doing"
+        "To continue doing whatever she was doing",
+        "To go to the forest and perform tapas",
+        "To renounce her family"
       ],
       "answer": "To continue doing whatever she was doing",
       "explanation": "Page 49 records Ammā telling the lady to continue doing whatever she was doing to reach enlightenment. This aligns with the theme of performing one's duty.",
@@ -395,10 +396,10 @@
       "source_quote": "No duty is ugly, no duty is impure. My birth placed me in these circumstances and environments.",
       "stem": "What is the butcher's perspective on his 'gruesome' profession?",
       "options": [
-        "It is superior to the life of an ascetic",
-        "It is a necessary evil to be abandoned",
+        "It is a path to enlightenment if done with detachment",
         "It is a punishment for past sins",
-        "It is a path to enlightenment if done with detachment"
+        "It is a necessary evil to be abandoned",
+        "It is superior to the life of an ascetic"
       ],
       "answer": "It is a path to enlightenment if done with detachment",
       "explanation": "The butcher explains on page 47 that he is 'unattached' and tries to do his duty well, asserting that no duty is inherently ugly or impure. The other options misrepresent his philosophy of work as worship.",
@@ -414,10 +415,10 @@
       "source_quote": "Spirituality is not about running away from one's actions, or avoiding the basic duties and bindings of human existence.",
       "stem": "How does the chapter define the relationship between spirituality and daily duties?",
       "options": [
+        "Spirituality is only for those who leave their families",
         "Spirituality requires total renunciation of all duties",
-        "Spirituality is not about avoiding basic duties",
         "Spirituality is found by escaping basic human bindings",
-        "Spirituality is only for those who leave their families"
+        "Spirituality is not about avoiding basic duties"
       ],
       "answer": "Spirituality is not about avoiding basic duties",
       "explanation": "Page 49 explicitly states that spirituality is not about running away from actions or avoiding basic duties. The other options contradict this core teaching.",
@@ -434,8 +435,8 @@
       "stem": "What was the common element in the actions of the housewife and the butcher that led to their spiritual attainment?",
       "options": [
         "They read the Vedas daily",
-        "They performed complex rituals",
         "They renounced their worldly duties",
+        "They performed complex rituals",
         "They performed their duties as an offering to the absolute"
       ],
       "answer": "They performed their duties as an offering to the absolute",
@@ -452,10 +453,10 @@
       "source_quote": "You killed the crane because you were blind with anger and had no control over your mind",
       "stem": "According to Dharmavyādha, why was the Brahmin's act of burning the crane considered a sin?",
       "options": [
-        "Because he was blind with anger and lacked control",
         "Because he used Vedic mantras",
-        "Because he disturbed the crane's peace",
-        "Because he was not supposed to perform tapas"
+        "Because he was blind with anger and lacked control",
+        "Because he was not supposed to perform tapas",
+        "Because he disturbed the crane's peace"
       ],
       "answer": "Because he was blind with anger and lacked control",
       "explanation": "Page 46 explicitly states the Brahmin was sinned by killing the crane because he was blind with anger and lacked control over his mind or actions.",
@@ -471,10 +472,10 @@
       "source_quote": "No duty is ugly, no duty is impure. My birth placed me in these circumstances and environments.",
       "stem": "What is the core philosophical lesson Dharmavyādha teaches regarding one's duty?",
       "options": [
-        "One must renounce all duties to attain God",
-        "One should only perform duties that are considered pure",
         "No duty is ugly or impure; one should be unattached",
-        "No duty is ugly or impure if performed with attachment"
+        "No duty is ugly or impure if performed with attachment",
+        "One must renounce all duties to attain God",
+        "One should only perform duties that are considered pure"
       ],
       "answer": "No duty is ugly or impure; one should be unattached",
       "explanation": "Page 47 contains the quote 'No duty is ugly, no duty is impure' and explains that one should be unattached and do their duty well. The other options contradict this teaching.",
@@ -490,10 +491,10 @@
       "source_quote": "Swāmi Vivekānanda says the Vyādha Gīta contains the heights of the Advaita philosophy which propagates the idea of renunciation.",
       "stem": "According to Swāmi Vivekānanda, what does the Vyādha Gīta propagate regarding renunciation?",
       "options": [
-        "Renunciation is only for ascetics",
-        "Renunciation is not about leaving home for the forest",
         "Renunciation is leaving home for the forest",
-        "Renunciation is the abandonment of all work"
+        "Renunciation is only for ascetics",
+        "Renunciation is the abandonment of all work",
+        "Renunciation is not about leaving home for the forest"
       ],
       "answer": "Renunciation is not about leaving home for the forest",
       "explanation": "Page 48 explains that Vivekananda clarifies that renunciation is not about going away from the house and taking shelter in a forest, as the Self is within.",
@@ -509,10 +510,10 @@
       "source_quote": "with his dedication and faith in Bhagavān Śrī Kṛṣṇa, Arjuna turned the Kurukṣetra battleground into a place of worship.",
       "stem": "How did Arjuna transform the Kurukṣetra battleground, according to the text?",
       "options": [
+        "By performing tapas during the war",
         "By turning it into a place of worship through faith",
         "By escaping the battle",
-        "By ignoring his duty as a warrior",
-        "By performing tapas during the war"
+        "By ignoring his duty as a warrior"
       ],
       "answer": "By turning it into a place of worship through faith",
       "explanation": "Page 49 contrasts King Dakṣa's yajña with Arjuna's actions, noting that Arjuna turned the battleground into a place of worship through dedication and faith in Kṛṣṇa.",
@@ -528,9 +529,9 @@
       "source_quote": "She told her that the Yajña conducted by King Dakṣa turned into a battleground due to his audacity, whereas, with his dedication and faith in Bhagavān Śrī Kṛṣṇa, Arjuna turned the Kurukṣetra battleground into a place of worship.",
       "stem": "What contrast does Ammā draw between King Dakṣa and Arjuna?",
       "options": [
-        "Dakṣa's ego caused conflict, while Arjuna's faith transformed his duty",
         "Dakṣa succeeded in his yajña, while Arjuna failed",
         "Dakṣa was a householder, while Arjuna was an ascetic",
+        "Dakṣa's ego caused conflict, while Arjuna's faith transformed his duty",
         "Dakṣa was a warrior, Arjuna was a priest"
       ],
       "answer": "Dakṣa's ego caused conflict, while Arjuna's faith transformed his duty",
@@ -549,8 +550,8 @@
       "options": [
         "She told her to become an ascetic",
         "She told her to continue doing what she was doing",
-        "She told her to study the Vedas",
-        "She told her to leave her family"
+        "She told her to leave her family",
+        "She told her to study the Vedas"
       ],
       "answer": "She told her to continue doing what she was doing",
       "explanation": "Page 49 records Ammā's advice to continue doing whatever she was doing, emphasizing that enlightenment is found through one's current path. The other options are incorrect.",
@@ -566,13 +567,773 @@
       "source_quote": "In fact, this happens at the time when the Pāṇḍavas are in the forest.",
       "stem": "During which period of the Mahābhārata does the story of the young Brahmacāri take place?",
       "options": [
+        "During the Kurukṣetra war",
         "After the departure of Kṛṣṇa",
         "When the Pāṇḍavas are in the forest",
-        "During the Kurukṣetra war",
         "During the reign of King Janaka"
       ],
       "answer": "When the Pāṇḍavas are in the forest",
       "explanation": "Page 44 specifies that the story occurs at the time when the Pāṇḍavas are in the forest. The other options are incorrect timeframes.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q31",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The three Gītās",
+      "book_page": 43,
+      "source_quote": "Bhagavadgītā is the pendant of the long string of pearls, which we call the Mahābhārata.",
+      "stem": "Besides the Bhagavadgītā and the Vyādha Gīta, which other Gītā is explicitly identified in the text as part of the Mahābhārata's philosophical teachings?",
+      "options": [
+        "Uddhava Gīta",
+        "Dakṣa Gīta",
+        "Janaka Gīta",
+        "Arjuna Gīta"
+      ],
+      "answer": "Uddhava Gīta",
+      "explanation": "The text explicitly lists three Gītās: the Bhagavadgītā, the Uddhava Gīta, and the Vyādha Gīta (p. 43). The Uddhava Gīta is specifically noted as being delivered by Bhagavān Śrī Kṛṣṇa to his long-standing friend and disciple, Uddhava.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q32",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "In fact, this happens at the time when the Pāṇḍavas are in the forest.",
+      "stem": "What is the historical context within the Mahābhārata narrative for the story of the young Brahmin boy who renounced his parents?",
+      "options": [
+        "During the Pāṇḍavas' forest exile",
+        "During the Kurukṣetra war",
+        "During the reign of King Janaka",
+        "During the final years of the Dvāpara Yuga"
+      ],
+      "answer": "During the Pāṇḍavas' forest exile",
+      "explanation": "The text clarifies that the story of the young Brahmin boy occurs during the time when the Pāṇḍavas are in the forest (p. 44), which is also identified as the Vana Parva (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q33",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "The man looked up at the crane with his eyes burning with fury. And the bird was burned to ashes.",
+      "stem": "According to the narrative, what was the primary psychological state of the Brahmacārī that transformed his spiritual power into a destructive act?",
+      "options": [
+        "A sense of duty to protect the sanctity of his meditation spot",
+        "A desire to test his newly acquired Vedic mantras",
+        "A feeling of pride and lack of control over his mind",
+        "A misunderstanding of the crane's divine nature"
+      ],
+      "answer": "A feeling of pride and lack of control over his mind",
+      "explanation": "The text explains that the Brahmacārī killed the crane because he was 'blind with anger and had no control over his mind or actions' (p. 46). This lack of control and the subsequent pride he felt in his power are cited as the reasons his austerities failed to be true spirituality (p. 44).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q34",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The housewife",
+      "book_page": 44,
+      "source_quote": "She was busy taking care of her husband who had just come home from work.",
+      "stem": "Why did the housewife ask the young Brahmacārī to wait when he arrived at her home for bhikṣā?",
+      "options": [
+        "She was attending to her husband who had just returned from work",
+        "She was in the middle of her daily meditation",
+        "She was preparing an offering for the temple",
+        "She was waiting for her parents to finish their meal"
+      ],
+      "answer": "She was attending to her husband who had just returned from work",
+      "explanation": "The text states the lady was busy taking care of her husband who had just come home from work, which she later identifies as her prioritized duty (p. 44, 45).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q35",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "The housewife",
+      "book_page": 45,
+      "source_quote": "My Son, Do you think I'm a crane so that you can burn me up? I am not a Crane.",
+      "stem": "How did the housewife demonstrate that she possessed spiritual wisdom despite not having read the Vedas?",
+      "options": [
+        "By reciting complex Sanskrit hymns to the boy",
+        "By accurately identifying the boy's previous act of violence against the crane",
+        "By offering the boy food before he even asked for it",
+        "By predicting the boy's future path as a renunciate"
+      ],
+      "answer": "By accurately identifying the boy's previous act of violence against the crane",
+      "explanation": "The housewife shocked the Brahmacārī by knowing about the incident with the crane, proving that her spiritual insight came from her duty-bound life rather than academic study of the Vedas (p. 45).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q36",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 46,
+      "source_quote": "The place looked just like an ordinary slaughterhouse with an overpowering stench of blood and meat",
+      "stem": "What was the Brahmacārī's initial reaction upon arriving at the place of Dharmavyādha?",
+      "options": [
+        "He immediately recognized the butcher as a realized soul",
+        "He was impressed by the cleanliness of the butcher's shop",
+        "He was astounded to find that a butcher was his designated teacher",
+        "He felt a sense of peace due to the butcher's chanting"
+      ],
+      "answer": "He was astounded to find that a butcher was his designated teacher",
+      "explanation": "The text notes that the Brahmacārī was 'astounded to see a butcher' when he arrived at the location, as he had expected a different kind of spiritual guide (p. 46).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q37",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "My son, no duty is ugly, no duty is impure. My birth placed me in these circumstances and environments.",
+      "stem": "According to Dharmavyādha, what determines the purity of a duty?",
+      "options": [
+        "The amount of money earned from the profession",
+        "The performance of the duty without attachment, as an offering",
+        "The religious rituals associated with the work",
+        "The social status of the person performing the duty"
+      ],
+      "answer": "The performance of the duty without attachment, as an offering",
+      "explanation": "Dharmavyādha teaches that no duty is inherently ugly or impure; rather, one must be unattached and perform the duty well as an offering to the absolute (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q38",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 5,
+      "section": "Teaching and voices of authority",
+      "book_page": 47,
+      "source_quote": "People like King Janaka have attained supremacy through karma yoga - by considering their actions as worship.",
+      "stem": "In the context of the Mahābhārata, what is the common thread between King Janaka, the housewife, and the butcher in their attainment of supremacy?",
+      "options": [
+        "They all possessed the power to perform miracles",
+        "They all renounced their worldly possessions and went to the forest",
+        "They all performed their respective duties as an act of worship",
+        "They all mastered the art of Vedic chanting"
+      ],
+      "answer": "They all performed their respective duties as an act of worship",
+      "explanation": "The text highlights that King Janaka, the housewife, and the butcher all attained their goal by considering their actions as worship, which is the essence of Karma Yoga (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q39",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "Ramaṇa Maharṣi says that one can change from a householder to an ascetic. But the point is to find out who the \"I\" is",
+      "stem": "According to the perspective of Ramaṇa Maharṣi mentioned in the text, what is the essential goal of spiritual practice?",
+      "options": [
+        "To renounce all family connections immediately",
+        "To strictly follow the rules of the forest ascetics",
+        "To gain supernatural powers through meditation",
+        "To find out who the 'I' is and go beyond it"
+      ],
+      "answer": "To find out who the 'I' is and go beyond it",
+      "explanation": "The text cites Ramaṇa Maharṣi, noting that while one may shift from householder to ascetic, the core spiritual point is to identify the 'I' and transcend it (p. 49).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q40",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 5,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "She told her that the Yajña conducted by King Dakṣa turned into a battleground due to his audacity",
+      "stem": "How does the comparison between King Dakṣa and Arjuna illustrate the concept of 'work as worship'?",
+      "options": [
+        "Dakṣa's ego turned his ritual into conflict, while Arjuna's faith turned his battle into worship",
+        "Dakṣa failed because he was a butcher, while Arjuna succeeded as a warrior",
+        "Arjuna renounced the battle, while Dakṣa performed his duty",
+        "Both failed to achieve enlightenment because they were involved in worldly activities"
+      ],
+      "answer": "Dakṣa's ego turned his ritual into conflict, while Arjuna's faith turned his battle into worship",
+      "explanation": "The text contrasts Dakṣa's audacity (ego) with Arjuna's dedication and faith in Kṛṣṇa, showing that the internal attitude determines whether an action is a battleground or a place of worship (p. 49).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q41",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The three Gītās",
+      "book_page": 43,
+      "source_quote": "Vyādha stands for ‘butcher’, therefore, Vyādha Gīta is the Gīta delivered by a butcher.",
+      "stem": "What is the literal meaning of the term 'Vyādha' as defined in the chapter?",
+      "options": [
+        "Butcher",
+        "Ascetic",
+        "Warrior",
+        "Teacher"
+      ],
+      "answer": "Butcher",
+      "explanation": "The text explicitly defines 'Vyādha' as 'butcher' and explains that the Vyādha Gīta is the Gīta delivered by a butcher (p. 43).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q42",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "He taught him that disinterest in work will reflect in the performance of duties.",
+      "stem": "What does the Vyādha Gīta teach regarding the relationship between one's attitude and the performance of duty?",
+      "options": [
+        "One must avoid all worldly work to maintain purity",
+        "One should only perform duties that are considered holy",
+        "Disinterest in the fruit of work leads to excellence in the performance of duty",
+        "Performance of duty is secondary to the acquisition of spiritual powers"
+      ],
+      "answer": "Disinterest in the fruit of work leads to excellence in the performance of duty",
+      "explanation": "The text explains that the butcher taught the Brahmacārī that disinterest in the fruits of work (detachment) reflects in the high quality of duty performance (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q43",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "Spirituality is not about running away from one's actions, or avoiding the basic duties and bindings of human existence.",
+      "stem": "Based on the concluding analysis of the chapter, what is the primary error in the Brahmin boy's initial approach to spirituality?",
+      "options": [
+        "He was too attached to his parents",
+        "He believed that running away from his duties constituted spiritual life",
+        "He did not study the Vedas enough",
+        "He failed to find a proper teacher in the forest"
+      ],
+      "answer": "He believed that running away from his duties constituted spiritual life",
+      "explanation": "The text concludes that the Brahmin's austerities were flawed because they were driven by ego and the misconception that spirituality requires escaping basic human duties and actions (p. 49).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q44",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "Teaching and voices of authority",
+      "book_page": 47,
+      "source_quote": "This story actually comes in the Vana Parva, when the Pāṇḍavas are in the forest.",
+      "stem": "In which Parva of the Mahābhārata is the story of the Vyādha Gīta found?",
+      "options": [
+        "Vana Parva",
+        "Virāṭa Parva",
+        "Udyoga Parva",
+        "Bhīṣma Parva"
+      ],
+      "answer": "Vana Parva",
+      "explanation": "The text explicitly states that the story of the Vyādha Gīta appears in the Vana Parva (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q45",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "Swāmi Vivekānanda says the Vyādha Gīta contains the heights of the Advaita philosophy which propagates the idea of renunciation.",
+      "stem": "According to Swāmi Vivekānanda, how should the concept of 'renunciation' be understood in the context of the Vyādha Gīta?",
+      "options": [
+        "As the total rejection of all work and social interaction",
+        "As the physical act of leaving one's home and family",
+        "As a state of inner detachment rather than just leaving home",
+        "As the process of becoming a forest-dwelling ascetic"
+      ],
+      "answer": "As a state of inner detachment rather than just leaving home",
+      "explanation": "Vivekananda explains that because the all-pervading Self is within, renunciation is not merely about leaving home or becoming an ascetic, but rather an internal state (p. 49).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q46",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "So the Butcher told the Brahmacārī, \"You need to go back to your home, and take care of your parents first\".",
+      "stem": "What was the final instruction given by Dharmavyādha to the young Brahmacārī?",
+      "options": [
+        "To continue his tapas in a different forest",
+        "To travel to the next kingdom to find a guru",
+        "To go back home and serve his parents",
+        "To remain in the village and learn the butcher's trade"
+      ],
+      "answer": "To go back home and serve his parents",
+      "explanation": "After teaching him the essence of Karma Yoga, the butcher instructed the Brahmacārī to return home and fulfill his duty to his parents (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q47",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "A lady once requested Ammā to give her \"enlightenment\" or realisation. Ammā smiled at her and said, \"Continue doing whatever you are doing, you will reach there one day\".",
+      "stem": "What is the practical advice given by Ammā to those seeking enlightenment, as shared in the chapter?",
+      "options": [
+        "To seek out a master in the forest",
+        "To read the Vedas and perform complex yajñas",
+        "To stop all worldly activities and meditate exclusively",
+        "To continue performing their current duties with dedication"
+      ],
+      "answer": "To continue performing their current duties with dedication",
+      "explanation": "Ammā's advice emphasizes that one can reach the goal by continuing one's current duties, reinforcing the theme that spirituality is found in the dedicated performance of one's role (p. 49).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q48",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 5,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 46,
+      "source_quote": "The butcher with a smile told him, \"Come in, I will teach you\". By now, his ego was completely smashed.",
+      "stem": "Which of the following best describes the transformation of the Brahmacārī's ego throughout the story?",
+      "options": [
+        "It grew as he gained powers, then was humbled by the housewife and finally smashed by the butcher",
+        "It was always absent, as he was a true seeker of truth from the beginning",
+        "It was destroyed when he burned the crane, as he realized his mistake immediately",
+        "It was never present, as he was merely following the traditional path of his ancestors"
+      ],
+      "answer": "It grew as he gained powers, then was humbled by the housewife and finally smashed by the butcher",
+      "explanation": "The text traces the Brahmacārī's journey from pride in his powers (p. 44) to being humbled by the housewife's knowledge (p. 45) and finally having his ego completely smashed by the butcher's wisdom (p. 46).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q49",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The three Gītās",
+      "book_page": 43,
+      "source_quote": "Bhagavadgītā was delivered by Bhagavān Śrī Kṛṣṇa to Arjuna, and Uddhava Gīta by Bhagavān Śrī Kṛṣṇa to Uddhava",
+      "stem": "Besides the Bhagavadgītā and the Vyādha Gīta, which other Gītā is explicitly identified in the text as a distinct philosophical account?",
+      "options": [
+        "Janaka Gīta",
+        "Arjuna Gīta",
+        "Dakṣa Gīta",
+        "Uddhava Gīta"
+      ],
+      "answer": "Uddhava Gīta",
+      "explanation": "The text explicitly lists three Gītās: the Bhagavadgītā, the Uddhava Gīta, and the Vyādha Gīta (p. 43). The other options are not mentioned as Gītās in this chapter.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q50",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "the Yajña conducted by King Dakṣa turned into a battleground due to his audacity, whereas, with his dedication and faith in Bhagavān Śrī Kṛṣṇa, Arjuna turned the Kurukṣetra battleground into a place of worship.",
+      "stem": "How does the comparison between King Dakṣa and Arjuna illustrate the chapter's core teaching on duty?",
+      "options": [
+        "It shows that King Dakṣa failed because he did not have a teacher like Dharmavyādha",
+        "It proves that performing grand sacrifices like a Yajña is superior to fighting on a battlefield",
+        "It highlights that the internal attitude of the individual determines whether an action becomes a conflict or an act of worship",
+        "It demonstrates that Arjuna's victory was solely due to his physical prowess rather than his devotion"
+      ],
+      "answer": "It highlights that the internal attitude of the individual determines whether an action becomes a conflict or an act of worship",
+      "explanation": "The text contrasts Dakṣa's audacity leading to a battleground with Arjuna's dedication turning a battlefield into worship, emphasizing that the individual's attitude defines the nature of the work (p. 49).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q51",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 46,
+      "source_quote": "You killed the crane because you were blind with anger and had no control over your mind or actions. This is not spirituality.",
+      "stem": "Why did Dharmavyādha criticize the Brahmacārī's act of burning the crane?",
+      "options": [
+        "Because the act was driven by uncontrolled anger, which is contrary to true spirituality",
+        "Because the crane was a sacred bird in the forest",
+        "Because the Brahmacārī used his powers for personal amusement rather than for the public good",
+        "Because the Brahmacārī had not yet received permission from his parents to use such powers"
+      ],
+      "answer": "Because the act was driven by uncontrolled anger, which is contrary to true spirituality",
+      "explanation": "Dharmavyādha explains that the Brahmacārī was sinned by killing the crane because he was blind with anger and lacked control over his mind and actions (p. 46).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q52",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "The bird then happened to evacuate, and it fell on the Yogi's head. He snapped out of his meditation.",
+      "stem": "What specific event caused the young Brahmacārī to snap out of his meditation?",
+      "options": [
+        "The bird's droppings falling on his head",
+        "The sudden appearance of his parents",
+        "A loud sound from the forest animals",
+        "A vision of Bhagavān Śrī Kṛṣṇa"
+      ],
+      "answer": "The bird's droppings falling on his head",
+      "explanation": "The text describes that the crane evacuated and the droppings fell on the Yogi's head, causing him to snap out of his meditation (p. 44).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q53",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "People like King Janaka have attained supremacy through karma yoga - by considering their actions as worship.",
+      "stem": "What is the common thread between King Janaka, the housewife, and the butcher as described in the chapter?",
+      "options": [
+        "They all attained supremacy by considering their daily actions as worship",
+        "They all read the Vedas to understand the essence of spirituality",
+        "They all renounced their family duties to live in the forest",
+        "They all possessed unique powers gained through long-term tapas"
+      ],
+      "answer": "They all attained supremacy by considering their daily actions as worship",
+      "explanation": "The text identifies King Janaka, the housewife, and the butcher as examples of those who attained their goal by considering their actions as worship, which is the essence of Karma Yoga (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q54",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 5,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "He taught him that disinterest in work will reflect in the performance of duties.",
+      "stem": "What is the relationship between one's attitude and the performance of duty according to the Vyādha Gīta?",
+      "options": [
+        "Performance of duty is independent of one's attitude toward the work",
+        "Disinterest in the outcome of work leads to poor performance",
+        "Only those who are interested in the fruit of their labor can perform their duty well",
+        "A lack of interest in the work itself reflects negatively on the quality of duty performed"
+      ],
+      "answer": "A lack of interest in the work itself reflects negatively on the quality of duty performed",
+      "explanation": "The text states that disinterest in work will reflect in the performance of duties, implying that worshipful attitude is necessary for excellence (p. 47).",
+      "verified": true
+    },
+    {
+      "id": "ch04-q55",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "In fact, this happens at the time when the Pāṇḍavas are in the forest.",
+      "stem": "During which specific historical timeframe within the Mahābhārata narrative does the story of the young Brahmin boy take place?",
+      "options": [
+        "During the eighteen-day Kurukṣetra war",
+        "When the Pāṇḍavas are in the forest",
+        "At the time of the Rājasūya sacrifice",
+        "During the final journey to Mahāprasthāna"
+      ],
+      "answer": "When the Pāṇḍavas are in the forest",
+      "explanation": "Page 44 notes that the story happens before the time of Buddha, specifically at the time when the Pāṇḍavas are in the forest. The other options refer to different periods of the epic and are entirely unsupported by the text for this narrative.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q56",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "Crane does not discriminate between who is sitting under the tree. The crane is incapable of distinguishing a yogi from an ordinary person.",
+      "stem": "Why did the crane evacuate on the meditating young Brahmin's head, according to the narrative context?",
+      "options": [
+        "The crane was startled by the intense heat radiating from the ascetic's tapas.",
+        "The bird was deliberately sent by divine forces to test the yogi's temper.",
+        "The crane was incapable of distinguishing a yogi from an ordinary person.",
+        "The bird sought vengeance for the destruction of its natural habitat."
+      ],
+      "answer": "The crane was incapable of distinguishing a yogi from an ordinary person.",
+      "explanation": "Page 44 clarifies that the crane does not discriminate and is incapable of distinguishing a yogi from an ordinary person, explaining why it sat and evacuated on his head without malice. The distractors introduce outside myths or anthropomorphic malice not present in the text.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q57",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 1,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "He usually went to seek bhikṣā from the nearby village. He beseeched for food by chanting ‘bhavati bhikṣāṃ dehī’.",
+      "stem": "What phrase did the young Brahmacāri chant when he went to the nearby village to seek alms?",
+      "options": [
+        "‘bhavati bhikṣāṃ dehī’",
+        "‘om namo bhagavate’",
+        "‘bhavati svāhā’",
+        "‘bhikṣāṃ dehi mahāprajña’"
+      ],
+      "answer": "‘bhavati bhikṣāṃ dehī’",
+      "explanation": "Page 44 states explicitly that the young Brahmacāri beseeched for food by chanting ‘bhavati bhikṣāṃ dehī’. The alternative phrases are fabricated permutations not found in the source text.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q58",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "The housewife",
+      "book_page": 44,
+      "source_quote": "She was busy taking care of her husband who had just come home from work. So she told the young Brahmacāri to wait.",
+      "stem": "Why did the housewife ask the young Brahmacāri to wait when he arrived at her door?",
+      "options": [
+        "She was finishing her daily Vedic recitations before preparing alms.",
+        "She had to cook a special meal because she knew he was a great ascetic.",
+        "She was testing his patience as part of a pre-arranged spiritual trial.",
+        "She was busy taking care of her husband who had just come home from work."
+      ],
+      "answer": "She was busy taking care of her husband who had just come home from work.",
+      "explanation": "As stated on page 44, she was occupied taking care of her husband who had just returned from work, prompting her to ask the ascetic to wait. The other options misattribute her motives and contradict the direct narrative.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q59",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "The housewife",
+      "book_page": 45,
+      "source_quote": "My Son, Do you think I'm a crane so that you can burn me up? I am not a Crane. Please take this food.",
+      "stem": "How did the housewife immediately demonstrate to the shocked Brahmacārī that she possessed profound insight?",
+      "options": [
+        "By manifesting supernatural flames from her own hands while cooking",
+        "By referencing the secret incident with the crane without him uttering a word about it",
+        "By reciting complex verses from the Vedas better than the young ascetic",
+        "By identifying his parents and demanding he return to them immediately"
+      ],
+      "answer": "By referencing the secret incident with the crane without him uttering a word about it",
+      "explanation": "Page 45 notes that the Brahmacāri was shocked because the lady immediately knew about the incident with the crane, asking if he thought she was a crane to be burned up. This telepathic awareness stunned his ego without any prior disclosure.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q60",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 46,
+      "source_quote": "The place looked just like an ordinary slaughterhouse with an overpowering stench of blood and meat hanging in front of the shop.",
+      "stem": "What was the Brahmacārī's sensory and visual impression upon finally arriving at Dharmavyādha's place of business?",
+      "options": [
+        "It resembled a tranquil hermitage surrounded by fragrant flowers and chanting ascetics.",
+        "It looked like an ordinary slaughterhouse with an overpowering stench of blood and meat.",
+        "It appeared to be a grand royal court filled with wealthy merchants and scholars.",
+        "It looked like a desolate forest clearing devoid of any human habitation."
+      ],
+      "answer": "It looked like an ordinary slaughterhouse with an overpowering stench of blood and meat.",
+      "explanation": "Page 46 describes Dharmavyādha's place as looking just like an ordinary slaughterhouse with an overpowering stench of blood and meat hanging in front of the shop. The alternatives are incorrect environments that contradict the butcher's profession.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q61",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 46,
+      "source_quote": "He then saw Dharmavyādha busy with attending to his parents. All this while, the young man was waiting and watching what Dharmavyādha was doing.",
+      "stem": "What domestic activity was Dharmavyādha engaged in when the young Brahmacārī observed him upon entering?",
+      "options": [
+        "Reciting Advaita philosophy texts to his disciples",
+        "Performing intense Vedic sacrifices for villagers",
+        "Preparing medicinal herbs for wounded travelers",
+        "Attending to his old parents with utmost reverence"
+      ],
+      "answer": "Attending to his old parents with utmost reverence",
+      "explanation": "Page 46 states that the young man saw Dharmavyādha busy attending to his parents while waiting and watching. This directly mirrors the familial duty praised throughout the chapter.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q62",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 2,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 46,
+      "source_quote": "My son, you thought running into a forest and acquiring powers through meditation can make you an accomplished man! Well, you are wrong.",
+      "stem": "According to Dharmavyādha, what was the fundamental flaw in the young ascetic's belief about spiritual accomplishment?",
+      "options": [
+        "He thought running into a forest and acquiring powers through meditation made him accomplished.",
+        "He thought that killing animals for sustenance was required for tapas.",
+        "He assumed that being a householder was superior to being a forest hermit.",
+        "He believed that reading the Vedas was more important than practicing meditation."
+      ],
+      "answer": "He thought running into a forest and acquiring powers through meditation made him accomplished.",
+      "explanation": "Page 46 quotes Dharmavyādha rebuking the ascetic for thinking that running into a forest and acquiring powers through meditation makes one an accomplished man. The distractors invent philosophical stances not critiqued in this context.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q63",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "My son, no duty is ugly, no duty is impure. My birth placed me in these circumstances and environments.",
+      "stem": "How did Dharmavyādha justify working as a butcher despite its seemingly gruesome nature?",
+      "options": [
+        "He believed that slaughtering animals was a higher form of ritual sacrifice ordained by the gods.",
+        "He was forced into the profession by local kings and had no other means of economic survival.",
+        "His birth placed him in those circumstances, he learned the trade in boyhood, and he remained unattached while doing his duty well.",
+        "He considered the gruesome nature of the work to be a deliberate form of physical austerity."
+      ],
+      "answer": "His birth placed him in those circumstances, he learned the trade in boyhood, and he remained unattached while doing his duty well.",
+      "explanation": "Page 47 explains that birth placed him in those circumstances, he learned the trade in his boyhood, remains unattached, and tries to do his duty well while making his parents happy. The other options introduce forced coercion or religious justifications absent from the text.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q64",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Teaching and voices of authority",
+      "book_page": 47,
+      "source_quote": "Swāmi Vivekānanda says the Vyādha Gīta contains the heights of Advaita philosophy which propagates the idea of renunciation.",
+      "stem": "According to Swāmi Vivekānanda's perspective cited in the text regarding the Vyādha Gīta, how should true renunciation be understood?",
+      "options": [
+        "Renunciation is the physical act of burning away one's ego through intense ascetic meditation.",
+        "Renunciation is not about leaving home for a forest, because the all-pervading Self is constantly within us.",
+        "Renunciation is achieved exclusively by performing gruesome trades without emotional attachment.",
+        "Renunciation requires absolute abandonment of all physical duties and family ties to achieve liberation."
+      ],
+      "answer": "Renunciation is not about leaving home for a forest, because the all-pervading Self is constantly within us.",
+      "explanation": "Pages 47 and 49 note Vivekananda's teaching that when the all-pervading Self is constantly within, renunciation is not all about going away to a forest; one can be a householder yet engage in spiritual endeavor. The other choices contradict this Advaitic interpretation.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q65",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 5,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "A lady once requested Ammā to give her \"enlightenment\" or realisation. Ammā smiled at her and said, \"Continue doing whatever you are doing, you will reach there one day\".",
+      "stem": "How did Ammā respond when a lady requested her to grant \"enlightenment\" or realization?",
+      "options": [
+        "She instructed her to study the Vedas and memorize the three Gītās thoroughly.",
+        "She told her that enlightenment could only be attained by serving a butcher.",
+        "She told her to continue doing whatever she was doing, assuring her she would reach there one day.",
+        "She advised her to leave her family immediately and retreat to the forest for tapas."
+      ],
+      "answer": "She told her to continue doing whatever she was doing, assuring her she would reach there one day.",
+      "explanation": "Page 49 recounts that Ammā smiled and told the lady to continue doing whatever she was doing, promising she would reach enlightenment one day. The options proposing ascetic flight or scriptural study contradict Ammā's practical approach to daily duty.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q66",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 5,
+      "section": "Teaching and voices of authority",
+      "book_page": 49,
+      "source_quote": "She told her that the Yajña conducted by King Dakṣa turned into a battleground due to his audacity, whereas, with his dedication and faith in Bhagavān Śrī Kṛṣṇa, Arjuna turned the Kurukṣetra battleground into a place of worship.",
+      "stem": "Applying Ammā's contrast between King Dakṣa and Arjuna to an applied administrative or life scenario (ADM), what determines whether an action becomes a conflict or a place of worship?",
+      "options": [
+        "The physical location where the work or ritual is being performed",
+        "The presence of supernatural powers gained through prolonged meditation",
+        "The individual's inner attitude, humility, and dedication versus personal audacity and ego",
+        "The formal scriptural training and academic credentials of the participant"
+      ],
+      "answer": "The individual's inner attitude, humility, and dedication versus personal audacity and ego",
+      "explanation": "Page 49 illustrates that King Dakṣa's yajña became a battleground due to his audacity, whereas Arjuna turned Kurukṣetra into a place of worship through dedication and faith. This comparison emphasizes that inner attitude and ego versus surrender dictate the spiritual quality of action.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q67",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "The three Gītās",
+      "book_page": 43,
+      "source_quote": "The Vyādha Gīta is a highly philosophical account explicating Advaita philosophy.",
+      "stem": "What profound philosophical system is primarily explicated through the Vyādha Gīta account?",
+      "options": [
+        "Advaita philosophy",
+        "Sāṅkhya dualism",
+        "Dvaita philosophy",
+        "Nyāya logic"
+      ],
+      "answer": "Advaita philosophy",
+      "explanation": "Page 43 states that the Vyādha Gīta is a highly philosophical account explicating Advaita philosophy. The other philosophical systems are not mentioned in connection with the Vyādha Gīta.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q68",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "The ascetic and the crane",
+      "book_page": 44,
+      "source_quote": "The man looked up at the crane with his eyes burning with fury. And the bird was burned to ashes. The man was amused at his own power and grew proud of himself.",
+      "stem": "What psychological reaction did the young Brahmin experience immediately after turning the crane to ashes with his gaze?",
+      "options": [
+        "He feared that his spiritual austerities were being corrupted by anger.",
+        "He immediately sought out his parents to ask for their forgiveness.",
+        "He was amused at his own power and grew proud of himself.",
+        "He felt deep remorse for taking a life while practicing tapas."
+      ],
+      "answer": "He was amused at his own power and grew proud of himself.",
+      "explanation": "Page 44 notes that after burning the crane, the man was amused at his own power and grew proud of himself, illustrating his ego inflation. The other responses reflect moral or spiritual maturity he had not yet attained.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q69",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 3,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "Vyādha Gīta starts with the butcher teaching the Brahmacāri about how to worship one's work no matter what it is. He taught him that disinterest in work will reflect in the performance of duties.",
+      "stem": "According to the teachings imparted by the butcher in the Vyādha Gīta, what is the direct consequence of disinterest or improper attitude towards one's work?",
+      "options": [
+        "It will compel the person to abandon the household for the forest.",
+        "It will negatively reflect in the performance of duties.",
+        "It will automatically grant spiritual liberation from rebirth.",
+        "It will purify the mind of all accumulated sins and ego."
+      ],
+      "answer": "It will negatively reflect in the performance of duties.",
+      "explanation": "Page 47 states that disinterest in work will reflect in the performance of duties, emphasizing that proper attitude towards one's work is essential. The other options misinterpret how attitude impacts duty execution.",
+      "verified": true
+    },
+    {
+      "id": "ch04-q70",
+      "chapter": 4,
+      "domain": "Karma & Duty",
+      "difficulty": 4,
+      "section": "Dharmavyādha the butcher",
+      "book_page": 47,
+      "source_quote": "So the Butcher told the Brahmacārī, \"You need to go back to your home, and take care of your parents first\".",
+      "stem": "What was the final, practical instruction given by Dharmavyādha to the young Brahmacārī at the conclusion of his teaching?",
+      "options": [
+        "To travel to Hastināpura and serve King Janaka as a minister",
+        "To go back home and take care of his parents first",
+        "To renounce his village and live permanently in the slaughterhouse",
+        "To perform penance in the forest until all his anger was eradicated"
+      ],
+      "answer": "To go back home and take care of his parents first",
+      "explanation": "Page 47 records that the butcher instructed the Brahmacārī to go back to his home and take care of his parents first, correcting his initial abandonment of them. The distractors propose alternative, unassigned tasks.",
       "verified": true
     }
   ]

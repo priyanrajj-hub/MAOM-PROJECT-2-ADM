@@ -7,7 +7,7 @@
   "grounded": true,
   "estimated_read_minutes": 15,
   "abstract": "This chapter defines the Mahābhārata as an Itihāsa that serves as the fifth Veda, translating abstract Vedic truths into practical life technology. It explores the nature of truth, the hierarchy of Vedic statements, and the essence of Dharma as Niṣkāma Karma.",
-  "summary": "The Mahābhārata is introduced as an Itihāsa, a narrative of universal truths experienced by Ṛṣis (mantra-draṣṭās) and compiled by Kṛṣṇa Dvaipāyana, known as Veda Vyāsa (p. 35). The chapter distinguishes between three types of Vedic statements: Praśasti Vākyas (decorative statements of fame/infamy), Vidhi Vākyas (context-dependent dos and don'ts), and Jñāna Vākyas (immutable statements of truth) (pp. 36–37). \n\nVyāsa positions the Mahābhārata as the 'fifth Veda' because it acts as a technology for those who are eligible for mokṣa but lack the competence for the rigorous training required by traditional Vedic study (pp. 37–38). By illustrating Dharma through multifaceted life experiences, the text makes lofty ideas accessible. The essence of this Dharma is identified as Niṣkāma Karma—performing actions without karmic attachment while controlling the senses and mind—which is the central theme of every anecdote in the epic (pp. 38–39).",
+  "summary": "Chapter 3, 'Mahābhārata: What's and What Nots' (pp. 35–39), frames the Mahābhārata as an 'Itihāsa'—a narrative vehicle for universal truths—and establishes its status as the 'fifth Veda' by positioning it as the practical technology for applying Vedāntic principles in real-life contexts.\n\nThe chapter begins by defining the Ṛṣis as 'Mantra dṛṣṭākkal' (those who experienced truth) rather than mere authors, whose insights were compiled by Kṛṣṇa Dvaipāyana, known as Veda Vyāsa (p. 35). The author categorizes Vedic statements into three types: 'Praśasti Vākya' (decorative statements of fame/infamy), 'Vidhi Vākya' (context-dependent dos and don'ts), and 'Jñāna Vākya' (immutable statements of truth, like equations) (pp. 36–37). \n\nBuilding on this, the text distinguishes between the Vedas/Upaniṣads as sourcebooks, the Brahma Sūtra as the systematic text, and the Bhagavadgītā as the 'technology' for enacting these lessons (p. 37). The chapter argues that while all beings are eligible for 'Mokṣa', not all humans possess the competence for the rigorous training required by the Vedas; thus, the Mahābhārata serves as a vital, accessible medium to illustrate the operation of 'Dharma' through multifaceted life experiences (pp. 37–38).\n\nThe author concludes that the essence of Dharma is 'Niṣkāma Karma'—the performance of action without karmic attachment, achieved by controlling the mind and senses (p. 38). Because the human body is inherently dynamic, inaction is impossible; therefore, one must take full responsibility for their actions, ensuring they are beneficial to all, rather than blaming external forces (p. 39).",
   "objectives": [
     "Understand the definition and purpose of an Itihāsa.",
     "Differentiate between Praśasti, Vidhi, and Jñāna Vākyas.",
@@ -16,16 +16,16 @@
     "Define Niṣkāma Karma and its role as the essence of Dharma."
   ],
   "highlights": [
-    "Ṛṣis are mantra-draṣṭās, meaning those who have experienced the truth (p. 35).",
-    "Kṛṣṇa Dvaipāyana is known as Veda Vyāsa because he edited the Vedas (p. 35).",
-    "Praśasti Vākyas are based on likes and dislikes and lack the veracity of truth (p. 36).",
-    "Vidhi Vākyas are context-dependent dos and don'ts (p. 36).",
-    "Jñāna Vākyas are like equations; their meaning remains constant regardless of word order (p. 37).",
-    "The Bhagavadgītā is the technology that enacts Vedic lessons in real-life circumstances (p. 37).",
-    "All beings are eligible for mokṣa, but not all are competent for rigorous Vedic study (p. 37).",
-    "Heaven is not a permanent destination in Indian thought (p. 38).",
-    "Niṣkāma Karma is the essence of Dharma and the central topic of every Mahābhārata anecdote (p. 38).",
-    "Inaction is logically inconceivable because the human body is dynamic (p. 39)."
+    "**Itihāsa as Universal Truth:** An Itihāsa conveys universal truths through stories involving humans and non-humans. These truths are derived from thousands of years of observation and analysis by Ṛṣis. (p. 35)",
+    "**The Role of Mantra Dṛṣṭākkal:** Ṛṣis are called 'Mantra dṛṣṭākkal', meaning those who have experienced the truth. They are not creators of aphorisms but verbalize what they have experienced in meditation. (p. 35)",
+    "**Praśasti Vākya Limitations:** Praśasti Vākyas are decorative statements narrating fame or infamy. Because they are based on the speaker's likes and dislikes, they lack the veracity of absolute truth. (p. 36)",
+    "**Vidhi Vākya Contextuality:** Vidhi Vākyas concern the dos and don'ts of life. These are variable entities that depend entirely on the individual's specific situation and context. (p. 36)",
+    "**Jñāna Vākya as Equations:** Statements of truth (Jñāna Vākya) function like mathematical equations. The syntactic order of words does not change the meaning, such as 'Ahaṃ Brahma asmi' or 'Brahma ahaṃ asmi'. (p. 37)",
+    "**The Technology of Vedānta:** The Vedas are sourcebooks, the Brahma Sūtra is the text, and the Bhagavadgītā is the technology used to enact these lessons in real-life circumstances. (p. 37)",
+    "**Eligibility vs. Competence:** While all beings are eligible for Mokṣa, not all humans are competent to learn the Vedas, which require rigorous vratas and systematic training. (pp. 37–38)",
+    "**The Fifth Veda:** Vyāsa called the Mahābhārata the fifth Veda because it conveys lofty ideas in simple words, helping those who are eligible for Mokṣa but lack the competence for Vedic study. (p. 38)",
+    "**Essence of Niṣkāma Karma:** Niṣkāma Karma is the essence of Dharma and the central topic of every anecdote in the Mahābhārata. It involves serving others while controlling one's sense organs and mind. (p. 38)",
+    "**Inaction is Inconceivable:** Because the human body is dynamic, it must inevitably undertake actions and undergo reactions. Therefore, total inactivity is logically impossible. (p. 39)"
   ],
   "characters": [
     {
@@ -304,5 +304,100 @@
     37,
     38,
     39
+  ],
+  "detailed_summary": {
+    "overview": "Chapter 3, 'Mahābhārata: What's and What Nots' (pp. 35–39), frames the Mahābhārata as an 'Itihāsa'—a narrative vehicle for universal truths—and establishes its status as the 'fifth Veda' by positioning it as the practical technology for applying Vedāntic principles in real-life contexts.",
+    "core_narrative": "The chapter begins by defining the Ṛṣis as 'Mantra dṛṣṭākkal' (those who experienced truth) rather than mere authors, whose insights were compiled by Kṛṣṇa Dvaipāyana, known as Veda Vyāsa (p. 35). The author categorizes Vedic statements into three types: 'Praśasti Vākya' (decorative statements of fame/infamy), 'Vidhi Vākya' (context-dependent dos and don'ts), and 'Jñāna Vākya' (immutable statements of truth, like equations) (pp. 36–37). \n\nBuilding on this, the text distinguishes between the Vedas/Upaniṣads as sourcebooks, the Brahma Sūtra as the systematic text, and the Bhagavadgītā as the 'technology' for enacting these lessons (p. 37). The chapter argues that while all beings are eligible for 'Mokṣa', not all humans possess the competence for the rigorous training required by the Vedas; thus, the Mahābhārata serves as a vital, accessible medium to illustrate the operation of 'Dharma' through multifaceted life experiences (pp. 37–38).",
+    "resolution_and_message": "The author concludes that the essence of Dharma is 'Niṣkāma Karma'—the performance of action without karmic attachment, achieved by controlling the mind and senses (p. 38). Because the human body is inherently dynamic, inaction is impossible; therefore, one must take full responsibility for their actions, ensuring they are beneficial to all, rather than blaming external forces (p. 39)."
+  },
+  "detailed_highlights": [
+    {
+      "title": "Itihāsa as Universal Truth",
+      "detail": "An Itihāsa conveys universal truths through stories involving humans and non-humans. These truths are derived from thousands of years of observation and analysis by Ṛṣis.",
+      "book_page": "p. 35"
+    },
+    {
+      "title": "The Role of Mantra Dṛṣṭākkal",
+      "detail": "Ṛṣis are called 'Mantra dṛṣṭākkal', meaning those who have experienced the truth. They are not creators of aphorisms but verbalize what they have experienced in meditation.",
+      "book_page": "p. 35"
+    },
+    {
+      "title": "Praśasti Vākya Limitations",
+      "detail": "Praśasti Vākyas are decorative statements narrating fame or infamy. Because they are based on the speaker's likes and dislikes, they lack the veracity of absolute truth.",
+      "book_page": "p. 36"
+    },
+    {
+      "title": "Vidhi Vākya Contextuality",
+      "detail": "Vidhi Vākyas concern the dos and don'ts of life. These are variable entities that depend entirely on the individual's specific situation and context.",
+      "book_page": "p. 36"
+    },
+    {
+      "title": "Jñāna Vākya as Equations",
+      "detail": "Statements of truth (Jñāna Vākya) function like mathematical equations. The syntactic order of words does not change the meaning, such as 'Ahaṃ Brahma asmi' or 'Brahma ahaṃ asmi'.",
+      "book_page": "p. 37"
+    },
+    {
+      "title": "The Technology of Vedānta",
+      "detail": "The Vedas are sourcebooks, the Brahma Sūtra is the text, and the Bhagavadgītā is the technology used to enact these lessons in real-life circumstances.",
+      "book_page": "p. 37"
+    },
+    {
+      "title": "Eligibility vs. Competence",
+      "detail": "While all beings are eligible for Mokṣa, not all humans are competent to learn the Vedas, which require rigorous vratas and systematic training.",
+      "book_page": "pp. 37–38"
+    },
+    {
+      "title": "The Fifth Veda",
+      "detail": "Vyāsa called the Mahābhārata the fifth Veda because it conveys lofty ideas in simple words, helping those who are eligible for Mokṣa but lack the competence for Vedic study.",
+      "book_page": "p. 38"
+    },
+    {
+      "title": "Essence of Niṣkāma Karma",
+      "detail": "Niṣkāma Karma is the essence of Dharma and the central topic of every anecdote in the Mahābhārata. It involves serving others while controlling one's sense organs and mind.",
+      "book_page": "p. 38"
+    },
+    {
+      "title": "Inaction is Inconceivable",
+      "detail": "Because the human body is dynamic, it must inevitably undertake actions and undergo reactions. Therefore, total inactivity is logically impossible.",
+      "book_page": "p. 39"
+    }
+  ],
+  "key_takeaways": [
+    {
+      "title": "Truth is Order-Independent",
+      "takeaway": "True principles are like equations; their validity remains constant regardless of how the words are arranged.",
+      "practical_action": "Focus on identifying core, unchanging principles in your work rather than getting distracted by the phrasing.",
+      "book_page": "p. 37"
+    },
+    {
+      "title": "Context Dictates Action",
+      "takeaway": "Vidhi Vākyas (dos and don'ts) are variable and depend on the specific situation, not universal rules.",
+      "practical_action": "Analyze the specific context of a leadership challenge before applying a rigid rule.",
+      "book_page": "p. 36"
+    },
+    {
+      "title": "Eligibility vs. Competence",
+      "takeaway": "Being eligible for a goal does not automatically grant the competence required to achieve it.",
+      "practical_action": "Assess your current skill set honestly and seek the necessary training to match your aspirations.",
+      "book_page": "p. 37"
+    },
+    {
+      "title": "The Power of Simple Narration",
+      "takeaway": "Complex, lofty ideas are best understood when translated into multifaceted life experiences.",
+      "practical_action": "Use storytelling to explain complex strategic concepts to your team instead of relying on abstract theory.",
+      "book_page": "p. 38"
+    },
+    {
+      "title": "Niṣkāma Karma is Universal",
+      "takeaway": "Selfless action is not confined to the Gītā; it is a fundamental requirement for all social beings.",
+      "practical_action": "Perform your daily tasks with a focus on the benefit of others rather than personal gain.",
+      "book_page": "p. 39"
+    },
+    {
+      "title": "Radical Responsibility",
+      "takeaway": "You are responsible for your actions and your dormancy; you cannot blame external forces for the results.",
+      "practical_action": "Stop blaming external circumstances and evaluate the pros and cons of your own choices.",
+      "book_page": "p. 39"
+    }
   ]
 }

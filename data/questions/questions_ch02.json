@@ -2,8 +2,9 @@
   "chapter": 2,
   "theme": "Mahābhārata: A Brief Summary",
   "domain": "Narrative & Karma",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch02-q01",
@@ -34,9 +35,9 @@
       "source_quote": "Duḥśāsana, a younger brother of Duryodhana, drags her onto the court as she resists.",
       "stem": "Who dragged Draupadī into the court during the dice game incident?",
       "options": [
+        "Karṇa",
         "Śakuni",
         "Duryodhana",
-        "Karṇa",
         "Duḥśāsana"
       ],
       "answer": "Duḥśāsana",
@@ -53,10 +54,10 @@
       "source_quote": "He caught Dṛṣṭadyumna in his sleep and smothered and suffocated him to death.",
       "stem": "How did Aśvatthāmā kill Dṛṣṭadyumna?",
       "options": [
-        "In a fair duel on the battlefield",
         "By shooting him with an arrow",
-        "By smothering and suffocating him in his sleep",
-        "By using the Brahmaśira weapon"
+        "In a fair duel on the battlefield",
+        "By using the Brahmaśira weapon",
+        "By smothering and suffocating him in his sleep"
       ],
       "answer": "By smothering and suffocating him in his sleep",
       "explanation": "The text describes that Aśvatthāmā entered the camp at night and killed Dṛṣṭadyumna by smothering and suffocating him while he slept (p. 28).",
@@ -73,8 +74,8 @@
       "stem": "What does the Mahāprasthānika Parva describe?",
       "options": [
         "The marriage of Draupadī",
-        "The birth of the Pāṇḍavas",
         "The departure of the Pāṇḍavas for the Himalayas",
+        "The birth of the Pāṇḍavas",
         "The coronation of Yudhiṣṭhira"
       ],
       "answer": "The departure of the Pāṇḍavas for the Himalayas",
@@ -93,8 +94,8 @@
       "options": [
         "Janamejaya",
         "Ugraśravas",
-        "Veda Vyāsa",
-        "Vaiśampāyana"
+        "Vaiśampāyana",
+        "Veda Vyāsa"
       ],
       "answer": "Ugraśravas",
       "explanation": "The text explicitly states that Ugraśravas re-narrated the story at Naimiṣa forest and classified it into eighteen Parvas (p. 19). Veda Vyāsa is the original reciter, and Vaiśampāyana narrates it to King Janamejaya, making the other options incorrect.",
@@ -110,10 +111,10 @@
       "source_quote": "Svargārohaṇa Parva is the concluding Parva of the itihāsa and here once again the author Kṛṣṇadvaipāyana extols the core message of Mahābhārata.",
       "stem": "Which is the concluding Parva of the Mahābhārata?",
       "options": [
-        "Mausala Parva",
-        "Āśramavāsika Parva",
         "Svargārohaṇa Parva",
-        "Mahāprasthānika Parva"
+        "Mahāprasthānika Parva",
+        "Āśramavāsika Parva",
+        "Mausala Parva"
       ],
       "answer": "Svargārohaṇa Parva",
       "explanation": "The text identifies the Svargārohaṇa Parva as the concluding Parva of the itihāsa (p. 31). The other options are earlier Parvas.",
@@ -129,8 +130,8 @@
       "source_quote": "Devavrata took a stern vow that he would never marry and dedicated himself to a life of unbroken chastity.",
       "stem": "What was the primary reason Devavrata took the 'Bhīṣma Pratijñā'?",
       "options": [
-        "To become the King of Hastināpura",
         "To defeat the Gandharvas in battle",
+        "To become the King of Hastināpura",
         "To gain the boon of choosing his death",
         "To allow his father to marry Satyavatī"
       ],
@@ -148,9 +149,9 @@
       "source_quote": "The losers have to give up their kingdom and stay in the forest for twelve years and one year in disguise afterward.",
       "stem": "What were the terms of the second dice game gamble?",
       "options": [
-        "Five years in the forest and five years in exile",
-        "Twelve years in the forest and one year in disguise",
         "Ten years in the forest and two years in disguise",
+        "Twelve years in the forest and one year in disguise",
+        "Five years in the forest and five years in exile",
         "Thirteen years in the forest"
       ],
       "answer": "Twelve years in the forest and one year in disguise",
@@ -167,10 +168,10 @@
       "source_quote": "He redirects this weapon to the fetus in the stomach of Abhimanyu's wife Uttharā.",
       "stem": "Where did Aśvatthāmā redirect the Brahmaśira weapon after being warned by the Rishis?",
       "options": [
-        "At the Pāṇḍavas",
+        "At the fetus in the stomach of Uttarā",
         "At the ocean",
         "At the sky",
-        "At the fetus in the stomach of Uttarā"
+        "At the Pāṇḍavas"
       ],
       "answer": "At the fetus in the stomach of Uttarā",
       "explanation": "Unable to retrieve the weapon like Arjuna, Aśvatthāmā redirected the Brahmaśira weapon to the womb of Uttarā, Abhimanyu's wife (p. 29).",
@@ -186,10 +187,10 @@
       "source_quote": "If artha and kāma result from Dharma, why should one not pursue Dharma? For the sake of kama, fear or avarice, and even for the sake of preserving one's life, one should not give up Dharma.",
       "stem": "According to Vyāsa's concluding lament, why should one not give up Dharma?",
       "options": [
-        "Because it is eternal",
-        "Because it is the only way to win a war",
         "Because it brings wealth",
-        "Because it is required by the King"
+        "Because it is the only way to win a war",
+        "Because it is required by the King",
+        "Because it is eternal"
       ],
       "answer": "Because it is eternal",
       "explanation": "Vyāsa emphasizes that Dharma is eternal and should not be abandoned for desire, fear, or greed, even if one's life is at stake (p. 31).",
@@ -205,10 +206,10 @@
       "source_quote": "This challenging feat, the ‘Bhīṣma Pratijñā’, which means ‘terrible vow’, earned him the name ‘Bhīṣma’.",
       "stem": "What is the literal meaning of the term 'Bhīṣma Pratijñā' as mentioned in the text?",
       "options": [
-        "Eternal devotion",
+        "Royal duty",
         "Terrible vow",
-        "Sacred promise",
-        "Royal duty"
+        "Eternal devotion",
+        "Sacred promise"
       ],
       "answer": "Terrible vow",
       "explanation": "The text defines 'Bhīṣma Pratijñā' as 'terrible vow' (p. 20). The other options are incorrect interpretations of the specific terminology used in the narrative.",
@@ -224,10 +225,10 @@
       "source_quote": "During this time, the daughter of the Gāndhāra King, Subala, gets married to the blind King Dhṛtarāṣṭra.",
       "stem": "Who was the father of Queen Gāndhārī?",
       "options": [
-        "King Subala",
-        "King Śāntanu",
         "King Drupada",
-        "King Virāṭa"
+        "King Subala",
+        "King Virāṭa",
+        "King Śāntanu"
       ],
       "answer": "King Subala",
       "explanation": "The text identifies Gāndhārī as the daughter of the Gāndhāra King, Subala (p. 22). King Śāntanu is the grandfather of the Kauravas, Drupada is the father of Draupadī, and Virāṭa is the king in whose land the Pāṇḍavas spent their final year of exile.",
@@ -243,10 +244,10 @@
       "source_quote": "Kuntī, in her childhood days, had obtained a divine mantra from Mahārṣi Durvāsa for her patience and devotion.",
       "stem": "How did Kuntī obtain the mantra used to invoke the Devas?",
       "options": [
-        "She inherited it from her father",
         "She received it from Mahārṣi Durvāsa",
-        "She learned it from Vyāsa",
-        "She found it in a forest"
+        "She found it in a forest",
+        "She inherited it from her father",
+        "She learned it from Vyāsa"
       ],
       "answer": "She received it from Mahārṣi Durvāsa",
       "explanation": "The text confirms Kuntī obtained the mantra from Mahārṣi Durvāsa as a reward for her patience and devotion during her childhood (p. 21). The other options are not mentioned in the source text.",
@@ -262,10 +263,10 @@
       "source_quote": "In the next Parva, Udyōga Parva, Bhagavān Kṛṣṇa takes an extraordinary step to avoid war by going on a peace mission.",
       "stem": "What was the primary purpose of Kṛṣṇa's visit to the Kauravas in the Udyōga Parva?",
       "options": [
-        "To recruit soldiers for the Pāṇḍava army",
         "To challenge Duryodhana to a duel",
         "To demand the return of Draupadī",
-        "To negotiate a peace mission to avoid war"
+        "To negotiate a peace mission to avoid war",
+        "To recruit soldiers for the Pāṇḍava army"
       ],
       "answer": "To negotiate a peace mission to avoid war",
       "explanation": "The text states that Kṛṣṇa took an extraordinary step to avoid war by going on a peace mission (p. 26). The mission failed when Duryodhana refused to give even a pinch of space.",
@@ -282,9 +283,9 @@
       "stem": "What is the primary theme of the Śānti Parva?",
       "options": [
         "The birth of the Kauravas",
-        "The celebration of the victory",
+        "The marriage of Abhimanyu",
         "Yudhiṣṭhira's despondency after the war",
-        "The marriage of Abhimanyu"
+        "The celebration of the victory"
       ],
       "answer": "Yudhiṣṭhira's despondency after the war",
       "explanation": "The Śānti Parva focuses on Yudhiṣṭhira's grief and despondency over the loss of his relatives, leading to Bhīṣma's teachings on the duties of a king (p. 29).",
@@ -300,10 +301,10 @@
       "source_quote": "Arjuna fell into a dilemma born out of attachment. There happens one of the most profound conversations in Mahābhārata - The Bhagavadgītā.",
       "stem": "What triggered the conversation known as the Bhagavadgītā?",
       "options": [
-        "Arjuna's dilemma born out of attachment",
-        "Kṛṣṇa's command to fight",
         "Arjuna's desire to win the war",
-        "The death of Bhīṣma"
+        "Arjuna's dilemma born out of attachment",
+        "The death of Bhīṣma",
+        "Kṛṣṇa's command to fight"
       ],
       "answer": "Arjuna's dilemma born out of attachment",
       "explanation": "The text explains that the Bhagavadgītā occurred when Arjuna faced a dilemma born of attachment as the armies were arrayed against each other (p. 27).",
@@ -319,10 +320,10 @@
       "source_quote": "Balarāma, the elder brother of Śrī Kṛṣṇa had taught the art of mace fighting to both Bhīma and Duryodhana.",
       "stem": "Who taught the art of mace fighting to both Bhīma and Duryodhana?",
       "options": [
+        "Bhīṣma",
         "Kṛṣṇa",
         "Balarāma",
-        "Droṇa",
-        "Bhīṣma"
+        "Droṇa"
       ],
       "answer": "Balarāma",
       "explanation": "The text explicitly identifies Balarāma as the teacher who taught mace fighting to both Bhīma and Duryodhana (p. 28). Droṇa taught archery, and the others were not their mace instructors.",
@@ -339,8 +340,8 @@
       "stem": "Which Parva focuses on Yudhiṣṭhira learning about righteous conduct from Bhīṣma?",
       "options": [
         "Sauptika Parva",
-        "Aśvamedhika Parva",
         "Śānti Parva",
+        "Aśvamedhika Parva",
         "Anuśāsana Parva"
       ],
       "answer": "Anuśāsana Parva",
@@ -359,8 +360,8 @@
       "options": [
         "Droṇa was not a skilled archer",
         "Droṇa had betrayed him in the past",
-        "Drupada wanted to test Droṇa's patience",
-        "Drupada believed friendship is only possible between equals"
+        "Drupada believed friendship is only possible between equals",
+        "Drupada wanted to test Droṇa's patience"
       ],
       "answer": "Drupada believed friendship is only possible between equals",
       "explanation": "Drupada explicitly stated 'Friendship can only be among equals' when he insulted the poverty-stricken Droṇa (p. 23). This highlights the shift in their relationship from childhood friends to a king and a poor seeker of wealth.",
@@ -376,10 +377,10 @@
       "source_quote": "Śalya narrates the story of a Crow and Swan to Karṇā, in an attempt to make him understand his limitations.",
       "stem": "Why did Śalya narrate the story of the Crow and the Swan to Karṇa?",
       "options": [
-        "To entertain the army before the battle",
         "To make Karṇa understand his limitations",
         "To praise Karṇa's bravery",
-        "To explain the history of the Yādavas"
+        "To explain the history of the Yādavas",
+        "To entertain the army before the battle"
       ],
       "answer": "To make Karṇa understand his limitations",
       "explanation": "Śalya, acting as Karṇa's charioteer, used the story of the Crow and the Swan to warn the arrogant Karṇa about his limitations, which Karṇa ignored (p. 27).",
@@ -395,9 +396,9 @@
       "source_quote": "It describes the rules of Dharma and Artha in detail, the different rules of donation and their fruits",
       "stem": "What subjects are covered in the Anuśāsana Parva?",
       "options": [
-        "The rules of Dharma, Artha, and charity",
         "The journey to the Himalayas",
         "The history of the Yādavas",
+        "The rules of Dharma, Artha, and charity",
         "The details of the dice game"
       ],
       "answer": "The rules of Dharma, Artha, and charity",
@@ -415,9 +416,9 @@
       "stem": "What specific oaths did Bhīma take following the dishonouring of Draupadī?",
       "options": [
         "To burn the Kaurava palace and kill Karṇa",
+        "To defeat the Kaurava army and reclaim the kingdom",
         "To pierce Duḥśāsana's chest and break Duryodhana's thighs",
-        "To kill Śakuni and exile Duryodhana",
-        "To defeat the Kaurava army and reclaim the kingdom"
+        "To kill Śakuni and exile Duryodhana"
       ],
       "answer": "To pierce Duḥśāsana's chest and break Duryodhana's thighs",
       "explanation": "The text explicitly mentions Bhīma's rage-filled oath to pierce the chest of Duḥśāsana and break the thighs of Duryodhana (p. 25). The other options misrepresent the specific targets of his vengeance.",
@@ -434,8 +435,8 @@
       "stem": "What were the conditions of the second dice game gamble accepted by Yudhiṣṭhira?",
       "options": [
         "Twelve years in forest and one year in disguise",
-        "Ten years in forest and two years in disguise",
         "Five years in forest and five years in exile",
+        "Ten years in forest and two years in disguise",
         "Thirteen years in forest and no return"
       ],
       "answer": "Twelve years in forest and one year in disguise",
@@ -471,10 +472,10 @@
       "source_quote": "For the first time in the itihāsa, Bhagavān Śrī Kṛṣṇa enters the scene, settling the dispute with his diplomatic skills and charisma.",
       "stem": "At which event does Bhagavān Śrī Kṛṣṇa first enter the Mahābhārata narrative?",
       "options": [
-        "The dice game in the Sabhā",
-        "The birth of the Pāṇḍavas",
         "The svayaṃvara of Draupadī",
-        "The burning of the wax palace"
+        "The dice game in the Sabhā",
+        "The burning of the wax palace",
+        "The birth of the Pāṇḍavas"
       ],
       "answer": "The svayaṃvara of Draupadī",
       "explanation": "The text states that Kṛṣṇa enters the scene for the first time at the svayaṃvara at Pañcāla Deśa to settle the dispute among the kings who were jealous of Arjuna (p. 24). The other events occurred either before or after this introduction.",
@@ -490,9 +491,9 @@
       "source_quote": "Balarāma, the elder brother of Śrī Kṛṣṇa had taught the art of mace fighting to both Bhīma and Duryodhana.",
       "stem": "Why did Balarāma leave the battlefield during the mace fight between Bhīma and Duryodhana?",
       "options": [
-        "He could not bear to watch his students fight each other",
         "He was called to fight elsewhere",
         "He had to perform a religious ritual",
+        "He could not bear to watch his students fight each other",
         "He was ordered to leave by Kṛṣṇa"
       ],
       "answer": "He could not bear to watch his students fight each other",
@@ -510,9 +511,9 @@
       "stem": "What caused the destruction of the Yādavas in the Mausala Parva?",
       "options": [
         "A war with the Kauravas",
+        "A natural disaster",
         "An invasion by foreign kings",
-        "A curse by Rishis involving a musala",
-        "A natural disaster"
+        "A curse by Rishis involving a musala"
       ],
       "answer": "A curse by Rishis involving a musala",
       "explanation": "The Yādavas were cursed by Rishis, and the 'musala' (pestle) manifested as grass that turned into clubs, leading them to destroy each other (p. 30).",
@@ -529,8 +530,8 @@
       "stem": "What happened when Aśvatthāmā released the Brahmaśira astra against the Pāṇḍavas?",
       "options": [
         "Arjuna released the same weapon as a countermeasure",
-        "Kṛṣṇa absorbed the weapon",
         "The weapon failed to ignite",
+        "Kṛṣṇa absorbed the weapon",
         "Arjuna destroyed it with a sword"
       ],
       "answer": "Arjuna released the same weapon as a countermeasure",
@@ -547,10 +548,10 @@
       "source_quote": "If artha and kāma result from Dharma, why should one not pursue Dharma? For the sake of kama, fear or avarice, and even for the sake of preserving one's life, one should not give up Dharma.",
       "stem": "According to Vyāsa's lament in the concluding verses, why should one not give up Dharma?",
       "options": [
+        "Because it brings wealth",
         "Because it is the only way to win wars",
-        "Because it pleases the gods",
         "Because it is eternal",
-        "Because it brings wealth"
+        "Because it pleases the gods"
       ],
       "answer": "Because it is eternal",
       "explanation": "The text quotes Vyāsa saying, 'Dharma is eternal. Happiness and unhappiness are transient' (p. 31). The other options are not the primary reason given for upholding Dharma in this context.",
@@ -566,13 +567,773 @@
       "source_quote": "In the next Parva, Udyōga Parva, Bhagavān Kṛṣṇa takes an extraordinary step to avoid war by going on a peace mission.",
       "stem": "What is the primary purpose of the peace mission undertaken by Kṛṣṇa in the Udyōga Parva?",
       "options": [
-        "To challenge Duryodhana to a duel",
         "To recruit more soldiers for the Pāṇḍavas",
-        "To divide the kingdom into three parts",
-        "To avoid the war"
+        "To avoid the war",
+        "To challenge Duryodhana to a duel",
+        "To divide the kingdom into three parts"
       ],
       "answer": "To avoid the war",
       "explanation": "The text states that Kṛṣṇa took an extraordinary step to avoid war by going on a peace mission (p. 26). The other options contradict the purpose of a peace mission.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q31",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Frame of narration",
+      "book_page": 19,
+      "source_quote": "first few Parvas of the 100 Parva classification serve the purpose of granting an admit card",
+      "stem": "What is the primary function of the initial Parvas in the 100-Parva classification according to the text?",
+      "options": [
+        "They contain the complete text of the Bhagavadgītā",
+        "They provide a detailed genealogy of the Kuru dynasty",
+        "They list the specific weapons used by the Pāṇḍavas",
+        "They summarize the work and provide hints on its purpose"
+      ],
+      "answer": "They summarize the work and provide hints on its purpose",
+      "explanation": "The text explicitly states that the first few Parvas serve as an 'admit card' to the itihāsa by summarizing the work and providing subtle hints on its purpose (p. 19). The other options describe content found later in the narrative or unrelated to this specific function.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q32",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 1,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 20,
+      "source_quote": "‘Bharatasya deśam Bhāratam’. It is believed that Bhārat (the traditional name of India) derived its name from this valiant King Bharat",
+      "stem": "According to the text, from whom does the traditional name of India, 'Bhārat', derive?",
+      "options": [
+        "King Vicitravīrya",
+        "King Janamejaya",
+        "King Bharat",
+        "King Śāntanu"
+      ],
+      "answer": "King Bharat",
+      "explanation": "The text clarifies that the name 'Bhārat' is derived from King Bharat, who was the son of Śakuntalā and King Duṣyanta (p. 20). The other kings mentioned are part of the lineage but are not the namesake of the country.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q33",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 20,
+      "source_quote": "To allow for his father’s desire to marry a fisherwoman, Satyavatī, Devavrata took a stern vow that he would never marry",
+      "stem": "What was the direct consequence of Devavrata's 'Bhīṣma Pratijñā' regarding his personal life?",
+      "options": [
+        "He was exiled to the forest for twelve years",
+        "He was forced to abdicate the throne immediately",
+        "He became the teacher of the Kaurava princes",
+        "He dedicated himself to a life of unbroken chastity"
+      ],
+      "answer": "He dedicated himself to a life of unbroken chastity",
+      "explanation": "Devavrata took the vow to never marry to facilitate his father's marriage to Satyavatī, which resulted in his life of unbroken chastity (p. 20). This vow earned him the name 'Bhīṣma'.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q34",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 21,
+      "source_quote": "Kuntī, in her childhood days, had obtained a divine mantra from Mahārṣi Durvāsa for her patience and devotion.",
+      "stem": "How did Kuntī acquire the divine mantra used to invoke the Devas?",
+      "options": [
+        "It was a gift from her father, King Kuntibhoja",
+        "She received it from Sūrya Deva during a ritual",
+        "She learned it from the royal priests of Hastināpura",
+        "She obtained it from Mahārṣi Durvāsa"
+      ],
+      "answer": "She obtained it from Mahārṣi Durvāsa",
+      "explanation": "The text states that Kuntī obtained the mantra from Mahārṣi Durvāsa as a reward for her patience and devotion during her childhood (p. 21).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q35",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "Droṇa-Drupada story",
+      "book_page": 23,
+      "source_quote": "Drupada insults and sends Droṇa back, stating, \"Friendship can only be among equals\".",
+      "stem": "How did Droṇa eventually respond to Drupada after capturing him as part of his gurudakṣiṇā?",
+      "options": [
+        "He banished Drupada to the forest",
+        "He kept Drupada as a prisoner for life",
+        "He returned half the kingdom and mocked that they were now equal",
+        "He forgave Drupada and restored his full kingdom"
+      ],
+      "answer": "He returned half the kingdom and mocked that they were now equal",
+      "explanation": "After the Pāṇḍavas captured Drupada, Droṇa returned half the kingdom to him, explicitly using the irony that they were now 'equal' to satisfy the condition Drupada had previously set for friendship (p. 23).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q36",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Peace mission and the war begins",
+      "book_page": 26,
+      "source_quote": "Bhagavān here reveals his Viśvarūpa, the all-encompassing divine form.",
+      "stem": "During which event did Bhagavān Kṛṣṇa reveal his 'Viśvarūpa'?",
+      "options": [
+        "During his failed peace mission to the Kauravas",
+        "During the svayaṃvara of Draupadī",
+        "During the Bhagavadgītā conversation on the battlefield",
+        "During the Rājasūya Yajña"
+      ],
+      "answer": "During his failed peace mission to the Kauravas",
+      "explanation": "The text states that when the peace mission failed and the wicked Duryodhana tried to capture him, Kṛṣṇa revealed his Viśvarūpa (p. 26).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q37",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "The war Parvas",
+      "book_page": 27,
+      "source_quote": "Śalya, the King of Mādrī and the charioteer of Karṇa rebuked him for his adamancy and foolishness",
+      "stem": "Who served as the charioteer for Karṇa during the war?",
+      "options": [
+        "Duryodhana",
+        "Śalya",
+        "Kṛtavarmā",
+        "Śakuni"
+      ],
+      "answer": "Śalya",
+      "explanation": "The text identifies Śalya, the King of Mādrī, as the charioteer of Karṇa who rebuked him for his arrogance (p. 27).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q38",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "The war Parvas",
+      "book_page": 28,
+      "source_quote": "Unable to watch the fight between his own students, Balarāma starts a holy pilgrimage along the Sarasvatī River during this time.",
+      "stem": "What did Balarāma do during the mace fight between Bhīma and Duryodhana?",
+      "options": [
+        "He joined the battle to support Duryodhana",
+        "He started a holy pilgrimage along the Sarasvatī River",
+        "He tried to stop the war entirely",
+        "He acted as the referee for the duel"
+      ],
+      "answer": "He started a holy pilgrimage along the Sarasvatī River",
+      "explanation": "Because he could not bear to watch his two students fight each other, Balarāma left the scene to go on a pilgrimage along the Sarasvatī River (p. 28).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q39",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "The war Parvas",
+      "book_page": 29,
+      "source_quote": "He redirects this weapon to the fetus in the stomach of Abhimanyu's wife Uttharā.",
+      "stem": "What was the final target of the Brahmaśira weapon released by Aśvatthāmā?",
+      "options": [
+        "The fetus in the stomach of Abhimanyu's wife Uttharā",
+        "The city of Indraprastha",
+        "Bhagavān Kṛṣṇa",
+        "The Pāṇḍava camp"
+      ],
+      "answer": "The fetus in the stomach of Abhimanyu's wife Uttharā",
+      "explanation": "After being unable to retrieve his weapon, Aśvatthāmā redirected the Brahmaśira astra toward the womb of Abhimanyu's wife, Uttarā (p. 29).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q40",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "Droṇa-Drupada story",
+      "book_page": 23,
+      "source_quote": "Droṇa offers half of it back to Drupada himself and mocks, \"As now we are equal, there can be friendship between us\"",
+      "stem": "How did Droṇa respond to Drupada after the Pāṇḍavas captured him as gurudakṣiṇā?",
+      "options": [
+        "He executed Drupada to avenge his poverty-stricken phase",
+        "He returned half the kingdom to mock Drupada's earlier statement",
+        "He imprisoned Drupada for his past insults",
+        "He took the entire kingdom and banished Drupada"
+      ],
+      "answer": "He returned half the kingdom to mock Drupada's earlier statement",
+      "explanation": "Droṇa, having been told by Drupada that 'friendship can only be among equals', returned half the kingdom after his capture to mockingly declare that they were now equals and could be friends (p. 23).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q41",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Dice games and exile",
+      "book_page": 25,
+      "source_quote": "Having obtained Draupadī in the bet, provoked by the words of Karṇa, Duḥśāsana, a younger brother of Duryodhana, drags her onto the court",
+      "stem": "Who provoked Duḥśāsana to drag Draupadī into the court during the dice game?",
+      "options": [
+        "Karṇa",
+        "Dhṛtarāṣṭra",
+        "Duryodhana",
+        "Śakuni"
+      ],
+      "answer": "Karṇa",
+      "explanation": "The text explicitly mentions that Duḥśāsana was provoked by the words of Karṇa before he dragged Draupadī into the court (p. 25).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q42",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 22,
+      "source_quote": "Denying the vision that her husband lacks, this queen ties a cloth around her eyes and willingly remains blind throughout the itihāsa.",
+      "stem": "Why did Queen Gāndhārī tie a cloth around her eyes?",
+      "options": [
+        "To deny the vision that her husband lacked",
+        "To avoid seeing the destruction of the war",
+        "To perform a penance for her children",
+        "Because she was born blind"
+      ],
+      "answer": "To deny the vision that her husband lacked",
+      "explanation": "Gāndhārī tied a cloth around her eyes to share in the blindness of her husband, King Dhṛtarāṣṭra, an act that the text notes received plentiful praise (p. 22).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q43",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "The war Parvas",
+      "book_page": 27,
+      "source_quote": "The following Parva is named after Droṇa, appointed as the new major general of Kauravās after Bhīṣma.",
+      "stem": "What subjects are covered in the Droṇa Parva?",
+      "options": [
+        "The final mace duel between Bhīma and Duryodhana",
+        "The death of top commanders including Abhimanyu, Drupada, and Droṇa",
+        "The peace mission of Kṛṣṇa",
+        "The death of Bhīṣma and the Bhagavadgītā"
+      ],
+      "answer": "The death of top commanders including Abhimanyu, Drupada, and Droṇa",
+      "explanation": "The Droṇa Parva covers the period after Bhīṣma's fall, describing the deaths of several top commanders, including Abhimanyu, Drupada, Ghaṭotkaca, and Droṇa himself (p. 27).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q44",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 1,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 20,
+      "source_quote": "It is believed that Bhārat (the traditional name of India) derived its name from this valiant King Bharat",
+      "stem": "From which figure is the traditional name of India, 'Bhārat', derived according to the text?",
+      "options": [
+        "King Bharat",
+        "King Śāntanu",
+        "King Duṣyanta",
+        "King Vicitravīrya"
+      ],
+      "answer": "King Bharat",
+      "explanation": "The text clarifies that the name 'Bhārat' is derived from the valiant King Bharat, who was born to Śakuntalā and King Duṣyanta (p. 20).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q45",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 20,
+      "source_quote": "He abducts these Kāśī princesses, exhibiting his valour and might, at a Svayaṃvara function in Kāśī King’s palace",
+      "stem": "Which three princesses were abducted by Bhīṣma from the Kāśī King's palace?",
+      "options": [
+        "Satyavatī, Śakuntalā, and Gaṅgā",
+        "Subhadrā, Mādrī, and Kuntī",
+        "Gāndhārī, Subalā, and Uttara",
+        "Ambā, Ambikā, and Ambālikā"
+      ],
+      "answer": "Ambā, Ambikā, and Ambālikā",
+      "explanation": "The text states that Bhīṣma abducted Ambā, Ambikā, and Ambālikā as brides for Vicitravīrya during a Svayaṃvara function (p. 20).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q46",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "Droṇa-Drupada story",
+      "book_page": 23,
+      "source_quote": "Drupada insults and sends Droṇa back, stating, \"Friendship can only be among equals\".",
+      "stem": "What was the specific reason Drupada gave for insulting and rejecting Droṇa when he visited the palace?",
+      "options": [
+        "Friendship can only exist between equals",
+        "Droṇa was no longer a prince of the kingdom",
+        "Droṇa had failed to teach him the art of archery",
+        "Droṇa had betrayed him during their time at the Gurukula"
+      ],
+      "answer": "Friendship can only exist between equals",
+      "explanation": "The text notes that Drupada insulted Droṇa by stating that friendship can only be among equals, which served as the catalyst for Droṇa's vengeance (p. 23).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q47",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Escape, svayaṃvara and Indraprastha",
+      "book_page": 24,
+      "source_quote": "Arjuna, disguised as a Brahmin, shoots down a mechanised moving target.",
+      "stem": "At the svayaṃvara in Pañcāla Deśa, what specific feat did Arjuna perform to win over Draupadī?",
+      "options": [
+        "He shot down a mechanised moving target",
+        "He defeated all the kings in a wrestling match",
+        "He lifted a heavy bow that no other king could move",
+        "He answered a series of riddles posed by King Drupada"
+      ],
+      "answer": "He shot down a mechanised moving target",
+      "explanation": "The text describes that Arjuna, disguised as a Brahmin, successfully shot down a mechanised moving target to win the hand of Draupadī (p. 24).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q48",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "The war Parvas",
+      "book_page": 29,
+      "source_quote": "He redirects this weapon to the fetus in the stomach of Abhimanyu's wife Uttharā.",
+      "stem": "What was the final target of the Brahmaśira weapon released by Aśvatthāmā after being warned by the Rishis?",
+      "options": [
+        "The Pāṇḍavas",
+        "The fetus in the womb of Abhimanyu's wife, Uttarā",
+        "The remaining army of the Pāñcālas",
+        "The city of Indraprastha"
+      ],
+      "answer": "The fetus in the womb of Abhimanyu's wife, Uttarā",
+      "explanation": "The text states that after Arjuna withdrew his weapon, Aśvatthāmā, unable to do the same, redirected his Brahmaśira weapon to the fetus in the womb of Abhimanyu's wife, Uttarā (p. 29).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q49",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 1,
+      "section": "Frame of narration",
+      "book_page": 19,
+      "source_quote": "Vaiśampāyana narrates the Mahābhārata to King Janamejaya at the Sarpa Satra conducted by the king.",
+      "stem": "At which specific event does Vaiśampāyana narrate the Mahābhārata to King Janamejaya?",
+      "options": [
+        "At the Rājasūya Yajña",
+        "At the Aśvamedha Yajña",
+        "At the Naimiṣa forest",
+        "At the Sarpa Satra"
+      ],
+      "answer": "At the Sarpa Satra",
+      "explanation": "The text explicitly states that Vaiśampāyana narrates the Mahābhārata to King Janamejaya at the Sarpa Satra conducted by the king (p. 19). The other events mentioned, such as the Naimiṣa forest or the Rājasūya Yajña, correspond to different contexts in the chronicle.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q50",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 20,
+      "source_quote": "To allow for his father’s desire to marry a fisherwoman, Satyavatī, Devavrata took a stern vow that he would never marry",
+      "stem": "Why did Devavrata take the severe vow of lifelong celibacy that earned him the name Bhīṣma?",
+      "options": [
+        "To prevent civil war among his paternal uncles in the Kuru lineage",
+        "To fulfill a curse placed upon him by Sage Durvāsā",
+        "To allow his father Śantanu to marry the fisherwoman Satyavatī",
+        "To dedicate himself entirely to the worship of Gaṅgā Devī"
+      ],
+      "answer": "To allow his father Śantanu to marry the fisherwoman Satyavatī",
+      "explanation": "Devavrata took the stern vow of unbroken chastity specifically to facilitate his father King Śantanu's desire to marry Satyavatī, the fisherwoman (p. 20). The other choices are completely unrelated fabrications regarding his motivation.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q51",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 21,
+      "source_quote": "Kuntī, in her childhood days, had obtained a divine mantra from Mahārṣi Durvāsa for her patience and devotion.",
+      "stem": "From which sage did Kuntī obtain the divine mantra in her childhood days?",
+      "options": [
+        "Mahārṣi Nārada",
+        "Mahārṣi Durvāsa",
+        "Mahārṣi Veda Vyāsa",
+        "Mahārṣi Bharadvāja"
+      ],
+      "answer": "Mahārṣi Durvāsa",
+      "explanation": "The text notes that Kuntī obtained her divine mantra from Mahārṣi Durvāsa as a reward for her patience and devotion during her childhood days (p. 21). The other sages mentioned in the options had entirely different roles in the epic.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q52",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 22,
+      "source_quote": "Denying the vision that her husband lacks, this queen ties a cloth around her eyes and willingly remains blind throughout the itihāsa.",
+      "stem": "What symbolic and physical action did Queen Gāndhārī take upon marrying the blind King Dhṛtarāṣṭra?",
+      "options": [
+        "She performed daily penance at the sacred river banks",
+        "She tied a cloth around her eyes to willingly remain blind like her husband",
+        "She refused to wear any jewelry or ornaments for the rest of her life",
+        "She banished her brother Śakuni from entering the royal court"
+      ],
+      "answer": "She tied a cloth around her eyes to willingly remain blind like her husband",
+      "explanation": "Gāndhārī chose to deny the vision her husband lacked by tying a cloth around her eyes and remaining voluntarily blind throughout the itihāsa, an act that receives plentiful praise in the text (p. 22). The other choices do not reflect her actions.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q53",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Droṇa-Drupada story",
+      "book_page": 23,
+      "source_quote": "Droṇa learns Dhanurveda, the art of archery, from Bhagavān Paraśurāma himself.",
+      "stem": "From whom did Droṇa acquire his mastery of Dhanurveda, the art of archery?",
+      "options": [
+        "King Drupada of Pañcāla",
+        "Bhīṣma of Hastināpura",
+        "Mahārṣi Bharadvāja",
+        "Bhagavān Paraśurāma"
+      ],
+      "answer": "Bhagavān Paraśurāma",
+      "explanation": "The text explicitly mentions that Droṇa learned Dhanurveda directly from Bhagavān Paraśurāma himself (p. 23). Bharadvāja was Droṇa's father, while Drupada and Bhīṣma were contemporaries and rivals rather than his archery preceptors.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q54",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "Droṇa-Drupada story",
+      "book_page": 23,
+      "source_quote": "Drupada insults and sends Droṇa back, stating, 'Friendship can only be among equals'.",
+      "stem": "How did King Drupada initially react when a poverty-stricken Droṇa visited him seeking help based on their childhood friendship?",
+      "options": [
+        "He arrested him for trespassing into the royal palace grounds",
+        "He welcomed him warmly and offered him half his kingdom immediately",
+        "He offered him a minor position as a guard in the royal treasury",
+        "He insulted and sent him back, declaring that friendship exists only among equals"
+      ],
+      "answer": "He insulted and sent him back, declaring that friendship exists only among equals",
+      "explanation": "When Droṇa approached Drupada for wealth during a time of poverty, Drupada rejected him with the arrogant remark that friendship can only be among equals (p. 23). This insult later fueled Droṇa's demand for revenge.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q55",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Escape, svayaṃvara and Indraprastha",
+      "book_page": 24,
+      "source_quote": "Fortunately, the Pāṇḍavas are timely informed of this, thanks to Vidura, and they manage to escape through a hidden tunnel.",
+      "stem": "Who timely informed the Pāṇḍavas about the wax palace plot, enabling them to escape through a hidden tunnel?",
+      "options": [
+        "Vidura",
+        "Droṇa",
+        "Kṛṣṇa",
+        "Bhīṣma"
+      ],
+      "answer": "Vidura",
+      "explanation": "The text credits Vidura with timely informing the Pāṇḍavas of the plot to burn them in the wax palace, allowing them to escape safely through a hidden tunnel (p. 24). The other figures were either unaware or aligned differently at that juncture.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q56",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Escape, svayaṃvara and Indraprastha",
+      "book_page": 24,
+      "source_quote": "At the svayaṃvara in Pañcāla Deśa, what specific feat did Arjuna perform to win over Draupadī?",
+      "stem": "Which physical feat did Arjuna accomplish while disguised as a Brahmin at Draupadī's svayaṃvara in Pañcāla Deśa?",
+      "options": [
+        "He swam across a raging river carrying a heavy stone",
+        "He lifted and strung the mighty celestial bow of Śiva",
+        "He shot down a mechanised moving target",
+        "He wrestled and defeated all participating rival monarchs"
+      ],
+      "answer": "He shot down a mechanised moving target",
+      "explanation": "At the Pañcāla Deśa svayaṃvara, Arjuna (disguised as a Brahmin) successfully shot down a mechanised moving target to win Draupadī's hand (p. 24). The other feats belong to different epic traditions or alternative tests.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q57",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Dice games and exile",
+      "book_page": 25,
+      "source_quote": "The losers have to give up their kingdom and stay in the forest for twelve years and one year in disguise afterward.",
+      "stem": "What were the exact exile terms of the second dice game gamble accepted by Yudhiṣṭhira?",
+      "options": [
+        "Five years in the forest and two years in disguise",
+        "Ten years in the forest and three years in disguise",
+        "Fourteen years in the forest with no disguise requirement",
+        "Twelve years in the forest and one year in disguise"
+      ],
+      "answer": "Twelve years in the forest and one year in disguise",
+      "explanation": "The text clearly outlines the conditions of the second dice game: the losers had to spend twelve years in the forest followed by one year in disguise before they could return to claim their kingdom (p. 25).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q58",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Peace mission and the war begins",
+      "book_page": 26,
+      "source_quote": "Bhagavān here reveals his Viśvarūpa, the all-encompassing divine form.",
+      "stem": "During which episode did Bhagavān Śrī Kṛṣṇa reveal his all-encompassing divine form, the Viśvarūpa?",
+      "options": [
+        "During the wedding ceremony of Abhimanyu and Virāṭa's daughter",
+        "During the dice game in the Sabhā Parva when Draupadī prayed for help",
+        "During the night massacre in the Sauptika Parva when Aśvatthāmā released his weapon",
+        "During his peace mission in the Udyōga Parva when Duryodhana tried to capture him"
+      ],
+      "answer": "During his peace mission in the Udyōga Parva when Duryodhana tried to capture him",
+      "explanation": "Kṛṣṇa revealed his Viśvarūpa during his unsuccessful peace mission in the Udyōga Parva, after the wicked Duryodhana attempted to capture him (p. 26). This manifestation underscored his supreme divinity amidst human folly.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q59",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Peace mission and the war begins",
+      "book_page": 26,
+      "source_quote": "The whole of Kṛṣṇa's army (Yādava Sainyā) fights for the Kauravās, while an unarmed Kṛṣṇa serves as the charioteer of Arjuna in the Pāṇḍava side.",
+      "stem": "How was the participation of Bhagavān Kṛṣṇa and his forces divided at the outbreak of the Kurukṣetra war?",
+      "options": [
+        "Kṛṣṇa and his army both fought directly on the side of the Pāṇḍavas",
+        "Kṛṣṇa fought unarmed for the Kauravas while his army supported the Pāṇḍavas",
+        "Kṛṣṇa's entire army fought for the Kauravas while an unarmed Kṛṣṇa served as Arjuna's charioteer",
+        "Both Kṛṣṇa and his entire army remained strictly neutral throughout the war"
+      ],
+      "answer": "Kṛṣṇa's entire army fought for the Kauravas while an unarmed Kṛṣṇa served as Arjuna's charioteer",
+      "explanation": "The text details that the Yādava Sainyā fought on the side of the Kauravas, whereas an unarmed Kṛṣṇa personally chose to serve as Arjuna's charioteer for the Pāṇḍavas (p. 26).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q60",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "The war Parvas",
+      "book_page": 27,
+      "source_quote": "Between them, there happens a strong exchange of words. A great warrior himself, Śalya advises Karṇā, and the arrogant Karṇā ignore him.",
+      "stem": "Whose story did King Śalya narrate to Karṇa in an unsuccessful attempt to curb his arrogance and make him understand his limitations?",
+      "options": [
+        "The Eagle and the Serpent",
+        "The Lion and the Elephant",
+        "The Crow and the Swan",
+        "The Tiger and the Fox"
+      ],
+      "answer": "The Crow and the Swan",
+      "explanation": "While serving as Karṇa's charioteer in the Karṇa Parva, Śalya narrated the story of a Crow and a Swan in an attempt to make the arrogant Karṇa understand his limitations, which Karṇa ignored (p. 27).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q61",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "The war Parvas",
+      "book_page": 28,
+      "source_quote": "Balarāma, the elder brother of Śrī Kṛṣṇa had taught the art of mace fighting to both Bhīma and Duryodhana.",
+      "stem": "Who taught the art of mace fighting to both Bhīma and Duryodhana, leading him to embark on a pilgrimage during their final duel?",
+      "options": [
+        "Paraśurāma",
+        "Droṇa",
+        "Bhīṣma",
+        "Balarāma"
+      ],
+      "answer": "Balarāma",
+      "explanation": "Balarāma, Śrī Kṛṣṇa's elder brother, taught mace fighting to both Bhīma and Duryodhana; because he could not bear to watch his two students fight to the death, he went on a pilgrimage along the Sarasvatī River (p. 28).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q62",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "The war Parvas",
+      "book_page": 28,
+      "source_quote": "That night, Aśvatthāmā entered the Pāṇḍava camp to kill them all. He caught Dṛṣṭadyumna in his sleep and smothered and suffocated him to death.",
+      "stem": "How was Dṛṣṭadyumna killed by Aśvatthāmā during the night raid in the Sauptika Parva?",
+      "options": [
+        "He was struck by an invisible divine arrow fired from outside the camp",
+        "He was caught in his sleep and smothered and suffocated to death",
+        "He was challenged to a formal sword duel and beheaded",
+        "He was burned alive when the royal tents were set on fire"
+      ],
+      "answer": "He was caught in his sleep and smothered and suffocated to death",
+      "explanation": "Aśvatthāmā entered the Pāṇḍava camp at night and killed Dṛṣṭadyumna specifically by catching him in his sleep and smothering and suffocating him to death (p. 28). The other camp members were also murdered in this ruthless midnight raid.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q63",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 5,
+      "section": "The war Parvas",
+      "book_page": 28,
+      "source_quote": "Driven by destiny and out of fear of Bhīma, Aśvatthāmā unleashed the divine astra, Brahmaśira, urging it to destroy the Pāṇḍavas.",
+      "stem": "What compelled Aśvatthāmā to unleash the destructive Brahmaśira astra after the night massacre?",
+      "options": [
+        "Fear of Bhīma who pursued him after Draupadī resolved to fast unto death",
+        "A direct command from Dhṛtarāṣṭra to avenge the death of his sons",
+        "An order given directly by Duryodhana from his deathbed",
+        "His desire to test Arjuna's proficiency with counter-weaponry"
+      ],
+      "answer": "Fear of Bhīma who pursued him after Draupadī resolved to fast unto death",
+      "explanation": "Draupadī resolved to fast unto death following her son's murder, moving Bhīma to chase after Droṇa's son Aśvatthāmā; driven by fear of Bhīma and destiny, Aśvatthāmā unleashed the Brahmaśira weapon against the Pāṇḍavas (pp. 28-29).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q64",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "The war Parvas",
+      "book_page": 29,
+      "source_quote": "He redirects this weapon to the fetus in the stomach of Abhimanyu's wife Uttharā.",
+      "stem": "Where did Aśvatthāmā redirect the Brahmaśira weapon after being forced to withdraw it due to the warnings of Vyāsa and Nārada?",
+      "options": [
+        "Into the open ocean to neutralize its thermal energy",
+        "To the fetus in the stomach of Abhimanyu's wife Uttarā",
+        "Toward the remaining garrison of the Kaurava army",
+        "Deep into the uninhabited Himalayan mountain ranges"
+      ],
+      "answer": "To the fetus in the stomach of Abhimanyu's wife Uttarā",
+      "explanation": "Unlike Arjuna, who successfully retrieved his counter-weapon upon the rishis' warning, Aśvatthāmā could not and maliciously redirected his Brahmaśira weapon to the womb of Uttarā, Abhimanyu's wife, killing the unborn child whom Kṛṣṇa later revived (p. 29).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q65",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Aftermath and ending",
+      "book_page": 30,
+      "source_quote": "The word musala means pestle. The Yādavas are cursed by Rishis that the musala will destroy them. Grass turns to clubs and the Yādavas kill each other with these.",
+      "stem": "What does the term 'musala' signify in the context of the Mausala Parva, and how did it cause destruction?",
+      "options": [
+        "It means pestle; Yādavas were cursed by ṛṣis, and grass turned into clubs with which they killed each other",
+        "It means shield; Yādavas used defensive barriers that collapsed during a severe famine",
+        "It means sword; Yādavas used steel blades gifted by celestial beings in a civil war",
+        "It means poison; Yādavas consumed tainted nectar at a sacrificial festival"
+      ],
+      "answer": "It means pestle; Yādavas were cursed by ṛṣis, and grass turned into clubs with which they killed each other",
+      "explanation": "The text explains that 'musala' means pestle, and due to a rishi's curse, grass turned into clubs (musala) with which the Yādavas fatally fought and destroyed one another (p. 30).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q66",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Aftermath and ending",
+      "book_page": 31,
+      "source_quote": "Mahāprasthānika Parva is about the departure of the Pāṇḍavas for the Himālayas and their deaths, one after another.",
+      "stem": "What does the Mahāprasthānika Parva primarily describe regarding the Pāṇḍavas?",
+      "options": [
+        "Their final spiritual discourse given by Bhagavān Kṛṣṇa",
+        "Their departure for the Himālayas and their deaths one after another",
+        "Their coronation ceremonies across various kingdoms",
+        "Their return to Indraprastha to rebuild their capital city"
+      ],
+      "answer": "Their departure for the Himālayas and their deaths one after another",
+      "explanation": "The Mahāprasthānika Parva details the great departure (Mahāprasthānam) of the Pāṇḍavas to the Himālayas and their eventual deaths one after another, culminating in Yudhiṣṭhira's ascent (p. 31).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q67",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 5,
+      "section": "Aftermath and ending",
+      "book_page": 31,
+      "source_quote": "For the sake of kama, fear or avarice, and even for the sake of preserving one's life, one should not give up Dharma. Dharma is eternal.",
+      "stem": "According to Vyāsa's concluding lament in the itihāsa, under what conditions does he advise that Dharma should NOT be abandoned?",
+      "options": [
+        "Only when it directly conflicts with the attainment of Artha and Kāma",
+        "When society achieves complete material and spiritual prosperity",
+        "For the sake of desire (kāma), fear, avarice, or even for preserving one's own life",
+        "When commanded by celestial deities during times of severe drought"
+      ],
+      "answer": "For the sake of desire (kāma), fear, avarice, or even for preserving one's own life",
+      "explanation": "In his concluding lament, Vyāsa strongly asserts that for the sake of kama, fear, avarice, or even for the sake of preserving one's life, one should never give up Dharma, emphasizing that Dharma is eternal while happiness, unhappiness, and other reasons are transient (p. 31).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q68",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 4,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 19,
+      "source_quote": "Certain present-day scholars who do extensive research on this work believe that the first few Parvas of the 100 Parva classification serve the purpose of granting an admit card to the reader to enter the itihāsa.",
+      "stem": "According to modern scholars researching the 100-Parva classification of the Mahābhārata, what is the functional purpose of the initial Parvas?",
+      "options": [
+        "To document the precise astronomical dates when the epic battles occurred",
+        "To list the taxation rules and administrative structures of ancient Hastināpura",
+        "To provide a chronological genealogical record exclusively for Kṣatriya kings",
+        "To serve as an admit card that summarizes the work, hints at its purpose, and employs metaphors to unveil hidden messages"
+      ],
+      "answer": "To serve as an admit card that summarizes the work, hints at its purpose, and employs metaphors to unveil hidden messages",
+      "explanation": "Scholars studying the 100-Parva classification suggest that the opening Parvas act like an 'admit card' to enter the itihāsa by summarizing the chronicle, offering subtle hints on its purpose, and utilizing metaphors and tropes to unveil hidden messages (p. 19).",
+      "verified": true
+    },
+    {
+      "id": "ch02-q69",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 2,
+      "section": "Ādi Parva: origins and the seeds of conflict",
+      "book_page": 20,
+      "source_quote": "King Śāntanu and Satyavatī had two sons, Citrāṅgada and Vicitravīrya.",
+      "stem": "Who was the father of Citrāṅgada and Vicitravīrya according to the text?",
+      "options": [
+        "King Bharat",
+        "King Drupada",
+        "King Śāntanu",
+        "King Subala"
+      ],
+      "answer": "King Śāntanu",
+      "explanation": "The text identifies King Śāntanu and Satyavatī as the parents of Citrāṅgada and Vicitravīrya (p. 20). King Subala is the father of Gāndhārī, and King Drupada is the father of Draupadī.",
+      "verified": true
+    },
+    {
+      "id": "ch02-q70",
+      "chapter": 2,
+      "domain": "Narrative & Karma",
+      "difficulty": 3,
+      "section": "Droṇa-Drupada story",
+      "book_page": 23,
+      "source_quote": "Droṇa learns Dhanurveda, the art of archery, from Bhagavān Paraśurāma himself.",
+      "stem": "From whom did Droṇa acquire his mastery of Dhanurveda before his poverty-stricken phase?",
+      "options": [
+        "Mahārṣi Bharadvāja",
+        "Bhīṣma",
+        "Bhagavān Paraśurāma",
+        "King Drupada"
+      ],
+      "answer": "Bhagavān Paraśurāma",
+      "explanation": "The text confirms that Droṇa learned the art of archery, Dhanurveda, from Bhagavān Paraśurāma (p. 23). Mahārṣi Bharadvāja is identified as Droṇa's father, not his archery teacher.",
       "verified": true
     }
   ]

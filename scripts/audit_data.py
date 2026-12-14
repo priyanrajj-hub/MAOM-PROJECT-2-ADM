@@ -95,6 +95,12 @@ for ch in range(1, 16):
         pbp = lesson.get("point_by_point_explanation", [])
         if len(pbp) < 5:
             err(f"Lesson ch{ch:02d} has too few sections: {len(pbp)} (need >= 5)")
+        if not isinstance(lesson.get("detailed_summary"), dict) or not lesson["detailed_summary"].get("overview"):
+            err(f"Lesson ch{ch:02d} missing detailed_summary.overview")
+        if len(lesson.get("detailed_highlights", [])) < 6:
+            err(f"Lesson ch{ch:02d} too few detailed_highlights: {len(lesson.get('detailed_highlights', []))}")
+        if len(lesson.get("key_takeaways", [])) < 5:
+            err(f"Lesson ch{ch:02d} too few key_takeaways: {len(lesson.get('key_takeaways', []))}")
         if len(lesson.get("glossary", [])) < 6:
             warn(f"Lesson ch{ch:02d} has sparse glossary: {len(lesson.get('glossary', []))}")
         if len(lesson.get("flashcards", [])) < 6:
@@ -113,8 +119,9 @@ for ch in range(1, 16):
     if qdata.get("theme") != CANONICAL_THEMES[ch]:
         err(f"Questions ch{ch:02d} wrong theme: {qdata.get('theme')!r}")
     questions = qdata.get("questions", [])
-    if len(questions) < 25:
-        err(f"Questions ch{ch:02d} too few: {len(questions)} (need >= 25)")
+    min_q = 70 if ch in {1, 2, 4, 7, 8, 9, 12, 15} else 50
+    if len(questions) < min_q:
+        err(f"Questions ch{ch:02d} too few: {len(questions)} (need >= {min_q})")
 
     diff_counts = Counter()
     pos_counts = Counter()

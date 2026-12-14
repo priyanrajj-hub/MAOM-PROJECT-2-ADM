@@ -2,8 +2,9 @@
   "chapter": 13,
   "theme": "Yājñasenī: A Woman from Fire",
   "domain": "Justice & Agency",
+  "important": false,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 50,
   "questions": [
     {
       "id": "ch13-q01",
@@ -15,9 +16,9 @@
       "source_quote": "Ahalya, Draupadī, Kuntī, Tārā and Maṇḍodarī. Invoking the memory of these five women every morning before dawn, protects one from great sins.",
       "stem": "According to the text, what is the primary benefit of invoking the memory of the five women (pañca-kanyā) every morning?",
       "options": [
-        "It grants infinite wealth",
         "It provides wisdom in statecraft",
         "It protects one from great sins",
+        "It grants infinite wealth",
         "It ensures success in battle"
       ],
       "answer": "It protects one from great sins",
@@ -34,10 +35,10 @@
       "source_quote": "Ammā says, “Women are not weak. Her natural compassion and sympathy have too often been misinterpreted as weakness.”",
       "stem": "According to Ammā, what is often misinterpreted as weakness in women?",
       "options": [
-        "Their silence",
-        "Their natural compassion and sympathy",
         "Their devotion to family",
-        "Their lack of physical strength"
+        "Their silence",
+        "Their lack of physical strength",
+        "Their natural compassion and sympathy"
       ],
       "answer": "Their natural compassion and sympathy",
       "explanation": "The text quotes Ammā directly stating that compassion and sympathy are often misinterpreted as weakness (p. 170). The other options are not cited as the source of this misinterpretation.",
@@ -53,10 +54,10 @@
       "source_quote": "A truly progressive society is said to be one where women are safe, where they are free, and where they flourish and prosper.",
       "stem": "According to the chapter, what defines a truly progressive society?",
       "options": [
-        "A society where women are safe, free, and flourish",
+        "A society with advanced technology",
         "A society with strong military power",
-        "A society with high GDP",
-        "A society with advanced technology"
+        "A society where women are safe, free, and flourish",
+        "A society with high GDP"
       ],
       "answer": "A society where women are safe, free, and flourish",
       "explanation": "The text explicitly defines a progressive society as one where women are safe, free, and flourish (p. 172). The other options are not mentioned as criteria for progress.",
@@ -72,10 +73,10 @@
       "source_quote": "Invoking the memory of these five women every morning before dawn, protects one from great sins.",
       "stem": "According to the text, what is the spiritual benefit of remembering the 'pañca-kanyā' every morning?",
       "options": [
+        "It ensures victory in battle",
         "It provides eternal youth",
-        "It protects one from great sins",
         "It grants material wealth",
-        "It ensures victory in battle"
+        "It protects one from great sins"
       ],
       "answer": "It protects one from great sins",
       "explanation": "The text explicitly states that invoking the memory of the five women (Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī) protects one from great sins (p. 167). The other options are not mentioned in the context of this verse.",
@@ -92,8 +93,8 @@
       "stem": "According to the chapter, what is the 'one key' that unlocks the infinite potential in women?",
       "options": [
         "Wealth",
-        "Political power",
         "External security",
+        "Political power",
         "Self-confidence"
       ],
       "answer": "Self-confidence",
@@ -110,10 +111,10 @@
       "source_quote": "She manages thousands of servants and knows each one by name, the work they do, and the garments they wore.",
       "stem": "In the Āraṇya Parva, what specific detail does Draupadī share with Satyabhāmā to demonstrate her managerial capability regarding the household staff?",
       "options": [
-        "She knows their salary details",
-        "She knows each one by name and their work",
         "She knows their family history",
-        "She knows their place of origin"
+        "She knows each one by name and their work",
+        "She knows their place of origin",
+        "She knows their salary details"
       ],
       "answer": "She knows each one by name and their work",
       "explanation": "The text highlights her managerial prowess by noting she knows 'each one by name, the work they do, and the garments they wore' (p. 167). The other options are not cited as evidence of her management style.",
@@ -129,10 +130,10 @@
       "source_quote": "Another astounding quality of Draupadī is her vipatti-dhairya, courage in crisis. This is a hard to obtain yet essential life skill.",
       "stem": "What is the definition of 'vipatti-dhairya' as described in the chapter?",
       "options": [
-        "Courage in crisis",
-        "The power of speech",
+        "The skill of managing wealth",
         "The ability to lead an army",
-        "The skill of managing wealth"
+        "The power of speech",
+        "Courage in crisis"
       ],
       "answer": "Courage in crisis",
       "explanation": "The text explicitly defines 'vipatti-dhairya' as 'courage in crisis' (p. 169). The other options are unrelated to this specific term.",
@@ -148,9 +149,9 @@
       "source_quote": "When all hope died, she still did not give in. Instead, she closed her eyes and prayed to her dear Bhagavān Śrī Kṛṣṇa.",
       "stem": "During the game of dice, when Draupadī felt all hope was lost, to whom did she turn for help?",
       "options": [
+        "Bhīma",
         "Bhagavān Śrī Kṛṣṇa",
         "Vidura",
-        "Bhīma",
         "Yudhiṣṭhira"
       ],
       "answer": "Bhagavān Śrī Kṛṣṇa",
@@ -167,10 +168,10 @@
       "source_quote": "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni represent such valour and purity.",
       "stem": "Which historical figures does Ammā mention as icons of valour and purity?",
       "options": [
-        "Kuntī, Tārā, and Mandodarī",
         "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni",
+        "Various queens of the Gupta dynasty",
         "Sītā, Sāvitrī, and Draupadī",
-        "Various queens of the Gupta dynasty"
+        "Kuntī, Tārā, and Mandodarī"
       ],
       "answer": "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni",
       "explanation": "The text lists these four specific women as icons of valour and purity (p. 166). The other options are either not mentioned in this list or are from different contexts.",
@@ -186,8 +187,8 @@
       "source_quote": "Draupadī’s response here reveals her managerial capabilities. She relates to Satyabhāmā her life routines, the hard work in the household, the responsibilities she manages, and the virtues she follows.",
       "stem": "To whom does Draupadī explain her managerial routines and household responsibilities?",
       "options": [
-        "Vidura",
         "Satyabhāmā",
+        "Vidura",
         "Kṛṣṇa",
         "Yudhiṣṭhira"
       ],
@@ -205,10 +206,10 @@
       "source_quote": "She manages thousands of servants and knows each one by name, the work they do, and the garments they wore.",
       "stem": "When Satyabhāmā asked how she kept the Pāṇḍavas in check, what specific detail did Draupadī provide about her management of the household?",
       "options": [
-        "She knew the name, work, and garments of thousands of servants",
         "She relied on the Pāṇḍavas to manage servants",
-        "She delegated all tasks to ministers",
-        "She focused only on the king's revenue"
+        "She knew the name, work, and garments of thousands of servants",
+        "She focused only on the king's revenue",
+        "She delegated all tasks to ministers"
       ],
       "answer": "She knew the name, work, and garments of thousands of servants",
       "explanation": "Draupadī explains her managerial capabilities by noting her intimate knowledge of the household staff, including their names, tasks, and clothing (p. 167). The other options contradict her direct involvement described in the text.",
@@ -224,10 +225,10 @@
       "source_quote": "He told the Pāṇḍavās that Draupadī should live with one husband per year. Draupadī strictly followed this advice.",
       "stem": "Who provided the specific advice to the Pāṇḍavas regarding how Draupadī should manage her time with her five husbands?",
       "options": [
-        "Bhagavān Śrī Kṛṣṇa",
-        "King Drupada",
+        "Maharṣi Nārada",
         "Vidura",
-        "Maharṣi Nārada"
+        "King Drupada",
+        "Bhagavān Śrī Kṛṣṇa"
       ],
       "answer": "Maharṣi Nārada",
       "explanation": "The text states that Maharṣi Nārada visited the Pāṇḍavas at Khāṇḍavaprastha and advised that Draupadī should live with one husband per year (p. 167-168). The other figures are not credited with this specific instruction.",
@@ -243,10 +244,10 @@
       "source_quote": "Be it when Jayadradha abducted her from their home in Kāmākhyā forest, or when Kīcaka approached her in King Virāta's palace, Draupadī did not shudder",
       "stem": "Which two specific incidents are cited in the text to illustrate Draupadī's composure during life-threatening experiences?",
       "options": [
-        "Jayadradha's abduction and Kīcaka's approach",
-        "The birth of her children and the dice game",
         "The Swayamvara and the dice game",
-        "The forest exile and the war"
+        "The forest exile and the war",
+        "The birth of her children and the dice game",
+        "Jayadradha's abduction and Kīcaka's approach"
       ],
       "answer": "Jayadradha's abduction and Kīcaka's approach",
       "explanation": "The text mentions these two specific events as examples where she did not shudder or lose her composure (p. 169). The other options include events not mentioned in this specific context of crisis management.",
@@ -262,10 +263,10 @@
       "source_quote": "Draupadī is dharmārthakuśalā dharmacāriṇī” meaning, “Draupadī always follows the path of Dharma and is skilled in the ways of Dharma and Artha”.",
       "stem": "Who described Draupadī as 'dharmārthakuśalā dharmacāriṇī'?",
       "options": [
-        "Vidura",
-        "Bhagavān Śrī Kṛṣṇa",
         "Maharṣi Nārada",
-        "Yudhiṣṭhira"
+        "Vidura",
+        "Yudhiṣṭhira",
+        "Bhagavān Śrī Kṛṣṇa"
       ],
       "answer": "Vidura",
       "explanation": "The text identifies Vidura, who is described as Dharmadeva born, as the one who spoke these words to Yudhiṣṭhira (p. 171). The other figures are not the source of this specific praise.",
@@ -281,10 +282,10 @@
       "source_quote": "It reveals the shamelessness, naivety, and sheer lack of morals in a man who misbehaves with women, and what happens in the end to such men.",
       "stem": "What lesson does Draupadī's life offer to men?",
       "options": [
-        "How to accumulate wealth",
-        "How to be a king",
+        "How men should behave and the consequences of immorality",
         "How to win a game of dice",
-        "How men should behave and the consequences of immorality"
+        "How to be a king",
+        "How to accumulate wealth"
       ],
       "answer": "How men should behave and the consequences of immorality",
       "explanation": "The text states that her life reveals how men should and should not be, specifically regarding their behavior toward women and the resulting consequences (p. 172). The other options are not the primary lessons for men mentioned.",
@@ -301,9 +302,9 @@
       "stem": "According to the text, why did Draupadī have five husbands?",
       "options": [
         "She was forced into it by her father",
+        "It was a social custom of her time",
         "It was a result of a boon she asked for five times in a previous birth",
-        "She chose five men for their different skills",
-        "It was a social custom of her time"
+        "She chose five men for their different skills"
       ],
       "answer": "It was a result of a boon she asked for five times in a previous birth",
       "explanation": "The text explains that her polyandry was a 'niyoga' or divine will resulting from her repeating a request for a husband with all qualities five times in a previous birth (p. 168).",
@@ -339,9 +340,9 @@
       "stem": "Why did Draupadī end up with five husbands according to the explanation of her niyoga (destiny)?",
       "options": [
         "She wanted to unite five kingdoms",
-        "She was cursed by a sage",
+        "She was forced by her father",
         "She asked for a husband with all qualities five times",
-        "She was forced by her father"
+        "She was cursed by a sage"
       ],
       "answer": "She asked for a husband with all qualities five times",
       "explanation": "The text explains that in a previous birth, she meditated on Bhagavān Parameśwara and repeated her request for a husband with all qualities five times, resulting in the boon of five husbands (p. 168). The other options are incorrect interpretations of her divine will.",
@@ -357,10 +358,10 @@
       "source_quote": "When she had no choice left, Draupadī convinced Bhīma to kill him, as Kīcaka rightly deserved.",
       "stem": "How did Draupadī handle the threat posed by Kīcaka when she found no protection from Queen Sudeṣṇā?",
       "options": [
-        "She fought Kīcaka herself",
+        "She convinced Bhīma to kill him",
         "She fled the kingdom",
         "She appealed to King Virāta",
-        "She convinced Bhīma to kill him"
+        "She fought Kīcaka herself"
       ],
       "answer": "She convinced Bhīma to kill him",
       "explanation": "The text states that when she had no choice left and no protection, she convinced Bhīma to kill Kīcaka (p. 170). The other options are incorrect as she did not flee or appeal to the King.",
@@ -376,10 +377,10 @@
       "source_quote": "She knew every fine detail about the king’s revenue and expenditure. In this manner, she knew everything about the Pāṇḍavas.",
       "stem": "How did Draupadī's knowledge of the king's revenue and expenditure contribute to her role?",
       "options": [
-        "It made her a minister",
-        "It allowed her to control the treasury",
         "It helped her manage the Pāṇḍavas' affairs",
-        "It helped her gain popularity"
+        "It helped her gain popularity",
+        "It allowed her to control the treasury",
+        "It made her a minister"
       ],
       "answer": "It helped her manage the Pāṇḍavas' affairs",
       "explanation": "The text links her knowledge of revenue and expenditure directly to her ability to know everything about the Pāṇḍavas and manage their household effectively (p. 167). The other options are not supported by the text.",
@@ -396,9 +397,9 @@
       "stem": "How did Draupadī handle the situation with Kīcaka when Queen Sudeṣṇā failed to protect her?",
       "options": [
         "She accepted Kīcaka's proposal to save her life",
+        "She fled the palace immediately",
         "She appealed to the King of Virāta directly",
-        "She convinced Bhīma to kill him",
-        "She fled the palace immediately"
+        "She convinced Bhīma to kill him"
       ],
       "answer": "She convinced Bhīma to kill him",
       "explanation": "After escaping Kīcaka's force and finding no other protection, Draupadī took the initiative to persuade Bhīma to eliminate the threat (p. 170).",
@@ -414,10 +415,10 @@
       "source_quote": "Is it not admirable that amidst all her tasks as Queen, she never went back on her responsibilities as a life partner",
       "stem": "What modern challenge does the author highlight by using Draupadī as an example?",
       "options": [
-        "The lack of education for women",
-        "The difficulty of managing a kingdom",
+        "The decline of traditional rituals",
         "The struggle to balance home and career",
-        "The decline of traditional rituals"
+        "The difficulty of managing a kingdom",
+        "The lack of education for women"
       ],
       "answer": "The struggle to balance home and career",
       "explanation": "The text notes that in modern times, people often compromise family life while chasing career success, and it presents Draupadī's ability to manage both as an 'awe-inspiring' model (p. 169).",
@@ -433,9 +434,9 @@
       "source_quote": "It reveals the shamelessness, naivety, and sheer lack of morals in a man who misbehaves with women, and what happens in the end to such men.",
       "stem": "According to the chapter, what is the lesson Draupadī's life offers to men?",
       "options": [
-        "That men should be wary of women's power",
-        "That men are the only ones who can provide security",
         "That men should always control women",
+        "That men are the only ones who can provide security",
+        "That men should be wary of women's power",
         "That men should respect women and understand the consequences of immoral behavior"
       ],
       "answer": "That men should respect women and understand the consequences of immoral behavior",
@@ -452,10 +453,10 @@
       "source_quote": "If Karṇa was right about Draupadī, she would have left the Pāṇḍavas after the game of dice and joined Duryodhana to enjoy the pleasures of life",
       "stem": "What argument does the author use to refute Karṇa's insult that Draupadī was a 'veṣya' (courtesan) unworthy of a queen's Dharma?",
       "options": [
-        "She was protected by Kṛṣṇa",
         "She was a princess by birth",
-        "She stayed with the Pāṇḍavas after the dice game",
-        "She was a devotee of Shiva"
+        "She was protected by Kṛṣṇa",
+        "She was a devotee of Shiva",
+        "She stayed with the Pāṇḍavas after the dice game"
       ],
       "answer": "She stayed with the Pāṇḍavas after the dice game",
       "explanation": "The author argues that if Karṇa's accusation were true, she would have abandoned the Pāṇḍavas for Duryodhana after the game of dice; instead, she remained a devoted wife (p. 168). The other options do not address the logic of her conduct regarding the accusation.",
@@ -471,8 +472,8 @@
       "source_quote": "The eagle thought itself a mere chicken, ignorant of its ability to fly and soar into the air.",
       "stem": "What is the central lesson of the story of the eagle raised among chicks?",
       "options": [
-        "One must realize their true potential and discard limiting thoughts",
         "One should always seek protection from others",
+        "One must realize their true potential and discard limiting thoughts",
         "One should never leave their home",
         "One must always follow the crowd"
       ],
@@ -490,10 +491,10 @@
       "source_quote": "But before this freedom can become a reality, women must prepare themselves through steady effort.",
       "stem": "According to Ammā, what is the prerequisite for women to achieve the freedom to soar?",
       "options": [
-        "Preparing themselves through steady effort",
-        "Changing the laws of the land",
         "Waiting for divine intervention",
-        "Gaining political power"
+        "Gaining political power",
+        "Preparing themselves through steady effort",
+        "Changing the laws of the land"
       ],
       "answer": "Preparing themselves through steady effort",
       "explanation": "The text emphasizes that before freedom becomes a reality, women must prepare themselves through steady effort and eliminate the thought of powerlessness (p. 171). The other options are not the primary prerequisite mentioned.",
@@ -509,10 +510,10 @@
       "source_quote": "The eagle thought itself a mere chicken, ignorant of its ability to fly and soar into the air.",
       "stem": "What is the primary lesson Amma intends to convey through the story of the eagle raised among chicks?",
       "options": [
-        "Chickens are incapable of learning to fly",
+        "Eagles should not associate with chickens",
         "Women must realize their inherent potential and discard the belief that they are powerless",
         "One should always look for their reflection in a lake",
-        "Eagles should not associate with chickens"
+        "Chickens are incapable of learning to fly"
       ],
       "answer": "Women must realize their inherent potential and discard the belief that they are powerless",
       "explanation": "The story serves as an allegory for women who, like the eagle, are unaware of their own strength. Amma uses this to emphasize that women must eliminate the self-limiting thought that they are powerless (p. 171).",
@@ -529,9 +530,9 @@
       "stem": "What does Draupadī's action in the Kaurava court reveal about her character during moments of total despair?",
       "options": [
         "She sought help from the elders of the court",
+        "She turned to her faith and devotion to Bhagavān Śrī Kṛṣṇa",
         "She gave up on life",
-        "She relied on her own physical strength",
-        "She turned to her faith and devotion to Bhagavān Śrī Kṛṣṇa"
+        "She relied on her own physical strength"
       ],
       "answer": "She turned to her faith and devotion to Bhagavān Śrī Kṛṣṇa",
       "explanation": "The text emphasizes that when all hope was lost, she did not give in but instead relied on her intense faith and devotion to Kṛṣṇa, who then came to her aid (p. 171).",
@@ -547,10 +548,10 @@
       "source_quote": "A truly progressive society is said to be one where women are safe, where they are free, and where they flourish and prosper.",
       "stem": "Based on the concluding section of the chapter, what defines a 'truly progressive society'?",
       "options": [
-        "A society with strong military defense",
+        "A society where women are safe, free, and flourishing",
         "A society that follows the ancient traditions strictly",
-        "A society with high economic growth",
-        "A society where women are safe, free, and flourishing"
+        "A society with strong military defense",
+        "A society with high economic growth"
       ],
       "answer": "A society where women are safe, free, and flourishing",
       "explanation": "The chapter concludes by defining a progressive society as one where women are safe, free, and able to flourish and prosper, emphasizing that everyone has a role in achieving this (p. 172).",
@@ -566,13 +567,393 @@
       "source_quote": "When she is with one husband, she dedicates herself to him only and does not even think of the others.",
       "stem": "How did Draupadī maintain her pātivratyam while having five husbands?",
       "options": [
-        "By ignoring the husbands she was not currently with",
-        "By choosing one husband as her primary partner",
         "By following Maharṣi Nārada's advice to live with one husband per year",
-        "By living with all of them simultaneously"
+        "By ignoring the husbands she was not currently with",
+        "By living with all of them simultaneously",
+        "By choosing one husband as her primary partner"
       ],
       "answer": "By following Maharṣi Nārada's advice to live with one husband per year",
       "explanation": "The text clarifies that Draupadī followed Maharṣi Nārada's advice to live with one husband per year, dedicating herself fully to that specific husband during that time (p. 168).",
+      "verified": true
+    },
+    {
+      "id": "ch13-q31",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 1,
+      "section": "A. Women's potential and the pañca-kanyā verse",
+      "book_page": 167,
+      "source_quote": "Invoking the memory of these five women every morning before dawn, protects one from great sins.",
+      "stem": "According to the text, what is the traditional benefit of invoking the memory of the pañca-kanyā every morning before dawn?",
+      "options": [
+        "It removes the fear of wild beasts",
+        "It protects one from great sins",
+        "It ensures economic prosperity and wealth",
+        "It grants mastery over royal administration"
+      ],
+      "answer": "It protects one from great sins",
+      "explanation": "The text states that invoking the memory of the five women (Ahalya, Draupadī, Kuntī, Tārā, and Maṇḍodarī) every morning before dawn protects one from great sins (p. 167). The other options misrepresent the spiritual fruit described in the verse and translation.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q32",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 1,
+      "section": "A. Women's potential and the pañca-kanyā verse",
+      "book_page": 166,
+      "source_quote": "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni represent such valour and purity.",
+      "stem": "Which historical figures does Ammā cite as representatives of valour and purity who broke out of imposed cages?",
+      "options": [
+        "Satyabhāmā, Sudeṣṇā, Maṇḍodarī, and Kuntī",
+        "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni",
+        "Ahalya, Draupadī, Kuntī, and Tārā",
+        "Sītā, Sāvitrī, Damayanti, and Draupadī"
+      ],
+      "answer": "Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni",
+      "explanation": "Ammā specifically names Rāni Padminī, Hathi Rāni, Mīrābai, and Jhānsi Rāni as icons of valour and purity (p. 166). The other options mix up either the pañca-kanyā or other mythic heroines.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q33",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "B. Draupadī the manager",
+      "book_page": 167,
+      "source_quote": "She relates to Satyabhāmā her life routines, the hard work in the household, the responsibilities she manages, and the virtues she follows.",
+      "stem": "In which Parva of the Mahābhārata does Satyabhāmā ask Draupadī how she keeps the mighty Pāṇḍavas in check?",
+      "options": [
+        "Āraṇya Parva",
+        "Sabha Parva",
+        "Udyoga Parva",
+        "Virāṭa Parva"
+      ],
+      "answer": "Āraṇya Parva",
+      "explanation": "The text explicitly notes that in the Āraṇya Parva, Satyabhāmā asks Draupadī how she manages to keep the Pāṇḍavas in check and obedient to her bidding (p. 167). The other parvas do not contain this dialogue.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q34",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "C. Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "It was a Niyoga or destiny and divine will. She did not have a husband in her previous birth; hence she meditated on Bhagavān Parameśwara.",
+      "stem": "To whom did Draupadī meditate in her previous birth when she sought a husband possessing all qualities?",
+      "options": [
+        "Maharṣi Nārada",
+        "Bhagavān Śrī Kṛṣṇa",
+        "Bhagavān Parameśwara",
+        "Dharmadeva"
+      ],
+      "answer": "Bhagavān Parameśwara",
+      "explanation": "The text explains that because she did not have a husband in her previous birth, Draupadī meditated on Bhagavān Parameśwara and asked for a husband with all qualities, repeating it five times (p. 168). Kṛṣṇa is prayed to during the dice game, not during this past-life meditation.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q35",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "B. Draupadī the manager",
+      "book_page": 167,
+      "source_quote": "She manages thousands of servants and knows each one by name, the work they do, and the garments they wore.",
+      "stem": "How did Draupadī demonstrate her extensive managerial capability when speaking to Satyabhāmā?",
+      "options": [
+        "By designing the architectural layout of the capital city",
+        "By conducting daily treasury audits without any assistance",
+        "By knowing thousands of servants by name, their work, and their garments",
+        "By personally commanding the military regiments in battle campaigns"
+      ],
+      "answer": "By knowing thousands of servants by name, their work, and their garments",
+      "explanation": "Draupadī proved her managerial acumen by knowing thousands of servants individually by name, work, and garments, alongside details of royal revenue and expenditure (p. 167). She did not command military regiments or design architecture.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q36",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "C. Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "Karṇa calls her a veṣya (courtesan) unworthy of a queen’s Dharma because she is wife to five husbands.",
+      "stem": "What primary argument does Karṇa use in the Kaurava court to insult Draupadī regarding her marriage?",
+      "options": [
+        "He argues she was acquired unlawfully through fraudulent dice",
+        "He claims she abandoned her previous royal duties",
+        "He calls her a veṣya unworthy of a queen's Dharma",
+        "He asserts she violated Maharṣi Nārada's annual rotation rule"
+      ],
+      "answer": "He calls her a veṣya unworthy of a queen's Dharma",
+      "explanation": "Karṇa insults Draupadī by calling her a veṣya (courtesan) because she has five husbands, ignoring her strict adherence to pātivratyam and her niyoga (p. 168). The other options are fabrications not found in the source text.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q37",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "D. Vipatti-dhairya (courage in crisis)",
+      "book_page": 170,
+      "source_quote": "Even Queen Sudhesna, who she was serving at King Virāta's palace, sided with Kīcaka.",
+      "stem": "During her time in King Virāta's palace, how did Queen Sudeṣṇā respond when Kīcaka pursued Draupadī?",
+      "options": [
+        "She remained completely neutral and refused to interfere",
+        "She offered full palace guards to protect Draupadī from harm",
+        "She sided with Kīcaka and helped make Draupadī visit his quarters",
+        "She immediately banished Kīcaka from the kingdom"
+      ],
+      "answer": "She sided with Kīcaka and helped make Draupadī visit his quarters",
+      "explanation": "The text notes that Queen Sudeṣṇā, whom Draupadī was serving, sided with Kīcaka and assisted him in making Draupadī visit his quarters (pp. 169–170). Sudeṣṇā did not protect or banish him.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q38",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "C. Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "She did not leave the Pāṇḍavas for their deeds, but instead saved them all and continued her Dharma.",
+      "stem": "How does the author refute Karṇa's insinuation that Draupadī would not maintain her loyalty after the game of dice?",
+      "options": [
+        "By noting that she sought protection directly under Bhīṣma",
+        "By stating that she formally divorced Duryodhana before the assembly",
+        "By pointing out that she did not leave them to enjoy pleasures in Hastināpura, but instead saved them",
+        "By explaining that she retired immediately to a forest hermitage"
+      ],
+      "answer": "By pointing out that she did not leave them to enjoy pleasures in Hastināpura, but instead saved them",
+      "explanation": "The author argues that if Karṇa's characterization were true, Draupadī would have joined Duryodhana in Hastināpura; instead, she remained steadfast, held to her Dharma, and rescued her husbands (p. 168). She did not divorce, retire, or seek Bhīṣma.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q39",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 4,
+      "section": "D. Vipatti-dhairya (courage in crisis)",
+      "book_page": 169,
+      "source_quote": "Another astounding quality of Draupadī is her vipatti-dhairya, courage in crisis. This is a hard to obtain yet essential life skill.",
+      "stem": "What distinguishes Draupadī's manifestation of 'vipatti-dhairya' across multiple traumatic events such as abductions and court humiliations?",
+      "options": [
+        "She immediately sought military retaliation without informing her husbands",
+        "She renounced worldly life and retreated into silent ascetic meditation",
+        "She surrendered her status as queen to seek asylum in neighboring kingdoms",
+        "She neither lost herself in depression nor held a grudge against Bhagavān or life itself"
+      ],
+      "answer": "She neither lost herself in depression nor held a grudge against Bhagavān or life itself",
+      "explanation": "The text defines vipatti-dhairya as courage in crisis and notes that despite severe trauma, Draupadī did not sink into depression, retire from life, or harbor grudges against Bhagavān or life (p. 169). She did not retaliate alone, retreat into silence, or seek asylum.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q40",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 4,
+      "section": "C. Pativratyam and polyandry",
+      "book_page": 168,
+      "source_quote": "When Bhagavān offered her a boon, she asked for a husband with all qualities. But, she repeated this five times, out of overflowing desire",
+      "stem": "How did Draupadī come to have five husbands according to the explanation of her niyoga in the chapter?",
+      "options": [
+        "She inadvertently repeated her boon request to Bhagavān Parameśwara five times out of overflowing desire",
+        "She was bound by a curse cast by Maharṣi Nārada during her childhood",
+        "She chose five separate princes to fulfill a strategic political alliance",
+        "She was forced by a royal decree issued by King Drupada during her svayaṃvara"
+      ],
+      "answer": "She inadvertently repeated her boon request to Bhagavān Parameśwara five times out of overflowing desire",
+      "explanation": "Because she had no husband in her past birth, she meditated on Parameśwara and asked for a husband with all qualities, but repeated it five times out of overflowing desire, resulting in five worthy husbands through niyoga (p. 168). A royal decree, alliance, or curse are not mentioned.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q41",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "D. Vipatti-dhairya (courage in crisis)",
+      "book_page": 170,
+      "source_quote": "Though she laments in the court when no one answers her, she holds it together, addressing the court all the while, and finally manages to save the day and rescue her husbands.",
+      "stem": "Imagine a modern corporate leader facing sudden public humiliation and betrayal by trusted partners, mirroring Draupadī's stance in the Kaurava court. Based strictly on the chapter, which combination of attitudes would best demonstrate authentic 'vipatti-dhairya'?",
+      "options": [
+        "Maintaining composure while actively addressing the assembly, refusing to succumb to paralyzing fear or bitterness toward life, and utilizing deep inner faith to turn the tide",
+        "Filing immediate retaliatory lawsuits, resigning from leadership in despair, and cutting off all communication channels",
+        "Retreating into isolation to avoid public scrutiny, harboring a lifelong grudge against destiny, and abandoning all dependents",
+        "Publicly renouncing all professional responsibilities, blaming divine providence for the misfortune, and seeking external vengeance"
+      ],
+      "answer": "Maintaining composure while actively addressing the assembly, refusing to succumb to paralyzing fear or bitterness toward life, and utilizing deep inner faith to turn the tide",
+      "explanation": "Draupadī's response in the Kaurava court exemplifies vipatti-dhairya by addressing the court despite initial lamentation, holding herself together, praying with intense faith to Kṛṣṇa, and ultimately saving her husbands without growing bitter toward life or God (pp. 169–171). The distractors involve despair, isolation, and unprincipled vengeance.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q42",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "B. Draupadī the manager",
+      "book_page": 169,
+      "source_quote": "Today, in addition to being an effective manager, there is a dire need to be able to balance between home and career. Chasing success in their careers, both women and men fall prey to a poorly managed home and compromise their family life.",
+      "stem": "An ambitious executive struggles to balance a demanding career with household responsibilities, resulting in familial neglect. Applying Draupadī's example as detailed in the text, what core lesson should this executive implement?",
+      "options": [
+        "Abandoning career pursuits altogether to dedicate all waking hours solely to domestic upkeep",
+        "Delegating all household responsibilities entirely to domestic servants while focusing exclusively on career advancement",
+        "Cultivating extraordinary managerial capacity so that professional duties as a queen do not compromise responsibilities as a life partner",
+        "Treating family life as secondary until corporate success is fully and permanently secured"
+      ],
+      "answer": "Cultivating extraordinary managerial capacity so that professional duties as a queen do not compromise responsibilities as a life partner",
+      "explanation": "The text highlights Draupadī's awe-inspiring managerial capacity, noting that amidst all her tasks as queen, she never went back on her responsibilities as a life partner to five husbands, serving as a model against poorly managed homes caused by career-chasing (pp. 167, 169). The distractors advocate abandoning balance or abdicating responsibility.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q43",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 5,
+      "section": "E. Amma's teaching",
+      "book_page": 171,
+      "source_quote": "She must first eliminate such thinking. Today, when the women of the world strive for empowerment, Draupadī is a true role model for self-growth.",
+      "stem": "A community worker wishes to design an empowerment program for women trapped in cycles of self-doubt, using Ammā's eagle parable and Draupadī's life. According to the text, what must be the very first psychological barrier addressed?",
+      "options": [
+        "The absence of traditional martial arts training and physical defense instruction",
+        "The refusal of male family members to participate in household chores",
+        "The lack of external financial grants and governmental security policies",
+        "The inhibiting thought that she is powerless and saddled by numerous limitations and weaknesses"
+      ],
+      "answer": "The inhibiting thought that she is powerless and saddled by numerous limitations and weaknesses",
+      "explanation": "Ammā explicitly states that before freedom can become a reality, women must eliminate the inhibiting thought that they are powerless and saddled by numerous limitations and weaknesses, just as the chicken-eagle had to recognize its true reflection (pp. 170–171). Financial grants, martial arts, or male participation are not cited as the prerequisite mental hurdle.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q44",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 1,
+      "section": "D. Vipatti-dhairya (courage in crisis)",
+      "book_page": 169,
+      "source_quote": "Be it when Jayadradha abducted her from their home in Kāmākhyā forest, or when Kīcaka approached her in King Virāta's palace, Draupadī did not shudder",
+      "stem": "From which forest home was Draupadī abducted by Jayadratha according to the text?",
+      "options": [
+        "Kāmākhyā forest",
+        "Khaṇḍava forest",
+        "Naimiṣa forest",
+        "Daṇḍaka forest"
+      ],
+      "answer": "Kāmākhyā forest",
+      "explanation": "The text specifically states that Jayadratha abducted her from their home in the Kāmākhyā forest (p. 169). The other forests listed do not appear in this context.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q45",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "C. Pativratyam and polyandry",
+      "book_page": 167,
+      "source_quote": "He told the Pāṇḍavās that Draupadī should live with one husband per year. Draupadī strictly followed this advice.",
+      "stem": "According to Maharṣi Nārada's advice given at Khāṇḍavaprastha, how frequently was Draupadī to rotate living with her husbands?",
+      "options": [
+        "One husband per season",
+        "One husband per week",
+        "One husband per month",
+        "One husband per year"
+      ],
+      "answer": "One husband per year",
+      "explanation": "Maharṣi Nārada advised the Pāṇḍavas at Khāṇḍavaprastha that Draupadī should live with one husband per year, a rule she strictly followed (pp. 167–168). The other timeframes are incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q46",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "D. Vipatti-dhairya (courage in crisis)",
+      "book_page": 170,
+      "source_quote": "When she had no choice left, Draupadī convinced Bhīma to kill him, as Kīcaka rightly deserved.",
+      "stem": "When faced with Kīcaka's persistent harassment and lack of external help, how did Draupadī ultimately resolve the crisis in Virāta's palace?",
+      "options": [
+        "She appealed directly to King Virāta for justice",
+        "She challenged Kīcaka to a public duel herself",
+        "She fled the kingdom to seek refuge with Kṛṣṇa",
+        "She convinced Bhīma to kill him"
+      ],
+      "answer": "She convinced Bhīma to kill him",
+      "explanation": "When she found no protection and had no choice left, Draupadī convinced Bhīma to eliminate Kīcaka (p. 170). She did not appeal to Virāta, flee to Kṛṣṇa, or duel him herself.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q47",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 4,
+      "section": "F. Faith, wisdom and lessons",
+      "book_page": 172,
+      "source_quote": "A truly progressive society is said to be one where women are safe, where they are free, and where they flourish and prosper.",
+      "stem": "According to the concluding section of the chapter, what precise conditions define a 'truly progressive society'?",
+      "options": [
+        "Where royal courts maintain absolute judicial authority over domestic disputes",
+        "Where strict ascetic codes govern every citizen's daily routine and livelihood",
+        "Where women are safe, where they are free, and where they flourish and prosper",
+        "Where industrial output is maximized and technological innovation outpaces tradition"
+      ],
+      "answer": "Where women are safe, where they are free, and where they flourish and prosper",
+      "explanation": "The chapter explicitly defines a truly progressive society as one where women are safe, free, and flourishing and prospering, noting that all have a role to play in achieving this progress (p. 172). Industrial output, ascetic codes, or royal court authority are not mentioned as criteria.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q48",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 2,
+      "section": "D. Vipatti-dhairya (courage in crisis)",
+      "book_page": 169,
+      "source_quote": "When Jayadradha abducted her, she kept warning him about the strength and courage of her husband.",
+      "stem": "When Jayadratha abducted her, what tactical warning did Draupadī give him during the incident?",
+      "options": [
+        "She promised to summon the entire army of Drupada instantly",
+        "She warned him about the strength and courage of her husband and urged him to beg forgiveness",
+        "She challenged him to single combat using forest weapons",
+        "She threatened to curse him with immediate divine incineration"
+      ],
+      "answer": "She warned him about the strength and courage of her husband and urged him to beg forgiveness",
+      "explanation": "While being abducted by Jayadratha, Draupadī kept warning him about her husband's strength and courage, advising him to release her and beg for their forgiveness (p. 169). She did not curse him, summon Drupada's army, or challenge him to combat.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q49",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 3,
+      "section": "F. Faith, wisdom and lessons",
+      "book_page": 172,
+      "source_quote": "Draupadī's life is a lesson for men as well. It reveals how men should be and should not be.",
+      "stem": "What does the text assert that Draupadī's life reveals specifically regarding men?",
+      "options": [
+        "How men should be and should not be, exposing the shamelessness and lack of morals in men who misbehave",
+        "The exact military strategies men must employ to conquer neighboring territories",
+        "The proper ritual sacrifices men must perform to appease Bhagavān Parameśwara",
+        "The necessary administrative laws men must draft for imperial revenue collection"
+      ],
+      "answer": "How men should be and should not be, exposing the shamelessness and lack of morals in men who misbehave",
+      "explanation": "The chapter emphasizes that Draupadī's life serves as a lesson for men, revealing how men should and should not be, and exposing the shamelessness, naivety, and sheer lack of morals in men who misbehave with women (p. 172). It does not focus on military tactics, administrative laws, or ritual sacrifices for men.",
+      "verified": true
+    },
+    {
+      "id": "ch13-q50",
+      "chapter": 13,
+      "domain": "Justice & Agency",
+      "difficulty": 1,
+      "section": "E. Amma's teaching",
+      "book_page": 171,
+      "source_quote": "The vast sky is the eagle’s birthright. In the same way, a woman has the potential to soar into the endless sky of strength and freedom.",
+      "stem": "According to Ammā, what is considered the birthright of both the eagle and, by extension, a woman?",
+      "options": [
+        "Immunity from all forms of physical and mental trauma",
+        "Complete exemption from all household responsibilities",
+        "The vast sky (or the endless sky of strength and freedom)",
+        "Absolute political sovereignty over imperial kingdoms"
+      ],
+      "answer": "The vast sky (or the endless sky of strength and freedom)",
+      "explanation": "Ammā states that the vast sky is the eagle's birthright, and in the same way, a woman has the potential to soar into the endless sky of strength and freedom (p. 171). Political sovereignty, exemption from duties, or trauma immunity are not mentioned as birthrights.",
       "verified": true
     }
   ]

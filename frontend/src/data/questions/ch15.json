@@ -2,8 +2,9 @@
   "chapter": 15,
   "theme": "The Goal of Life",
   "domain": "Mokṣa & Purpose",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch15-q01",
@@ -15,9 +16,9 @@
       "source_quote": "Taittirīya Upaniṣad discusses a particular Sādhana known as Avahanti homam. Avahanti homam is actually done for four things",
       "stem": "Which of the following is NOT one of the four things for which the Avahanti homam is performed?",
       "options": [
+        "Cittaśuddhi",
         "Dhanaprāpti",
         "Jñānaprāpti",
-        "Cittaśuddhi",
         "Mokṣaprāpti"
       ],
       "answer": "Mokṣaprāpti",
@@ -34,10 +35,10 @@
       "source_quote": "Maharṣi Vyāsa summarizes the essence of this great itihasa in four verses at the end. These verses are known as ‘Bhārata Sāvitrī’.",
       "stem": "What is the name of the four verses that summarize the essence of the Mahābhārata?",
       "options": [
-        "Dharma Sāvitrī",
-        "Artha Sāvitrī",
         "Bhārata Sāvitrī",
-        "Mokṣa Sāvitrī"
+        "Mokṣa Sāvitrī",
+        "Dharma Sāvitrī",
+        "Artha Sāvitrī"
       ],
       "answer": "Bhārata Sāvitrī",
       "explanation": "The text explicitly identifies the four verses at the end of the Mahābhārata that summarize its essence as 'Bhārata Sāvitrī' (p. 192).",
@@ -54,8 +55,8 @@
       "stem": "What do parents often mistakenly believe is an expression of love towards their children?",
       "options": [
         "Teaching them Dharma",
-        "Giving them excess pocket money",
         "Helping them find a job",
+        "Giving them excess pocket money",
         "Encouraging them to study"
       ],
       "answer": "Giving them excess pocket money",
@@ -73,9 +74,9 @@
       "stem": "According to the Taittirīya Upaniṣad, what is the first of the four things sought through the Avahanti homam?",
       "options": [
         "Jñānaprāpti",
-        "Cittaśuddhi",
+        "Dhanaprāpti",
         "Śiṣyaprāpti",
-        "Dhanaprāpti"
+        "Cittaśuddhi"
       ],
       "answer": "Dhanaprāpti",
       "explanation": "The text explicitly lists the four goals of the Avahanti homam in order, with Dhanaprāpti (obtaining wealth) being the first (p. 187). The other options are subsequent steps in the process.",
@@ -91,10 +92,10 @@
       "source_quote": "Our ancient Ṛṣis declared that any human being in this world is expected to achieve four things in life - Dharma, Artha, Kāma and Mokṣa.",
       "stem": "Which of the following is one of the four things ancient Ṛṣis declared that every human being is expected to achieve?",
       "options": [
+        "Fame",
         "Kāma",
         "Business expansion",
-        "University graduation",
-        "Fame"
+        "University graduation"
       ],
       "answer": "Kāma",
       "explanation": "The text explicitly lists Dharma, Artha, Kāma, and Mokṣa as the four things humans are expected to achieve (p. 190). The other options are modern markers of success, not the ancient goals.",
@@ -110,10 +111,10 @@
       "source_quote": "Sanātana Dharma has never been against making such goals, or leading a good life like that. Sanātana Dharma was never against becoming wealthy",
       "stem": "What is the author's stance on Sanātana Dharma's view regarding wealth and fame?",
       "options": [
+        "It only allows them for the wealthy",
         "It is not against them",
         "It considers them a sin",
-        "It is strictly against them",
-        "It only allows them for the wealthy"
+        "It is strictly against them"
       ],
       "answer": "It is not against them",
       "explanation": "The text explicitly states that Sanātana Dharma is not against making money or attaining fame and glory (p. 187). The other options contradict this statement.",
@@ -129,10 +130,10 @@
       "source_quote": "Money is the first. Because money is required to perform karma or even karma yoga.",
       "stem": "Why is money (Dhanaprāpti) mentioned first in the sequence of the Avahanti homam?",
       "options": [
-        "To ensure personal luxury",
+        "To perform karma and karma yoga",
         "To gain fame in society",
         "To compete with others",
-        "To perform karma and karma yoga"
+        "To ensure personal luxury"
       ],
       "answer": "To perform karma and karma yoga",
       "explanation": "The text states that money is mentioned first because it is required to perform karma or even karma yoga and to work towards the well-being of society (p. 188). The other options are not the primary reasons cited for this specific order.",
@@ -149,8 +150,8 @@
       "stem": "What is a negative consequence of the modern 'surge towards excellence' described in the chapter?",
       "options": [
         "Improved moral values",
-        "Increased collaboration",
         "Forsaking the spirit of togetherness",
+        "Increased collaboration",
         "Greater focus on dharma"
       ],
       "answer": "Forsaking the spirit of togetherness",
@@ -167,10 +168,10 @@
       "source_quote": "the idea he or she gets as the goal of life, is Kāma. The goal of life is Kāma, desire. I have to fulfill desires, all my desires.",
       "stem": "What does the text identify as the misguided 'goal of life' for many university graduates today?",
       "options": [
-        "Kāma",
-        "Mokṣa",
         "Artha",
-        "Dharma"
+        "Kāma",
+        "Dharma",
+        "Mokṣa"
       ],
       "answer": "Kāma",
       "explanation": "The text notes that students coming out of reputable universities often adopt the idea that the goal of life is Kāma, which is defined as fulfilling all desires without discernment (p. 191).",
@@ -187,9 +188,9 @@
       "stem": "According to the Bhārata Sāvitrī, for what reason should Dharma NEVER be forsaken?",
       "options": [
         "To save one's life",
-        "To gain more wealth",
         "To achieve higher education",
-        "To travel abroad"
+        "To travel abroad",
+        "To gain more wealth"
       ],
       "answer": "To save one's life",
       "explanation": "The text quotes the Bhārata Sāvitrī, stating that Dharma should never be forsaken for pleasure, fear, greed, or even to save one's life (p. 193).",
@@ -206,9 +207,9 @@
       "stem": "What does the text describe as the 'best instrument to perform action in the world'?",
       "options": [
         "A large amount of money",
-        "A prestigious university degree",
+        "A sound mind in a sound body",
         "A high-ranking job title",
-        "A sound mind in a sound body"
+        "A prestigious university degree"
       ],
       "answer": "A sound mind in a sound body",
       "explanation": "The text states that when thoughts, body, and intellect are healthy, it becomes a 'sound mind in a sound body', which is the best instrument for action (p. 190-191).",
@@ -226,8 +227,8 @@
       "options": [
         "Political power",
         "Social status",
-        "Intelligence",
-        "Physical strength"
+        "Physical strength",
+        "Intelligence"
       ],
       "answer": "Intelligence",
       "explanation": "The text clarifies that 'tata' refers to gaining intelligence, which is necessary because money is dangerous in the hands of an unintelligent person (p. 188). The other options are not mentioned as prerequisites for prosperity in this context.",
@@ -243,10 +244,10 @@
       "source_quote": "The Upaniṣad says, \"tatomesriyamavaha\". After that, bring Lakṣmī Devī, Goddess of prosperity to me. After what? tata, after that here means after gaining intelligence.",
       "stem": "In the context of the Upaniṣadic phrase 'tatomesriyamavaha', what does the word 'tata' (after that) specifically refer to?",
       "options": [
-        "After gaining students",
+        "After gaining fame",
         "After gaining wealth",
         "After gaining intelligence",
-        "After gaining fame"
+        "After gaining students"
       ],
       "answer": "After gaining intelligence",
       "explanation": "The text clarifies that 'tata' means after gaining intelligence, which is described as the worldly literacy needed before setting out with goals, because money is dangerous in the hands of an unintelligent person (p. 188).",
@@ -262,10 +263,10 @@
       "source_quote": "Our ancient Ṛṣis declared that any human being in this world is expected to achieve four things in life - Dharma, Artha, Kāma and Mokṣa.",
       "stem": "What is the correct sequence of life goals as presented by the Ṛṣis in the chapter?",
       "options": [
-        "Artha, Kāma, Dharma, Mokṣa",
         "Kāma, Artha, Dharma, Mokṣa",
-        "Dharma, Artha, Kāma, Mokṣa",
-        "Mokṣa, Dharma, Artha, Kāma"
+        "Mokṣa, Dharma, Artha, Kāma",
+        "Artha, Kāma, Dharma, Mokṣa",
+        "Dharma, Artha, Kāma, Mokṣa"
       ],
       "answer": "Dharma, Artha, Kāma, Mokṣa",
       "explanation": "The text lists the four goals as Dharma, Artha, Kāma, and Mokṣa (p. 190). While the text later discusses the practical sequence starting with healthy Kāma, the overarching declaration by the Ṛṣis is given in the order of Dharma, Artha, Kāma, and Mokṣa.",
@@ -281,9 +282,9 @@
       "source_quote": "It is traditionally hailed that reading these verses have the same benefit as reading the entire Mahābhārata.",
       "stem": "What is the traditional belief regarding the reading of the Bhārata Sāvitrī?",
       "options": [
+        "It ensures a long life",
         "It provides the same benefit as reading the entire Mahābhārata",
         "It grants material wealth",
-        "It ensures a long life",
         "It guarantees immediate Mokṣa"
       ],
       "answer": "It provides the same benefit as reading the entire Mahābhārata",
@@ -300,10 +301,10 @@
       "source_quote": "And much to our own disappointment, money, material possession and fame are the only yardsticks of our success.",
       "stem": "According to the chapter, what are the primary 'yardsticks' of success in modern society?",
       "options": [
-        "Integrity, faith, and compassion",
+        "Money, material possession, and fame",
         "Collaboration, loyalty, and truthfulness",
         "Knowledge, dharma, and mokṣa",
-        "Money, material possession, and fame"
+        "Integrity, faith, and compassion"
       ],
       "answer": "Money, material possession, and fame",
       "explanation": "The text argues that modern society has reduced the definition of success to money, material possessions, and fame, while disregarding time-honored values like faith and compassion (p. 190).",
@@ -320,9 +321,9 @@
       "stem": "What is identified as a negative consequence of the modern 'surge towards excellence'?",
       "options": [
         "Forsaking the spirit of togetherness",
+        "Greater focus on spiritual values",
         "Improved management of failure",
-        "Increased collaboration",
-        "Greater focus on spiritual values"
+        "Increased collaboration"
       ],
       "answer": "Forsaking the spirit of togetherness",
       "explanation": "The text explicitly states that in the pursuit of modern excellence, we compete rather than collaborate, leading us to trample others and forsake the spirit of togetherness (p. 190). The other options are positive traits that are actually neglected.",
@@ -339,8 +340,8 @@
       "stem": "How does the chapter define 'Mokṣa' for the purpose of its current discussion?",
       "options": [
         "The ultimate state of self-realization",
-        "Inner independence, peace, and happiness",
         "Accumulation of material wealth",
+        "Inner independence, peace, and happiness",
         "Graduation from a prestigious university"
       ],
       "answer": "Inner independence, peace, and happiness",
@@ -357,10 +358,10 @@
       "source_quote": "Sanātana Dharma calls for making and spending money by means of Dharma. A person knowledgeable of dharmaśāstra is immediately educated or made aware of how to use money.",
       "stem": "According to the text, why is knowledge of dharmaśāstra essential before one acquires money?",
       "options": [
-        "To increase one's social status",
-        "To ensure judicious spending",
         "To avoid taxes",
-        "To hide wealth from others"
+        "To hide wealth from others",
+        "To increase one's social status",
+        "To ensure judicious spending"
       ],
       "answer": "To ensure judicious spending",
       "explanation": "The text explains that knowledge of dharmaśāstra educates one on how to use money, and treating money as Lakṣmī Devī brings a 'judiciousness' to spending (p. 189). The other options are not mentioned as reasons for studying dharmaśāstra.",
@@ -376,10 +377,10 @@
       "source_quote": "For example, you take bribes and say that it is Dharma these days as everyone else does it. So, what's wrong?",
       "stem": "How do people justify adharmic actions like taking bribes in the modern context described?",
       "options": [
-        "By saying it is Dharma because everyone else does it",
         "By claiming it leads to Mokṣa",
-        "By arguing that the scriptures support it",
-        "By claiming it is necessary for survival"
+        "By claiming it is necessary for survival",
+        "By saying it is Dharma because everyone else does it",
+        "By arguing that the scriptures support it"
       ],
       "answer": "By saying it is Dharma because everyone else does it",
       "explanation": "The text explains that people justify adharmic means by claiming 'it is all Dharma these days' because everyone else is doing it, which leads to the loss of peace and happiness (p. 192).",
@@ -395,10 +396,10 @@
       "source_quote": "Happiness and sorrow are both fleeting; only Dharma and the soul are eternal.",
       "stem": "What does the Bhārata Sāvitrī identify as the only things that are eternal?",
       "options": [
-        "The body and the soul",
-        "Dharma and the soul",
+        "Wealth and fame",
         "Happiness and sorrow",
-        "Wealth and fame"
+        "The body and the soul",
+        "Dharma and the soul"
       ],
       "answer": "Dharma and the soul",
       "explanation": "The text explicitly states that happiness and sorrow are fleeting, while only Dharma and the soul are eternal (p. 193).",
@@ -414,10 +415,10 @@
       "source_quote": "For example, you take bribes and say that it is Dharma these days as everyone else does it. So, what's wrong? Though people don't realise, there is a consequence to adharma.",
       "stem": "What is the consequence of justifying adharmic actions like bribery by claiming 'it is Dharma these days'?",
       "options": [
-        "Preservation of the paramparā",
-        "Greater social acceptance",
         "Increased material success",
-        "Loss of enjoyment, happiness, peace, and mokṣa"
+        "Greater social acceptance",
+        "Loss of enjoyment, happiness, peace, and mokṣa",
+        "Preservation of the paramparā"
       ],
       "answer": "Loss of enjoyment, happiness, peace, and mokṣa",
       "explanation": "The text warns that while people may justify adharma, the consequence is that enjoyment, happiness, peace, and the defined mokṣa are lost (p. 192). The other options are false justifications or unrelated outcomes.",
@@ -434,8 +435,8 @@
       "stem": "In the correct sequence of life goals, what is the primary purpose of having a 'sound body, mind and intellect'?",
       "options": [
         "To accumulate fame at any cost",
-        "To act as the best instrument to perform action in the world",
         "To compete with others for university spots",
+        "To act as the best instrument to perform action in the world",
         "To avoid the burden of old age"
       ],
       "answer": "To act as the best instrument to perform action in the world",
@@ -452,10 +453,10 @@
       "source_quote": "People are always dragging on in their life. Dragging implies that it's a huge burden they are carrying throughout their life, especially in old age.",
       "stem": "What does the text imply by the phrase 'dragging on in their life'?",
       "options": [
-        "Carrying a huge burden throughout life",
-        "Achieving Mokṣa through hard work",
+        "Successfully balancing Artha and Dharma",
         "Living a life of purpose and joy",
-        "Successfully balancing Artha and Dharma"
+        "Achieving Mokṣa through hard work",
+        "Carrying a huge burden throughout life"
       ],
       "answer": "Carrying a huge burden throughout life",
       "explanation": "The text defines 'dragging' as carrying a huge burden throughout life, which leads to helplessness in old age (p. 191). The other options describe the opposite of this state.",
@@ -471,9 +472,9 @@
       "source_quote": "Don't think about the ultimate state of self-realization. Let us forget that for some time. For the time being, let Mokṣa mean an inner independence, a peace, a happiness within.",
       "stem": "How does the author suggest we define 'Mokṣa' for the purpose of living a balanced life?",
       "options": [
+        "Inner independence, peace, and happiness",
         "The accumulation of material wealth",
         "The completion of all worldly desires",
-        "Inner independence, peace, and happiness",
         "The ultimate state of self-realization"
       ],
       "answer": "Inner independence, peace, and happiness",
@@ -490,8 +491,8 @@
       "source_quote": "You are overburdened with thoughts and emotions, the past simply gushes in. The future is filled with anxiety and you have no present.",
       "stem": "Why does the author argue that many people today are unable to enjoy their lives?",
       "options": [
-        "Because they live in care homes",
         "Because they are burdened by the past and anxious about the future",
+        "Because they live in care homes",
         "Because they lack money",
         "Because they do not have enough education"
       ],
@@ -509,10 +510,10 @@
       "source_quote": "I cry out, but my pleas fall on deaf ears. Dharma leads to Artha and Kāma, yet it is often neglected.",
       "stem": "What is the central frustration expressed by Vyāsa in the Bhārata Sāvitrī?",
       "options": [
-        "That people do not read the Mahābhārata",
         "That Dharma is neglected despite leading to Artha and Kāma",
-        "That there is not enough money in the world",
-        "That people are too poor"
+        "That people are too poor",
+        "That people do not read the Mahābhārata",
+        "That there is not enough money in the world"
       ],
       "answer": "That Dharma is neglected despite leading to Artha and Kāma",
       "explanation": "The text quotes Vyāsa as crying out that Dharma is often neglected, even though it is the foundation that leads to Artha and Kāma (p. 193).",
@@ -529,9 +530,9 @@
       "stem": "What is the traditional significance of reading the four verses known as 'Bhārata Sāvitrī'?",
       "options": [
         "It replaces the need for dharmaśāstra",
-        "It provides the same benefit as reading the entire Mahābhārata",
         "It ensures success in prestigious universities",
-        "It grants material wealth"
+        "It grants material wealth",
+        "It provides the same benefit as reading the entire Mahābhārata"
       ],
       "answer": "It provides the same benefit as reading the entire Mahābhārata",
       "explanation": "The text states that it is traditionally hailed that reading these four verses has the same benefit as reading the entire Mahābhārata (p. 192). The other options are not mentioned as benefits of these specific verses.",
@@ -547,10 +548,10 @@
       "source_quote": "Dharma should never be forsaken for pleasure, fear, greed, or even to save one’s life. Happiness and sorrow are both fleeting; only Dharma and the soul are eternal.",
       "stem": "According to the Bhārata Sāvitrī, what are the only two things that are eternal?",
       "options": [
+        "Happiness and sorrow",
         "Pleasure and greed",
-        "The body and the soul",
         "Dharma and the soul",
-        "Happiness and sorrow"
+        "The body and the soul"
       ],
       "answer": "Dharma and the soul",
       "explanation": "The text explicitly states that happiness and sorrow are fleeting, while only Dharma and the soul are eternal (p. 193). The other options are either fleeting or not mentioned as eternal.",
@@ -566,13 +567,773 @@
       "source_quote": "I cry out, but my pleas fall on deaf ears. Dharma leads to Artha and Kāma, yet it is often neglected.",
       "stem": "What does the Bhārata Sāvitrī suggest about the relationship between Dharma, Artha, and Kāma?",
       "options": [
+        "Dharma leads to Artha and Kāma",
         "Artha and Kāma are more important than Dharma",
-        "Artha and Kāma should be pursued without Dharma",
         "Dharma is an obstacle to Artha and Kāma",
-        "Dharma leads to Artha and Kāma"
+        "Artha and Kāma should be pursued without Dharma"
       ],
       "answer": "Dharma leads to Artha and Kāma",
       "explanation": "The text quotes the Bhārata Sāvitrī, which states that Dharma leads to Artha and Kāma, yet it is often neglected (p. 193). The other options misrepresent this relationship.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q31",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "After that here means after gaining intelligence. This intelligence, is not the Jñānaprāpti we discussed earlier, but rather a worldly literacy",
+      "stem": "In the context of the Upaniṣadic phrase 'tatomesriyamavaha', why is it emphasized that one must gain 'intelligence' before acquiring money?",
+      "options": [
+        "Because money cannot be earned without formal university education",
+        "Because intelligence is the final stage of the four-fold goal of life",
+        "Because money is dangerous in the hands of an unintelligent person",
+        "Because intelligence is required to perform the Avahanti homam correctly"
+      ],
+      "answer": "Because money is dangerous in the hands of an unintelligent person",
+      "explanation": "The text explicitly states on page 188 that money is dangerous in the hands of an unintelligent person, and prosperity to an unwise man is a cause of evil; therefore, worldly literacy is required first.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q32",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "In our surge towards excellence we compete, not collaborate, in advancing our own causes. We trample over others and forsake the spirit of togetherness.",
+      "stem": "According to the author, what is a direct consequence of the modern 'surge towards excellence' regarding human relationships?",
+      "options": [
+        "It forces society to prioritize the preservation of the paramparā",
+        "It leads people to compete rather than collaborate, trampling over others",
+        "It encourages individuals to seek higher spiritual wisdom",
+        "It results in a balanced life where work and family are equally valued"
+      ],
+      "answer": "It leads people to compete rather than collaborate, trampling over others",
+      "explanation": "Page 190 states that in our surge towards excellence, we compete rather than collaborate, trample over others, and forsake the spirit of togetherness, disregarding values like faith and compassion.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q33",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "The correct sequence",
+      "book_page": 190,
+      "source_quote": "Our ancient Ṛṣis declared that any human being in this world is expected to achieve four things in life - Dharma, Artha, Kāma and Mokṣa.",
+      "stem": "Which of the following describes the condition of the 'instrument' required to effectively perform action in the world, according to the chapter?",
+      "options": [
+        "A large accumulation of wealth and fame",
+        "A prestigious degree from a reputable university",
+        "A sound mind in a sound body",
+        "A mind free from all desires and ambitions"
+      ],
+      "answer": "A sound mind in a sound body",
+      "explanation": "Page 190 explains that when thoughts, body, and intellect are healthy, it becomes the best instrument to perform action in the world, which the author calls 'a sound mind in a sound body'.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q34",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "For the time being, let Mokṣa mean an inner independence, a peace, a happiness within. To be able to relax and enjoy life",
+      "stem": "How does the author redefine 'Mokṣa' for the purpose of living a balanced life, specifically to contrast it with the modern 'dragging' of life?",
+      "options": [
+        "As the successful completion of one's professional career",
+        "As the accumulation of wealth to secure one's old age",
+        "As the ultimate state of self-realization and liberation from rebirth",
+        "As inner independence, peace, and the ability to relax and enjoy life"
+      ],
+      "answer": "As inner independence, peace, and the ability to relax and enjoy life",
+      "explanation": "On page 191, the author suggests setting aside the ultimate state of self-realization for a moment and defining Mokṣa as inner independence, peace, and the ability to relax and enjoy life to avoid 'dragging on' in life.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q35",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Where society goes wrong",
+      "book_page": 192,
+      "source_quote": "For example, you take bribes and say that it is Dharma these days as everyone else does it. So, what's wrong?",
+      "stem": "What is the primary consequence of justifying adharmic actions, such as taking bribes, by claiming 'it is Dharma these days'?",
+      "options": [
+        "It leads to greater economic prosperity for the individual",
+        "It is accepted by society as a necessary evil in the modern world",
+        "It helps the individual achieve the goal of Mokṣa faster",
+        "It causes enjoyment, happiness, peace, and Mokṣa to go out the door"
+      ],
+      "answer": "It causes enjoyment, happiness, peace, and Mokṣa to go out the door",
+      "explanation": "Page 192 notes that when people justify adharmic means to achieve Artha, they do not realize the consequence: enjoyment, happiness, peace, or the defined Mokṣa completely goes out the door.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q36",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "Never abandon Dharma for pleasure, fear, greed, or even to save one’s life. Happiness and sorrow are both fleeting; only Dharma and the soul are eternal.",
+      "stem": "According to the Bhārata Sāvitrī, which two things are identified as eternal?",
+      "options": [
+        "The body and the soul",
+        "Happiness and Dharma",
+        "Dharma and the soul",
+        "The soul and worldly accomplishments"
+      ],
+      "answer": "Dharma and the soul",
+      "explanation": "The Bhārata Sāvitrī verses on page 193 explicitly state: 'nityo dharmaḥ sukhaduḥkhe tvanitye; jīvo nityo heturasya tvanityaḥ', which translates to 'Dharma and the soul are eternal; happiness and sorrow are fleeting'.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q37",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "There is a popular notion that Sanātana Dharma is against money making or the attainment of fame and glory. But in fact, Sanātana Dharma has never been against",
+      "stem": "What is the author's stance on the popular notion that Sanātana Dharma opposes wealth and fame?",
+      "options": [
+        "The author agrees that wealth is a hindrance to spiritual progress",
+        "The author clarifies that Sanātana Dharma has never been against wealth or leading a good life",
+        "The author argues that only the wealthy can truly practice Sanātana Dharma",
+        "The author suggests that fame is the ultimate goal of Sanātana Dharma"
+      ],
+      "answer": "The author clarifies that Sanātana Dharma has never been against wealth or leading a good life",
+      "explanation": "Page 187 explicitly states that while there is a popular notion that Sanātana Dharma is against money-making, in fact, it has never been against becoming wealthy or leading a good life.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q38",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "Today, our society reinforces these views of success. Parental love equates to one’s performance in school.",
+      "stem": "In the modern context described by the author, what is parental love often mistakenly equated with?",
+      "options": [
+        "A child's performance in school",
+        "A child's ability to collaborate with others",
+        "A child's moral integrity and truthfulness",
+        "A child's understanding of dharmaśāstra"
+      ],
+      "answer": "A child's performance in school",
+      "explanation": "Page 190 states that society reinforces specific views of success, and parental love is often equated with one's performance in school.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q39",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "Dragging implies that it's a huge burden they are carrying throughout their life, especially in old age. They become totally helpless.",
+      "stem": "Why does the author describe many people today as 'dragging on in their life'?",
+      "options": [
+        "Because they are too focused on Mokṣa and have neglected their worldly duties",
+        "Because they are forced to work in jobs they do not enjoy",
+        "Because they are overburdened with past emotions and future anxieties, lacking a present",
+        "Because they have achieved all their goals and have nothing left to strive for"
+      ],
+      "answer": "Because they are overburdened with past emotions and future anxieties, lacking a present",
+      "explanation": "Page 191 explains that 'dragging' implies a burden where the past gushes in, the future is filled with anxiety, and the individual has no present, leading to helplessness.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q40",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Order and purpose",
+      "book_page": 189,
+      "source_quote": "We consider money as Lakṣmī Devī herself, and this automatically brings in a judiciousness in the way we spend money.",
+      "stem": "According to the text, what is the benefit of regarding money as 'Lakṣmī Devī herself'?",
+      "options": [
+        "It allows one to bypass the need for dharmaśāstra",
+        "It automatically brings in a judiciousness in the way we spend money",
+        "It guarantees that one will be successful in business",
+        "It ensures that one will never lose their wealth"
+      ],
+      "answer": "It automatically brings in a judiciousness in the way we spend money",
+      "explanation": "Page 189 states that considering money as Lakṣmī Devī brings in a judiciousness in the way we spend money, contrasting with the reckless spending of those who lack such a perspective.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q41",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "Even knowledge, once we attain it, has to be shared with, to keep the paramparā. So that the paramparā, the tradition continues.",
+      "stem": "What is the role of children in the context of the 'paramparā' as discussed in the chapter?",
+      "options": [
+        "They are an extension of the parents and help preserve the tradition",
+        "They are expected to reject the tradition to forge their own path",
+        "They are the primary reason one should seek Jñānaprāpti",
+        "They are meant to accumulate wealth to support the parents in old age"
+      ],
+      "answer": "They are an extension of the parents and help preserve the tradition",
+      "explanation": "Page 188 explains that children are an extension of parents and that having them is a way to preserve the paramparā, just as sharing knowledge preserves it.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q42",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Where society goes wrong",
+      "book_page": 191,
+      "source_quote": "The goal of life is Kāma, desire. I have to fulfill desires, all my desires. Whatever it is. No discernment.",
+      "stem": "What is the primary flaw in the goal of life adopted by many university graduates today, as identified by the author?",
+      "options": [
+        "They refuse to earn money because they think it is against Dharma",
+        "They prioritize Mokṣa over Artha",
+        "They are too focused on the past and ignore the future",
+        "They focus on fulfilling all desires without discernment"
+      ],
+      "answer": "They focus on fulfilling all desires without discernment",
+      "explanation": "Page 191 notes that graduates often adopt Kāma as the goal of life, meaning they feel they must fulfill all desires without discernment.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q43",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 1,
+      "section": "Order and purpose",
+      "book_page": 189,
+      "source_quote": "Perhaps a small amount is okay. However, giving more than what they need is dangerous. The parents think that giving money to their children... is an expression of love.",
+      "stem": "What is the author's view on parents giving children more pocket money than they need?",
+      "options": [
+        "It is a necessary way to teach children how to manage finances",
+        "It is encouraged as long as the children spend it on education",
+        "It is a sign of a successful parent who can provide for their children",
+        "It is a dangerous practice because children lack the maturity to spend it purposefully"
+      ],
+      "answer": "It is a dangerous practice because children lack the maturity to spend it purposefully",
+      "explanation": "Page 189 states that giving children more money than they need is dangerous because most children lack the maturity or discernment to spend it on purposeful things.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q44",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "I cry out, but my pleas fall on deaf ears. Dharma leads to Artha and Kāma, yet it is often neglected.",
+      "stem": "In the Bhārata Sāvitrī, what does Vyāsa lament regarding the relationship between Dharma, Artha, and Kāma?",
+      "options": [
+        "That Artha and Kāma are impossible to achieve without abandoning Dharma",
+        "That people follow Dharma but fail to achieve Artha and Kāma",
+        "That Dharma is the only goal and Artha and Kāma should be ignored",
+        "That Dharma leads to Artha and Kāma, yet it is often neglected"
+      ],
+      "answer": "That Dharma leads to Artha and Kāma, yet it is often neglected",
+      "explanation": "The Bhārata Sāvitrī verse on page 193 includes the line 'dharmādarthaśca kāmaśca sa kimarthaṃ na sevyate', which the text translates as 'Dharma leads to Artha and Kāma, yet it is often neglected'.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q45",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "Money (Dhanaprāpti) is the first. Because money is required to perform karma or even karma yoga.",
+      "stem": "Why is Dhanaprāpti (obtaining wealth) listed first in the Avahanti homam sequence?",
+      "options": [
+        "Because the Upaniṣad mandates that wealth must be acquired before knowledge",
+        "Because it is the easiest of the four goals to achieve",
+        "Because it is the ultimate goal of a human being",
+        "Because it is required to perform karma or even karma yoga"
+      ],
+      "answer": "Because it is required to perform karma or even karma yoga",
+      "explanation": "Page 187-188 explains that money is mentioned first because it is required to perform karma or even karma yoga, and to work towards the well-being of society.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q46",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "Na jātu kāmānna bhayānna lobhāddharmaṃ tyajejjīvitasyāpi hetoḥ",
+      "stem": "Based on the Bhārata Sāvitrī, for what reasons should one NEVER forsake Dharma?",
+      "options": [
+        "For pleasure, fear, greed, or even to save one's life",
+        "Only for the sake of one's family and children",
+        "Only when one is facing extreme financial hardship",
+        "For the sake of achieving fame and social status"
+      ],
+      "answer": "For pleasure, fear, greed, or even to save one's life",
+      "explanation": "The text on page 193 explicitly translates the verse as 'Dharma should never be forsaken for pleasure, fear, greed, or even to save one’s life'.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q47",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "Avahanti homam is actually done for four things, 1. Dhanaprāpti (Obtaining wealth) 2. Cittaśuddhi (Obtaining purity of mind, a virtuous mind, Dharmic mind)",
+      "stem": "According to the Taittirīya Upaniṣad, what is the third and fourth goal sought through the Avahanti homam?",
+      "options": [
+        "Kāmaprāpti (Obtaining desire) and Arthaprāpti (Obtaining success)",
+        "Cittaśuddhi (Purity of mind) and Jñānaprāpti (Obtaining knowledge)",
+        "Jñānaprāpti (Obtaining knowledge) and Śiṣyaprāpti (Obtaining students)",
+        "Dharmaprāpti (Obtaining duty) and Mokṣaprāpti (Obtaining liberation)"
+      ],
+      "answer": "Jñānaprāpti (Obtaining knowledge) and Śiṣyaprāpti (Obtaining students)",
+      "explanation": "The text explicitly lists the four goals of the Avahanti homam in order: Dhanaprāpti, Cittaśuddhi, Jñānaprāpti, and Śiṣyaprāpti (p. 187). The other options misidentify the sequence or the specific goals mentioned in the source.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q48",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "The Upaniṣad says, \"tatomesriyamavaha\". After that, bring Lakṣmī Devī, Goddess of prosperity to me. After what? tata, after that here means after gaining intelligence.",
+      "stem": "Why does the author emphasize that one must gain 'intelligence' before seeking prosperity, as implied by the term 'tata' in the Upaniṣadic phrase?",
+      "options": [
+        "Because intelligence is required to pass university entrance exams",
+        "Because the Goddess Lakṣmī only grants wealth to those who are famous",
+        "Because one cannot perform karma yoga without first becoming a scholar",
+        "Because money is dangerous in the hands of an unintelligent person"
+      ],
+      "answer": "Because money is dangerous in the hands of an unintelligent person",
+      "explanation": "The text clarifies that 'tata' refers to gaining intelligence (worldly literacy) before setting out with goals, explicitly stating that money is dangerous in the hands of an unintelligent person and prosperity to an unwise man is a cause of evil (p. 188).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q49",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "One must have knowledge of dharma. The Dharmaśāstra in our tradition clearly tells us what to use money for and what not.",
+      "stem": "Why is knowledge of dharmaśāstra considered a prerequisite to acquiring money?",
+      "options": [
+        "It is the only way to obtain students for sharing knowledge",
+        "It guarantees that one will become famous in society",
+        "It helps in expanding business branches all over the world",
+        "It ensures that one knows how to use money for the right purposes"
+      ],
+      "answer": "It ensures that one knows how to use money for the right purposes",
+      "explanation": "The text asserts that knowledge of dharmaśāstra is essential before acquiring money because it provides the necessary guidance on how to use wealth judiciously (p. 188).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q50",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "So to many, mere success is not sufficient, it has to be the cream of creams. Medals and trophies reinforce the belief that we must thrive for the best.",
+      "stem": "According to the text, what is a negative consequence of the modern 'surge towards excellence'?",
+      "options": [
+        "We lose interest in having a sound body and mind",
+        "We compete rather than collaborate and trample over others",
+        "We become too focused on the preservation of the paramparā",
+        "We spend too much time studying dharmaśāstra"
+      ],
+      "answer": "We compete rather than collaborate and trample over others",
+      "explanation": "The text notes that in our surge towards excellence, we compete instead of collaborating, trample over others, and disregard time-honored values like faith, compassion, and integrity (p. 190).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q51",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "The correct sequence",
+      "book_page": 191,
+      "source_quote": "For the time being, let Mokṣa mean an inner independence, a peace, a happiness within. To be able to relax and enjoy life, take that as mokṣa.",
+      "stem": "How does the author redefine 'Mokṣa' for the purpose of living a balanced life in this chapter?",
+      "options": [
+        "As the successful completion of the Avahanti homam",
+        "As inner independence, peace, and happiness within",
+        "As the accumulation of wealth and fame in society",
+        "As the ultimate state of self-realization after death"
+      ],
+      "answer": "As inner independence, peace, and happiness within",
+      "explanation": "The author explicitly asks the reader to set aside the ultimate state of self-realization and instead define Mokṣa as inner independence, peace, and the ability to relax and enjoy life (p. 191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q52",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "So to many, mere success is not sufficient, it has to be the cream of creams. Medals and trophies reinforce the belief that we must thrive for the best.",
+      "stem": "How does the author characterize the 'yardsticks' of success in modern society?",
+      "options": [
+        "Faith, compassion, and integrity",
+        "Money, material possession, and fame",
+        "The depth of one's knowledge of dharmaśāstra",
+        "The ability to collaborate and advance together"
+      ],
+      "answer": "Money, material possession, and fame",
+      "explanation": "The author laments that in modern society, money, material possessions, and fame are the only yardsticks of success, while values like faith and compassion are disregarded (p. 190).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q53",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "The Upaniṣad says, \"tatomesriyamavaha\". After that, bring Lakṣmī Devī, Goddess of prosperity to me. After what? tata, after that here means after gaining intelligence.",
+      "stem": "In the context of the phrase 'tatomesriyamavaha', why is it emphasized that one must gain 'intelligence' before seeking prosperity?",
+      "options": [
+        "Because prosperity is only granted to those who have mastered the Dharmaśāstras",
+        "Because the Vedas forbid the acquisition of wealth without prior academic degrees",
+        "Because money is dangerous in the hands of an unintelligent person",
+        "Because intelligence is the only way to achieve Mokṣa"
+      ],
+      "answer": "Because money is dangerous in the hands of an unintelligent person",
+      "explanation": "The text clarifies that 'tata' refers to worldly literacy or intelligence, noting that prosperity to an unwise man is a cause of evil (p. 188).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q54",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "So in our surge towards excellence we compete, not collaborate, in advancing our own causes. We trample over others and forsake the spirit of togetherness.",
+      "stem": "What does the author identify as a direct, negative behavioral consequence of the modern 'surge towards excellence'?",
+      "options": [
+        "A decline in the desire for material possessions and fame",
+        "An increase in the number of people pursuing traditional Vedic studies",
+        "A tendency to compete rather than collaborate, trampling over others",
+        "A renewed focus on the preservation of the paramparā"
+      ],
+      "answer": "A tendency to compete rather than collaborate, trampling over others",
+      "explanation": "The text highlights that the modern obsession with success leads individuals to prioritize their own causes over the spirit of togetherness, causing them to trample over others (p. 190).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q55",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Order and purpose",
+      "book_page": 188,
+      "source_quote": "Why do we have children? It is also to preserve the paramparā, right? They are an extension of us, in a sense.",
+      "stem": "According to the text, what is the primary role of children in the context of the 'paramparā'?",
+      "options": [
+        "To preserve the tradition (paramparā) as an extension of the parents",
+        "To compete in the marketplace and gain fame",
+        "To provide financial security for parents in old age",
+        "To fulfill the parents' unachieved worldly desires"
+      ],
+      "answer": "To preserve the tradition (paramparā) as an extension of the parents",
+      "explanation": "The text explains that children are considered an extension of their parents and their existence serves to keep the tradition (paramparā) alive (p. 188).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q56",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "Where society goes wrong",
+      "book_page": 191,
+      "source_quote": "Today, when a student comes out of a university such as IIT, IIM, or one of the reputable universities abroad, the idea he or she gets as the goal of life, is Kāma.",
+      "stem": "What is identified as the misguided 'goal of life' for many university graduates today?",
+      "options": [
+        "Artha",
+        "Kāma",
+        "Dharma",
+        "Mokṣa"
+      ],
+      "answer": "Kāma",
+      "explanation": "The text notes that graduates from prestigious institutions often mistakenly adopt Kāma (desire) as the primary goal of life (p. 191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q57",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "The correct sequence",
+      "book_page": 190,
+      "source_quote": "Our ancient Ṛṣis declared that any human being in this world is expected to achieve four things in life - Dharma, Artha, Kāma and Mokṣa.",
+      "stem": "Which of the following is the correct sequence of life goals as presented by the Ṛṣis in the chapter?",
+      "options": [
+        "Dharma, Artha, Kāma, Mokṣa",
+        "Kāma, Artha, Dharma, Mokṣa",
+        "Artha, Kāma, Dharma, Mokṣa",
+        "Mokṣa, Dharma, Artha, Kāma"
+      ],
+      "answer": "Kāma, Artha, Dharma, Mokṣa",
+      "explanation": "The chapter outlines the sequence for ordinary human beings as starting with healthy Kāma, followed by Artha, then using that wealth for Dharma, and ultimately reaching Mokṣa (p. 190-191).",
+      "verified": true
+    },
+    {
+      "id": "ch15-q58",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 1,
+      "section": "A. Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "Taittirīya Upaniṣad discusses a particular Sādhana known as Avahanti homam. Avahanti homam is actually done for four things",
+      "stem": "According to the Taittirīya Upaniṣad, the Avahanti homam is performed for how many specific objectives?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": "Four",
+      "explanation": "The text states that the Taittirīya Upaniṣad discusses the Avahanti homam which is performed for four things: Dhanaprāpti, Cittaśuddhi, Jñānaprāpti, and Śiṣyaprāpti (p. 187). Therefore, any other number is incorrect.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q59",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 1,
+      "section": "A. Wealth and Sanātana Dharma",
+      "book_page": 187,
+      "source_quote": "1. Dhanaprāpti (Obtaining wealth)\n2. Cittaśuddhi (Obtaining purity of mind, a virtuous mind, Dharmic mind)",
+      "stem": "Which of the following is listed as the second goal of the Avahanti homam in the Taittirīya Upaniṣad?",
+      "options": [
+        "Śiṣyaprāpti",
+        "Cittaśuddhi",
+        "Dhanaprāpti",
+        "Jñānaprāpti"
+      ],
+      "answer": "Cittaśuddhi",
+      "explanation": "The Avahanti homam sequence places Dhanaprāpti first, followed by Cittaśuddhi (obtaining purity of mind), then Jñānaprāpti, and Śiṣyaprāpti (p. 187). Thus, Cittaśuddhi is the correct second item.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q60",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "B. Order and purpose",
+      "book_page": 188,
+      "source_quote": "Then we should teach others to preserve the paramparā. Why do we have children? It is also to preserve the paramparā, right?",
+      "stem": "According to the chapter, what primary role do children share in common with the sharing of attained knowledge?",
+      "options": [
+        "To preserve the paramparā",
+        "To eliminate the need for dharmaśāstra",
+        "To accumulate material wealth for the family",
+        "To compete in the marketplace"
+      ],
+      "answer": "To preserve the paramparā",
+      "explanation": "The text explicitly compares teaching attained knowledge to having children, noting that both serve to preserve the paramparā or tradition (p. 188). Other choices misinterpret the text's familial and educational analogies.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q61",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "B. Order and purpose",
+      "book_page": 188,
+      "source_quote": "This intelligence, is not the Jñānaprāpti we discussed earlier, but rather a worldly literacy that we need before setting out with our goals.",
+      "stem": "In the context of the phrase 'tatomesriyamavaha', how does the author define the specific 'intelligence' required before acquiring wealth?",
+      "options": [
+        "A worldly literacy needed before setting out with goals",
+        "Academic degrees from prestigious universities like Harvard",
+        "Spiritual liberation and self-realization",
+        "Advanced mastery of dharmaśāstra verses"
+      ],
+      "answer": "A worldly literacy needed before setting out with goals",
+      "explanation": "The author clarifies that the intelligence meant in 'tata' (after that) is a 'worldly literacy that we need before setting out with our goals' and distinguishes it from Jñānaprāpti (p. 188). Confusing this with spiritual realization or degrees contradicts the text.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q62",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "B. Order and purpose",
+      "book_page": 189,
+      "source_quote": "However, Sanātana Dharma calls for making and spending money by means of Dharma. A person knowledgeable of dharmaśāstra is immediately educated or made aware of how to use money.",
+      "stem": "How does a person knowledgeable of dharmaśāstra naturally approach the handling and utilization of wealth according to Sanātana Dharma?",
+      "options": [
+        "By considering money as Lakṣmī Devī herself, bringing judiciousness to spending",
+        "By distributing it only to university graduates from prestigious foreign institutions",
+        "By hoarding it exclusively for personal prestige and car emblems",
+        "By avoiding business expansion and international trade branches"
+      ],
+      "answer": "By considering money as Lakṣmī Devī herself, bringing judiciousness to spending",
+      "explanation": "The chapter highlights that considering money as Lakṣmī Devī herself automatically brings judiciousness in how one spends money, backed by knowledge of dharmaśāstra (p. 189). The other options contradict the Vedic view of earning and spending properly.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q63",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "C. Modern ideas of success",
+      "book_page": 189,
+      "source_quote": "A poor man may say, my dream is to have my own tea shop, vegetable shop, fruit stall or pantrolly.",
+      "stem": "Which of the following does the text cite as a modest counter-example to society's grand definitions of success?",
+      "options": [
+        "Securing employment in a large corporate firm",
+        "Graduating from Harvard with multiple medals",
+        "Owning an international corporation with global branches",
+        "Having one's own tea shop, vegetable shop, fruit stall or pantrolly"
+      ],
+      "answer": "Having one's own tea shop, vegetable shop, fruit stall or pantrolly",
+      "explanation": "The text contrasts elite corporate/academic success markers with a poor man's dream of having his own tea shop, vegetable shop, fruit stall, or pantrolly (p. 189–190). The other choices represent the high-end societal metrics.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q64",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "C. Modern ideas of success",
+      "book_page": 190,
+      "source_quote": "So in our surge towards excellence we compete, not collaborate, in advancing our own causes. We trample over others and forsake the spirit of togetherness.",
+      "stem": "What negative behavioral pattern does the modern 'surge towards excellence' foster among individuals, according to the author?",
+      "options": [
+        "Competition rather than collaboration, trampling others and forsaking togetherness",
+        "Rigorous adherence to dharmaśāstra and inner peace",
+        "Excessive charitable donations and preservation of tradition",
+        "Collaborative community building and spiritual inquiry"
+      ],
+      "answer": "Competition rather than collaboration, trampling others and forsaking togetherness",
+      "explanation": "The author notes that in our surge towards excellence, people compete rather than collaborate, trampling over others and forsaking the spirit of togetherness (p. 190). The other options contradict this critique of modern competitiveness.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q65",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "D. The correct sequence",
+      "book_page": 190,
+      "source_quote": "Healthy food, health thoughts, healthy habits etc. When your thoughts are healthy, when your thinking is healthy, when your body is healthy, when your intellect is healthy, it becomes the best instrument to perform action in the world.",
+      "stem": "In the correct sequence of life goals provided by the Ṛṣis, what role do healthy habits and a sound body play?",
+      "options": [
+        "They represent the final spiritual stage of Mokṣa",
+        "They serve as the best instrument to perform action in the world",
+        "They act as a substitute for studying dharmaśāstra",
+        "They guarantee admission into prestigious foreign universities"
+      ],
+      "answer": "They serve as the best instrument to perform action in the world",
+      "explanation": "Healthy thoughts, body, and intellect constitute the 'best instrument to perform action in the world' when managing our desires (Kāma) correctly (p. 190–191). The remaining distractors misplace their function within the puruṣārtha framework.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q66",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "D. The correct sequence",
+      "book_page": 191,
+      "source_quote": "People are always dragging on in their life. Dragging implies that it's a huge burden they are carrying throughout their life, especially in old age. They become totally helpless.",
+      "stem": "What psychological and emotional state characterizes the condition of people who fail to experience provisional 'Mokṣa', instead 'dragging on' in life?",
+      "options": [
+        "Absolute detachment and mastery over dharmaśāstra",
+        "A joyful celebration of past achievements and present moments",
+        "An overburthened state with past memories gushing in, future anxiety, and no present life",
+        "A collaborative community spirit focused on societal well-being"
+      ],
+      "answer": "An overburthened state with past memories gushing in, future anxiety, and no present life",
+      "explanation": "The text explains that people dragging on in life are overburdened with thoughts and emotions where the past gushes in, the future is filled with anxiety, and they have no present (p. 191). The other options describe peace or correct alignment, not dragging.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q67",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 3,
+      "section": "E. Where society goes wrong",
+      "book_page": 191,
+      "source_quote": "Today, when a student comes out of a university such as IIT, IIM, or one of the reputable universities abroad, the idea he or she gets as the goal of life, is Kāma.",
+      "stem": "According to the chapter, what misconception do many graduates from elite institutions like IIT or IIM adopt regarding the goal of life?",
+      "options": [
+        "That Dharma should never be forsaken under any circumstance",
+        "That the goal of life is Kāma, to fulfill all desires without discernment",
+        "That the ultimate goal is Cittaśuddhi and teaching paramparā",
+        "That money must be treated strictly as Lakṣmī Devī"
+      ],
+      "answer": "That the goal of life is Kāma, to fulfill all desires without discernment",
+      "explanation": "Graduates from reputable universities often mistakenly adopt Kāma (fulfilling all desires without discernment) as the primary goal of life (p. 191). The other choices reflect traditional śāstric values rather than this modern university mindset.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q68",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 5,
+      "section": "E. Where society goes wrong",
+      "book_page": 191,
+      "source_quote": "For money, you justify whatever means you follow. You pursue and say that it is all Dharma these days. For example, you take bribes and say that it is Dharma these days as everyone else does it.",
+      "stem": "How do individuals pursuing unguided Kāma and Artha rationalize unethical behaviors such as bribery in modern society?",
+      "options": [
+        "By claiming that dharmaśāstra explicitly permits wealth accumulation",
+        "By dedicating their earnings exclusively to the Avahanti homam",
+        "By arguing that it is Dharma these days because everyone else does it",
+        "By proving that their actions preserve the paramparā"
+      ],
+      "answer": "By arguing that it is Dharma these days because everyone else does it",
+      "explanation": "People justify acquiring money through any means by claiming 'it is all Dharma these days' and taking bribes because everyone else does it (p. 191–192). The distractors invent justifications not found in the text.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q69",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 4,
+      "section": "F. Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 192,
+      "source_quote": "Maharṣi Vyāsa summarizes the essence of this great itihasa in four verses at the end. These verses are known as ‘Bhārata Sāvitrī’.",
+      "stem": "What is the traditional belief or hailed benefit regarding the reading of the four verses known as 'Bhārata Sāvitrī'?",
+      "options": [
+        "It has the same benefit as reading the entire Mahābhārata",
+        "It fulfills all material desires for big cars and houses",
+        "It grants instant worldly literacy before seeking wealth",
+        "It guarantees graduation from an elite foreign university"
+      ],
+      "answer": "It has the same benefit as reading the entire Mahābhārata",
+      "explanation": "The text notes that it is traditionally hailed that reading these four verses has the exact same benefit as reading the entire Mahābhārata (p. 192). The remaining choices incorrectly attribute unrelated textual rewards to the verses.",
+      "verified": true
+    },
+    {
+      "id": "ch15-q70",
+      "chapter": 15,
+      "domain": "Mokṣa & Purpose",
+      "difficulty": 2,
+      "section": "F. Mahābhārata's answer: Bhārata Sāvitrī",
+      "book_page": 193,
+      "source_quote": "Dharma should never be forsaken for pleasure, fear, greed, or even to save one’s life.",
+      "stem": "According to the Bhārata Sāvitrī verses quoted in the text, under what conditions should Dharma be forsaken?",
+      "options": [
+        "When facing extreme poverty or lack of pocket money",
+        "When everyone else in society is taking bribes",
+        "Only when required to secure admission into a prestigious university",
+        "Never—it should not be forsaken for pleasure, fear, greed, or even to save one's life"
+      ],
+      "answer": "Never—it should not be forsaken for pleasure, fear, greed, or even to save one's life",
+      "explanation": "The verse explicitly states 'na jātu kāmānna bhayānna lobhāddharmaṃ tyajejjīvitasyāpi hetoḥ', meaning Dharma should never be forsaken for pleasure, fear, greed, or even to save one's life (p. 193). The other choices propose unacceptable exceptions refuted by the śloka.",
       "verified": true
     }
   ]

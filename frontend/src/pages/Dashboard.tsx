@@ -83,7 +83,7 @@ export default function Dashboard() {
                         </span>
                     </h1>
                     <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-7 max-w-lg">
-                        15 book-verified chapters with deep point-by-point explanations, cited Sanskrit ślokas, {totalQuestions} verified MCQs, {totalFlashcards} flashcards, and a zero-hallucination RAG AI tutor.
+                        15 book-verified chapters with deep point-by-point explanations, cited Sanskrit ślokas, {totalQuestions} verified MCQs, {totalFlashcards} flashcards, and a zero-hallucination RAG AI tutor + live RAG quiz generator.
                     </p>
                     <div className="flex flex-wrap gap-3">
                         <Link
@@ -231,6 +231,11 @@ export default function Dashboard() {
                                                 <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-800 text-slate-300">
                                                     {ch.bookPageRange}
                                                 </span>
+                                                {ch.important && (
+                                                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 uppercase tracking-wider">
+                                                        Core • {ch.questionCount}Q
+                                                    </span>
+                                                )}
                                                 {isDone && (
                                                     <span className="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
                                                         <CheckCircle2 size={10} /> Read

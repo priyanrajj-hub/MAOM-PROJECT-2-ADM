@@ -11,6 +11,7 @@ export interface Question {
     answer: string;
     explanation: string;
     verified?: boolean;
+    generatedByRag?: boolean;
 }
 
 export interface QuizHistoryEntry {

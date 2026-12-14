@@ -2,8 +2,9 @@
   "chapter": 8,
   "theme": "Karṇa: The Maestro Who Went Wide of the Mark",
   "domain": "Leadership & Character",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch08-q01",
@@ -16,8 +17,8 @@
       "stem": "According to the chapter, how is Karṇa primarily regarded in terms of his character discussion?",
       "options": [
         "A minor character with very few mentions in the epic",
-        "One of the most debated characters in Mahābhārata",
         "An undisputed champion of uncompromised dharma",
+        "One of the most debated characters in Mahābhārata",
         "A universally condemned figure with no redeeming qualities"
       ],
       "answer": "One of the most debated characters in Mahābhārata",
@@ -34,9 +35,9 @@
       "source_quote": "There, it was found by Rādhā, a charioteer's wife. She took the baby to her husband, Adhīratā Nandana.",
       "stem": "Who found the floating basket containing the infant Karṇa and raised him as their own?",
       "options": [
-        "Droṇa and Kṛpī",
-        "Paraśurāma and his disciples",
         "Rādhā and Adhīratā Nandana",
+        "Paraśurāma and his disciples",
+        "Droṇa and Kṛpī",
         "King Śūrasena and Pṛta"
       ],
       "answer": "Rādhā and Adhīratā Nandana",
@@ -54,9 +55,9 @@
       "stem": "Who discovered the infant Karṇa floating in the basket and subsequently raised him?",
       "options": [
         "Sūrya Deva",
+        "King Śūrasena",
         "Rādhā and Adhīratā Nandana",
-        "Ṛṣi Durvāsā",
-        "King Śūrasena"
+        "Ṛṣi Durvāsā"
       ],
       "answer": "Rādhā and Adhīratā Nandana",
       "explanation": "The text explicitly states that the basket reached the kingdom of Aṅga where it was found by Rādhā, who took the baby to her husband, Adhīratā Nandana (p. 98). The other options are incorrect as they were either the biological parents or the sage who provided the mantra.",
@@ -72,8 +73,8 @@
       "source_quote": "He sought the help of Paraśurāma - the guru of Droṇācārya - to excel Arjuna in archery.",
       "stem": "Whose help did Karṇa seek to excel over Arjuna in archery?",
       "options": [
-        "Śalya",
         "Bhīṣma",
+        "Śalya",
         "Droṇācārya",
         "Paraśurāma"
       ],
@@ -110,9 +111,9 @@
       "source_quote": "Once, Ṛṣi Durvāsā visited the king for a prolonged stay as a guest. Śūrasena asked Pṛta to ensure that Durvāsā's stay was comfortable.",
       "stem": "Why did Ṛṣi Durvāsā give Pṛta a special mantra?",
       "options": [
+        "He wanted to test the loyalty of King Śūrasena's court",
         "She successfully protected him from a forest fire",
         "He was delighted with her stay and her assiduous services",
-        "He wanted to test the loyalty of King Śūrasena's court",
         "She defeated him in a philosophical debate"
       ],
       "answer": "He was delighted with her stay and her assiduous services",
@@ -129,9 +130,9 @@
       "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
       "stem": "What do the etymological roots of the names Karṇa and Vaikarta signify?",
       "options": [
-        "Charioteer lineage",
         "Supreme archery",
         "Cutting off",
+        "Charioteer lineage",
         "Divine protection"
       ],
       "answer": "Cutting off",
@@ -148,10 +149,10 @@
       "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
       "stem": "What is the etymological meaning of the names 'Karṇa' and 'Vaikarta' as described in the chapter?",
       "options": [
-        "Cutting off",
-        "Sun-born",
         "Charioteer's son",
-        "Invincible warrior"
+        "Invincible warrior",
+        "Cutting off",
+        "Sun-born"
       ],
       "answer": "Cutting off",
       "explanation": "The text clarifies that the names originate from 'Karṇa' and 'kṛtī', which both signify the act of 'cutting off' the armor and earrings from his body (p. 99-100). The other options are misinterpretations of his titles.",
@@ -167,8 +168,8 @@
       "source_quote": "He only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā.",
       "stem": "Why did Droṇācārya refuse to teach Karṇa the Brahmāstra?",
       "options": [
-        "Because Karṇa was a charioteer's son",
         "Because Karṇa lied about his identity",
+        "Because Karṇa was a charioteer's son",
         "Because Karṇa was uninvited to the tournament",
         "Because it was already given to Arjuna and Aśvatthāmā"
       ],
@@ -188,8 +189,8 @@
       "options": [
         "The attack by Gāndharva Citrasenā",
         "The Virāṭa Parva cow theft",
-        "The Game of Dice",
-        "The killing of Abhimanyu"
+        "The killing of Abhimanyu",
+        "The Game of Dice"
       ],
       "answer": "The attack by Gāndharva Citrasenā",
       "explanation": "The text explicitly mentions that Karṇa fled the battlefield during the attack by Gāndharva Citrasenā, leaving Duryodhana alone, which demonstrates his lack of loyalty (p. 102).",
@@ -206,9 +207,9 @@
       "stem": "What was the original name of King Śūrasena's daughter before she came to be known as Kuntī?",
       "options": [
         "Pṛta",
-        "Draupadī",
         "Rādhā",
-        "Bṛhannalā"
+        "Bṛhannalā",
+        "Draupadī"
       ],
       "answer": "Pṛta",
       "explanation": "Page 98 states that King Śūrasena had a daughter named \"Pṛta (later called Kuntī)\", while Rādhā was a charioteer's wife, Draupadī was the Pāṇḍavas' wife, and Bṛhannalā was Arjuna's disguise.",
@@ -224,10 +225,10 @@
       "source_quote": "They named him Vasuṣeṇa and decided to raise him as their own child. Later, he received names like Karṇa, Rādheya and Vaikarta too.",
       "stem": "What was the initial name given to the baby by his adoptive parents Rādhā and Adhīratā Nandana?",
       "options": [
-        "Vasuṣeṇa",
-        "Vaikarta",
         "Karṇa",
-        "Rādheya"
+        "Vaikarta",
+        "Rādheya",
+        "Vasuṣeṇa"
       ],
       "answer": "Vasuṣeṇa",
       "explanation": "Page 98 notes that his adoptive parents \"named him Vasuṣeṇa\" first, and he only later received names like Karṇa, Rādheya, and Vaikarta.",
@@ -243,10 +244,10 @@
       "source_quote": "During the Pāṇḍavas' twelfth year of exile, Lord Indra came to Karṇa (formerly known as Vasuṣeṇa) to ask for his Kavaca-Kuṇḍala",
       "stem": "During which specific period of the Pāṇḍavas' exile did Lord Indra approach Karṇa to ask for his Kavaca-Kuṇḍala?",
       "options": [
-        "First year of exile",
         "Thirteenth year of exile (Ajñātavāsam)",
-        "Twelfth year of exile",
-        "Immediately after the dice game"
+        "Immediately after the dice game",
+        "First year of exile",
+        "Twelfth year of exile"
       ],
       "answer": "Twelfth year of exile",
       "explanation": "Page 99 clearly specifies that \"During the Pāṇḍavas' twelfth year of exile, Lord Indra came to Karṇa... to ask for his Kavaca-Kuṇḍala\".",
@@ -263,9 +264,9 @@
       "stem": "Under what guise did Karṇa approach Paraśurāma, and why was this disguise necessary?",
       "options": [
         "Disguised as a celestial being because Paraśurāma only accepted divine students",
-        "Disguised as a charioteer's son because Paraśurāma only taught low-caste students",
+        "Disguised as a sage because Paraśurāma refused to teach royal princes",
         "Disguised as a Brāhmaṇa because Paraśurāma vowed not to teach Kṣatriyas",
-        "Disguised as a sage because Paraśurāma refused to teach royal princes"
+        "Disguised as a charioteer's son because Paraśurāma only taught low-caste students"
       ],
       "answer": "Disguised as a Brāhmaṇa because Paraśurāma vowed not to teach Kṣatriyas",
       "explanation": "Page 100 states Karṇa \"approached Paraśurāma disguised as a Brāhmaṇa because Paraśurāma had taken a vow not to teach archery to Kṣatriyas\".",
@@ -281,10 +282,10 @@
       "source_quote": "Droṇa held a tournament in Hāstinapura after his students graduated, where his disciples exhibited their dexterity and mastery of various skills.",
       "stem": "Where did Droṇa hold the tournament for his students to exhibit their mastery of skills upon graduation?",
       "options": [
-        "Hāstinapura",
-        "Aṅga",
         "Indraprastha",
-        "Viraṭa"
+        "Viraṭa",
+        "Aṅga",
+        "Hāstinapura"
       ],
       "answer": "Hāstinapura",
       "explanation": "Page 100 states that \"Droṇa held a tournament in Hāstinapura after his students graduated\".",
@@ -300,10 +301,10 @@
       "source_quote": "Just as Arjuna displayed his preeminent archery skills, Karṇa stepped forward and surpassed all of Arjuna’s accomplishments. Being an uninvited participant in the ceremony",
       "stem": "What was notable about Karṇa's participation in Droṇa's graduation tournament at Hāstinapura?",
       "options": [
-        "He arrived as a representative of King Śūrasena to challenge the Kuru princes",
-        "He participated openly as a recognized royal prince of Aṅga",
+        "He was formally invited by Droṇa as the guest of honor to judge the tournament",
         "He was an uninvited participant who stepped forward to surpass Arjuna's accomplishments",
-        "He was formally invited by Droṇa as the guest of honor to judge the tournament"
+        "He arrived as a representative of King Śūrasena to challenge the Kuru princes",
+        "He participated openly as a recognized royal prince of Aṅga"
       ],
       "answer": "He was an uninvited participant who stepped forward to surpass Arjuna's accomplishments",
       "explanation": "Page 100-101 states he was \"an uninvited participant in the ceremony\" whose sole intention was to transcend Arjuna's reputation.",
@@ -319,10 +320,10 @@
       "source_quote": "The story of Droṇa refusing Karṇa as a student is gravely misconstrued. He only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā.",
       "stem": "According to the text, why did Droṇa refuse Karṇa when Karṇa sought instruction from him?",
       "options": [
-        "Droṇa discovered that Karṇa was secretly allied with Duryodhana against the Pāṇḍavas",
-        "Droṇa only refused to give him the Brahmāstra because it was already given to Arjuna and Aśvatthāmā",
         "Droṇa had taken a strict vow never to teach students from the kingdom of Aṅga",
-        "Droṇa completely refused to teach Karṇa any archery skills whatsoever because of his low birth"
+        "Droṇa completely refused to teach Karṇa any archery skills whatsoever because of his low birth",
+        "Droṇa discovered that Karṇa was secretly allied with Duryodhana against the Pāṇḍavas",
+        "Droṇa only refused to give him the Brahmāstra because it was already given to Arjuna and Aśvatthāmā"
       ],
       "answer": "Droṇa only refused to give him the Brahmāstra because it was already given to Arjuna and Aśvatthāmā",
       "explanation": "Page 100 clarifies that Droṇa's refusal is misconstrued; he \"only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā\", not a total refusal of tutelage.",
@@ -338,10 +339,10 @@
       "source_quote": "Paraśurāma eventually found out the truth and he cursed Karṇa, because of which he couldn’t use the knowledge he gained to save himself in war.",
       "stem": "What was the consequence of Paraśurāma discovering Karṇa's true identity?",
       "options": [
-        "Paraśurāma cursed Karṇa so he couldn't use the acquired knowledge to save himself in war",
-        "Paraśurāma stripped Karṇa of all his physical strength and armor permanently",
         "Paraśurāma banished Karṇa from the heavenly abodes forever",
-        "Paraśurāma forced Karṇa to become a humble charioteer for the rest of his life"
+        "Paraśurāma forced Karṇa to become a humble charioteer for the rest of his life",
+        "Paraśurāma cursed Karṇa so he couldn't use the acquired knowledge to save himself in war",
+        "Paraśurāma stripped Karṇa of all his physical strength and armor permanently"
       ],
       "answer": "Paraśurāma cursed Karṇa so he couldn't use the acquired knowledge to save himself in war",
       "explanation": "Page 100 notes that Paraśurāma \"found out the truth and he cursed Karṇa, because of which he couldn't use the knowledge he gained to save himself in war\".",
@@ -358,9 +359,9 @@
       "stem": "How does the author characterize Karṇa's practical loyalty to Duryodhana during critical crises?",
       "options": [
         "He stood by Duryodhana with unwavering ethical commitment and selfless sacrifice",
+        "He betrayed and ditched Duryodhana during several crucial situations, showing a lack of faithfulness",
         "He acted solely under the direct orders of Dhṛtarāṣṭra without personal agency",
-        "He consistently mediated peace treaties behind Duryodhana's back to save him",
-        "He betrayed and ditched Duryodhana during several crucial situations, showing a lack of faithfulness"
+        "He consistently mediated peace treaties behind Duryodhana's back to save him"
       ],
       "answer": "He betrayed and ditched Duryodhana during several crucial situations, showing a lack of faithfulness",
       "explanation": "Page 102 states that \"Karṇa betrayed and ditched Duryodhana during several crucial situations... showing not only his lack of ethical and moral principles... but also his lack of faithfulness in his friendship\".",
@@ -376,10 +377,10 @@
       "source_quote": "Karṇa also participated in many scheming acts against Pāṇḍavas out of his own will. Hence, the friendship between Karṇa and Duryodhana was purely for mutual benefit.",
       "stem": "How does the author characterize the friendship between Karṇa and Duryodhana?",
       "options": [
-        "A sacred bond of brotherhood",
+        "A relationship based on mutual benefit",
         "A friendship based on shared moral values",
-        "A forced alliance by the elders",
-        "A relationship based on mutual benefit"
+        "A sacred bond of brotherhood",
+        "A forced alliance by the elders"
       ],
       "answer": "A relationship based on mutual benefit",
       "explanation": "The author argues that the friendship was not based on commitment but on mutual goals, specifically Karṇa's desire to defeat Arjuna and Duryodhana's need for an archer (p. 101-103).",
@@ -396,9 +397,9 @@
       "stem": "What was the core of the final appeal Kṛṣṇa made to Karṇa before the battle?",
       "options": [
         "To apologize to Draupadī",
-        "To join the side of Dharma",
         "To surrender his weapons",
-        "To leave the battlefield"
+        "To leave the battlefield",
+        "To join the side of Dharma"
       ],
       "answer": "To join the side of Dharma",
       "explanation": "Kṛṣṇa urged Karṇa to abandon his selfish benefits and fight for Dharma, acknowledging his true identity as Kuntī's eldest son (p. 103).",
@@ -414,10 +415,10 @@
       "source_quote": "The same Karṇa who sat high and mighty, much before, denying Dharma to Arjuna's wife Draupadī. The same Karṇa who sat in his chariot denying Dharma to Abhimanyu",
       "stem": "Why did Kṛṣṇa refuse to show remorse when Karṇa asked for time to pull out his chariot wheel?",
       "options": [
-        "Because Arjuna was already winning",
+        "Because Karṇa had denied Dharma to others throughout his life",
         "Because he wanted to kill him quickly",
         "Because the war had already ended",
-        "Because Karṇa had denied Dharma to others throughout his life"
+        "Because Arjuna was already winning"
       ],
       "answer": "Because Karṇa had denied Dharma to others throughout his life",
       "explanation": "Kṛṣṇa reminded Karṇa that he could not seek the protection of Dharma in his final moments because he had consistently violated it, specifically regarding Draupadī and Abhimanyu (p. 104).",
@@ -433,9 +434,9 @@
       "source_quote": "The only person impressed by this was Duryodhana, who subsequently crowned Karṇa as the King of Aṅga, sealing a strong alliance against Pāṇḍavas.",
       "stem": "How did Duryodhana react to Karṇa's uninvited performance at Droṇa's graduation tournament?",
       "options": [
-        "He remained neutral and refused to take sides between Karṇa and Arjuna",
-        "He was the only person impressed and crowned Karṇa as the King of Aṅga",
         "He was deeply offended and ordered Karṇa to be banished from Hāstinapura",
+        "He was the only person impressed and crowned Karṇa as the King of Aṅga",
+        "He remained neutral and refused to take sides between Karṇa and Arjuna",
         "He immediately challenged Karṇa to a duel over protocol violations"
       ],
       "answer": "He was the only person impressed and crowned Karṇa as the King of Aṅga",
@@ -452,10 +453,10 @@
       "source_quote": "In a conversation with Śrī Kṛṣṇa, Karṇa reveals that it is not his moral obligation to Duryodhana but rather his own will to destroy Arjuna and maintain his power, that made him stay with the Kauravas.",
       "stem": "In his conversation with Śrī Kṛṣṇa quoted in the text, what does Karṇa reveal as the true reason for staying with the Kauravas?",
       "options": [
+        "His own will to destroy Arjuna and maintain his power, rather than moral obligation",
         "A strict lifelong oath of absolute fealty sworn to King Dhṛtarāṣṭra",
-        "His profound gratitude for the kingdom of Aṅga as a sacred moral duty",
         "Fear of divine retribution if he ever abandoned Duryodhana's side",
-        "His own will to destroy Arjuna and maintain his power, rather than moral obligation"
+        "His profound gratitude for the kingdom of Aṅga as a sacred moral duty"
       ],
       "answer": "His own will to destroy Arjuna and maintain his power, rather than moral obligation",
       "explanation": "Page 101 explicitly quotes Karṇa revealing to Kṛṣṇa that it is \"not his moral obligation to Duryodhana but rather his own will to destroy Arjuna and maintain his power, that made him stay with the Kauravas\".",
@@ -471,8 +472,8 @@
       "source_quote": "Amma says, 'Dharma is the root principle of Life. Our conscience should always be like a well-balanced needle on the measuring scale'.",
       "stem": "According to the quote by Amma in the chapter, what is the essential quality of a person's conscience?",
       "options": [
-        "It should be like a well-balanced needle on a scale",
         "It should be firm and unyielding",
+        "It should be like a well-balanced needle on a scale",
         "It should follow the path of the majority",
         "It should prioritize personal success"
       ],
@@ -491,9 +492,9 @@
       "stem": "What does the author identify as the primary reason for Karṇa's failure despite his great effort and skill?",
       "options": [
         "Lack of divine weapons",
+        "Lack of physical strength",
         "Betrayal by his teachers",
-        "Inability to control envy and hatred",
-        "Lack of physical strength"
+        "Inability to control envy and hatred"
       ],
       "answer": "Inability to control envy and hatred",
       "explanation": "The author concludes that Karṇa's downfall was internal; he was consumed by envy and hatred, which prevented him from using his skills effectively or finding happiness (p. 105).",
@@ -510,9 +511,9 @@
       "stem": "According to Hiltebeitel, why does Karṇa remain an appealing character despite his flaws?",
       "options": [
         "Because he defeated Arjuna",
-        "Because he was a victim of society",
+        "Because he was the strongest warrior",
         "Because of his inherent goodness",
-        "Because he was the strongest warrior"
+        "Because he was a victim of society"
       ],
       "answer": "Because of his inherent goodness",
       "explanation": "The text notes that despite his adharmic actions, Karṇa's inherent goodness makes him a character who inspires affection and a desire for a different outcome (p. 105).",
@@ -530,8 +531,8 @@
       "options": [
         "He refused to give charity",
         "He killed a Brahmin's calf",
-        "He lied to his teacher",
-        "He insulted a sage"
+        "He insulted a sage",
+        "He lied to his teacher"
       ],
       "answer": "He killed a Brahmin's calf",
       "explanation": "The text links the mechanical failure of his chariot during the war to the curse placed upon him by a Brahmin whose calf he had killed (p. 103-104).",
@@ -547,10 +548,10 @@
       "source_quote": "Karṇa's friendship with Duryodhana is a much-discussed alliance in Mahābhārata. Karṇa was indebted to Duryodhana for elevating him from a charioteer's son to the King of Aṅga.",
       "stem": "Why did Karṇa feel initially indebted to Duryodhana according to the text?",
       "options": [
-        "For arranging his marriage to a noble princess of Hāstinapura",
-        "For saving his life during the war against Paraśurāma",
         "For helping him recover his stolen Kavaca-Kuṇḍala from Indra",
-        "For elevating him from a charioteer's son to the King of Aṅga"
+        "For elevating him from a charioteer's son to the King of Aṅga",
+        "For arranging his marriage to a noble princess of Hāstinapura",
+        "For saving his life during the war against Paraśurāma"
       ],
       "answer": "For elevating him from a charioteer's son to the King of Aṅga",
       "explanation": "Page 101 states that \"Karṇa was indebted to Duryodhana for elevating him from a charioteer's son to the King of Aṅga\".",
@@ -566,13 +567,773 @@
       "source_quote": "Karṇa associated with Duryodhana's evil schemes against Pāṇḍavas not out of compulsion but out of his resentment towards Arjuna.",
       "stem": "According to the text, what was the primary motivation for Karṇa's alliance with Duryodhana?",
       "options": [
-        "Fear of the Pāṇḍavas",
         "Resentment towards Arjuna and desire for power",
-        "A vow taken to his parents",
-        "Moral obligation to the King of Aṅga"
+        "Moral obligation to the King of Aṅga",
+        "Fear of the Pāṇḍavas",
+        "A vow taken to his parents"
       ],
       "answer": "Resentment towards Arjuna and desire for power",
       "explanation": "The text clarifies that Karṇa's association was not out of compulsion or moral duty, but his own will to destroy Arjuna and maintain his sovereignty (p. 101).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q31",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 1,
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "The basket reached the river Carmaṇvatī, and subsequently the Ganges River and finally reached the kingdom of Aṅga",
+      "stem": "Following the river route described in the text, which river did the basket reach immediately after the Aśvanadī?",
+      "options": [
+        "The Carmaṇvatī",
+        "The Yamunā",
+        "The Narmadā",
+        "The Sarasvatī"
+      ],
+      "answer": "The Carmaṇvatī",
+      "explanation": "The text explicitly traces the path of the basket as starting in the Aśvanadī, then reaching the Carmaṇvatī, followed by the Ganges, and finally Aṅga (p. 98).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q32",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "They named him Vasuṣeṇa and decided to raise him as their own child. Later, he received names like Karṇa, Rādheya and Vaikarta too.",
+      "stem": "Which of the following names was given to the infant by his adoptive parents?",
+      "options": [
+        "Karṇa",
+        "Vasuṣeṇa",
+        "Rādheya",
+        "Vaikarta"
+      ],
+      "answer": "Vasuṣeṇa",
+      "explanation": "The text clarifies that upon finding the baby, the couple Rādhā and Adhīratā Nandana named him Vasuṣeṇa, while the other names were acquired later in his life (p. 98).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q33",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "The story of Droṇa refusing Karṇa as a student is gravely misconstrued. He only refused to give Karṇa the Brahmāstra",
+      "stem": "According to the chapter, why did Droṇācārya specifically decline to grant Karṇa the Brahmāstra?",
+      "options": [
+        "Because the weapon had already been granted to Arjuna and Aśvatthāmā",
+        "Because the weapon was reserved for the Pāṇḍavas only",
+        "Because Karṇa was not a Kṣatriya",
+        "Because Karṇa had deceived Paraśurāma"
+      ],
+      "answer": "Because the weapon had already been granted to Arjuna and Aśvatthāmā",
+      "explanation": "The text clarifies that the common belief regarding Droṇa's refusal is misconstrued; his denial was limited to the Brahmāstra because it had already been bestowed upon Arjuna and Aśvatthāmā (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q34",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 99,
+      "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
+      "stem": "What is the etymological connection between the names 'Karṇa' and 'Vaikarta' as explained in the text?",
+      "options": [
+        "Both are derived from the Sanskrit word for 'charioteer'",
+        "Both refer to the divine origin of his armor",
+        "Both are titles bestowed by Duryodhana",
+        "Both originate from terms meaning 'cutting off'"
+      ],
+      "answer": "Both originate from terms meaning 'cutting off'",
+      "explanation": "The text states that the origin of both names is derived from the Sanskrit words 'Karṇa' (करण) and 'kṛtī' (कृती), both of which signify the act of cutting off (p. 99-100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q35",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 103,
+      "source_quote": "Unable to tolerate the humiliation, Duryodhana decided to end his life by sitting over a spread of dārbha grass while Karṇa deserted the battle, again.",
+      "stem": "What was the immediate reaction of Duryodhana after being defeated by Arjuna (in the guise of Bṛhannalā) during the Virāṭa Parva?",
+      "options": [
+        "He challenged the Pāṇḍavas to a second game of dice",
+        "He sought to exile Karṇa for his failure",
+        "He decided to end his life by sitting on dārbha grass",
+        "He begged the Pāṇḍavas for forgiveness"
+      ],
+      "answer": "He decided to end his life by sitting on dārbha grass",
+      "explanation": "The text notes that after the humiliation of defeat in the Virāṭa Parva, Duryodhana planned to end his life on dārbha grass while Karṇa deserted the battlefield (p. 103).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q36",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He approached Paraśurāma disguised as a Brāhmaṇa because Paraśurāma had taken a vow not to teach archery to Kṣatriyas.",
+      "stem": "Why did Karṇa find it necessary to disguise himself as a Brāhmaṇa when approaching Paraśurāma?",
+      "options": [
+        "To hide his true identity from the Pāṇḍavas",
+        "To avoid being recognized by the King of Aṅga",
+        "Because Paraśurāma had vowed not to teach Kṣatriyas",
+        "Because he wanted to be accepted as a student of Droṇa"
+      ],
+      "answer": "Because Paraśurāma had vowed not to teach Kṣatriyas",
+      "explanation": "The text explains that the disguise was a strategic deception because Paraśurāma had taken a vow against teaching archery to members of the Kṣatriya caste (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q37",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa: Death: Dharma or Adharma?",
+      "book_page": 103,
+      "source_quote": "Once, he killed a Brahmin's calf for eating up flowers from his garden. The brahmin cursed him",
+      "stem": "What specific act led to the curse that eventually caused Karṇa's chariot wheel to sink during the Kurukṣetra war?",
+      "options": [
+        "He lied to his teacher Paraśurāma",
+        "He killed a Brahmin's calf for eating flowers",
+        "He insulted a sage during a sacrifice",
+        "He abandoned his duties as a king"
+      ],
+      "answer": "He killed a Brahmin's calf for eating flowers",
+      "explanation": "The text states that the curse regarding the chariot wheel sinking into the soil was a direct consequence of Karṇa killing a Brahmin's calf that had eaten flowers from his garden (p. 103).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q38",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 101,
+      "source_quote": "Karṇa associated with Duryodhana's evil schemes against Pāṇḍavas not out of compulsion but out of his resentment towards Arjuna.",
+      "stem": "According to the text, what was the primary motivation for Karṇa's continued association with Duryodhana's schemes?",
+      "options": [
+        "His resentment towards Arjuna and his desire to maintain power",
+        "A desire to protect the kingdom of Aṅga",
+        "A deep sense of moral obligation to his friend",
+        "A fear of being killed by the Kauravas"
+      ],
+      "answer": "His resentment towards Arjuna and his desire to maintain power",
+      "explanation": "The text explicitly states that Karṇa's alliance was not due to compulsion or moral obligation, but rather his own will to destroy Arjuna and sustain his own power (p. 101).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q39",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: Death: Dharma or Adharma?",
+      "book_page": 104,
+      "source_quote": "The same Karṇa who sat high and mighty, much before, denying Dharma to Arjuna's wife Draupadī. The same Karṇa who sat in his chariot denying Dharma to Abhimanyu",
+      "stem": "When Karṇa appealed to Arjuna for time to pull his chariot wheel out of the mud, why did Kṛṣṇa refuse to show him mercy?",
+      "options": [
+        "Because Kṛṣṇa wanted to test Arjuna's archery skills",
+        "Because Karṇa had previously denied Dharma to Draupadī and Abhimanyu",
+        "Because Karṇa had not yet fulfilled his vow to kill Arjuna",
+        "Because the war had already officially ended"
+      ],
+      "answer": "Because Karṇa had previously denied Dharma to Draupadī and Abhimanyu",
+      "explanation": "Kṛṣṇa's refusal was based on the fact that Karṇa had consistently violated and denied Dharma throughout his life, specifically citing the incidents involving Draupadī and Abhimanyu (p. 104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q40",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "Droṇa held a tournament in Hāstinapura after his students graduated, where his disciples exhibited their dexterity and mastery of various skills.",
+      "stem": "What was the primary purpose of the tournament held by Droṇa in Hāstinapura?",
+      "options": [
+        "To select a husband for Draupadī",
+        "To allow his students to exhibit their mastery of skills upon graduation",
+        "To test the loyalty of the Pāṇḍavas",
+        "To crown a new king for the Aṅga kingdom"
+      ],
+      "answer": "To allow his students to exhibit their mastery of skills upon graduation",
+      "explanation": "The text states that the tournament was held for Droṇa's disciples to demonstrate their dexterity and mastery of skills following their graduation (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q41",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "Being an uninvited participant in the ceremony, it is evident that his sole intention was to transcend Arjuna’s reputation.",
+      "stem": "How does the author characterize Karṇa's participation in the graduation tournament at Hāstinapura?",
+      "options": [
+        "As a formal request to be recognized as a student of Droṇa",
+        "As a humble attempt to show his skills",
+        "As an uninvited act intended to transcend Arjuna's reputation",
+        "As a planned performance to entertain the king"
+      ],
+      "answer": "As an uninvited act intended to transcend Arjuna's reputation",
+      "explanation": "The text notes that Karṇa was an uninvited participant whose sole intention was to surpass Arjuna's accomplishments and provoke a battle (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q42",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 101,
+      "source_quote": "In a conversation with Śrī Kṛṣṇa, Karṇa reveals that it is not his moral obligation to Duryodhana but rather his own will to destroy Arjuna",
+      "stem": "In his conversation with Śrī Kṛṣṇa, what did Karṇa identify as the reason for his continued alliance with the Kauravas?",
+      "options": [
+        "His fear of Duryodhana's wrath",
+        "His desire to destroy Arjuna and maintain his power",
+        "His debt to the kingdom of Aṅga",
+        "His promise to his mother Kuntī"
+      ],
+      "answer": "His desire to destroy Arjuna and maintain his power",
+      "explanation": "The text quotes Karṇa explaining to Kṛṣṇa that his alliance was a matter of personal will to destroy Arjuna and maintain his sovereignty, rather than a moral obligation to Duryodhana (p. 101).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q43",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā.",
+      "stem": "Why does the chapter argue that the common story of Droṇācārya refusing to teach Karṇa is misconstrued?",
+      "options": [
+        "Droṇa was forced by the King to accept him as a student.",
+        "Droṇa only denied him the Brahmāstra, not all archery instruction.",
+        "Droṇa actually taught him secretly at night.",
+        "Droṇa had already accepted him as a student in a previous life."
+      ],
+      "answer": "Droṇa only denied him the Brahmāstra, not all archery instruction.",
+      "explanation": "The chapter clarifies that the narrative of Droṇa completely rejecting Karṇa is inaccurate, as the refusal was specific to the Brahmāstra, which had already been granted to Arjuna and Aśvatthāmā (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q44",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "Even though they joined hands to oppose the Pāṇḍavas, Karṇa betrayed and ditched Duryodhana during several crucial situations.",
+      "stem": "Which specific incident is cited as evidence of Karṇa's lack of faithfulness in his friendship with Duryodhana, where he fled the battlefield?",
+      "options": [
+        "The battle against the Gāndharva Citrasenā",
+        "The battle at the gates of Vāraṇāvata",
+        "The initial skirmish at the archery tournament",
+        "The final duel on the eighteenth day of Kurukṣetra"
+      ],
+      "answer": "The battle against the Gāndharva Citrasenā",
+      "explanation": "The text highlights that Karṇa fled the battlefield when the Kauravas were attacked by the Gāndharva Citrasenā, leaving Duryodhana behind, which demonstrated a lack of moral principles and faithfulness (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q45",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 99,
+      "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
+      "stem": "Based on the etymological explanation provided, what is the specific meaning of the Sanskrit root 'kṛtī' (कृती) in the context of Karṇa's names?",
+      "options": [
+        "To serve",
+        "To protect",
+        "To shine",
+        "Cutting off"
+      ],
+      "answer": "Cutting off",
+      "explanation": "The text explicitly states that the origin of the name Vaikarta comes from 'kṛtī' (कृती), which signifies the act of cutting off, specifically referring to the removal of his Kavaca (p. 99-100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q46",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 101,
+      "source_quote": "Karṇa reveals that it is not his moral obligation to Duryodhana but rather his own will to destroy Arjuna",
+      "stem": "In his conversation with Śrī Kṛṣṇa, what does Karṇa identify as the primary motivation for his continued alliance with the Kauravas?",
+      "options": [
+        "A deep-seated sense of gratitude toward Dhṛtarāṣṭra",
+        "His desire to maintain his sovereignty and destroy Arjuna",
+        "A divine command received from Sūrya Deva",
+        "The fear of being exiled if he left Duryodhana"
+      ],
+      "answer": "His desire to maintain his sovereignty and destroy Arjuna",
+      "explanation": "Karṇa explicitly tells Kṛṣṇa that his loyalty is not based on moral obligation but on his own will to enjoy sovereignty and his personal desire to destroy Arjuna (p. 101).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q47",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "Karṇa vowed to Duryodhana over his sword that he would kill Arjuna in the war.",
+      "stem": "What happened to Duryodhana after he and Karṇa were defeated by Arjuna (in the guise of Bṛhannalā) during the Virāṭa Parva?",
+      "options": [
+        "He immediately sought peace with the Pāṇḍavas",
+        "He begged Karṇa to teach him archery",
+        "He decided to end his life by sitting over a spread of dārbha grass",
+        "He blamed his soldiers and executed his commander"
+      ],
+      "answer": "He decided to end his life by sitting over a spread of dārbha grass",
+      "explanation": "The text states that after being defeated by Arjuna (as Bṛhannalā), Duryodhana was unable to tolerate the humiliation and decided to end his life by sitting on dārbha grass (p. 102-103).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q48",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "It was Karṇa who instructed Duḥśāsan to disrobe Draupadī.",
+      "stem": "Which of the following acts is specifically attributed to Karṇa's influence and instruction in the text?",
+      "options": [
+        "Instructing Duḥśāsan to disrobe Draupadī",
+        "The destruction of the Khandava forest",
+        "The burning of the Pāṇḍavas' palace",
+        "The kidnapping of Subhadrā"
+      ],
+      "answer": "Instructing Duḥśāsan to disrobe Draupadī",
+      "explanation": "The text explicitly identifies Karṇa as the person who instructed Duḥśāsan to disrobe Draupadī during the unfortunate course of events in the Game of Dice (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q49",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "The basket reached the river Carmaṇvatī, and subsequently the Ganges River and finally reached the kingdom of Aṅga",
+      "stem": "Which river did the basket containing the infant Karṇa reach immediately after the Aśvanadī?",
+      "options": [
+        "The Carmaṇvatī",
+        "The Yamunā",
+        "The Sarasvatī",
+        "The Narmadā"
+      ],
+      "answer": "The Carmaṇvatī",
+      "explanation": "The text explicitly traces the path of the basket from the Aśvanadī to the Carmaṇvatī, then to the Ganges, and finally to Aṅga (p. 98).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q50",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He only refused to give Karṇa the Brahmāstra since it was already given to Arjuna and Aśvatthāmā.",
+      "stem": "According to the chapter, why is the common narrative regarding Droṇācārya's refusal to teach Karṇa considered misconstrued?",
+      "options": [
+        "Droṇa never met Karṇa before the tournament",
+        "Droṇa actually taught him secretly at night",
+        "Droṇa was forced by Duryodhana to accept him",
+        "Droṇa only denied him the Brahmāstra, not all instruction"
+      ],
+      "answer": "Droṇa only denied him the Brahmāstra, not all instruction",
+      "explanation": "The text clarifies that the refusal was specific to the Brahmāstra because it had already been granted to Arjuna and Aśvatthāmā, contradicting the idea of a total refusal (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q51",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 104,
+      "source_quote": "The same Karṇa who sat high and mighty, much before, denying Dharma to Arjuna's wife Draupadī.",
+      "stem": "When Karṇa requested time from Arjuna to pull his chariot wheel from the mud, how did Kṛṣṇa justify his refusal to allow this act of 'Dharma'?",
+      "options": [
+        "He stated that the chariot was already destroyed by the curse",
+        "He argued that the war must end before sunset",
+        "He claimed that Arjuna was too tired to wait",
+        "He reminded Karṇa that he had violated and denied Dharma throughout his life"
+      ],
+      "answer": "He reminded Karṇa that he had violated and denied Dharma throughout his life",
+      "explanation": "Kṛṣṇa pointed out that Karṇa could not seek the protection of Dharma in his final moments because he had consistently denied it to others, such as Draupadī and Abhimanyu (p. 104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q52",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "when Karṇa and Kauravas were attacked by Gāndharva Citrasenā, Karṇa fled from the battlefield leaving Duryodhana high and dry.",
+      "stem": "Which specific incident is cited as evidence that Karṇa lacked faithfulness in his friendship with Duryodhana?",
+      "options": [
+        "His failure to protect the kingdom during the Game of Dice",
+        "His secret negotiations with Kṛṣṇa before the war",
+        "His refusal to fight Bhīma in the tournament",
+        "His fleeing the battlefield when attacked by the Gāndharva Citrasenā"
+      ],
+      "answer": "His fleeing the battlefield when attacked by the Gāndharva Citrasenā",
+      "explanation": "The text explicitly mentions that Karṇa deserted Duryodhana during the attack by Citrasenā, requiring Yudhiṣṭhira to intervene (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q53",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "He approached Paraśurāma disguised as a Brāhmaṇa because Paraśurāma had taken a vow not to teach archery to Kṣatriyas.",
+      "stem": "Why did Karṇa find it necessary to deceive Paraśurāma regarding his identity?",
+      "options": [
+        "Paraśurāma had vowed never to teach archery to Kṣatriyas",
+        "Paraśurāma was a sworn enemy of the Sūrya dynasty",
+        "Paraśurāma required a high tuition fee that only Brāhmaṇas could pay",
+        "Paraśurāma only accepted students from the royal lineage"
+      ],
+      "answer": "Paraśurāma had vowed never to teach archery to Kṣatriyas",
+      "explanation": "The text explains that Paraśurāma had a vow against teaching archery to Kṣatriyas, forcing Karṇa to adopt a disguise to gain access to his teachings (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q54",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 103,
+      "source_quote": "Once, he killed a Brahmin's calf for eating up flowers from his garden. The brahmin cursed him",
+      "stem": "What was the specific cause of the curse that eventually led to Karṇa's chariot wheel sinking into the soil?",
+      "options": [
+        "He broke his vow to protect the innocent",
+        "He insulted a sage during a sacrifice",
+        "He refused to give alms to a beggar",
+        "He killed a Brahmin's calf for eating flowers in his garden"
+      ],
+      "answer": "He killed a Brahmin's calf for eating flowers in his garden",
+      "explanation": "The text states that Karṇa killed a Brahmin's calf, leading the Brahmin to curse him that his chariot wheels would be dragged in the soil during the war (p. 103).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q55",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 1,
+      "section": "The Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "There, it was found by Rādhā, a charioteer's wife. She took the baby to her husband, Adhīratā Nandana.",
+      "stem": "Who were the adoptive parents that found and raised the infant Karṇa?",
+      "options": [
+        "King Śūrasena and his queen",
+        "A local Brāhmaṇa and his wife",
+        "Rādhā and Adhīratā Nandana",
+        "Paraśurāma and his disciple"
+      ],
+      "answer": "Rādhā and Adhīratā Nandana",
+      "explanation": "The text identifies Rādhā, a charioteer's wife, and her husband Adhīratā Nandana as the couple who found the basket and raised the child (p. 98).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q56",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "Just as Arjuna displayed his preeminent archery skills, Karṇa stepped forward and surpassed all of Arjuna’s accomplishments.",
+      "stem": "What was the primary intention behind Karṇa's uninvited participation in Droṇa's graduation tournament?",
+      "options": [
+        "To demonstrate his loyalty to the Kauravas",
+        "To impress the king of Aṅga",
+        "To transcend Arjuna's reputation and provoke a battle",
+        "To seek an apprenticeship with Droṇācārya"
+      ],
+      "answer": "To transcend Arjuna's reputation and provoke a battle",
+      "explanation": "The text notes that Karṇa's sole intention was to transcend Arjuna's reputation and stir a battle, which was inappropriate for the occasion (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q57",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "Arjuna who was in the guise of the transgender Bṛhannala, squarely defeated Karṇa and Duryodhana.",
+      "stem": "In the Virāṭa Parva, what was the outcome of the battle between Karṇa and Arjuna, who was disguised as Bṛhannalā?",
+      "options": [
+        "Arjuna squarely defeated Karṇa and Duryodhana",
+        "The battle ended in a draw",
+        "Duryodhana intervened and saved Karṇa",
+        "Karṇa defeated Arjuna easily"
+      ],
+      "answer": "Arjuna squarely defeated Karṇa and Duryodhana",
+      "explanation": "The text states that despite Karṇa's vow to kill Arjuna, Arjuna (as Bṛhannalā) defeated both Karṇa and Duryodhana (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q58",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "it was Karṇa’s idea to attack and kill Abhimanyu together inside the Cakravyūha.",
+      "stem": "What role did Karṇa play in the death of Abhimanyu?",
+      "options": [
+        "He fought him in a fair one-on-one duel",
+        "He refused to participate in the attack",
+        "He tried to save him from the other warriors",
+        "He suggested attacking and killing him together inside the Cakravyūha"
+      ],
+      "answer": "He suggested attacking and killing him together inside the Cakravyūha",
+      "explanation": "The text notes that when Karṇa realized he could not defeat Abhimanyu one-on-one, he proposed the idea of attacking him collectively inside the Cakravyūha (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q59",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 105,
+      "source_quote": "Karṇa's attitude towards elders, including profound teachers like Droṇa, Bhīṣma and Śalya, shows that despite one's might, all endeavours become fruitful only with the blessings of our elders",
+      "stem": "According to the chapter, why is Karṇa's attitude towards elders like Droṇa, Bhīṣma, and Śalya considered a failure in his leadership and character?",
+      "options": [
+        "He thought they were too old to provide guidance",
+        "He refused to acknowledge their superior archery skills",
+        "He believed he was more powerful than them",
+        "He failed to realize that endeavors become fruitful only with their blessings"
+      ],
+      "answer": "He failed to realize that endeavors become fruitful only with their blessings",
+      "explanation": "The text emphasizes that Karṇa's failure to respect elders prevented him from receiving the blessings necessary for his endeavors to be fruitful (p. 105).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q60",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 102,
+      "source_quote": "It was Karṇa who instructed Duḥśāsan to disrobe Draupadī.",
+      "stem": "Which specific incident is cited as evidence of Karṇa's active role in the criminal acts against the Pāṇḍavas?",
+      "options": [
+        "The theft of King Viraṭa's cows",
+        "The burning of the wax palace",
+        "The disrobing of Draupadī",
+        "The killing of the Brahmin's calf"
+      ],
+      "answer": "The disrobing of Draupadī",
+      "explanation": "The text explicitly attributes the instruction given to Duḥśāsan to disrobe Draupadī to Karṇa, highlighting his direct involvement in the humiliation of the Pāṇḍavas (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q61",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 4,
+      "section": "Karṇa and Duryodhana: A bond that unleashed viciousness in each other",
+      "book_page": 103,
+      "source_quote": "While Duryodhana was confident that he could defeat Bhīma himself, he needed a good archer to counter Arjuna.",
+      "stem": "According to the text, what was the primary strategic reason Duryodhana maintained his alliance with Karṇa?",
+      "options": [
+        "He wanted to protect Karṇa from the Pāṇḍavas.",
+        "He admired Karṇa's moral character.",
+        "He needed a skilled archer specifically to counter Arjuna.",
+        "He was afraid of Karṇa's divine weapons."
+      ],
+      "answer": "He needed a skilled archer specifically to counter Arjuna.",
+      "explanation": "The text explains that while Duryodhana felt capable of handling Bhīma, he relied on Karṇa primarily as a tactical necessity to counter Arjuna's archery skills (p. 103).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q62",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 104,
+      "source_quote": "His response was a reminder to Karṇa that he cannot seek the protection of Dharma as Karṇa had violated and denied dharma throughout his life.",
+      "stem": "When Karṇa appealed to Arjuna for time to pull his chariot wheel from the mud, how did Kṛṣṇa justify the refusal to grant this request?",
+      "options": [
+        "He argued that Karṇa had no right to appeal to Dharma after violating it throughout his life.",
+        "He stated that the war rules prohibited stopping for chariot repairs.",
+        "He argued that the Brahmin's curse was absolute and could not be delayed.",
+        "He claimed that Arjuna was too tired to wait."
+      ],
+      "answer": "He argued that Karṇa had no right to appeal to Dharma after violating it throughout his life.",
+      "explanation": "The text explains that Kṛṣṇa reminded Karṇa that his previous denials of Dharma to Draupadī and Abhimanyu disqualified him from seeking its protection in his final moments (p. 104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q63",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 5,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 104,
+      "source_quote": "The same Karṇa who sat high and mighty, much before, denying Dharma to Arjuna's wife Draupadī.",
+      "stem": "When Karṇa appealed to Arjuna for time to pull his chariot wheel from the mud, how did Kṛṣṇa justify the rejection of this appeal?",
+      "options": [
+        "By arguing that Karṇa had already forfeited his right to a fair fight.",
+        "By reminding Karṇa that he had previously violated Dharma against others.",
+        "By stating that the battle must end before sunset.",
+        "By declaring that Arjuna was already destined to win the war."
+      ],
+      "answer": "By reminding Karṇa that he had previously violated Dharma against others.",
+      "explanation": "Kṛṣṇa rejected Karṇa's plea by pointing out that Karṇa himself had denied Dharma to Draupadī and Abhimanyu, and therefore could not seek its protection when he faced his own crisis (p. 104).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q64",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 2,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 99,
+      "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
+      "stem": "Based on the etymological explanation provided, what is the specific meaning of the Sanskrit roots for the names 'Karṇa' and 'Vaikarta'?",
+      "options": [
+        "Giving away",
+        "Eternal warrior",
+        "Golden glow",
+        "Cutting off"
+      ],
+      "answer": "Cutting off",
+      "explanation": "The text states that the names Karṇa and Vaikarta originate from 'Karṇa' and 'kṛtī', which both signify the act of cutting off, specifically referring to the removal of his armor and earrings (p. 99-100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q65",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Birth of Karṇa",
+      "book_page": 98,
+      "source_quote": "The basket reached the river Carmaṇvatī, and subsequently the Ganges River and finally reached the kingdom of Aṅga",
+      "stem": "According to the text, which river did the basket containing infant Karṇa reach immediately before arriving at the kingdom of Aṅga?",
+      "options": [
+        "Aśvanadī",
+        "Yamunā",
+        "Ganges",
+        "Carmaṇvatī"
+      ],
+      "answer": "Ganges",
+      "explanation": "The text traces the basket's route from the Aśvanadī to the Carmaṇvatī, then to the Ganges, and finally to the kingdom of Aṅga (p. 98). The Ganges is the final river mentioned before the basket reaches the kingdom.",
+      "verified": true
+    },
+    {
+      "id": "ch08-q66",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa: A Life Invested in Vexation",
+      "book_page": 100,
+      "source_quote": "The origin of the words Karṇa and Vaikarta comes from Karṇa (करण) and kṛtī (कृती) respectively, which means cutting off.",
+      "stem": "In the etymological explanation provided in the text, what does the Sanskrit word 'kṛtī' (कृती) signify in relation to the name Vaikarta?",
+      "options": [
+        "Cutting off",
+        "Armour",
+        "Earring",
+        "Sun-born"
+      ],
+      "answer": "Cutting off",
+      "explanation": "The text explicitly states that the origin of the words Karṇa and Vaikarta comes from 'Karṇa' (करण) and 'kṛtī' (कृती) respectively, both of which mean 'cutting off' (p. 100).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q67",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana",
+      "book_page": 102,
+      "source_quote": "Even though they joined hands to oppose the Pāṇḍavas, Karṇa betrayed and ditched Duryodhana during several crucial situations.",
+      "stem": "Which specific event is cited as an instance where Karṇa fled the battlefield, leaving Duryodhana 'high and dry'?",
+      "options": [
+        "The Kurukṣetra war on the seventeenth day",
+        "The attack by the Gāndharva Citrasenā",
+        "The attempt to murder the Pāṇḍavas in Vana Parva",
+        "The battle against King Viraṭa"
+      ],
+      "answer": "The attack by the Gāndharva Citrasenā",
+      "explanation": "The chapter notes that when Karṇa and the Kauravas were attacked by the Gāndharva Citrasenā, Karṇa fled, leaving Duryodhana to be rescued by Yudhiṣṭhira (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q68",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana",
+      "book_page": 102,
+      "source_quote": "Unable to tolerate the humiliation, Duryodhana decided to end his life by sitting over a spread of dārbha grass",
+      "stem": "After being defeated by Arjuna (disguised as Bṛhannalā) in the Virāṭa Parva, how did Duryodhana react?",
+      "options": [
+        "He blamed Karṇa for the defeat",
+        "He decided to end his life by sitting over a spread of dārbha grass",
+        "He challenged Arjuna to a rematch",
+        "He retreated to the kingdom of Aṅga"
+      ],
+      "answer": "He decided to end his life by sitting over a spread of dārbha grass",
+      "explanation": "Unable to tolerate the humiliation of the defeat in the Virāṭa Parva, Duryodhana planned to end his life on a spread of dārbha grass (p. 102).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q69",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa's Death: Dharma or Adharma?",
+      "book_page": 103,
+      "source_quote": "Once, he killed a Brahmin's calf for eating up flowers from his garden.",
+      "stem": "What specific act led to the curse that eventually caused Karṇa's chariot wheel to get stuck in the soil?",
+      "options": [
+        "Attacking Abhimanyu in the Cakravyūha",
+        "Insulting a sage during his exile",
+        "Killing a Brahmin's calf",
+        "Disrobing Draupadī"
+      ],
+      "answer": "Killing a Brahmin's calf",
+      "explanation": "The text mentions that Karṇa killed a Brahmin's calf for eating flowers, which led the Brahmin to curse that his chariot wheels would sink in the soil during a crucial battle (p. 103).",
+      "verified": true
+    },
+    {
+      "id": "ch08-q70",
+      "chapter": 8,
+      "domain": "Leadership & Character",
+      "difficulty": 3,
+      "section": "Karṇa and Duryodhana",
+      "book_page": 101,
+      "source_quote": "He prepared the roadmap for every criminal act done against the Pāṇḍavas including their attempt to murder them in Vana Parva.",
+      "stem": "Which of the following acts is specifically attributed to Karṇa's influence and planning against the Pāṇḍavas?",
+      "options": [
+        "The exile of the Pāṇḍavas to the forest",
+        "The instruction to Duḥśāsana to disrobe Draupadī",
+        "The kidnapping of King Viraṭa",
+        "The creation of the Gāndharva army"
+      ],
+      "answer": "The instruction to Duḥśāsana to disrobe Draupadī",
+      "explanation": "The text lists Karṇa's criminal acts, specifically noting that he instructed Duḥśāsana to disrobe Draupadī (p. 102).",
       "verified": true
     }
   ]

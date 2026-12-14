@@ -2,8 +2,9 @@
   "chapter": 12,
   "theme": "Strategical Silhouette of an Extraordinary Peace Mission",
   "domain": "Strategy & Diplomacy",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch12-q01",
@@ -15,10 +16,10 @@
       "source_quote": "In Saṃskṛtam, Udyoga means effort or active preparation. Here we could see a very strenuous effort towards ‘peace’ as well as preparations for ‘war’",
       "stem": "What is the literal meaning of the term 'Udyoga' as used in the context of the Udyoga Parva?",
       "options": [
-        "Peace and meditation",
         "Victory and glory",
-        "Effort or active preparation",
-        "War and destruction"
+        "War and destruction",
+        "Peace and meditation",
+        "Effort or active preparation"
       ],
       "answer": "Effort or active preparation",
       "explanation": "The text explicitly defines 'Udyoga' as effort or active preparation (p. 152). The other options are incorrect interpretations of the term within the context of the Parva's dual focus on peace and war.",
@@ -34,10 +35,10 @@
       "source_quote": "The Pāṇḍavas raised an army of seven Akṣauhiṇī. An Akṣauhiṇī is a unit of battle formation consisting of a huge number of chariots",
       "stem": "How many Akṣauhiṇīs did the Pāṇḍavas raise in preparation for the potential conflict?",
       "options": [
+        "Eighteen",
         "Seven",
-        "Five",
         "Eleven",
-        "Eighteen"
+        "Five"
       ],
       "answer": "Seven",
       "explanation": "The text states the Pāṇḍavas raised seven Akṣauhiṇīs, while Duryodhana raised eleven (p. 152). The total number of eighteen is the sum of both sides, not the Pāṇḍavas' individual count.",
@@ -53,10 +54,10 @@
       "source_quote": "Losing the bet to the deceitful games of Śakuni, the five Pāṇḍavas and their wife Draupadī lived in the forest for twelve years",
       "stem": "How many years did the Pāṇḍavas spend in the forest following the deceitful game of dice?",
       "options": [
-        "Five",
         "Thirteen",
         "Twelve",
-        "Ten"
+        "Ten",
+        "Five"
       ],
       "answer": "Twelve",
       "explanation": "The text states they lived in the forest for twelve years, followed by one year incognito, totaling thirteen years (p. 151). The question asks specifically for the forest duration.",
@@ -72,10 +73,10 @@
       "source_quote": "The first and foremost thing to appreciate is the ‘spare no effort’ attempt of Śrī Kṛṣṇa to establish peace amongst the cousin brothers.",
       "stem": "What is the primary objective of Śrī Kṛṣṇa's peace mission as described in the chapter?",
       "options": [
-        "To establish peace amongst the cousin brothers",
         "To secure the kingdom of Indraprastha through military force",
-        "To test the loyalty of the Kaurava army generals",
-        "To humiliate Duryodhana in front of the royal court"
+        "To establish peace amongst the cousin brothers",
+        "To humiliate Duryodhana in front of the royal court",
+        "To test the loyalty of the Kaurava army generals"
       ],
       "answer": "To establish peace amongst the cousin brothers",
       "explanation": "The text explicitly states that the primary effort of the mission was to establish peace between the cousins (p. 158). The other options are incorrect because Kṛṣṇa sought to avoid war, not initiate it, and his goal was reconciliation rather than humiliation or military conquest.",
@@ -91,10 +92,10 @@
       "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
       "stem": "According to the text, what is the definition of a 'Mahārathī'?",
       "options": [
-        "A warrior who can fight over seven lakh warriors simultaneously",
-        "A king who rules over seven lakh subjects",
         "A soldier who commands seven lakh infantry units",
-        "A diplomat who is skilled in seven languages"
+        "A king who rules over seven lakh subjects",
+        "A diplomat who is skilled in seven languages",
+        "A warrior who can fight over seven lakh warriors simultaneously"
       ],
       "answer": "A warrior who can fight over seven lakh warriors simultaneously",
       "explanation": "The text defines a Mahārathī as a warrior capable of fighting over seven lakh warriors simultaneously (p. 160). The other options misinterpret the definition provided in the source.",
@@ -111,9 +112,9 @@
       "stem": "Who was the first delegate sent to Hastināpura to negotiate peace on behalf of the Pāṇḍavas?",
       "options": [
         "Vidura",
-        "A well-learned house priest of the Pañcāla king Drupada",
         "Bhagavān Kṛṣṇa",
-        "Sañjaya"
+        "Sañjaya",
+        "A well-learned house priest of the Pañcāla king Drupada"
       ],
       "answer": "A well-learned house priest of the Pañcāla king Drupada",
       "explanation": "The text identifies the first delegate as the house priest of King Drupada (p. 152). Sañjaya was sent by Dhṛtarāṣṭra, and Kṛṣṇa went later.",
@@ -129,10 +130,10 @@
       "source_quote": "Bhīṣma supports him but Karṇa ridicules stating that not even one-fourth of the kingdom will be given back, leave alone half.",
       "stem": "Which character ridiculed the peace proposal by stating that not even one-fourth of the kingdom would be returned?",
       "options": [
-        "Duḥśāsana",
+        "Dhṛtarāṣṭra",
         "Duryodhana",
-        "Karṇa",
-        "Dhṛtarāṣṭra"
+        "Duḥśāsana",
+        "Karṇa"
       ],
       "answer": "Karṇa",
       "explanation": "The text explicitly attributes the ridicule regarding the one-fourth share to Karṇa (p. 152). Duryodhana is the king who refuses, but the specific quote about the one-fourth is attributed to Karṇa.",
@@ -148,10 +149,10 @@
       "source_quote": "Dharmaputra Yudhiṣṭhira echoes back that they, too, consider peace superior, and if their kingdom at Indraprastha could be returned, they are willing to pardon",
       "stem": "What specific condition did Yudhiṣṭhira set for pardoning the past misdoings of the Kauravas?",
       "options": [
-        "A public apology from Dhṛtarāṣṭra",
-        "The return of their kingdom at Indraprastha",
+        "The return of the entire kingdom",
         "The exile of Duryodhana",
-        "The return of the entire kingdom"
+        "The return of their kingdom at Indraprastha",
+        "A public apology from Dhṛtarāṣṭra"
       ],
       "answer": "The return of their kingdom at Indraprastha",
       "explanation": "Yudhiṣṭhira specifically mentions the return of Indraprastha as the condition for pardoning the Kauravas (p. 153). The other options are not the specific terms mentioned in his response to Sañjaya.",
@@ -168,9 +169,9 @@
       "stem": "How did Duryodhana learn about the Pāṇḍavas' military preparations?",
       "options": [
         "Through his spies",
-        "Through Kṛṣṇa",
+        "Through a messenger",
         "Through Bhīṣma",
-        "Through a messenger"
+        "Through Kṛṣṇa"
       ],
       "answer": "Through his spies",
       "explanation": "The text states that Duryodhana learned of the Pāṇḍavas' seven Akṣauhiṇīs through his spies (p. 152). This led him to raise his own army of eleven.",
@@ -186,10 +187,10 @@
       "source_quote": "Sātyaki is present there with Kṛṣṇa throughout the peace talks. He is always alert and prepares his army outside when he senses Duryodhana might try to capture Kṛṣṇa.",
       "stem": "Who accompanied Śrī Kṛṣṇa during the peace mission and alerted the soldiers when he sensed a plot to capture Kṛṣṇa?",
       "options": [
-        "Arjuna",
-        "Vidura",
         "Drupada",
-        "Sātyaki"
+        "Arjuna",
+        "Sātyaki",
+        "Vidura"
       ],
       "answer": "Sātyaki",
       "explanation": "The text identifies Sātyaki as the chief army general who accompanied Kṛṣṇa and remained alert, sensing the plot to capture him (p. 160). Vidura was a host, not the escort, and Arjuna was not part of this specific mission.",
@@ -205,9 +206,9 @@
       "source_quote": "tyajetkulārthe puruṣaṃ grāmasyārthe kulaṃ tyajet grāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet",
       "stem": "In the hierarchy of sacrifice mentioned by Kṛṣṇa, what is the final entity to be forsaken for the sake of one's soul?",
       "options": [
-        "The family",
-        "The entire world",
         "The nation",
+        "The entire world",
+        "The family",
         "The village"
       ],
       "answer": "The entire world",
@@ -226,8 +227,8 @@
       "options": [
         "Duryodhana's arrangements were insufficient",
         "Vidura's house was closer to the court",
-        "He wanted to avoid Duryodhana's pretense and hospitality",
-        "Vidura was his relative"
+        "Vidura was his relative",
+        "He wanted to avoid Duryodhana's pretense and hospitality"
       ],
       "answer": "He wanted to avoid Duryodhana's pretense and hospitality",
       "explanation": "The text notes that Kṛṣṇa brushed aside the lavish arrangements as a pretense and chose Vidura's house (p. 154). It was a rejection of Duryodhana's insincere hospitality.",
@@ -243,10 +244,10 @@
       "source_quote": "I shall win eternal fame if I can save them through my efforts. Even if I am not unsuccessful, I shall have the consolation that I have done my best efforts.",
       "stem": "According to Kṛṣṇa, what was his primary motivation for attempting the peace mission despite knowing it would likely fail?",
       "options": [
-        "To prove his superiority",
-        "To gain the support of the Ṛṣis",
+        "To force Duryodhana into a public debate",
         "To avoid the destruction of the Kauravas and do his best",
-        "To force Duryodhana into a public debate"
+        "To prove his superiority",
+        "To gain the support of the Ṛṣis"
       ],
       "answer": "To avoid the destruction of the Kauravas and do his best",
       "explanation": "Kṛṣṇa states he wants to save them from imminent death and will have the consolation of having done his best (p. 154). He is not seeking to prove superiority or force a debate.",
@@ -262,10 +263,10 @@
       "source_quote": "He proudly boasts that he is ready to face the war and will not give them half the kingdom or five villages or even that much land that the point of a sharp needle can hold.",
       "stem": "What was the minimum amount of land Duryodhana claimed he would give to the Pāṇḍavas?",
       "options": [
+        "Five villages",
         "Half the kingdom",
-        "One-fourth of the kingdom",
         "Not even the land a needle point can hold",
-        "Five villages"
+        "One-fourth of the kingdom"
       ],
       "answer": "Not even the land a needle point can hold",
       "explanation": "Duryodhana explicitly refuses to give even the amount of land that the point of a sharp needle can hold (p. 156). This highlights his absolute refusal to compromise.",
@@ -281,10 +282,10 @@
       "source_quote": "Duryodhana walks out of the assembly hall full of rage along with his brother Duḥśāsana.",
       "stem": "Who accompanied Duryodhana when he walked out of the assembly hall in a rage?",
       "options": [
+        "Dhṛtarāṣṭra",
         "Duḥśāsana",
-        "Karṇa",
         "Śakuni",
-        "Dhṛtarāṣṭra"
+        "Karṇa"
       ],
       "answer": "Duḥśāsana",
       "explanation": "The text notes that Duryodhana left the assembly hall with his brother Duḥśāsana (p. 157). While Karṇa and Śakuni were involved in the plot, they are not mentioned as leaving with him at that specific moment.",
@@ -300,9 +301,9 @@
       "source_quote": "This audacious step taken by Bhagavān Śrī Kṛṣṇa is very firm evidence against the misrepresentation of him as one who sought war and instigated Arjuna towards it.",
       "stem": "How does the author characterize the common misrepresentation of Śrī Kṛṣṇa regarding the war?",
       "options": [
+        "That he was a passive observer of the conflict",
         "That he was solely responsible for the death of the Kauravas",
         "That he favored the Kauravas over the Pāṇḍavas",
-        "That he was a passive observer of the conflict",
         "That he sought war and instigated Arjuna towards it"
       ],
       "answer": "That he sought war and instigated Arjuna towards it",
@@ -319,10 +320,10 @@
       "source_quote": "You will be surprised to learn that, of the ten Mahārathīs who accompany Śrī Kṛṣṇa, one is the chief army general Sātyaki who defeats even Karṇa in the Kurukṣetra war.",
       "stem": "Which warrior accompanying Śrī Kṛṣṇa is noted for defeating Karṇa in the Kurukṣetra war?",
       "options": [
-        "Dhṛtarāṣṭra",
-        "Drupada",
+        "Sātyaki",
         "Vidura",
-        "Sātyaki"
+        "Drupada",
+        "Dhṛtarāṣṭra"
       ],
       "answer": "Sātyaki",
       "explanation": "The text explicitly identifies Sātyaki as the Mahārathī who defeats Karṇa in the Kurukṣetra war (p. 160). The other individuals listed were not part of the escort or did not defeat Karṇa in that manner.",
@@ -338,10 +339,10 @@
       "source_quote": "A person may be abandoned for the sake of a family, a family may be sacrificed for the sake of a village, the village may be sacrificed for the sake of a Nation.",
       "stem": "What is the hierarchical order of sacrifice mentioned by Kṛṣṇa to justify the potential removal of Duryodhana?",
       "options": [
-        "Village, Nation, Individual, Family",
-        "Nation, Village, Family, Individual",
         "Family, Individual, Nation, Village",
-        "Individual, Family, Village, Nation"
+        "Village, Nation, Individual, Family",
+        "Individual, Family, Village, Nation",
+        "Nation, Village, Family, Individual"
       ],
       "answer": "Individual, Family, Village, Nation",
       "explanation": "The quote establishes that the individual is sacrificed for the family, the family for the village, and the village for the nation (p. 157). This logic is used to argue that Duryodhana must be sacrificed to save the race.",
@@ -357,10 +358,10 @@
       "source_quote": "This audacious step taken by Bhagavān Śrī Kṛṣṇa is very firm evidence against the misrepresentation of him as one who sought war and instigated Arjuna towards it.",
       "stem": "How does the author use Kṛṣṇa's peace mission to counter common misrepresentations of his character?",
       "options": [
-        "By showing he made every effort to avoid war",
-        "By proving he was a pacifist",
         "By showing he was forced by the Pāṇḍavas",
-        "By showing he was afraid of the Kauravas"
+        "By showing he was afraid of the Kauravas",
+        "By proving he was a pacifist",
+        "By showing he made every effort to avoid war"
       ],
       "answer": "By showing he made every effort to avoid war",
       "explanation": "The author argues that Kṛṣṇa's 'spare no effort' approach proves he did not seek war, contrary to those who claim he instigated it (p. 159). It emphasizes his dedication to peace despite the odds.",
@@ -377,8 +378,8 @@
       "stem": "What is the definition of a 'Mahārathī' as provided in the text?",
       "options": [
         "A messenger who can travel across the universe",
-        "A warrior who can fight over seven lakh warriors simultaneously",
         "A commander of eleven Akṣauhiṇīs",
+        "A warrior who can fight over seven lakh warriors simultaneously",
         "A king who rules seven nations"
       ],
       "answer": "A warrior who can fight over seven lakh warriors simultaneously",
@@ -395,10 +396,10 @@
       "source_quote": "Sātyaki is present there with Kṛṣṇa throughout the peace talks. He is always alert and prepares his army outside when he senses Duryodhana might try to capture Kṛṣṇa.",
       "stem": "Which companion of Kṛṣṇa was responsible for alerting the soldiers when he sensed a plot to capture Kṛṣṇa?",
       "options": [
-        "Arjuna",
-        "Sātyaki",
         "Sañjaya",
-        "Vidura"
+        "Arjuna",
+        "Vidura",
+        "Sātyaki"
       ],
       "answer": "Sātyaki",
       "explanation": "The text identifies Sātyaki as the alert companion who prepared the army and warned Kṛṣṇa of the capture plot (p. 160). Vidura was informed, but Sātyaki was the one who sensed the danger.",
@@ -414,9 +415,9 @@
       "source_quote": "Bhagavān replies to both of them that he too knows the certainty that Duryodhana won't lend an ear to his peace talk nor would he give back the kingdom share; nevertheless, before proceeding to a war",
       "stem": "Why did Kṛṣṇa proceed with the peace mission despite knowing it would likely fail?",
       "options": [
-        "To prove his superiority to the Kauravas",
         "To force Dhṛtarāṣṭra to abdicate the throne",
         "To attempt peace before destruction and leave a message for future generations",
+        "To prove his superiority to the Kauravas",
         "To fulfill a promise made to Gāndhārī"
       ],
       "answer": "To attempt peace before destruction and leave a message for future generations",
@@ -434,9 +435,9 @@
       "stem": "What modern strategic parallel does the author draw regarding Kṛṣṇa's escort of ten Mahārathīs?",
       "options": [
         "The use of diplomatic immunity for envoys",
-        "The use of secret service agents for protection",
+        "The docking of Indian Naval Ships during high-level diplomatic talks",
         "The reliance on international treaties for security",
-        "The docking of Indian Naval Ships during high-level diplomatic talks"
+        "The use of secret service agents for protection"
       ],
       "answer": "The docking of Indian Naval Ships during high-level diplomatic talks",
       "explanation": "The author compares Kṛṣṇa's armed escort to the modern practice of docking Indian Naval Ships at strategic locations during diplomatic conversations (p. 160). The other options are not mentioned in the text.",
@@ -452,10 +453,10 @@
       "source_quote": "Except for Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis, everybody got frightened at this terrible form and closed their eyes.",
       "stem": "Who were the individuals that remained unafraid and kept their eyes open when Kṛṣṇa revealed his Viśvarūpa?",
       "options": [
-        "Dhṛtarāṣṭra, Gāndhārī, and the Pāṇḍavas",
+        "Droṇa, Bhīṣma, Vidura, Sañjaya, and Ṛṣis",
         "Duryodhana, Duḥśāsana, Karṇa, and Śakuni",
-        "All the kings in the assembly",
-        "Droṇa, Bhīṣma, Vidura, Sañjaya, and Ṛṣis"
+        "Dhṛtarāṣṭra, Gāndhārī, and the Pāṇḍavas",
+        "All the kings in the assembly"
       ],
       "answer": "Droṇa, Bhīṣma, Vidura, Sañjaya, and Ṛṣis",
       "explanation": "The text explicitly lists these specific figures as the ones who were not frightened by the Viśvarūpa (p. 158). The others were overwhelmed by the radiant form.",
@@ -471,10 +472,10 @@
       "source_quote": "For the sake of one’s soul, the entire world may be forsaken.",
       "stem": "According to the śloka cited in the chapter, what is the final, ultimate sacrifice one might make for the sake of the soul?",
       "options": [
-        "The entire world",
+        "The nation",
         "The village",
-        "The family",
-        "The nation"
+        "The entire world",
+        "The family"
       ],
       "answer": "The entire world",
       "explanation": "The verse concludes that for the sake of the soul, the entire world may be forsaken (p. 161). This represents the spiritual view of renunciation mentioned in the text.",
@@ -491,9 +492,9 @@
       "stem": "What modern-day parallel does the author draw regarding Kṛṣṇa's peace mission and strategic precautions?",
       "options": [
         "The use of social media for diplomacy",
-        "The signing of peace treaties",
+        "The docking of Indian Naval Ships during diplomatic talks",
         "The use of international mediators",
-        "The docking of Indian Naval Ships during diplomatic talks"
+        "The signing of peace treaties"
       ],
       "answer": "The docking of Indian Naval Ships during diplomatic talks",
       "explanation": "The author compares Kṛṣṇa's escort of Mahārathīs to the modern practice of docking Naval Ships during high-stakes diplomatic conversations (p. 160). This illustrates the continuity of strategic caution.",
@@ -509,10 +510,10 @@
       "source_quote": "The Dharmic view of a greater good allows one to denounce relatively minor things and the spiritual view of complete renunciation leads one to Divinity.",
       "stem": "According to the analysis of the śloka (MB 5.126.48), what does the 'spiritual view' lead to?",
       "options": [
-        "Divinity",
         "The preservation of the nation",
-        "The accumulation of wealth",
-        "The destruction of the enemy"
+        "The destruction of the enemy",
+        "Divinity",
+        "The accumulation of wealth"
       ],
       "answer": "Divinity",
       "explanation": "The text states that the spiritual view of complete renunciation leads one to Divinity (p. 161). The other options are not the focus of the spiritual view described.",
@@ -528,10 +529,10 @@
       "source_quote": "Bhagavān Kṛṣṇa agrees that he too understands that this journey to establish peace shall mostly be fruitless, but still, an effort has to be made in all ways to attempt peace before massive destruction happens.",
       "stem": "How does Kṛṣṇa's perspective on the mission's success compare to Yudhiṣṭhira's?",
       "options": [
-        "Yudhiṣṭhira wants to go, but Kṛṣṇa refuses to participate",
         "They both acknowledge the mission will likely be fruitless, yet Kṛṣṇa insists on the necessity of the effort",
-        "Kṛṣṇa is optimistic while Yudhiṣṭhira is pessimistic",
-        "They both believe the mission will be a complete success"
+        "They both believe the mission will be a complete success",
+        "Yudhiṣṭhira wants to go, but Kṛṣṇa refuses to participate",
+        "Kṛṣṇa is optimistic while Yudhiṣṭhira is pessimistic"
       ],
       "answer": "They both acknowledge the mission will likely be fruitless, yet Kṛṣṇa insists on the necessity of the effort",
       "explanation": "Both Yudhiṣṭhira and Kṛṣṇa agree that the mission is likely to fail, but Kṛṣṇa emphasizes the moral necessity of making the effort regardless of the outcome (p. 153). The other options misrepresent their shared understanding.",
@@ -547,8 +548,8 @@
       "source_quote": "Śrī Kṛṣṇa scoffs at Duryodhana for his ignorance in trying to seize him saying that Duryodhana out of his folly considers Kṛṣṇa as a single person, while he is everything in the universe.",
       "stem": "What does Kṛṣṇa's Viśvarūpa reveal about his nature in the context of Duryodhana's attempt to capture him?",
       "options": [
-        "That he is a deity who favors the Kauravas",
         "That he is everything in the universe, not just a single person",
+        "That he is a deity who favors the Kauravas",
         "That he is a single person who can be captured",
         "That he is a powerful warrior with many weapons"
       ],
@@ -568,11 +569,771 @@
       "options": [
         "A camp outside the city walls",
         "The house of Vidura",
-        "The guest quarters of Duryodhana",
-        "The royal palace of Dhṛtarāṣṭra"
+        "The royal palace of Dhṛtarāṣṭra",
+        "The guest quarters of Duryodhana"
       ],
       "answer": "The house of Vidura",
       "explanation": "The text states that Kṛṣṇa rejected Duryodhana's hospitality and chose to stay at the house of Vidura (p. 154). The other options are incorrect as they represent places he explicitly avoided.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q31",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 1,
+      "section": "Background",
+      "book_page": 151,
+      "source_quote": "Losing the bet to the deceitful games of Śakuni, the five Pāṇḍavas and their wife",
+      "stem": "Following the deceitful game of dice, how many years did the Pāṇḍavas and Draupadī spend living in the forest facing severe hardships before their year incognito?",
+      "options": [
+        "Thirteen years",
+        "Ten years",
+        "Twelve years",
+        "Fourteen years"
+      ],
+      "answer": "Twelve years",
+      "explanation": "According to the background narrative on book page 151, the Pāṇḍavas and Draupadī spent twelve years in the forest followed by the thirteenth year incognito at the kingdom of Virāṭa.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q32",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 1,
+      "section": "Armies",
+      "book_page": 152,
+      "source_quote": "Learning about this proactive measure through his spies, Duryodhana also starts gathering his side",
+      "stem": "How many Akṣauhiṇīs of army did Duryodhana gather after learning about the Pāṇḍavas' military preparations through his spies?",
+      "options": [
+        "Eleven Akṣauhiṇī",
+        "Ten Akṣauhiṇī",
+        "Seven Akṣauhiṇī",
+        "Eighteen Akṣauhiṇī"
+      ],
+      "answer": "Eleven Akṣauhiṇī",
+      "explanation": "Book page 152 states that anticipating refusal, the Pāṇḍavas raised seven Akṣauhiṇīs, upon which Duryodhana gathered eleven Akṣauhiṇīs of army.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q33",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "In Saṃskṛtam, Udyoga means effort or active preparation.",
+      "stem": "What is the precise literal meaning of the term 'Udyoga' as explained in the context of the Udyoga Parva?",
+      "options": [
+        "Inevitable destruction and war",
+        "Peaceful negotiation and dialogue",
+        "Exile and wandering in forests",
+        "Effort or active preparation"
+      ],
+      "answer": "Effort or active preparation",
+      "explanation": "Book page 152 defines 'Udyoga' in Saṃskṛtam as effort or active preparation, perfectly reflecting the simultaneous peace efforts and war preparations.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q34",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "A well-learned house priest of the Pañcāla king Drupada is sent as the first delegate",
+      "stem": "Who was dispatched as the very first delegate to Hastināpura to negotiate peace on behalf of the Pāṇḍavas?",
+      "options": [
+        "Bhagavān Śrī Kṛṣṇa",
+        "Sañjaya, the charioteer of Dhṛtarāṣṭra",
+        "Vidura, the wise statesman",
+        "A well-learned house priest of King Drupada"
+      ],
+      "answer": "A well-learned house priest of King Drupada",
+      "explanation": "Book page 152 notes that a well-learned house priest of the Pañcāla king Drupada served as the first delegate sent to Hastināpura to talk peace.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q35",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Before and on the journey",
+      "book_page": 154,
+      "source_quote": "Duryodhana had made splendid arrangements for Kṛṣṇa's stay but Kṛṣṇa did not accept his hospitality",
+      "stem": "Whose house did Śrī Kṛṣṇa choose to stay at upon arriving in Hastināpura, rejecting Duryodhana's splendid hospitality?",
+      "options": [
+        "King Dhṛtarāṣṭra's palace",
+        "Bhīṣma's quarters",
+        "Vidura's house",
+        "Droṇa's residence"
+      ],
+      "answer": "Vidura's house",
+      "explanation": "Book page 154 details that Kṛṣṇa refused Duryodhana's grand arrangements and went directly to the house of Vidura, who was overwhelmed by the singular honor.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q36",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Before and on the journey",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
+      "stem": "According to the textual analysis, what defines the military capacity of a 'Mahārathī'?",
+      "options": [
+        "A soldier capable of single-handedly defeating a fully armed chariot unit",
+        "A warrior who can fight over seven lakh warriors simultaneously",
+        "A general who remains completely invincible against divine weapons",
+        "A commander of exactly eleven Akṣauhiṇī divisions"
+      ],
+      "answer": "A warrior who can fight over seven lakh warriors simultaneously",
+      "explanation": "Book page 160 explicitly defines a Mahārathī as a warrior capable of fighting over seven lakh warriors simultaneously, listing figures like Karṇa and Bhīṣma.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q37",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Plot and Viśvarūpa",
+      "book_page": 157,
+      "source_quote": "Sātyaki, who accompanied Mādhava, was very alert. He understood the evil plan of the wicked four",
+      "stem": "Which companion accompanying Śrī Kṛṣṇa detected the secret conspiracy to capture him and immediately alerted the soldiers?",
+      "options": [
+        "Yudhiṣṭhira",
+        "Sātyaki",
+        "Vidura",
+        "Sañjaya"
+      ],
+      "answer": "Sātyaki",
+      "explanation": "Book page 157 explains that Sātyaki, who accompanied Mādhava, detected the plot by the wicked four and alerted the soldiers at the main gate.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q38",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Plot and Viśvarūpa",
+      "book_page": 158,
+      "source_quote": "Except for Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis, everybody got frightened at this terrible form",
+      "stem": "When Śrī Kṛṣṇa revealed his terrifying Viśvarūpa in the court, which specific group of individuals remained unafraid and kept their eyes open?",
+      "options": [
+        "Dhṛtarāṣṭra and Gāndhārī along with their ministers",
+        "Duryodhana, Duḥśāsana, Karṇa, and Śakuni",
+        "Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis",
+        "All the assembled kings and military generals"
+      ],
+      "answer": "Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis",
+      "explanation": "Book page 158 states that except for Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis who were unafraid, everyone else got frightened and closed their eyes.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q39",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Before and on the journey",
+      "book_page": 154,
+      "source_quote": "I shall win eternal fame if I can save them through my efforts. Even if I am not unsuccessful",
+      "stem": "What complex psychological and strategic motivations did Kṛṣṇa express to Vidura regarding why he insisted on proceeding with the doomed peace mission?",
+      "options": [
+        "To inspect the secret fortifications of Hastināpura and assess the troop morale of the eleven Akṣauhiṇī Kaurava army",
+        "To trick Duryodhana into attacking first so that the Pāṇḍavas would gain moral and legal justification for a total massacre",
+        "To secure a formal written treaty dividing the empire equally before the gods intervened to stop the bloodshed",
+        "To save them from imminent death, gain eternal fame if successful, have the consolation of doing his best, and establish who is responsible for the war"
+      ],
+      "answer": "To save them from imminent death, gain eternal fame if successful, have the consolation of doing his best, and establish who is responsible for the war",
+      "explanation": "Book pages 154-155 quote Kṛṣṇa stating his desire to save them from death, earn eternal fame, retain the consolation of doing his best, and ensure everyone knows who is responsible.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q40",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis",
+      "book_page": 160,
+      "source_quote": "even today, Indian Naval Ships are docked at strategic locations whenever some chief personnel of our Nation is engaged in a diplomatic conversation",
+      "stem": "What modern strategic parallel does the author draw in connection with Śrī Kṛṣṇa being escorted by ten Mahārathīs and an armed chariot?",
+      "options": [
+        "Indian Naval Ships docking at strategic locations during high-level diplomatic talks with unfriendly countries",
+        "Stationing air force fighter jets along national borders during diplomatic treaties",
+        "Placing nuclear deterrent submarines on high alert during border negotiations",
+        "Deploying heavily armed presidential bodyguards during international peace summits"
+      ],
+      "answer": "Indian Naval Ships docking at strategic locations during high-level diplomatic talks with unfriendly countries",
+      "explanation": "Book page 160 draws a direct modern parallel between Kṛṣṇa's armed escort and Indian Naval Ships docked at tactically important locations during national diplomatic conversations.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q41",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "In the court",
+      "book_page": 156,
+      "source_quote": "he would not give them half the kingdom or five villages or even that much land that the point of a sharp needle can hold.",
+      "stem": "How did Duryodhana adamantly express his refusal to yield any territory to the Pāṇḍavas during the court assembly?",
+      "options": [
+        "Stating he would not give half the kingdom, five villages, or even land held by the point of a sharp needle",
+        "Declaring that the Pāṇḍavas must first surrender their weapons and live as servants in Hastināpura",
+        "Insisting that the entire kingdom belonged solely to his descendants through divine right",
+        "Vowing to banish them to a second forest exile for another twelve years if they ever returned"
+      ],
+      "answer": "Stating he would not give half the kingdom, five villages, or even land held by the point of a sharp needle",
+      "explanation": "Book page 156 records Duryodhana's proud boast that he would not grant half the kingdom, five villages, or even the tiny land holding of a sharp needle's point.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q42",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights and Analysis",
+      "book_page": 161,
+      "source_quote": "The Dharmic view of a greater good allows one to denounce relatively minor things and the spiritual view of complete renunciation leads one to Divinity.",
+      "stem": "According to the philosophical analysis of the śloka (MB 5.126.48), what distinct outcomes are produced by the Dharmic view versus the spiritual view?",
+      "options": [
+        "The Dharmic view allows denouncing minor things for a greater good, while the spiritual view of complete renunciation leads to Divinity",
+        "The Dharmic view prioritizes individual survival, while the spiritual view demands the destruction of all earthly kingdoms",
+        "The Dharmic view serves political expediency, while the spiritual view rejects all forms of social responsibility",
+        "The Dharmic view focuses strictly on material victory, while the spiritual view advocates absolute pacifism in all circumstances"
+      ],
+      "answer": "The Dharmic view allows denouncing minor things for a greater good, while the spiritual view of complete renunciation leads to Divinity",
+      "explanation": "Book page 161 explains that the Dharmic view lets one sacrifice minor things for a greater good, whereas the spiritual view of complete renunciation leads directly to Divinity.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q43",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "In the court",
+      "book_page": 161,
+      "source_quote": "tyajetkulārthe puruṣaṃ grāmasyārthe kulaṃ tyajet grāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet",
+      "stem": "According to the hierarchical philosophy outlined in Mahābhārata 05.126.48, what is the ultimate entity to be forsaken for the sake of one's soul (ātman)?",
+      "options": [
+        "The royal family (kula)",
+        "A single village (grāma)",
+        "The entire world (pṛthivī)",
+        "An individual person (puruṣa)"
+      ],
+      "answer": "The entire world (pṛthivī)",
+      "explanation": "Book page 161 cites MB 5.126.48, stating 'ātmārthe pṛthivīṃ tyajet', meaning for the sake of one's soul, the entire world/earth may be forsaken.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q44",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis",
+      "book_page": 159,
+      "source_quote": "This audacious step taken by Bhagavān Śrī Kṛṣṇa is very firm evidence against the misrepresentation of him as one who sought war and instigated Arjuna",
+      "stem": "How does the author utilize the narrative details of Kṛṣṇa's peace mission to systematically counter common historical misrepresentations?",
+      "options": [
+        "By showing that Kṛṣṇa attempted to assassinate Kaurava generals before negotiations even commenced in the royal court",
+        "By demonstrating that Kṛṣṇa exhausted all peaceful avenues and cared for both sides despite knowing failure was certain, completely refuting the claim that he instigated the war",
+        "By arguing that Kṛṣṇa forced the Pāṇḍavas into accepting exile so that he could personally rule the kingdom from Dvārakā",
+        "By proving that Kṛṣṇa secretly allied with Duryodhana to partition the empire and bypass Yudhiṣṭhira's peace demands"
+      ],
+      "answer": "By demonstrating that Kṛṣṇa exhausted all peaceful avenues and cared for both sides despite knowing failure was certain, completely refuting the claim that he instigated the war",
+      "explanation": "Book page 159 highlights that Kṛṣṇa's dedicated, spare-no-effort mission for peace serves as definitive evidence refuting the false notion that he sought or instigated the war.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q45",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "In the court",
+      "book_page": 157,
+      "source_quote": "A person may be abandoned for the sake of a family, a family may be sacrificed for the sake of a village",
+      "stem": "Applied ADM (Administrative Decision-Making) Scenario: If a modern corporate governance board must apply the exact bedrock philosophy of MB 5.126.48 cited by Kṛṣṇa to resolve a severe institutional crisis caused by a rogue executive, what action does this principle justify?",
+      "options": [
+        "Sacrificing or removing the rogue individual to preserve the integrity of the wider organization, just as Kṛṣṇa advised sacrificing Duryodhana to save the Kuru race",
+        "Compromising core ethical standards to appease the rogue executive and maintain short-term financial stability across all departments",
+        "Dissolving the entire corporation immediately to avoid legal liabilities associated with a single corrupt department",
+        "Ignoring the rogue executive's misconduct entirely to prevent internal conflict and prioritize departmental harmony"
+      ],
+      "answer": "Sacrificing or removing the rogue individual to preserve the integrity of the wider organization, just as Kṛṣṇa advised sacrificing Duryodhana to save the Kuru race",
+      "explanation": "Book pages 157 and 161 connect the śloka's principle (sacrificing an individual for family, family for village, etc.) to Kṛṣṇa's advice that the Kauravas must sacrifice Duryodhana to save their entire race.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q46",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis",
+      "book_page": 160,
+      "source_quote": "one is the chief army general Sātyaki who defeats even Karṇa in the Kurukṣetra war.",
+      "stem": "In examining the strategic deployment of the ten Mahārathīs accompanying Kṛṣṇa, what specific combat distinction is highlighted regarding Sātyaki?",
+      "options": [
+        "He remains the only warrior besides Kṛṣṇa who can safely behold the Viśvarūpa without closing his eyes",
+        "He is the inventor of the Akṣauhiṇī battle formation used by the Pāṇḍava forces",
+        "He successfully negotiates a temporary ceasefire with Duryodhana before the war begins",
+        "He serves as the chief army general in the escort and defeats even Karṇa in the subsequent Kurukṣetra war"
+      ],
+      "answer": "He serves as the chief army general in the escort and defeats even Karṇa in the subsequent Kurukṣetra war",
+      "explanation": "Book page 160 notes that among the ten accompanying Mahārathīs, Sātyaki stands out as the chief army general who later defeats Karṇa in the Kurukṣetra war.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q47",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Before and on the journey",
+      "book_page": 153,
+      "source_quote": "this mission would mostly be a futile exercise since unprincipled Duryodhana will have no honest wish",
+      "stem": "What was Yudhiṣṭhira's primary apprehension when consulted by Kṛṣṇa regarding the proposed peace mission to Hastināpura?",
+      "options": [
+        "That Kṛṣṇa would be overly swayed by Dhṛtarāṣṭra's lavish gifts and pretense of hospitality",
+        "That Saṃjaya had already settled the dispute and further negotiation was legally barred",
+        "That accepting five villages would permanently dishonor the Pāṇḍava lineage before other kings",
+        "That the mission would be a futile exercise because unprincipled Duryodhana had no honest wish to return the kingdom, and might even harm Kṛṣṇa"
+      ],
+      "answer": "That the mission would be a futile exercise because unprincipled Duryodhana had no honest wish to return the kingdom, and might even harm Kṛṣṇa",
+      "explanation": "Book page 153 states Yudhiṣṭhira's concern that the mission would be futile due to Duryodhana's lack of honesty and the distinct possibility of him harming Kṛṣṇa.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q48",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Saṃjaya's mission",
+      "book_page": 152,
+      "source_quote": "Dharmaputra Yudhiṣṭhira echoes back that they, too, consider peace superior, and if their kingdom at Indraprastha could be returned",
+      "stem": "What specific condition did Yudhiṣṭhira set during Saṃjaya's visit under which the Pāṇḍavas would pardon all past sufferings caused by the Kauravas?",
+      "options": [
+        "If their kingdom at Indraprastha could be returned",
+        "If Draupadī received a formal public apology in court",
+        "If all eleven Akṣauhiṇī troops were disbanded",
+        "If Duryodhana stepped down from the throne permanently"
+      ],
+      "answer": "If their kingdom at Indraprastha could be returned",
+      "explanation": "Book pages 152-153 note that Yudhiṣṭhira told Saṃjaya that if their kingdom at Indraprastha was returned, they were willing to pardon every suffering undergone.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q49",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 1,
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "the Pāṇḍavas raised an army of seven Akṣauhiṇī. An Akṣauhiṇī is a unit of battle formation",
+      "stem": "How many Akṣauhiṇīs did the Kauravas gather after learning of the Pāṇḍavas' military preparations?",
+      "options": [
+        "Eleven",
+        "Eighteen",
+        "Twelve",
+        "Seven"
+      ],
+      "answer": "Eleven",
+      "explanation": "According to the text (p. 152), the Pāṇḍavas raised seven Akṣauhiṇīs, and upon learning of this through his spies, Duryodhana gathered eleven Akṣauhiṇīs for his side.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q50",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Before and on the journey",
+      "book_page": 154,
+      "source_quote": "Duryodhana had made splendid arrangements for Kṛṣṇa's stay but Kṛṣṇa did not accept his hospitality",
+      "stem": "Where did Śrī Kṛṣṇa choose to stay upon arriving in Hastināpura, rejecting Duryodhana's arrangements?",
+      "options": [
+        "The royal palace of Dhṛtarāṣṭra",
+        "The camp of the Kaurava army",
+        "A temple of the city",
+        "The house of Vidura"
+      ],
+      "answer": "The house of Vidura",
+      "explanation": "The text states (p. 154) that Kṛṣṇa did not accept Duryodhana's hospitality and instead chose to stay at the house of Vidura, who was overwhelmed by the honor.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q51",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
+      "stem": "According to the chapter, what is the specific military capacity that defines a 'Mahārathī'?",
+      "options": [
+        "Defeating an entire Akṣauhiṇī alone",
+        "Commanding the chariot division of an army",
+        "Fighting over seven lakh warriors simultaneously",
+        "Leading a thousand soldiers into battle"
+      ],
+      "answer": "Fighting over seven lakh warriors simultaneously",
+      "explanation": "The text explicitly defines a Mahārathī on page 160 as a warrior capable of fighting over seven lakh warriors simultaneously.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q52",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Plot and Viśvarūpa",
+      "book_page": 158,
+      "source_quote": "Except for Droṇa, Bhīṣma, Vidura, Sañjaya, and other Ṛṣis, everybody got frightened at this terrible form and closed their eyes.",
+      "stem": "Who among the following remained unafraid and kept their eyes open when Kṛṣṇa revealed his Viśvarūpa?",
+      "options": [
+        "Duryodhana, Duḥśāsana, and Karṇa",
+        "Sātyaki and the Pāṇḍavas",
+        "Dhṛtarāṣṭra and his sons",
+        "Droṇa, Bhīṣma, and Vidura"
+      ],
+      "answer": "Droṇa, Bhīṣma, and Vidura",
+      "explanation": "The text (p. 158) lists Droṇa, Bhīṣma, Vidura, Sañjaya, and the Ṛṣis as those who did not close their eyes in fear when Kṛṣṇa revealed his universal form.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q53",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "Sātyaki, who accompanied Mādhava, was very alert. He understood the evil plan of the wicked four",
+      "stem": "Which companion of Kṛṣṇa is noted for being the chief army general who defeated Karṇa in the Kurukṣetra war?",
+      "options": [
+        "Vidura",
+        "Drupada",
+        "Sātyaki",
+        "Sañjaya"
+      ],
+      "answer": "Sātyaki",
+      "explanation": "The text identifies Sātyaki (p. 160) as the chief army general accompanying Kṛṣṇa who later defeated Karṇa in the Kurukṣetra war.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q54",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 161,
+      "source_quote": "tyajetkulārthe puruṣaṃ grāmasyārthe kulaṃ tyajet grāmaṃ janapadasyārthe ātmārthe pṛthivīṃ tyajet",
+      "stem": "According to the hierarchical philosophy outlined in the cited śloka (MB 5.126.48), what is the ultimate entity to be forsaken?",
+      "options": [
+        "The entire world",
+        "The Village",
+        "The Nation",
+        "The Family"
+      ],
+      "answer": "The entire world",
+      "explanation": "The śloka (p. 161) states that for the sake of one's soul (ātmārthe), the entire world (pṛthivīṃ) may be forsaken.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q55",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 161,
+      "source_quote": "The Dharmic view of a greater good allows one to denounce relatively minor things and the spiritual view of complete renunciation leads one to Divinity.",
+      "stem": "According to the analysis of the śloka (MB 5.126.48), what distinct outcomes are associated with the 'Dharmic view' and the 'spiritual view'?",
+      "options": [
+        "Dharmic view allows denouncing minor things for greater good; spiritual view leads to Divinity",
+        "Dharmic view leads to war; spiritual view leads to peace",
+        "Dharmic view is for the Kauravas; spiritual view is for the Pāṇḍavas",
+        "Dharmic view is for the individual; spiritual view is for the nation"
+      ],
+      "answer": "Dharmic view allows denouncing minor things for greater good; spiritual view leads to Divinity",
+      "explanation": "The author explains (p. 161) that the Dharmic view allows sacrificing minor things for the greater good, while the spiritual view of renunciation leads to Divinity.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q56",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 157,
+      "source_quote": "I am afraid you will have to sacrifice Duryodhana if you want to save your race. That is the only way.",
+      "stem": "Applied ADM (Administrative Decision-Making) Scenario: If a modern corporate governance board must choose between saving a single rogue executive and the entire firm, which Mahābhārata-based principle from this chapter would most directly support removing the executive?",
+      "options": [
+        "The principle that a person may be abandoned for the sake of a family",
+        "The principle that the world may be forsaken for the soul",
+        "The principle that a village may be sacrificed for a nation",
+        "The principle that a family may be sacrificed for a village"
+      ],
+      "answer": "The principle that a person may be abandoned for the sake of a family",
+      "explanation": "The text (p. 157) uses the hierarchy of sacrifice to argue that an individual must be sacrificed to save the larger collective (the race/family), which directly applies to removing a rogue executive to save the firm.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q57",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Background",
+      "book_page": 151,
+      "source_quote": "lived in the forest for twelve years facing severe hardships and the thirteenth year incognito at the kingdom of Virāṭa.",
+      "stem": "Following the deceitful game of dice, how many years did the Pāṇḍavas spend in total exile before they could claim their kingdom?",
+      "options": [
+        "Ten years",
+        "Twelve years",
+        "Thirteen years",
+        "Fourteen years"
+      ],
+      "answer": "Thirteen years",
+      "explanation": "The text confirms (p. 151) that the Pāṇḍavas lived in the forest for twelve years and spent the thirteenth year incognito, totaling thirteen years.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q58",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "In the court",
+      "book_page": 156,
+      "source_quote": "Dhṛtarāṣṭra just whines that he is powerless since his sons don't listen to him! He asks Kṛṣṇa to talk and convince Duryodhana",
+      "stem": "When Kṛṣṇa requested the return of the Pāṇḍavas' kingdom in the royal court, what was Dhṛtarāṣṭra's response?",
+      "options": [
+        "He refused to speak to Kṛṣṇa",
+        "He agreed but said he needed time",
+        "He claimed he was powerless because his sons did not listen to him",
+        "He ordered his guards to remove Kṛṣṇa"
+      ],
+      "answer": "He claimed he was powerless because his sons did not listen to him",
+      "explanation": "The text (p. 156) states that Dhṛtarāṣṭra whined that he was powerless because his sons did not listen to him, and requested Kṛṣṇa to convince them himself.",
+      "verified": true
+    },
+    {
+      "id": "ch12-q59",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "Such political precautionary measures were pursued during this negotiation meeting. As mentioned in the introduction, even today, Indian Naval Ships are docked at strategic locations",
+      "stem": "Applied ADM (Administrative Decision-Making) Scenario: If a modern corporate governance board must conduct a high-stakes negotiation with a hostile entity, which strategic lesson from Kṛṣṇa’s mission is most applicable regarding the 'escort' of ten Mahārathīs?",
+      "options": [
+        "Prioritize total transparency by going alone to show trust",
+        "Ensure the presence of a powerful, alert, and capable security detail for protection",
+        "Accept the host's lavish hospitality to lower their defenses",
+        "Avoid bringing any security to demonstrate peaceful intentions"
+      ],
+      "answer": "Ensure the presence of a powerful, alert, and capable security detail for protection",
+      "explanation": "The text draws a parallel between Kṛṣṇa's escort of ten Mahārathīs and modern strategic practices like docking naval ships during diplomatic talks, emphasizing political precautionary measures (p. 160).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q60",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Before and on the journey",
+      "book_page": 154,
+      "source_quote": "I shall win eternal fame if I can save them through my efforts. Even if I am not unsuccessful, I shall have the consolation that I have done my best efforts.",
+      "stem": "What complex psychological and strategic motivations did Kṛṣṇa express to Vidura regarding why he proceeded with the peace mission despite knowing it would likely fail?",
+      "options": [
+        "He wanted to save them from death, win fame, and ensure everyone knew who was responsible for the war",
+        "He hoped to convert Duryodhana to the path of Dharma",
+        "He was forced by the Pāṇḍavas to go against his will",
+        "He wanted to prove his superiority to Duryodhana"
+      ],
+      "answer": "He wanted to save them from death, win fame, and ensure everyone knew who was responsible for the war",
+      "explanation": "Kṛṣṇa explains he wants to save them from death, gain the consolation of having done his best, and ensure everyone in the court knows who is responsible for the inevitable war (p. 154).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q61",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "In the court",
+      "book_page": 157,
+      "source_quote": "I am afraid you will have to sacrifice Duryodhana if you want to save your race. That is the only way.",
+      "stem": "In the context of the hierarchical philosophy of sacrifice, what specific advice did Kṛṣṇa give to Dhṛtarāṣṭra to save his race?",
+      "options": [
+        "To renounce the throne and go to the forest",
+        "To exile all his sons",
+        "To give half the kingdom to the Pāṇḍavas",
+        "To sacrifice Duryodhana"
+      ],
+      "answer": "To sacrifice Duryodhana",
+      "explanation": "Kṛṣṇa explicitly tells Dhṛtarāṣṭra that he must sacrifice Duryodhana if he wishes to save his race, based on the principle that a family may be sacrificed for the sake of a village or nation (p. 157).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q62",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 1,
+      "section": "Background",
+      "book_page": 151,
+      "source_quote": "Losing the bet to the deceitful games of Śakuni, the five Pāṇḍavas and their wife",
+      "stem": "Following the deceitful game of dice orchestrated by Śakuni, how many total years did the Pāṇḍavas spend living in exile before claiming back their rightful share?",
+      "options": [
+        "Fourteen years",
+        "Ten years",
+        "Thirteen years",
+        "Seven years"
+      ],
+      "answer": "Thirteen years",
+      "explanation": "The text states that the Pāṇḍavas spent twelve years facing severe hardships in the forest and the thirteenth year incognito at Virāṭa's kingdom, totaling thirteen years of exile (p. 151).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q63",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 2,
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "the Pāṇḍavas raised an army of seven Akṣauhiṇī. An Akṣauhiṇī is a unit of battle formation",
+      "stem": "How many Akṣauhiṇīs of army did Duryodhana gather after his spies informed him of the Pāṇḍavas' military preparations?",
+      "options": [
+        "Eighteen Akṣauhiṇīs",
+        "Nine Akṣauhiṇīs",
+        "Seven Akṣauhiṇīs",
+        "Eleven Akṣauhiṇīs"
+      ],
+      "answer": "Eleven Akṣauhiṇīs",
+      "explanation": "The Pāṇḍavas raised seven Akṣauhiṇīs, and upon learning of this through his spies, Duryodhana gathered eleven Akṣauhiṇīs on his side, bringing the total to eighteen (p. 152).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q64",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
+      "stem": "According to the analysis in the text, what specific military capacity defines a 'Mahārathī'?",
+      "options": [
+        "A warrior who can fight over seven lakh warriors simultaneously",
+        "A general who remains undefeated in exactly ten major wars",
+        "A commander who trains a thousand soldiers in chariot warfare",
+        "A warrior who commands exactly one Akṣauhiṇī unit"
+      ],
+      "answer": "A warrior who can fight over seven lakh warriors simultaneously",
+      "explanation": "The text explicitly defines a Mahārathī as a warrior who has the extraordinary capacity to fight over seven lakh warriors simultaneously (p. 160).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q65",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 4,
+      "section": "Insights",
+      "book_page": 160,
+      "source_quote": "of the ten Mahārathīs who accompany Śrī Kṛṣṇa, one is the chief army general Sātyaki who defeats even Karṇa",
+      "stem": "What notable distinction is given regarding Sātyaki among the ten Mahārathīs accompanying Śrī Kṛṣṇa on his peace mission?",
+      "options": [
+        "He is the sole surviving commander of the Pañcāla army.",
+        "He is the chief army general who defeats even Karṇa in the Kurukṣetra war.",
+        "He is the strategist who designed the Akṣauhiṇī ratio formations.",
+        "He is the royal priest who served as the first delegate to Hastināpura."
+      ],
+      "answer": "He is the chief army general who defeats even Karṇa in the Kurukṣetra war.",
+      "explanation": "The text notes that Sātyaki is the chief army general accompanying Kṛṣṇa who goes on to defeat even Karṇa in the Kurukṣetra war (p. 160).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q66",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights",
+      "book_page": 161,
+      "source_quote": "“A person may be abandoned for the sake of the family, a family may be sacrificed for the sake of a village",
+      "stem": "Applied ADM (Administrative Decision-Making) Scenario: If a modern corporate governance board must make a painful structural excision of a rogue executive subsidiary to save the entire multinational enterprise from total collapse, which classical governance principle from Chapter 12 best justifies this decision?",
+      "options": [
+        "The doctrine of showing the Viśvarūpa to shock uncooperative stakeholders into compliance",
+        "The hierarchical sacrifice principle of MB 5.126.48, where a part (person or family) is sacrificed for the greater whole (family, village, or nation)",
+        "The tactical deployment of ten Mahārathīs to intimidate opposing board members",
+        "The principle of Udyoga Parva, which demands active preparation for hostile takeovers"
+      ],
+      "answer": "The hierarchical sacrifice principle of MB 5.126.48, where a part (person or family) is sacrificed for the greater whole (family, village, or nation)",
+      "explanation": "Kṛṣṇa's counsel to sacrifice Duryodhana to save the Kuru race directly mirrors the hierarchical principle in MB 5.126.48, where smaller entities are sacrificed for the preservation of larger collective structures (p. 157, 161).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q67",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 1,
+      "section": "Background",
+      "book_page": 152,
+      "source_quote": "An Akṣauhiṇī is a unit of battle formation consisting of a huge number of chariots, horses, elephants, cavalries, and infantries",
+      "stem": "What is the total number of Akṣauhiṇīs gathered by the Kauravas after learning of the Pāṇḍavas' military preparations?",
+      "options": [
+        "Twelve",
+        "Eleven",
+        "Eighteen",
+        "Seven"
+      ],
+      "answer": "Eleven",
+      "explanation": "The text states that the Pāṇḍavas raised an army of seven Akṣauhiṇī and, upon learning of this through his spies, Duryodhana raised eleven Akṣauhiṇī (p. 152).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q68",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "You will be surprised to learn that a Mahārathī is a warrior who can fight over seven lakh warriors simultaneously.",
+      "stem": "According to the definition provided in the text, what is the specific military capacity of a 'Mahārathī'?",
+      "options": [
+        "The ability to fight over seven lakh warriors simultaneously",
+        "The capacity to defeat a thousand soldiers in a single day",
+        "The ability to command an entire Akṣauhiṇī",
+        "The skill to lead a chariot division against a kingdom's army"
+      ],
+      "answer": "The ability to fight over seven lakh warriors simultaneously",
+      "explanation": "The text explicitly defines a Mahārathī as a warrior capable of fighting over seven lakh warriors simultaneously (p. 160).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q69",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 5,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 161,
+      "source_quote": "A person may be abandoned for the sake of the family, a family may be sacrificed for the sake of a village",
+      "stem": "Applied ADM Scenario: If a modern corporate governance board follows the hierarchical philosophy outlined in MB 5.126.48, what is the ultimate entity to be forsaken for the sake of one's soul?",
+      "options": [
+        "The board of directors",
+        "The departmental team",
+        "The entire world",
+        "The entire organization"
+      ],
+      "answer": "The entire world",
+      "explanation": "The śloka cited (MB 5.126.48) states that for the sake of one's soul, the entire world may be forsaken, representing the final stage of the hierarchical sacrifice (p. 161).",
+      "verified": true
+    },
+    {
+      "id": "ch12-q70",
+      "chapter": 12,
+      "domain": "Strategy & Diplomacy",
+      "difficulty": 3,
+      "section": "Insights and Analysis of Śrī Kṛṣṇa’s peace mission",
+      "book_page": 160,
+      "source_quote": "one is the chief army general Sātyaki who defeats even Karṇa in the Kurukṣetra war.",
+      "stem": "What notable distinction is attributed to Sātyaki among the ten Mahārathīs accompanying Śrī Kṛṣṇa?",
+      "options": [
+        "He was the only warrior who refused to carry weapons into the court",
+        "He is the chief army general who defeats even Karṇa in the Kurukṣetra war",
+        "He was the primary advisor to Dhṛtarāṣṭra during the peace mission",
+        "He was the only one who knew the secret plot to capture Kṛṣṇa"
+      ],
+      "answer": "He is the chief army general who defeats even Karṇa in the Kurukṣetra war",
+      "explanation": "The text identifies Sātyaki as the chief army general among the ten Mahārathīs and notes that he defeats Karṇa in the Kurukṣetra war (p. 160).",
       "verified": true
     }
   ]

@@ -9,8 +9,9 @@ An interactive, **source-grounded** learning platform and reproducible RAG conte
 
 ## Key Capabilities
 
-- **Book-Verified 15-Chapter Curriculum**: Canonical chapter titles, exact printed book page ranges, executive summaries, highlights, learning objectives, character/text spotlights, point-by-point complete explanations, Sanskrit ślokas, key facts/numbers, comparison tables, ADM takeaways, glossaries, exam practice Q&As, and Mermaid concept maps.
-- **Verified Zero-Error Quiz Banks**: 450 MCQs (30 per chapter) balanced evenly across difficulties 1–5 and option positions A–D. Every question carries a `book_page` citation, verbatim `source_quote`, and multi-sentence explanation — verified via both programmatic quote-containment checks and an independent LLM fact/ambiguity auditor.
+- **Book-Verified 15-Chapter Curriculum**: Canonical chapter titles, exact printed book page ranges, 3-part **Detailed Chapter Summaries**, **146 Detailed Chapter Highlights** (with page badges), **91 Actionable Key Takeaways**, learning objectives, character/text spotlights, 89 point-by-point complete sections, Sanskrit ślokas, key facts/numbers, comparison tables, ADM takeaways, glossaries, exam practice Q&As, and Mermaid concept maps.
+- **Verified Zero-Error Quiz Banks (910 MCQs)**: **70 dual-verified MCQs** for the 8 core exam chapters (Ch. 1, 2, 4, 7, 8, 9, 12, 15) and **50 dual-verified MCQs** for the remaining 7 chapters, balanced evenly across difficulties 1–5 and option positions A–D. Every question carries a `book_page` citation, verbatim `source_quote`, and multi-sentence explanation — verified via both programmatic quote-containment checks and an independent LLM fact/ambiguity auditor.
+- **On-Demand AI RAG Quiz Generator (`/api/generate-questions`)**: Generate `+5` or `+10` fresh MCQs on any chapter or topic directly from retrieved book passages. Every generated MCQ must pass verbatim quote-containment verification before reaching the user, and saves to `localStorage`.
 - **Zero-Hallucination RAG AI Tutor (`/api/chat`)**:
   - Hybrid Sanskrit-normalized BM25 retrieval (`frontend/api/_rag/retriever.js`) over indexed verbatim book pages and structured revision notes (`frontend/api/_rag/rag_index.json`).
   - Handles IAST diacritics and transliteration variants (`Bhīṣma` ↔ `Bhishma`, `Kṛṣṇa` ↔ `Krishna`, `Pratijñā` ↔ `Pratijna`, `Vyādha` ↔ `Vyadha`).

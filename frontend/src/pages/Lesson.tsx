@@ -83,7 +83,9 @@ export default function Lesson() {
         '[&_strong]:text-white [&_em]:text-amber-200/90 [&_p]:m-0 [&_code]:bg-slate-800 [&_code]:px-1 [&_code]:rounded';
 
     const navChips = [
-        { id: 'sec-summary', label: 'Summary' },
+        { id: 'sec-summary', label: 'Detailed Summary' },
+        { id: 'sec-highlights', label: 'Highlights' },
+        { id: 'sec-takeaways', label: 'Key Takeaways' },
         { id: 'sec-points', label: 'Point-by-Point' },
         { id: 'sec-mindmap', label: 'Concept Map' },
         data.content_blocks?.length ? { id: 'sec-slokas', label: 'Ślokas & Concepts' } : null,
@@ -163,7 +165,44 @@ export default function Lesson() {
                     ))}
                 </div>
 
-                {data.summary && (
+                {data.detailed_summary?.overview ? (
+                    <div className="mt-4 bg-slate-900/90 p-6 rounded-2xl border border-amber-500/25 shadow-xl space-y-5">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider">
+                                <Lightbulb size={15} /> Complete Chapter Summary
+                            </div>
+                            {data.book_page_range && (
+                                <span className="text-[11px] text-amber-300/90 bg-amber-500/10 border border-amber-500/20 px-2.5 py-0.5 rounded-full font-semibold">
+                                    Book {data.book_page_range}
+                                </span>
+                            )}
+                        </div>
+                        <div className="space-y-4">
+                            <div className="bg-slate-950/60 border-l-2 border-amber-400 rounded-r-xl p-4 space-y-1.5">
+                                <h3 className="text-xs font-bold uppercase tracking-wider text-amber-300">1. Overview & Thesis</h3>
+                                <div className={`text-slate-200 text-sm leading-relaxed space-y-2 ${mdClasses}`}>
+                                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{data.detailed_summary.overview}</ReactMarkdown>
+                                </div>
+                            </div>
+                            {data.detailed_summary.core_narrative && (
+                                <div className="bg-slate-950/60 border-l-2 border-indigo-400 rounded-r-xl p-4 space-y-1.5">
+                                    <h3 className="text-xs font-bold uppercase tracking-wider text-indigo-300">2. Core Narrative, Arguments & Examples</h3>
+                                    <div className={`text-slate-200 text-sm leading-relaxed space-y-2 whitespace-pre-wrap ${mdClasses}`}>
+                                        <ReactMarkdown remarkPlugins={[remarkGfm]}>{data.detailed_summary.core_narrative}</ReactMarkdown>
+                                    </div>
+                                </div>
+                            )}
+                            {data.detailed_summary.resolution_and_message && (
+                                <div className="bg-slate-950/60 border-l-2 border-emerald-400 rounded-r-xl p-4 space-y-1.5">
+                                    <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-300">3. Resolution & Core Message</h3>
+                                    <div className={`text-slate-200 text-sm leading-relaxed space-y-2 ${mdClasses}`}>
+                                        <ReactMarkdown remarkPlugins={[remarkGfm]}>{data.detailed_summary.resolution_and_message}</ReactMarkdown>
+                                    </div>
+                                </div>
+                            )}
+                        </div>
+                    </div>
+                ) : data.summary && (
                     <div className="mt-4 bg-slate-900/80 p-6 rounded-2xl border border-amber-500/20 shadow-lg space-y-2">
                         <div className="flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider">
                             <Lightbulb size={15} /> Complete Executive Summary
@@ -175,22 +214,84 @@ export default function Lesson() {
                 )}
             </header>
 
-            {/* Key Highlights */}
-            {data.highlights?.length > 0 && (
-                <section className="bg-gradient-to-br from-slate-900 to-slate-800/40 rounded-2xl border border-slate-700/50 p-6">
-                    <h2 className="text-sm font-bold uppercase tracking-widest text-amber-400 flex items-center gap-2 mb-4">
-                        <Zap size={14} /> High-Yield Chapter Highlights
-                    </h2>
-                    <ul className="space-y-2.5">
-                        {data.highlights.map((h: string, i: number) => (
-                            <li key={i} className="flex items-start gap-3 text-slate-200 text-sm leading-relaxed">
-                                <span className="w-1.5 h-1.5 rounded-full bg-amber-400 mt-2 flex-shrink-0" />
-                                <span className={mdClasses}>
-                                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{h}</ReactMarkdown>
-                                </span>
-                            </li>
+            {/* Detailed Chapter Highlights */}
+            {(data.detailed_highlights?.length > 0 || data.highlights?.length > 0) && (
+                <section id="sec-highlights" className="bg-gradient-to-br from-slate-900 to-slate-800/40 rounded-2xl border border-amber-500/20 p-6 space-y-4 scroll-mt-20">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                        <h2 className="text-sm font-bold uppercase tracking-widest text-amber-400 flex items-center gap-2">
+                            <Zap size={15} /> Detailed Chapter Highlights
+                        </h2>
+                        <span className="text-xs font-semibold text-amber-300/90 bg-amber-500/10 border border-amber-500/25 px-2.5 py-0.5 rounded-full">
+                            {data.detailed_highlights?.length || data.highlights.length} Key Points
+                        </span>
+                    </div>
+                    {data.detailed_highlights?.length > 0 ? (
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                            {data.detailed_highlights.map((h: any, i: number) => (
+                                <div key={i} className="bg-slate-950/70 border border-slate-800 hover:border-amber-500/40 transition-colors rounded-xl p-4 space-y-2">
+                                    <div className="flex items-start justify-between gap-2">
+                                        <h3 className="font-bold text-white text-sm flex items-start gap-2 leading-snug">
+                                            <span className="w-5 h-5 rounded-md bg-amber-500/20 text-amber-300 text-[10px] font-black flex items-center justify-center flex-shrink-0 mt-0.5">
+                                                {i + 1}
+                                            </span>
+                                            <span>{h.title}</span>
+                                        </h3>
+                                        {h.book_page && (
+                                            <span className="text-[10px] font-semibold text-amber-300 bg-slate-800 px-2 py-0.5 rounded-full flex-shrink-0">
+                                                {h.book_page}
+                                            </span>
+                                        )}
+                                    </div>
+                                    <p className="text-xs text-slate-300 leading-relaxed pl-7">{h.detail}</p>
+                                </div>
+                            ))}
+                        </div>
+                    ) : (
+                        <ul className="space-y-2.5">
+                            {data.highlights.map((h: string, i: number) => (
+                                <li key={i} className="flex items-start gap-3 text-slate-200 text-sm leading-relaxed">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-amber-400 mt-2 flex-shrink-0" />
+                                    <span className={mdClasses}>
+                                        <ReactMarkdown remarkPlugins={[remarkGfm]}>{h}</ReactMarkdown>
+                                    </span>
+                                </li>
+                            ))}
+                        </ul>
+                    )}
+                </section>
+            )}
+
+            {/* Key Takeaways */}
+            {data.key_takeaways?.length > 0 && (
+                <section id="sec-takeaways" className="bg-gradient-to-br from-emerald-950/40 to-slate-900 rounded-2xl border border-emerald-500/30 p-6 space-y-4 scroll-mt-20">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                        <h2 className="text-sm font-bold uppercase tracking-widest text-emerald-400 flex items-center gap-2">
+                            <CheckCircle2 size={15} /> Key Takeaways & Practical Application
+                        </h2>
+                        <span className="text-xs font-semibold text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-0.5 rounded-full">
+                            {data.key_takeaways.length} Takeaways
+                        </span>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                        {data.key_takeaways.map((kt: any, i: number) => (
+                            <div key={i} className="bg-slate-950/75 border border-emerald-500/20 rounded-xl p-4 space-y-2">
+                                <div className="flex items-start justify-between gap-2">
+                                    <h3 className="font-bold text-emerald-200 text-sm leading-snug">{kt.title}</h3>
+                                    {kt.book_page && (
+                                        <span className="text-[10px] font-semibold text-emerald-300 bg-emerald-500/10 px-2 py-0.5 rounded-full flex-shrink-0">
+                                            {kt.book_page}
+                                        </span>
+                                    )}
+                                </div>
+                                <p className="text-xs text-slate-200 leading-relaxed">{kt.takeaway}</p>
+                                {kt.practical_action && (
+                                    <p className="text-[11px] text-amber-200/90 bg-amber-500/5 border border-amber-500/15 rounded-lg px-2.5 py-1.5 leading-snug">
+                                        <strong className="text-amber-300">Apply:</strong> {kt.practical_action}
+                                    </p>
+                                )}
+                            </div>
                         ))}
-                    </ul>
+                    </div>
                 </section>
             )}
 

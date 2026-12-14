@@ -2,8 +2,9 @@
   "chapter": 7,
   "theme": "Pratijñā",
   "domain": "Dharma & Ethics",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch07-q01",
@@ -17,8 +18,8 @@
       "options": [
         "Bhārgavarāma",
         "Maharṣi Animāndavyā",
-        "Maharṣi Kṛṣṇa Dvaipāyana Vyāsa",
-        "Devavrata-Bhīṣma"
+        "Devavrata-Bhīṣma",
+        "Maharṣi Kṛṣṇa Dvaipāyana Vyāsa"
       ],
       "answer": "Maharṣi Animāndavyā",
       "explanation": "The text explicitly states that Animāndavyā Muni, after being wrongly impaled, reaches the abode of Yama-Dharma and curses him for misinterpreting Dharma (p. 84). The other figures mentioned are present in the chapter but did not perform this specific action.",
@@ -34,9 +35,9 @@
       "source_quote": "The Pratijñā only catered to his father’s kāma.",
       "stem": "What was the primary motivation for Devavrata's decision to take his lifelong vow?",
       "options": [
-        "To protect the kingdom from invasion",
-        "To ensure the Pāṇḍavas' future",
         "To fulfill a prophecy by the Gods",
+        "To ensure the Pāṇḍavas' future",
+        "To protect the kingdom from invasion",
         "To cater to his father’s kāma"
       ],
       "answer": "To cater to his father’s kāma",
@@ -53,10 +54,10 @@
       "source_quote": "If we took the Pratijñā as an emotional retort, then the second question after comprehending the bigger picture is whether there is any use in sticking to that Pratijñā.",
       "stem": "According to the chapter, what is the first question one should ask when contemplating a vow?",
       "options": [
-        "Whether it is easy to keep",
-        "Whether it was taken out of intellectual clarity or a spontaneous emotional outburst",
+        "Whether my friends will support it",
         "Whether it will make me famous",
-        "Whether my friends will support it"
+        "Whether it was taken out of intellectual clarity or a spontaneous emotional outburst",
+        "Whether it is easy to keep"
       ],
       "answer": "Whether it was taken out of intellectual clarity or a spontaneous emotional outburst",
       "explanation": "The text advises that one should contemplate whether the vow was taken from intellectual clarity or as a spontaneous outburst in a demanding situation (p. 93). The other options are not the primary questions suggested.",
@@ -72,8 +73,8 @@
       "source_quote": "To make this happen he takes a lifelong vow of Brahmacarya and renounces his claim to the throne.",
       "stem": "What specific conditions did Devavrata accept to facilitate his father Śāntanu's marriage to Satyavatī?",
       "options": [
-        "A lifelong vow of Brahmacarya and renouncing his claim to the throne",
         "A vow to remain a celibate advisor to the future king",
+        "A lifelong vow of Brahmacarya and renouncing his claim to the throne",
         "A vow to marry Satyavatī's daughter and secure the lineage",
         "A vow to protect the kingdom while his father retired to the forest"
       ],
@@ -91,10 +92,10 @@
       "source_quote": "Gāndhārī, on hearing that her parents had arranged her marriage to the blind Dhṛtarāṣṭra, picked up a piece of cloth and blindfolded herself.",
       "stem": "What action did Gāndhārī take upon learning she was to marry the blind Dhṛtarāṣṭra?",
       "options": [
-        "She blindfolded herself",
-        "She asked her father to reconsider",
         "She asked for a divorce",
-        "She refused to marry him"
+        "She refused to marry him",
+        "She blindfolded herself",
+        "She asked her father to reconsider"
       ],
       "answer": "She blindfolded herself",
       "explanation": "The text states that Gāndhārī resolved never to experience more than her husband and subsequently blindfolded herself (p. 88).",
@@ -110,10 +111,10 @@
       "source_quote": "Bhīma, infuriated, made a second Pratijñā that he would break Duryodhana’s thigh in battle.",
       "stem": "What was the cause of Bhīma's second Pratijñā?",
       "options": [
+        "The humiliation of his mother Kuntī",
         "The death of his brother Pāṇḍu",
         "Duryodhana's refusal to return the kingdom",
-        "Duryodhana's gesture inviting Draupadī to sit on his thigh",
-        "The humiliation of his mother Kuntī"
+        "Duryodhana's gesture inviting Draupadī to sit on his thigh"
       ],
       "answer": "Duryodhana's gesture inviting Draupadī to sit on his thigh",
       "explanation": "The text notes that after Duryodhana taunted Draupadī by gesturing for her to sit on his thigh, an infuriated Bhīma vowed to break that thigh in battle (p. 91).",
@@ -129,9 +130,9 @@
       "source_quote": "He earns the name Bhīṣma, ‘the one of the Terrible Vow’, and the power to choose the time of his death.",
       "stem": "What specific boon did Devavrata receive as a result of his 'Terrible Vow'?",
       "options": [
-        "The ability to see the future",
         "The power to choose the time of his death",
         "The strength of ten thousand elephants",
+        "The ability to see the future",
         "The protection of the Sudarśanacakra"
       ],
       "answer": "The power to choose the time of his death",
@@ -149,8 +150,8 @@
       "stem": "Who were the two widows left behind by Vicitravīrya?",
       "options": [
         "Satyavatī and Gaṅgā",
-        "Ambikā and Ambālikā",
         "Gāndhārī and Kuntī",
+        "Ambikā and Ambālikā",
         "Subhadrā and Draupadī"
       ],
       "answer": "Ambikā and Ambālikā",
@@ -167,10 +168,10 @@
       "source_quote": "Bhīma, infuriated, made a second Pratijñā that he would break Duryodhana’s thigh in battle.",
       "stem": "What was the cause of Bhīma's second vow to break Duryodhana's thigh?",
       "options": [
-        "Duryodhana gestured for Draupadī to sit on his thigh",
-        "Duryodhana insulted his mother",
         "Duryodhana killed his brother",
-        "Duryodhana stole his mace"
+        "Duryodhana stole his mace",
+        "Duryodhana insulted his mother",
+        "Duryodhana gestured for Draupadī to sit on his thigh"
       ],
       "answer": "Duryodhana gestured for Draupadī to sit on his thigh",
       "explanation": "The text explains that Bhīma made the vow to break Duryodhana's thigh after Duryodhana taunted Draupadī by gesturing for her to sit on his thigh (p. 91). The other options are not the cause mentioned.",
@@ -186,10 +187,10 @@
       "source_quote": "Bhagavān Śrī Kṛṣṇa took a vow to not take up arms in the Kurukṣetra war.",
       "stem": "What was the vow taken by Bhagavān Śrī Kṛṣṇa regarding the Kurukṣetra war?",
       "options": [
-        "To not take up arms",
         "To not fight on either side",
-        "To not leave Arjuna's side",
-        "To not speak to the Kauravas"
+        "To not speak to the Kauravas",
+        "To not take up arms",
+        "To not leave Arjuna's side"
       ],
       "answer": "To not take up arms",
       "explanation": "The text explicitly states that Kṛṣṇa took a vow not to carry or use weapons in the battle (p. 93). The other options are incorrect.",
@@ -205,9 +206,9 @@
       "source_quote": "In the end, 18 akṣauhiṇīs of soldiers died in battle.",
       "stem": "How many akṣauhiṇīs of soldiers died in the Kurukṣetra war according to the chapter?",
       "options": [
-        "10",
         "12",
         "18",
+        "10",
         "20"
       ],
       "answer": "18",
@@ -224,10 +225,10 @@
       "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
       "stem": "What is the 'inner connotation' of Gāndhārī's decision to remain blindfolded?",
       "options": [
-        "It symbolized her deep love for her husband",
-        "It was a sign of her spiritual enlightenment",
         "It was a way to avoid seeing the horrors of war",
-        "It represented her turning a blind eye to her sons' actions"
+        "It represented her turning a blind eye to her sons' actions",
+        "It was a sign of her spiritual enlightenment",
+        "It symbolized her deep love for her husband"
       ],
       "answer": "It represented her turning a blind eye to her sons' actions",
       "explanation": "The text explicitly links her physical blindfolding to the metaphorical 'turning a blind eye' to the activities of her sons (p. 88).",
@@ -243,10 +244,10 @@
       "source_quote": "Hence there is no doubt that Bhīṣma is the Brahmacarya archetype of Mahābhārata.",
       "stem": "Why is Bhīṣma considered the 'Brahmacarya archetype' of the Mahābhārata?",
       "options": [
-        "Because he was born from a divine union",
         "Because he maintained his vow despite the failure of others like Arjuna",
+        "Because he was the teacher of all Brahmacārīs",
         "Because he was the only one who never married",
-        "Because he was the teacher of all Brahmacārīs"
+        "Because he was born from a divine union"
       ],
       "answer": "Because he maintained his vow despite the failure of others like Arjuna",
       "explanation": "The text contrasts Bhīṣma's strength with Arjuna's inability to keep his twelve-year vow, establishing Bhīṣma as the archetype due to his unwavering commitment (p. 87). The other options are not the reasons provided in the text.",
@@ -262,10 +263,10 @@
       "source_quote": "As her husband was blind, she decided resolutely that she would never experience more than her husband could.",
       "stem": "What was the underlying reason for Gāndhārī's decision to blindfold herself?",
       "options": [
+        "To punish her parents for the marriage",
         "To avoid seeing the destruction of the Kurus",
         "To follow the advice of her brother Śakuni",
-        "To show her devotion by not experiencing more than her blind husband",
-        "To punish her parents for the marriage"
+        "To show her devotion by not experiencing more than her blind husband"
       ],
       "answer": "To show her devotion by not experiencing more than her blind husband",
       "explanation": "The text explains that Gāndhārī blindfolded herself because she decided she would never experience more than her husband, who was blind (p. 88). The other options are incorrect interpretations of her motive.",
@@ -281,8 +282,8 @@
       "source_quote": "Surprisingly, Bhīma approved of peace rather than war, just like his elder brother Yudhiṣṭira.",
       "stem": "What does Bhīma's stance in the Udyoga Parva reveal about his vows?",
       "options": [
-        "That he was afraid of war",
         "That he was willing to prioritize Dharma over his personal vows",
+        "That he was afraid of war",
         "That he had forgotten his vows",
         "That he was manipulated by Kṛṣṇa"
       ],
@@ -300,10 +301,10 @@
       "source_quote": "Bhaagavān himself is the Pratijñā archetype in Mahābhārata, revealing to us much more about Bhīṣma who trapped himself with his Pratijñā.",
       "stem": "How does Kṛṣṇa differ from Bhīṣma regarding their vows?",
       "options": [
-        "Kṛṣṇa was not trapped by his vow and acted for Dharma, unlike Bhīṣma",
-        "Kṛṣṇa's vows were more important than Bhīṣma's",
+        "Kṛṣṇa never made vows",
         "Bhīṣma was more committed to his vow than Kṛṣṇa",
-        "Kṛṣṇa never made vows"
+        "Kṛṣṇa was not trapped by his vow and acted for Dharma, unlike Bhīṣma",
+        "Kṛṣṇa's vows were more important than Bhīṣma's"
       ],
       "answer": "Kṛṣṇa was not trapped by his vow and acted for Dharma, unlike Bhīṣma",
       "explanation": "The text contrasts them by stating that Kṛṣṇa was not tied by his vow and acted with clarity for Dharma, whereas Bhīṣma trapped himself (p. 94). The other options are incorrect.",
@@ -319,10 +320,10 @@
       "source_quote": "Even Arjuna couldn’t keep to his twelve year Brahmacarya, when he was exiled for walking in on Yudhiṣṭira and Draupadī.",
       "stem": "Why does the author use Arjuna's failure to keep his Brahmacarya as a comparison to Bhīṣma?",
       "options": [
-        "To highlight that Bhīṣma's feat of Brahmacarya was exceptionally difficult",
-        "To prove that Arjuna was not a true student of Dharma",
         "To show that Arjuna was a better warrior than Bhīṣma",
-        "To suggest that Brahmacarya is impossible for all humans"
+        "To prove that Arjuna was not a true student of Dharma",
+        "To suggest that Brahmacarya is impossible for all humans",
+        "To highlight that Bhīṣma's feat of Brahmacarya was exceptionally difficult"
       ],
       "answer": "To highlight that Bhīṣma's feat of Brahmacarya was exceptionally difficult",
       "explanation": "The text notes that Bhīṣma's vow was a 'tremendous feat, impossible for most men,' and uses Arjuna's failure as a contrast to emphasize the magnitude of Bhīṣma's discipline (p. 87).",
@@ -338,10 +339,10 @@
       "source_quote": "Her Pratijñā to remain blindfolded arose not from the clarity of thinking but more from an instantaneous emotional response.",
       "stem": "Why does the author suggest Gāndhārī's vow was problematic?",
       "options": [
-        "Because her husband did not want her to do it",
-        "Because she was too young to understand marriage",
         "Because it was based on an emotional response rather than clarity",
-        "Because it was against the customs of her kingdom"
+        "Because she was too young to understand marriage",
+        "Because it was against the customs of her kingdom",
+        "Because her husband did not want her to do it"
       ],
       "answer": "Because it was based on an emotional response rather than clarity",
       "explanation": "The text critiques the vow as arising from an 'instantaneous emotional response' at a young age, lacking the 'clarity of thinking' required for such a significant life decision (p. 89).",
@@ -357,10 +358,10 @@
       "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
       "stem": "According to the chapter, what was a negative consequence of Gāndhārī's vow?",
       "options": [
-        "It caused the Pāṇḍavas to lose the war",
-        "It made her husband resent her",
         "It led to the death of King Subala",
-        "It prevented her from influencing her children for the better"
+        "It caused the Pāṇḍavas to lose the war",
+        "It prevented her from influencing her children for the better",
+        "It made her husband resent her"
       ],
       "answer": "It prevented her from influencing her children for the better",
       "explanation": "The text argues that her vow resulted in her turning a blind eye to her sons' activities, which meant she failed to influence them for the better (p. 88). The other options are not supported by the text.",
@@ -378,8 +379,8 @@
       "options": [
         "The humiliation of Draupadī",
         "The betrayal by Droṇācārya",
-        "The death of his son Abhimanyu",
-        "The theft of his Gāṇḍīva bow"
+        "The theft of his Gāṇḍīva bow",
+        "The death of his son Abhimanyu"
       ],
       "answer": "The death of his son Abhimanyu",
       "explanation": "The text states that Arjuna's vow was made after his son Abhimanyu was killed on the thirteenth day of the war (p. 89). The other events are significant but did not trigger this specific vow.",
@@ -395,9 +396,9 @@
       "source_quote": "With a chariot wheel in hand, Kṛṣṇa dashed towards Bhīṣma.",
       "stem": "Why did Kṛṣṇa break his vow of not taking up arms?",
       "options": [
-        "Because Bhīṣma's counter-vow and Arjuna's hesitation forced him to act for Dharma",
-        "Because he wanted to kill Bhīṣma",
         "Because he wanted to show his power",
+        "Because he wanted to kill Bhīṣma",
+        "Because Bhīṣma's counter-vow and Arjuna's hesitation forced him to act for Dharma",
         "Because he was angry at the Kauravas"
       ],
       "answer": "Because Bhīṣma's counter-vow and Arjuna's hesitation forced him to act for Dharma",
@@ -414,9 +415,9 @@
       "source_quote": "Bound by his Pratijñā, Bhīṣma became powerless even before a blind king and his son.",
       "stem": "What is the primary ethical critique of Bhīṣma's Pratijñā in the context of his role in the Kuru dynasty?",
       "options": [
-        "It forced him to marry against his will",
         "It made him too powerful for the king to control",
         "It caused him to lose his skill in archery",
+        "It forced him to marry against his will",
         "It prevented him from acting against adharma, rendering him powerless"
       ],
       "answer": "It prevented him from acting against adharma, rendering him powerless",
@@ -433,10 +434,10 @@
       "source_quote": "The first one is whether we took the vow out of intellectual clarity or whether it was a spontaneous outburst in a demanding situation.",
       "stem": "What is the first question the author suggests we ask ourselves when we make a vow?",
       "options": [
-        "Will this vow make me famous?",
         "Did I make this vow in front of witnesses?",
         "Was the vow taken out of intellectual clarity or a spontaneous outburst?",
-        "Will this vow hurt my enemies?"
+        "Will this vow hurt my enemies?",
+        "Will this vow make me famous?"
       ],
       "answer": "Was the vow taken out of intellectual clarity or a spontaneous outburst?",
       "explanation": "The text suggests that to evaluate our own vows, we must first determine if they were born from clarity or an emotional, spontaneous outburst (p. 93).",
@@ -453,9 +454,9 @@
       "stem": "How many akṣauhiṇīs of soldiers died in the Kurukṣetra war, according to the text?",
       "options": [
         "100 akṣauhiṇīs",
-        "25 akṣauhiṇīs",
         "10 akṣauhiṇīs",
-        "18 akṣauhiṇīs"
+        "18 akṣauhiṇīs",
+        "25 akṣauhiṇīs"
       ],
       "answer": "18 akṣauhiṇīs",
       "explanation": "The text explicitly mentions that 18 akṣauhiṇīs of soldiers died in the battle, highlighting the tragic consequences of the continued kinglessness and the war (p. 86).",
@@ -472,8 +473,8 @@
       "stem": "How did Bhagavān Śrī Kṛṣṇa assist Arjuna in fulfilling his vow?",
       "options": [
         "By giving Arjuna a new weapon",
-        "By convincing Droṇācārya to step aside",
         "By creating an illusion of sunset to trick Jayadratha",
+        "By convincing Droṇācārya to step aside",
         "By fighting Jayadratha himself"
       ],
       "answer": "By creating an illusion of sunset to trick Jayadratha",
@@ -490,9 +491,9 @@
       "source_quote": "Bhīma followed Bhagavān’s instructions and defeated Duryodhana.",
       "stem": "When Bhīma finally broke Duryodhana's thigh, what was his primary motivation?",
       "options": [
-        "To follow Bhagavān’s instruction",
-        "To show his superior strength",
         "To fulfill his personal vow",
+        "To show his superior strength",
+        "To follow Bhagavān’s instruction",
         "To avenge his brothers"
       ],
       "answer": "To follow Bhagavān’s instruction",
@@ -509,10 +510,10 @@
       "source_quote": "Amma says, “The principle of motherhood is as vast and powerful as the universe. With the power of motherhood within her, a woman can influence the entire world”.",
       "stem": "What does the quote from Amma suggest about Gāndhārī's role?",
       "options": [
-        "That her blindness was a divine gift",
         "That she failed to use her power of motherhood to influence her children for the better",
         "That she was a perfect mother",
-        "That she should have been a queen"
+        "That she should have been a queen",
+        "That her blindness was a divine gift"
       ],
       "answer": "That she failed to use her power of motherhood to influence her children for the better",
       "explanation": "The text uses Amma's quote to highlight that Gāndhārī, despite having the vast power of motherhood, failed to influence her children for the better due to her vow (p. 89). The other options are not supported by the text.",
@@ -528,10 +529,10 @@
       "source_quote": "The Pratijñā only catered to his father’s kāma.",
       "stem": "According to the author, what was the underlying motivation for Devavrata's initial decision to take the vow?",
       "options": [
-        "To ensure the long-term stability of the kingdom",
+        "To fulfill his father's desire (kāma)",
         "To follow the direct command of the Gods",
         "To prove his superiority over other princes",
-        "To fulfill his father's desire (kāma)"
+        "To ensure the long-term stability of the kingdom"
       ],
       "answer": "To fulfill his father's desire (kāma)",
       "explanation": "The author critically observes that the vow did not depend on the kingdom's future or his own life, but rather served his father's personal desire (kāma) (p. 84).",
@@ -547,9 +548,9 @@
       "source_quote": "Bhagavān sent his Sudarśanacakra to mask the sun and create the illusion of sunset.",
       "stem": "How did Arjuna ultimately succeed in fulfilling his vow to kill Jayadratha?",
       "options": [
-        "By fighting with superior strength alone",
         "By Kṛṣṇa's intervention creating the illusion of sunset",
         "By waiting for the actual sunset to occur",
+        "By fighting with superior strength alone",
         "By using a secret weapon given by Droṇācārya"
       ],
       "answer": "By Kṛṣṇa's intervention creating the illusion of sunset",
@@ -567,12 +568,772 @@
       "stem": "Why is Bhagavān Kṛṣṇa considered the 'Pratijñā archetype' in contrast to Bhīṣma?",
       "options": [
         "Because he was the only one who could break a vow",
-        "Because he forced others to keep their vows",
         "Because he never made any vows",
-        "Because he was not held back by his vow and acted with clarity for Dharma"
+        "Because he was not held back by his vow and acted with clarity for Dharma",
+        "Because he forced others to keep their vows"
       ],
       "answer": "Because he was not held back by his vow and acted with clarity for Dharma",
       "explanation": "The text explains that while Bhīṣma trapped himself with his vow, Kṛṣṇa was not tied by his, allowing him to act with clarity in the service of Dharma (p. 94).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q31",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Introduction: Dharma is complex",
+      "book_page": 84,
+      "source_quote": "When finally he reaches the abode of Yama-Dharma, Yamadeva himself gets cursed by Animāṇḍavyā Muni for misinterpreting Dharma",
+      "stem": "What is the primary lesson derived from the story of Maharṣi Aṇīmāṇḍavya regarding the nature of Dharma?",
+      "options": [
+        "A vow made under duress is automatically nullified by Yama",
+        "The king is the only entity capable of interpreting Dharma",
+        "Dharmadeva is the ultimate authority and cannot be questioned",
+        "Even Dharmadeva himself is not above the laws of Dharma"
+      ],
+      "answer": "Even Dharmadeva himself is not above the laws of Dharma",
+      "explanation": "The text explicitly states that even Dharmadeva is not above Dharma, highlighting that the Itihāsa presents complex logic where even divine figures are subject to its principles (p. 84). The other options contradict the text's assertion that the Muni cursed Yama for his misinterpretation.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q32",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 84,
+      "source_quote": "The Pratijñā only catered to his father’s kāma.",
+      "stem": "According to the author, what was the primary motivation behind Devavrata's decision to take his lifelong vow?",
+      "options": [
+        "To gain the divine power to choose the time of his own death",
+        "To fulfill the specific desires of his father Śāntanu",
+        "To protect the kingdom from the instability of a childless throne",
+        "To ensure the moral and intellectual qualification of future kings"
+      ],
+      "answer": "To fulfill the specific desires of his father Śāntanu",
+      "explanation": "The text notes that the vow did not depend on the kingdom's future or his own life, but specifically catered to his father's kāma (p. 84). The other options represent consequences or justifications, not the primary motivation for the spontaneous vow.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q33",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 85,
+      "source_quote": "The only person who is left behind, who is a stakeholder to the Bhīṣma-pratijñā is Satyavatī.",
+      "stem": "Why did Bhīṣma reject Satyavatī's proposal to forfeit his vow and take the throne after the death of her sons?",
+      "options": [
+        "He believed that the kingdom was already lost to the Pāṇḍavas",
+        "He felt that the vow was still necessary to protect the dynasty",
+        "He was waiting for the birth of Dhṛtarāṣṭra and Pāṇḍu",
+        "The text does not provide a clear reason for his rejection"
+      ],
+      "answer": "The text does not provide a clear reason for his rejection",
+      "explanation": "The author explicitly poses the question 'Why? For whose benefit?' after noting that Bhīṣma rejected the proposal even though the stakeholder, Satyavatī, was willing to release him from the vow (p. 85). The other options are speculative and not supported by the text.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q34",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 88,
+      "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
+      "stem": "What is the author's critique regarding Gāndhārī's decision to blindfold herself?",
+      "options": [
+        "It was a calculated move to gain sympathy from the Kuru elders",
+        "It was an act of defiance against Bhīṣma's arrangement",
+        "It was a hasty, emotional response that hindered her role as a mother",
+        "It was a sign of weakness that allowed her husband to rule poorly"
+      ],
+      "answer": "It was a hasty, emotional response that hindered her role as a mother",
+      "explanation": "The text argues her vow was an 'instantaneous emotional response' that prevented her from influencing her children for the better, effectively turning a blind eye to their adharma (p. 88-89). The other options misinterpret the author's focus on her parenting and clarity of thought.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q35",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Arjuna's Pratijñā",
+      "book_page": 89,
+      "source_quote": "Sadly, breaking all the ethics of Dharmayuddha, Abhimanyu was simultaneously attacked by many powerful warriors",
+      "stem": "Which specific event triggered Arjuna's vow to kill Jayadratha?",
+      "options": [
+        "The taunting of the Pāṇḍavas by Duryodhana",
+        "The humiliation of Draupadī in the sabhā",
+        "The refusal of the Kauravas to return the kingdom",
+        "The death of his son Abhimanyu in the Cakravyūha"
+      ],
+      "answer": "The death of his son Abhimanyu in the Cakravyūha",
+      "explanation": "The text states that after Abhimanyu was killed on the thirteenth day, Arjuna was filled with anger and pledged to kill Jayadratha (p. 89). The other events are related to the war or the dice game, but not the specific trigger for this vow.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q36",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 92,
+      "source_quote": "When he did break his thigh in the end, it was only to fulfil Bhagavān’s instruction and not his Pratijñā.",
+      "stem": "How does the author distinguish Bhīma's fulfillment of his vow from his adherence to Dharma?",
+      "options": [
+        "Bhīma killed Duḥśāsana but spared Duryodhana to maintain Dharma",
+        "Bhīma acted based on Kṛṣṇa's instruction during the duel, not merely his emotional vow",
+        "Bhīma refused to break the thigh because it violated the rules of mace fighting",
+        "Bhīma abandoned his vow entirely to prioritize peace"
+      ],
+      "answer": "Bhīma acted based on Kṛṣṇa's instruction during the duel, not merely his emotional vow",
+      "explanation": "The author notes that while Bhīma made the vow in anger, his final action was a response to Kṛṣṇa's signal, showing he did not let the vow cloud his dharmic judgment (p. 92). The other options ignore the nuance of Kṛṣṇa's role in the final act.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q37",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "If we took the Pratijñā as an emotional retort, then the second question after comprehending the bigger picture is whether there is any use in sticking to that Pratijñā.",
+      "stem": "What are the two questions the author suggests we contemplate when we make a vow?",
+      "options": [
+        "Is the vow beneficial to the kingdom and does it align with our personal desires?",
+        "Was the vow made with clarity or as an emotional outburst, and is it still beneficial?",
+        "Is the vow consistent with our past actions, and does it serve our long-term goals?",
+        "Did we consult our elders before the vow, and did we consider the consequences?"
+      ],
+      "answer": "Was the vow made with clarity or as an emotional outburst, and is it still beneficial?",
+      "explanation": "The text explicitly lists these two questions as the framework for evaluating our own vows (p. 93). The other options introduce external criteria not mentioned in the author's two-step reflection process.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q38",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "He said he would join on one side, and his army on the other, and that he would not carry or use weapons in battle.",
+      "stem": "What was the condition Bhagavān Śrī Kṛṣṇa placed before Arjuna and Duryodhana regarding his participation in the war?",
+      "options": [
+        "He would not carry or use weapons in battle",
+        "He would only fight if Bhīṣma took up arms against him",
+        "He would act as a charioteer only for Arjuna",
+        "He would remain neutral and not join either side"
+      ],
+      "answer": "He would not carry or use weapons in battle",
+      "explanation": "The text states that Kṛṣṇa's condition was that he would join one side while his army joined the other, and he would not carry or use weapons (p. 93). The other options are incorrect or incomplete descriptions of his terms.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q39",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Lessons and the archetype",
+      "book_page": 94,
+      "source_quote": "Bhagavān himself is the Pratijñā archetype in Mahābhārata, revealing to us much more about Bhīṣma who trapped himself",
+      "stem": "Why does the author consider Bhagavān Śrī Kṛṣṇa the 'Pratijñā archetype' in contrast to Bhīṣma?",
+      "options": [
+        "Because Kṛṣṇa successfully forced Bhīṣma to break his own vow",
+        "Because Kṛṣṇa was able to act for Dharma without being trapped by his own vows",
+        "Because Kṛṣṇa never made any vows during the entire Kurukṣetra war",
+        "Because Kṛṣṇa's vows were always based on intellectual clarity rather than emotion"
+      ],
+      "answer": "Because Kṛṣṇa was able to act for Dharma without being trapped by his own vows",
+      "explanation": "The author explains that unlike Bhīṣma, who became powerless due to his vow, Kṛṣṇa was not held back by his promise and acted with clarity to answer the call of Dharma (p. 94). The other options misrepresent the author's point about the nature of being an archetype.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q40",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 91,
+      "source_quote": "Kṛṣṇa consulted all the five Pāṇḍavas and Draupadī before his journey to meet Duryodhana.",
+      "stem": "What was Bhīma's stance when Kṛṣṇa consulted the Pāṇḍavas regarding the peace mission to the Kauravas?",
+      "options": [
+        "He approved of peace and was willing to forgo his vows",
+        "He deferred his decision entirely to his elder brother Yudhiṣṭhira",
+        "He insisted on killing Duryodhana before any negotiations",
+        "He demanded war to avenge the humiliation of Draupadī"
+      ],
+      "answer": "He approved of peace and was willing to forgo his vows",
+      "explanation": "The text highlights that Bhīma surprisingly approved of peace and was willing to forgo his vows to kill Duryodhana and Duḥśāsana (p. 91). The other options contradict his willingness to prioritize peace at that moment.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q41",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 88,
+      "source_quote": "King Subala hesitated at first as Prince Dhṛtarāṣṭra was blind. However, he later agreed considering the greatness of the Kurus and Bhīṣma.",
+      "stem": "Why did King Subala ultimately agree to the marriage between Gāndhārī and Dhṛtarāṣṭra?",
+      "options": [
+        "Because Gāndhārī herself requested the marriage",
+        "Because he believed it would secure his own kingdom's safety",
+        "Because he considered the greatness of the Kurus and Bhīṣma",
+        "Because he was intimidated by Bhīṣma's power"
+      ],
+      "answer": "Because he considered the greatness of the Kurus and Bhīṣma",
+      "explanation": "The text states that Subala agreed after initial hesitation due to the greatness of the Kurus and Bhīṣma (p. 88). The other options are not supported by the narrative provided.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q42",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Arjuna's Pratijñā",
+      "book_page": 89,
+      "source_quote": "Droṇācārya constructed a deadly army formation called Cakravyūha.",
+      "stem": "What was the primary reason the Pāṇḍava warriors failed to follow Abhimanyu into the Cakravyūha?",
+      "options": [
+        "They were busy fighting the Kaurava army on the other side",
+        "King Jayadratha's unexpected interference blocked their entry",
+        "Kṛṣṇa advised them to stay back to protect the main camp",
+        "They were afraid of Droṇācārya's military prowess"
+      ],
+      "answer": "King Jayadratha's unexpected interference blocked their entry",
+      "explanation": "The text explains that the Pāṇḍavas planned to follow Abhimanyu, but Jayadratha's interference prevented them from entering the formation (p. 89). The other options are incorrect interpretations of the tactical failure.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q43",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Lessons and the archetype",
+      "book_page": 94,
+      "source_quote": "Śrī Kṛṣṇa spoke clearly to Bhīṣma, telling him that he was misusing his boon of choosing his hour of death",
+      "stem": "What did Kṛṣṇa explicitly criticize Bhīṣma for during the confrontation where Kṛṣṇa charged with a chariot wheel?",
+      "options": [
+        "For breaking his vow of celibacy by fighting in the war",
+        "For allowing Duryodhana to ignore his advice as an elder",
+        "For misusing his boon of choosing his hour of death against unprotected warriors",
+        "For failing to protect the Pāṇḍavas as a grandfather"
+      ],
+      "answer": "For misusing his boon of choosing his hour of death against unprotected warriors",
+      "explanation": "The text notes that Kṛṣṇa told Bhīṣma he was misusing his mystical boon against warriors who lacked such protection (p. 94). The other options are not the specific critique mentioned in this context.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q44",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 86,
+      "source_quote": "Vyāsa fathered Dhṛtarāṣṭra, Pāṇḍu, and Vidura.",
+      "stem": "Who were the three individuals fathered by Maharṣi Vyāsa with the widows of Vicitravīrya and the maid?",
+      "options": [
+        "Dhṛtarāṣṭra, Pāṇḍu, and Vidura",
+        "Citrāṅgada, Vicitravīrya, and Bhīṣma",
+        "Yudhiṣṭhira, Bhīma, and Arjuna",
+        "Duryodhana, Duḥśāsana, and Vikarṇa"
+      ],
+      "answer": "Dhṛtarāṣṭra, Pāṇḍu, and Vidura",
+      "explanation": "The text states that Vyāsa fathered Dhṛtarāṣṭra, Pāṇḍu, and Vidura (p. 86). The other options are either incorrect or represent different generations of the Kuru dynasty.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q45",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 85,
+      "source_quote": "Satyavatī's children too have died. The only person who is left behind, who is a stakeholder to the Bhīṣma-pratijñā is Satyavatī.",
+      "stem": "After the death of Vicitravīrya, why did Satyavatī approach Bhīṣma to reconsider his vow?",
+      "options": [
+        "She realized the vow was in vain and proposed he take the throne and father heirs to secure the dynasty.",
+        "She sought his permission to appoint Vyāsa as the temporary regent of the Kuru kingdom.",
+        "She wanted him to fulfill his duty as the eldest prince to lead the army in the upcoming war.",
+        "She demanded he break his vow to marry Ambikā and Ambālikā to ensure the royal lineage continued."
+      ],
+      "answer": "She realized the vow was in vain and proposed he take the throne and father heirs to secure the dynasty.",
+      "explanation": "The text notes that Satyavatī, having seen her own children pass away, recognized the futility of the vow. She explicitly requested Bhīṣma to take the throne and father heirs through niyoga, both of which he refused (p. 85).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q46",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 87,
+      "source_quote": "Even Arjuna couldn’t keep to his twelve year Brahmacarya, when he was exiled for walking in on Yudhiṣṭira and Draupadī.",
+      "stem": "Why does the author cite Arjuna's failure in his twelve-year vow as a comparison to Bhīṣma?",
+      "options": [
+        "To show that even the Pāṇḍavas were prone to the same emotional outbursts as the Kauravas.",
+        "To emphasize the extreme difficulty of maintaining such a vow, reinforcing Bhīṣma's status as the archetype.",
+        "To prove that Arjuna was not a true warrior compared to the Kuru elders.",
+        "To demonstrate that Arjuna lacked the divine blessings that Bhīṣma received from the gods."
+      ],
+      "answer": "To emphasize the extreme difficulty of maintaining such a vow, reinforcing Bhīṣma's status as the archetype.",
+      "explanation": "The author uses this comparison to highlight that Bhīṣma's feat of lifelong celibacy was nearly impossible for others, including Arjuna, thereby establishing Bhīṣma as the 'Brahmacarya archetype' of the Mahābhārata (p. 87).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q47",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 88,
+      "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
+      "stem": "What is the primary ethical critique of Gāndhārī's decision to blindfold herself, according to the chapter?",
+      "options": [
+        "It was a violation of the Vedic tradition which required queens to oversee the kingdom's administration.",
+        "It caused her husband to lose his trust in her guidance during the Kurukṣetra war.",
+        "It was an act of vanity that distracted her from her religious duties.",
+        "It prevented her from fulfilling her role as a mother to correct her children's unprincipled behavior."
+      ],
+      "answer": "It prevented her from fulfilling her role as a mother to correct her children's unprincipled behavior.",
+      "explanation": "The text argues that her vow, while praised, was hasty and resulted in her 'turning a blind eye' to the adharma of her sons, ultimately failing to influence them toward a better path (p. 88).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q48",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Arjuna's Pratijñā",
+      "book_page": 90,
+      "source_quote": "Bhagavān sent his Sudarśanacakra to mask the sun and create the illusion of sunset.",
+      "stem": "How did Bhagavān Śrī Kṛṣṇa facilitate the fulfillment of Arjuna's vow to kill Jayadratha?",
+      "options": [
+        "He used his Sudarśanacakra to create a false sunset, tricking Jayadratha into emerging from hiding.",
+        "He convinced Droṇācārya to withdraw his protection from Jayadratha before the sun set.",
+        "He fought alongside Arjuna and personally defeated the Kaurava army protecting Jayadratha.",
+        "He granted Arjuna the power to see through the three vyūhas arranged by the Kauravas."
+      ],
+      "answer": "He used his Sudarśanacakra to create a false sunset, tricking Jayadratha into emerging from hiding.",
+      "explanation": "To ensure Arjuna could fulfill his vow, Kṛṣṇa masked the sun with his Sudarśanacakra. When Jayadratha came out, believing the vow had failed, Kṛṣṇa withdrew the cakra, allowing Arjuna to kill him (p. 90).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q49",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 91,
+      "source_quote": "Surprisingly, Bhīma approved of peace rather than war, just like his elder brother Yudhiṣṭira.",
+      "stem": "What does Bhīma's stance during the peace mission in the Udyoga Parva reveal about his approach to his vows?",
+      "options": [
+        "He had forgotten the vows he made after the game of dice due to the passage of time.",
+        "He was willing to prioritize the greater good of peace over his personal desire for vengeance.",
+        "He was testing the loyalty of his brothers before committing to the final battle.",
+        "He was afraid of losing the war and therefore sought a diplomatic compromise."
+      ],
+      "answer": "He was willing to prioritize the greater good of peace over his personal desire for vengeance.",
+      "explanation": "Despite his intense vows to kill Duḥśāsana and break Duryodhana's thigh, Bhīma showed he could prioritize the kingdom's welfare by supporting peace, demonstrating that his vows did not cloud his dharmic judgment (p. 91).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q50",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 86,
+      "source_quote": "In the end, 18 akṣauhiṇīs of soldiers died in battle.",
+      "stem": "According to the chapter, what was the total number of akṣauhiṇīs of soldiers that perished in the Kurukṣetra war?",
+      "options": [
+        "21 akṣauhiṇīs",
+        "18 akṣauhiṇīs",
+        "15 akṣauhiṇīs",
+        "12 akṣauhiṇīs"
+      ],
+      "answer": "18 akṣauhiṇīs",
+      "explanation": "The text explicitly mentions that 18 akṣauhiṇīs of soldiers died in the battle of Kurukṣetra, underscoring the scale of the conflict (p. 86).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q51",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "The first one is whether we took the vow out of intellectual clarity or whether it was a spontaneous outburst in a demanding situation.",
+      "stem": "When contemplating a vow one has taken, what is the first question the author suggests asking?",
+      "options": [
+        "Whether the vow was made in the presence of a witness.",
+        "Whether the vow was made out of intellectual clarity or a spontaneous emotional outburst.",
+        "Whether the vow was approved by one's elders or family members.",
+        "Whether the vow will bring fame or social recognition."
+      ],
+      "answer": "Whether the vow was made out of intellectual clarity or a spontaneous emotional outburst.",
+      "explanation": "The author suggests that understanding the origin of a vow—whether it is an emotional reaction or a clear-headed decision—is the first step in evaluating its validity (p. 93).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q52",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Arjuna's Pratijñā",
+      "book_page": 89,
+      "source_quote": "Sadly, breaking all the ethics of Dharmayuddha, Abhimanyu was simultaneously attacked by many powerful warriors of Duryodhana’s army.",
+      "stem": "Why were the circumstances of Abhimanyu's death considered a violation of Dharmayuddha?",
+      "options": [
+        "Because he had already surrendered before the final blow was struck.",
+        "Because he was killed by a warrior who was not a kṣatriya.",
+        "Because he was killed by a weapon that was forbidden in the war.",
+        "Because he was attacked by many powerful warriors simultaneously, rather than in a fair one-on-one fight."
+      ],
+      "answer": "Because he was attacked by many powerful warriors simultaneously, rather than in a fair one-on-one fight.",
+      "explanation": "The text notes that the Kaurava warriors broke the ethics of Dharmayuddha by attacking Abhimanyu collectively, which led to his death (p. 89).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q53",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 89,
+      "source_quote": "With the power of motherhood within her, a woman can influence the entire world.",
+      "stem": "What does the quote from Amma regarding motherhood imply about Gāndhārī's role?",
+      "options": [
+        "That Gāndhārī failed to utilize her inherent power as a mother to positively influence her children.",
+        "That motherhood is a burden that prevents women from making independent decisions.",
+        "That Gāndhārī was the most powerful woman in the Kuru dynasty.",
+        "That Gāndhārī's blindfold was a necessary sacrifice to protect the world from her children's influence."
+      ],
+      "answer": "That Gāndhārī failed to utilize her inherent power as a mother to positively influence her children.",
+      "explanation": "The author uses Amma's quote to contrast the potential influence a mother has with Gāndhārī's actual failure to guide her children away from their unprincipled paths (p. 89).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q54",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 91,
+      "source_quote": "Duryodhana taunted Draupadī by gesturing to her to come and sit on his thigh, indicating her servitude to him.",
+      "stem": "What specific action by Duryodhana triggered Bhīma's second vow to break his thigh?",
+      "options": [
+        "Duryodhana refused to return the kingdom to the Pāṇḍavas.",
+        "Duryodhana insulted Bhīma's strength during the dice game.",
+        "Duryodhana threatened to kill Bhīma's brothers during the war.",
+        "Duryodhana gestured for Draupadī to sit on his thigh, indicating her servitude."
+      ],
+      "answer": "Duryodhana gestured for Draupadī to sit on his thigh, indicating her servitude.",
+      "explanation": "The text states that Bhīma was infuriated by Duryodhana's taunt towards Draupadī, which led him to vow to break Duryodhana's thigh in battle (p. 91).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q55",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Introduction: Dharma is complex",
+      "book_page": 84,
+      "source_quote": "Yamadeva himself gets cursed by Animāṇḍavyā Muni for misinterpreting Dharma, which led to this ill fate",
+      "stem": "What fundamental lesson regarding the nature of divine authority is derived from the account of Maharṣi Aṇīmāṇḍavya?",
+      "options": [
+        "The king is the final arbiter of justice regardless of the Muni's status",
+        "A curse from a Muni can override the laws of the physical world",
+        "Dharma is an immutable law that even the Gods cannot interpret",
+        "Even the deity of justice is subject to the principles of Dharma"
+      ],
+      "answer": "Even the deity of justice is subject to the principles of Dharma",
+      "explanation": "The text explicitly states that even Dharmadeva is not above Dharma, as evidenced by Yamadeva being cursed for a misinterpretation (p. 84). The other options contradict the text's assertion that the Muni's experience proves the supremacy of Dharma over the divine administrator of justice.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q56",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 85,
+      "source_quote": "The only person who is left behind, who is a stakeholder to the Bhīṣma-pratijñā is Satyavatī",
+      "stem": "Why does the author argue that Bhīṣma's refusal to accept Satyavatī's proposal to take the throne was ethically questionable?",
+      "options": [
+        "Because the kingdom was in a state of chaos and required a legitimate ruler",
+        "Because the vow had already served its purpose and was no longer binding",
+        "Because Satyavatī was the only remaining stakeholder to the vow and she sought to release him",
+        "Because Bhīṣma was the only one capable of fathering children with the widows"
+      ],
+      "answer": "Because Satyavatī was the only remaining stakeholder to the vow and she sought to release him",
+      "explanation": "The text highlights that after the death of Śāntanu and Satyavatī's sons, Satyavatī herself—the primary beneficiary of the vow—offered to release Bhīṣma from it (p. 85). Bhīṣma's rejection of this release is presented as a point of confusion for the student of the Itihāsa, as it served no clear benefit to the kingdom.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q57",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 87,
+      "source_quote": "The sharp contrast to Bhīṣma’s brahmacarya is his own father’s weakness that drew him to Satyavatī",
+      "stem": "How does the author contrast Bhīṣma's character with that of his father, Śāntanu, in the context of the Brahmacarya archetype?",
+      "options": [
+        "Bhīṣma was the only one who could resist the influence of Gaṅgādevī",
+        "Bhīṣma failed to uphold the kingdom, whereas Śāntanu successfully maintained the dynasty",
+        "Bhīṣma's vow was a reaction to his father's lack of moral authority",
+        "Bhīṣma is defined by self-control, whereas Śāntanu was driven by desires that necessitated the vow"
+      ],
+      "answer": "Bhīṣma is defined by self-control, whereas Śāntanu was driven by desires that necessitated the vow",
+      "explanation": "The text identifies Bhīṣma as the Brahmacarya archetype, noting that even his father Śāntanu (who was born as King Mahābhiṣa) was drawn to Gaṅgādevī and Satyavatī, highlighting the contrast in their ability to govern their impulses (p. 87).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q58",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 88,
+      "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons",
+      "stem": "What is the 'inner connotation' identified by the author regarding Gāndhārī's decision to blindfold herself?",
+      "options": [
+        "A manifestation of her deep devotion to her husband's physical condition",
+        "A symbolic refusal to acknowledge the adharmic actions of her children",
+        "A deliberate attempt to avoid witnessing the destruction of the Kuru dynasty",
+        "A sign of her lack of understanding regarding the purpose of marriage"
+      ],
+      "answer": "A symbolic refusal to acknowledge the adharmic actions of her children",
+      "explanation": "The author explicitly links the physical act of blindfolding to the metaphorical act of turning a blind eye to the unprincipled activities of her sons, which contributed to their lack of correction (p. 88).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q59",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 89,
+      "source_quote": "Her Pratijñā to remain blindfolded arose not from the clarity of thinking but more from an instantaneous emotional response",
+      "stem": "Based on the author's analysis, why was Gāndhārī's vow considered problematic despite its widespread praise?",
+      "options": [
+        "It was an act of defiance against the authority of Bhīṣma and King Subala",
+        "It prioritized her personal sacrifice over the duty to provide an heir to the throne",
+        "It was a reactive, emotional decision made at a young age that lacked long-term foresight",
+        "It violated the Vedic tradition of a wife being the eyes of her husband"
+      ],
+      "answer": "It was a reactive, emotional decision made at a young age that lacked long-term foresight",
+      "explanation": "The text argues that Gāndhārī's vow was an instantaneous emotional response rather than a product of clear thinking, made at an age when she lacked a comprehensive understanding of the purpose of marriage (p. 89).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q60",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Bhīma's Pratijñā",
+      "book_page": 92,
+      "source_quote": "Bhīma followed Bhagavān’s instructions and defeated Duryodhana",
+      "stem": "What was the actual motivation behind Bhīma's final strike on Duryodhana's thigh?",
+      "options": [
+        "To fulfill the specific instruction given by Bhagavān Śrī Kṛṣṇa",
+        "To end the mace fight because he was becoming exhausted",
+        "To satisfy the vow he made in the sabhā after Draupadī's humiliation",
+        "To punish Duryodhana for his taunts during the game of dice"
+      ],
+      "answer": "To fulfill the specific instruction given by Bhagavān Śrī Kṛṣṇa",
+      "explanation": "The text clarifies that while Bhīma had vowed to break the thigh, the actual act was performed in adherence to Kṛṣṇa's signal during the duel, rather than being driven solely by the vow itself (p. 92).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q61",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 1,
+      "section": "Lessons and the archetype",
+      "book_page": 93,
+      "source_quote": "The first one is whether we took the vow out of intellectual clarity or whether it was a spontaneous outburst",
+      "stem": "According to the author, what is the first question one should contemplate when evaluating a vow they have taken?",
+      "options": [
+        "Whether the vow is beneficial to the society at large",
+        "Whether it was made from intellectual clarity or a spontaneous emotional outburst",
+        "Whether the vow can be fulfilled without violating the laws of Dharma",
+        "Whether the vow was made in the presence of a divine figure"
+      ],
+      "answer": "Whether it was made from intellectual clarity or a spontaneous emotional outburst",
+      "explanation": "The text explicitly lists this as the first of two questions to contemplate when reflecting on vows made in daily life (p. 93).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q62",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Lessons and the archetype",
+      "book_page": 94,
+      "source_quote": "Śrī Kṛṣṇa spoke clearly to Bhīṣma, telling him that he was misusing his boon of choosing his hour of death",
+      "stem": "Why did Kṛṣṇa confront Bhīṣma with a chariot wheel during the Kurukṣetra war?",
+      "options": [
+        "Because Bhīṣma was misusing his boon against warriors who lacked similar protection",
+        "Because Kṛṣṇa wanted to test Arjuna's resolve to fight to the best of his ability",
+        "Because Bhīṣma refused to step down from the command of the Kaurava army",
+        "Because Bhīṣma had broken his vow of non-violence by attacking Arjuna"
+      ],
+      "answer": "Because Bhīṣma was misusing his boon against warriors who lacked similar protection",
+      "explanation": "The text states that Kṛṣṇa confronted Bhīṣma because he was using his mystical protection to destroy Pāṇḍava warriors who had no such advantage, thereby acting to protect Dharma (p. 94).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q63",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 87,
+      "source_quote": "Even Arjuna couldn’t keep his twelve year Brahmacarya, when he was exiled for walking in on Yudhiṣṭira and Draupadī",
+      "stem": "What event caused Arjuna to break his twelve-year vow of Brahmacarya?",
+      "options": [
+        "He was forced to marry during his travels",
+        "He was tempted by the beauty of the princesses in the forest",
+        "He walked in on Yudhiṣṭira and Draupadī during his exile",
+        "He failed to control his anger after a provocation"
+      ],
+      "answer": "He walked in on Yudhiṣṭira and Draupadī during his exile",
+      "explanation": "The text cites this specific incident during Arjuna's exile as the reason he could not maintain his twelve-year vow of Brahmacarya (p. 87).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q64",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Introduction: Dharma is complex",
+      "book_page": 83,
+      "source_quote": "Whereas when Duryodhana is born, a donkey brays outside, and the minster suggests that this being a bad sign, he should be abandoned",
+      "stem": "What omen occurred at the birth of Duryodhana that led a minister to suggest he be abandoned?",
+      "options": [
+        "A donkey brayed outside",
+        "The sky turned dark during the day",
+        "The palace walls cracked unexpectedly",
+        "A thunderous voice cursed the kingdom"
+      ],
+      "answer": "A donkey brayed outside",
+      "explanation": "The text contrasts the birth of the Pāṇḍavas, who were showered with blessings, with the birth of Duryodhana, where a donkey brayed, signaling a bad omen (p. 83).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q65",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 85,
+      "source_quote": "To make this happen he takes a lifelong vow of Brahmacarya and renounces his claim to the throne",
+      "stem": "What were the two specific components of the 'Terrible Vow' taken by Devavrata to facilitate his father's marriage?",
+      "options": [
+        "A vow to never marry and a vow to serve the kingdom until death",
+        "Lifelong celibacy and the renunciation of his claim to the throne",
+        "A vow to protect Satyavatī's children and to never take up arms",
+        "A vow of silence and a vow to live in the forest as an ascetic"
+      ],
+      "answer": "Lifelong celibacy and the renunciation of his claim to the throne",
+      "explanation": "The text states that Devavrata took a lifelong vow of Brahmacarya and renounced his claim to the throne to ensure his father could marry Satyavatī (p. 84-85).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q66",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 1,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 86,
+      "source_quote": "The throne is left empty yet again. This throne finds a stable king only at the end of the Kurukṣetra war",
+      "stem": "According to the chapter, when did the Kuru throne finally find a stable king?",
+      "options": [
+        "Only at the end of the Kurukṣetra war",
+        "When Pāṇḍu ascended to the throne",
+        "Immediately after the death of Vicitravīrya",
+        "When Yudhiṣṭira was crowned before the war"
+      ],
+      "answer": "Only at the end of the Kurukṣetra war",
+      "explanation": "The text explicitly states that the throne only found a stable king after the conclusion of the Kurukṣetra war, despite Yudhiṣṭira's brief reign (p. 86).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q67",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 84,
+      "source_quote": "The Pratijñā only catered to his father’s kāma.",
+      "stem": "According to the author's critique, what was the primary motivation served by Devavrata's initial 'Terrible Vow'?",
+      "options": [
+        "His father Śāntanu’s kāma",
+        "The moral guidance of future generations",
+        "The preservation of his own life",
+        "The stability of the Kuru kingdom"
+      ],
+      "answer": "His father Śāntanu’s kāma",
+      "explanation": "The author argues that the vow did not depend on the future of the kingdom or his father's life, but instead served his father's kāma (p. 84). The other options are explicitly rejected by the author as reasons for the vow.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q68",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 1,
+      "section": "Introduction: Dharma is complex",
+      "book_page": 84,
+      "source_quote": "Even Dharmadeva himself is not above Dharma.",
+      "stem": "Which sage, after being impaled on a spear by the King's soldiers, cursed Yamadeva for misinterpreting the nature of Dharma?",
+      "options": [
+        "Maharṣi Vyāsa",
+        "Maharṣi Kṛṣṇa Dvaipāyana",
+        "Maharṣi Bhārgavarāma",
+        "Maharṣi Aṇīmāṇḍavya"
+      ],
+      "answer": "Maharṣi Aṇīmāṇḍavya",
+      "explanation": "The text explicitly recounts that Aṇīmāṇḍavya Muni was mistaken for a thief and punished, leading him to curse Yamadeva (p. 84) for misinterpreting Dharma, proving that even divine figures are subject to its laws.",
+      "verified": true
+    },
+    {
+      "id": "ch07-q69",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Bhīṣma Pratijñā",
+      "book_page": 86,
+      "source_quote": "Pāṇḍu was chosen and he ruled well, only to die too soon, with heirs not old enough.",
+      "stem": "Why did the Kuru throne remain unstable even after the birth of Dhṛtarāṣṭra, Pāṇḍu, and Vidura?",
+      "options": [
+        "Because the throne was cursed by Satyavatī's father",
+        "Because Bhīṣma refused to mentor the young princes",
+        "Because Vidura refused to accept the crown",
+        "Because Dhṛtarāṣṭra was blind and Pāṇḍu died prematurely"
+      ],
+      "answer": "Because Dhṛtarāṣṭra was blind and Pāṇḍu died prematurely",
+      "explanation": "The text notes that Dhṛtarāṣṭra was unfit due to blindness, and Pāṇḍu, though he ruled well, died too soon with heirs who were not yet old enough to govern (p. 86).",
+      "verified": true
+    },
+    {
+      "id": "ch07-q70",
+      "chapter": 7,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Gāndhārī's Pratijñā",
+      "book_page": 88,
+      "source_quote": "The choice to keep her eyes closed also has an inner connotation - to turn a blind eye to all the activities done by her sons.",
+      "stem": "What is the author's primary ethical concern regarding Gāndhārī's decision to blindfold herself?",
+      "options": [
+        "It was an act of vanity that alienated the Kuru ministers",
+        "It was a symbolic rejection of her husband's authority",
+        "It hindered her ability to influence her children for the better",
+        "It prevented her from observing the Vedic rituals"
+      ],
+      "answer": "It hindered her ability to influence her children for the better",
+      "explanation": "The author suggests that instead of blindfolding herself, she could have been the eyes for her husband and that her vow prevented her from correcting her children's unprincipled behavior (p. 88-89).",
       "verified": true
     }
   ]

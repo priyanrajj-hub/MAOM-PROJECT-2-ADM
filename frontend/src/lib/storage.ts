@@ -193,3 +193,29 @@ export function clearProgress(): void {
     // ignore
   }
 }
+
+
+const GEN_Q_PREFIX = 'mahabharata_adm_rag_qs_v1_ch';
+
+export function loadGeneratedQuestions(chapter: number): any[] {
+  try {
+    const raw = localStorage.getItem(`${GEN_Q_PREFIX}${chapter}`);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+export function appendGeneratedQuestions(chapter: number, newQs: any[]): any[] {
+  const existing = loadGeneratedQuestions(chapter);
+  const seen = new Set(existing.map(q => q.id));
+  const merged = [...existing, ...newQs.filter(q => q && q.id && !seen.has(q.id))].slice(-60);
+  try {
+    localStorage.setItem(`${GEN_Q_PREFIX}${chapter}`, JSON.stringify(merged));
+  } catch {
+    // ignore storage errors
+  }
+  return merged;
+}

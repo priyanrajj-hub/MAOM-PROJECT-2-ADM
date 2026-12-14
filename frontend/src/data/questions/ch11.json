@@ -2,8 +2,9 @@
   "chapter": 11,
   "theme": "Popular Regional Tales",
   "domain": "Living Traditions",
+  "important": false,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 50,
   "questions": [
     {
       "id": "ch11-q01",
@@ -16,9 +17,9 @@
       "stem": "Who was the mother of Arāvan, the Nāga warrior?",
       "options": [
         "Ulūpī",
+        "Subhadrā",
         "Draupadī",
-        "Hiḍimbā",
-        "Subhadrā"
+        "Hiḍimbā"
       ],
       "answer": "Ulūpī",
       "explanation": "The text explicitly states that Arjuna met the Nāga princess Ulūpī while bathing in the Gaṅgā, and she became the mother of Arāvan (p. 138). Draupadī, Subhadrā, and Hiḍimbā are other figures in the epic but are not identified as Arāvan's mother in this context.",
@@ -34,10 +35,10 @@
       "source_quote": "The story of Duṣyanta and Śakuntalā is dramatised in Kālidāsā's poetic play 'Abhijñānaśākuntalam'.",
       "stem": "Which famous play dramatizes the story of Duṣyanta and Śakuntalā as described in the text?",
       "options": [
-        "Abhijñānaśākuntalam",
-        "Vikramōrvaśīyam",
+        "Mālavikāgnimitram",
         "Meghadūta",
-        "Mālavikāgnimitram"
+        "Vikramōrvaśīyam",
+        "Abhijñānaśākuntalam"
       ],
       "answer": "Abhijñānaśākuntalam",
       "explanation": "The text identifies 'Abhijñānaśākuntalam' as the play by Kālidāsa that features the story of Duṣyanta and Śakuntalā (p. 140). The other options are other works by Kālidāsa but do not contain this specific story.",
@@ -53,10 +54,10 @@
       "source_quote": "Poruvazhi Malanada Temple is the only temple in South India dedicated to Duryodhana",
       "stem": "Where is the only temple in South India dedicated to Duryodhana located?",
       "options": [
-        "Kerala",
         "Karnataka",
         "Andhra Pradesh",
-        "Tamil Nadu"
+        "Tamil Nadu",
+        "Kerala"
       ],
       "answer": "Kerala",
       "explanation": "The text identifies the Poruvazhi Malanada Temple as the only temple in South India dedicated to Duryodhana, and it is located in Kerala (p. 142-143). The other states are not mentioned as the location of this temple.",
@@ -73,9 +74,9 @@
       "stem": "Who were the parents of Barbarīka?",
       "options": [
         "Kṛṣṇa and Rukmiṇī",
-        "Bhīma and Hiḍimbā",
+        "Arjuna and Ulūpī",
         "Ghaṭotkaca and Morwī",
-        "Arjuna and Ulūpī"
+        "Bhīma and Hiḍimbā"
       ],
       "answer": "Ghaṭotkaca and Morwī",
       "explanation": "The text explicitly states that Barbarīka is the son of Ghaṭotkaca and Morwī (p. 145). Bhīma and Hiḍimbā are the parents of Ghaṭotkaca, not Barbarīka.",
@@ -92,9 +93,9 @@
       "stem": "Which Tamil poet authored the 'Pārata Venpa' in the ninth century?",
       "options": [
         "Nārada",
+        "Vyāsa",
         "Pēruntevaṇār",
-        "Kālidāsa",
-        "Vyāsa"
+        "Kālidāsa"
       ],
       "answer": "Pēruntevaṇār",
       "explanation": "The text explicitly states that the Pārata Venpa was written by the Tamil poet Pēruntevaṇār in the ninth century (p. 138). Kālidāsa is associated with the play 'Abhijñānaśākuntalam', Vyāsa is the author of the original Mahābhārata, and Nārada is a sage mentioned in the context of the Pāṇḍavas' agreement.",
@@ -110,10 +111,10 @@
       "source_quote": "Maharṣi Nārada recommended this kind of agreement to ensure a healthy and sustainable relationship among themselves.",
       "stem": "Who recommended the agreement that led to Arjuna's exile?",
       "options": [
+        "Vyāsa",
         "Nārada",
-        "Kṛṣṇa",
         "Draupadī",
-        "Vyāsa"
+        "Kṛṣṇa"
       ],
       "answer": "Nārada",
       "explanation": "The text explicitly states that Maharṣi Nārada recommended the agreement regarding privacy among the Pāṇḍavas to ensure a healthy relationship (p. 138).",
@@ -130,9 +131,9 @@
       "stem": "What is the name of the earliest surviving Tamil version of the Mahābhārata mentioned in the text?",
       "options": [
         "Silappatikāram",
-        "Pārata Venpa",
         "Kamba Rāmāyaṇam",
-        "Manimekalai"
+        "Manimekalai",
+        "Pārata Venpa"
       ],
       "answer": "Pārata Venpa",
       "explanation": "The text identifies 'Pārata Venpa' as the earliest surviving Tamil version of the Mahābhārata, written by the poet Pēruntevaṇār (p. 138). The other options are famous Tamil literary works but are not the Mahābhārata versions cited here.",
@@ -148,10 +149,10 @@
       "source_quote": "The sage felt insulted and cursed her that the person whom she was dreaming about, would forget her.",
       "stem": "Who cursed Śakuntalā, causing Duṣyanta to forget her?",
       "options": [
-        "Sage Viśvāmitra",
         "Sage Nārada",
-        "Sage Durvāsā",
-        "Kaṇva Maharṣi"
+        "Sage Viśvāmitra",
+        "Kaṇva Maharṣi",
+        "Sage Durvāsā"
       ],
       "answer": "Sage Durvāsā",
       "explanation": "The text states that sage Durvāsā felt insulted when Śakuntalā did not see or hear him due to her daydreaming, and he consequently cursed her (p. 140). Kaṇva is her foster father, and the others are not involved in this curse.",
@@ -167,10 +168,10 @@
       "source_quote": "He was extremely thirsty and went to a nearby house in the northwest of Malanada, and asked for drinking water.",
       "stem": "What did the elderly woman of the Kuruva community offer to Duryodhana when he asked for water?",
       "options": [
-        "Milk",
+        "Honey",
         "Toddy",
-        "Water",
-        "Honey"
+        "Milk",
+        "Water"
       ],
       "answer": "Toddy",
       "explanation": "The text states that an elderly woman from the Kuruva community offered Duryodhana 'toddy' to drink, which was customary at that time as a token of respect (p. 143). The other options are incorrect.",
@@ -187,9 +188,9 @@
       "stem": "How many arrows did Goddess Durgā grant to Barbarīka?",
       "options": [
         "Three",
-        "One",
+        "Five",
         "Seven",
-        "Five"
+        "One"
       ],
       "answer": "Three",
       "explanation": "The text states that Goddess Durgā granted Barbarīka 'three infallible arrows' (p. 145). The other numbers are not mentioned in relation to this boon.",
@@ -206,8 +207,8 @@
       "stem": "On which day of the 18-day Kūvagam festival do the Arāvanis gather at the Kūttāṇṭavar Temple dressed as Mohinī?",
       "options": [
         "Sixteenth day",
-        "Fourteenth day",
         "Twelfth day",
+        "Fourteenth day",
         "Eighteenth day"
       ],
       "answer": "Fourteenth day",
@@ -224,10 +225,10 @@
       "source_quote": "The sage felt insulted and cursed her that the person whom she was dreaming about, would forget her.",
       "stem": "Which sage cursed Śakuntalā for failing to notice his arrival at the ashram?",
       "options": [
-        "Vyāsa",
         "Nārada",
-        "Durvāsā",
-        "Kaṇva Maharṣi"
+        "Kaṇva Maharṣi",
+        "Vyāsa",
+        "Durvāsā"
       ],
       "answer": "Durvāsā",
       "explanation": "The text identifies sage Durvāsā as the one who cursed Śakuntalā after she failed to see or hear him due to her daydreaming about Duṣyanta (p. 140). Kaṇva is the sage whose hermitage she lived in, while the others are not involved in this specific curse.",
@@ -243,10 +244,10 @@
       "source_quote": "Arāvan sacrifices himself as an offering to Goddess Kālī. However, before the self-sacrifice, Arāvan asks for certain boons from Bhagavān.",
       "stem": "What was the primary reason Arāvan performed the 'kalappali' ritual?",
       "options": [
-        "To appease the Nāga tribe",
+        "To become a king",
         "To ensure the victory of the Pāṇḍavās",
-        "To gain immortality",
-        "To become a king"
+        "To appease the Nāga tribe",
+        "To gain immortality"
       ],
       "answer": "To ensure the victory of the Pāṇḍavās",
       "explanation": "The text explains that Arāvan performs the 'kalappali' or 'sacrifice to the battlefield' specifically to ensure the victory of the Pāṇḍavās (p. 138). The other options are not mentioned as the purpose of this specific ritual.",
@@ -262,10 +263,10 @@
       "source_quote": "Duṣyanta suddenly remembered Śakuntalā and went desperately in search of her in the forest.",
       "stem": "How did Duṣyanta eventually remember Śakuntalā in the version of the story involving the ring?",
       "options": [
+        "By finding the ring in a fish",
         "By a voice from the sky",
         "By a message from Kaṇva",
-        "By a dream",
-        "By finding the ring in a fish"
+        "By a dream"
       ],
       "answer": "By finding the ring in a fish",
       "explanation": "In the version described (Kālidāsa's), a fisherman brings the king a gold ring found in the stomach of a fish, which triggers the king's memory (p. 141). The 'voice from the sky' is the mechanism used in the Vyāsa Mahābhārata version, not the ring version.",
@@ -281,10 +282,10 @@
       "source_quote": "Unlike other temples, there is no deity or sanctum as such in Malanada temple. Instead, we see a raised platform",
       "stem": "What is the unique architectural feature of the Malanada Duryodhana Temple?",
       "options": [
+        "A complex sanctum",
         "A raised platform",
-        "A golden idol",
         "A large stone statue",
-        "A complex sanctum"
+        "A golden idol"
       ],
       "answer": "A raised platform",
       "explanation": "The text notes that unlike other temples, the Malanada temple has no deity or sanctum, but rather a 'raised platform' at the spot where Duryodhana meditated (p. 143). The other options describe traditional temple features not found here.",
@@ -300,10 +301,10 @@
       "source_quote": "The account of Barbarīka is narrated in detail in Skanda Purāṇa [10].",
       "stem": "In which text is the account of Barbarīka narrated in detail, according to the chapter?",
       "options": [
+        "Skanda Purāṇa",
         "Rāmāyaṇa",
         "Bhagavad Gītā",
-        "Vyāsa Mahābhārata",
-        "Skanda Purāṇa"
+        "Vyāsa Mahābhārata"
       ],
       "answer": "Skanda Purāṇa",
       "explanation": "The text explicitly states that the character Barbarīka is not in the Vyāsa Mahābhārata, but his account is narrated in detail in the 'Skanda Purāṇa' (p. 147). The other options are incorrect.",
@@ -320,9 +321,9 @@
       "stem": "What is the symbolic significance of the mourning rituals performed by the Arāvanis on the sixteenth day of the festival?",
       "options": [
         "It is a ritual to ensure the birth of a son",
-        "It signifies the permanent end of their marriage",
         "It represents the removal of Arāvan's flesh during his sacrifice",
-        "It marks the beginning of the harvest season"
+        "It marks the beginning of the harvest season",
+        "It signifies the permanent end of their marriage"
       ],
       "answer": "It represents the removal of Arāvan's flesh during his sacrifice",
       "explanation": "The text clarifies that the removal of garlands and decorations from the effigy, followed by the mourning of the Arāvanis, symbolises the removal of Arāvan's flesh during his battlefield sacrifice (p. 139-140). The widowhood is explicitly described as symbolic and temporary.",
@@ -338,10 +339,10 @@
       "source_quote": "But if he had accepted him today as his son on Śakuntalā's words alone, there would have been suspicion among all the people",
       "stem": "Why did King Duṣyanta initially refuse to accept his son in the Vyāsa Mahābhārata?",
       "options": [
-        "He wanted to protect the boy from the court",
         "He was under a divine curse",
         "He did not believe the boy was his",
-        "He feared public suspicion and lack of legitimacy"
+        "He feared public suspicion and lack of legitimacy",
+        "He wanted to protect the boy from the court"
       ],
       "answer": "He feared public suspicion and lack of legitimacy",
       "explanation": "The text explains that Duṣyanta feared that accepting the child based solely on Śakuntalā's word would lead to public suspicion, preventing the boy from being considered a true heir (p. 142).",
@@ -357,10 +358,10 @@
       "source_quote": "The first is the marriage between Arāvanis and Arāvan, the next is his sacrifice on the following day, and the third involves his widowed partners, the Arāvanis, mourning his death.",
       "stem": "Which of the following best describes the nature of the widowhood experienced by the Arāvanis during the Kūvagam festival?",
       "options": [
-        "Symbolic and temporary",
-        "Required for social status",
         "Permanent and spiritual",
-        "Legal and binding"
+        "Symbolic and temporary",
+        "Legal and binding",
+        "Required for social status"
       ],
       "answer": "Symbolic and temporary",
       "explanation": "The text explicitly states that the widowhood experienced by the Arāvanis is 'symbolic and temporary' because they return every year to repeat the marriage ritual (p. 140). It is not permanent, legal, or a requirement for social status.",
@@ -376,9 +377,9 @@
       "source_quote": "But if he had accepted him today as his son on Śakuntalā's words alone, there would have been suspicion among all the people",
       "stem": "In the Vyāsa Mahābhārata, why did Duṣyanta initially pretend not to recognize Śakuntalā and their son?",
       "options": [
+        "He did not believe the boy was his",
         "He was testing her devotion",
         "He wanted to avoid public embarrassment",
-        "He did not believe the boy was his",
         "He was under a curse"
       ],
       "answer": "He wanted to avoid public embarrassment",
@@ -396,9 +397,9 @@
       "stem": "What is the role of the ūrāḷi (priest) at the Malanada Duryodhana Temple?",
       "options": [
         "A representative of Duryodhana's son",
-        "A devotee of Śiva",
+        "A descendant of Duryodhana",
         "A local village leader",
-        "A descendant of Duryodhana"
+        "A devotee of Śiva"
       ],
       "answer": "A representative of Duryodhana's son",
       "explanation": "The text explains that the ūrāḷi acts as a 'prati-puruṣa', or representative, of Duryodhana's son, based on the legend that Duryodhana asked the community head to perform his last rites (p. 144). The other options are incorrect.",
@@ -414,10 +415,10 @@
       "source_quote": "Duṣyanta pretends to forget them in order to avoid embarrassment in front of all and rejects both of them",
       "stem": "How does the version of the Duṣyanta-Śakuntalā story in the Vyāsa Mahābhārata differ from Kālidāsa's play regarding the king's recognition of his wife?",
       "options": [
-        "He loses a ring in the river",
-        "He pretends to forget her to avoid public embarrassment",
         "He is cursed by a sage to forget her",
-        "He is blinded by a divine light"
+        "He pretends to forget her to avoid public embarrassment",
+        "He is blinded by a divine light",
+        "He loses a ring in the river"
       ],
       "answer": "He pretends to forget her to avoid public embarrassment",
       "explanation": "In Vyāsa's version, there is no curse or ring; the king feigns ignorance to avoid public embarrassment, whereas in Kālidāsa's version, the curse of Durvāsā and the lost ring are central plot points (p. 140-142).",
@@ -433,10 +434,10 @@
       "source_quote": "Hence the ūrāḷi at the Duryodhana temple is a prati-puruṣa, or representative, of Duryodhanā's son.",
       "stem": "What is the role of the ūrāḷi (priest) at the Malanada temple in relation to Duryodhana?",
       "options": [
-        "He is a descendant of the Kuruva community",
-        "He is a royal advisor to the king",
         "He is a representative of Duryodhana's son",
-        "He is a direct priest of Bhagavān Śiva"
+        "He is a direct priest of Bhagavān Śiva",
+        "He is a descendant of the Kuruva community",
+        "He is a royal advisor to the king"
       ],
       "answer": "He is a representative of Duryodhana's son",
       "explanation": "The text explains that the ūrāḷi acts as a 'prati-puruṣa', or representative of Duryodhana's son, based on the legend that Duryodhana asked the community head to perform his last rites if he did not return from the war (p. 144).",
@@ -453,8 +454,8 @@
       "stem": "Why did Śrī Kṛṣṇa decide to ask for Barbarīka's head as a sacrifice?",
       "options": [
         "Because Barbarīka was too powerful for the Pāṇḍavas",
-        "Because Barbarīka refused to fight for the Pāṇḍavas",
         "To test Barbarīka's devotion to Goddess Durgā",
+        "Because Barbarīka refused to fight for the Pāṇḍavas",
         "To prevent the destruction of Dharma by Barbarīka joining the losing side"
       ],
       "answer": "To prevent the destruction of Dharma by Barbarīka joining the losing side",
@@ -471,10 +472,10 @@
       "source_quote": "In the sanctum, a group of priests officiates the marriage ceremony and each transgender woman gets married to Arāvan.",
       "stem": "During the Kūvagam festival, who acts as the representative of Arāvan to officiate the marriage with the Arāvanis?",
       "options": [
-        "The transgender community leader",
         "The local king",
-        "The village headman",
-        "A group of priests"
+        "The transgender community leader",
+        "A group of priests",
+        "The village headman"
       ],
       "answer": "A group of priests",
       "explanation": "The text specifies that 'a group of priests' officiates the marriage and acts as representatives of Arāvan by tying the tāli around the necks of the transgender women (p. 139). The other options are not mentioned as having this specific role.",
@@ -491,9 +492,9 @@
       "stem": "What event finally convinces Duṣyanta to accept Śakuntalā and Bharata in the Vyāsa Mahābhārata?",
       "options": [
         "A letter from Sage Kaṇva",
-        "A ring being returned",
         "The boy defeating a lion",
-        "A disembodied voice from the sky"
+        "A disembodied voice from the sky",
+        "A ring being returned"
       ],
       "answer": "A disembodied voice from the sky",
       "explanation": "In the Vyāsa Mahābhārata, a disembodied voice from the sky confirms the truth of Śakuntalā's claims, which allows the king to accept his family without public suspicion (p. 142). The ring is specific to the Kālidāsa version.",
@@ -509,8 +510,8 @@
       "source_quote": "Interestingly, the temple also pays property tax every year in the name of Duryodhana.",
       "stem": "What unusual administrative practice does the Malanada Duryodhana Temple follow?",
       "options": [
-        "It is exempt from all taxes",
         "It is owned by the state",
+        "It is exempt from all taxes",
         "It pays property tax in the name of Duryodhana",
         "It is managed by the Kuruva community"
       ],
@@ -528,10 +529,10 @@
       "source_quote": "I could see only the Sudarśana Cakra revolving everywhere, hacking the Kaurava army to pieces. And I saw Draupadī assuming the fierce form of Mahākālī",
       "stem": "According to Barbarīka's vision at the end of the war, what did he witness on the battlefield?",
       "options": [
-        "The destruction of the entire world",
+        "The Sudarśana Cakra and Draupadī as Mahākālī",
         "The victory of the Kauravas",
         "The death of all the Pāṇḍavas",
-        "The Sudarśana Cakra and Draupadī as Mahākālī"
+        "The destruction of the entire world"
       ],
       "answer": "The Sudarśana Cakra and Draupadī as Mahākālī",
       "explanation": "When asked who won the war, Barbarīka described seeing the Sudarśana Cakra destroying the Kaurava army and Draupadī in the form of Mahākālī drinking blood (p. 146).",
@@ -547,9 +548,9 @@
       "source_quote": "These retellings may contain subtle and sometimes gross variations to Vyāsa Mahābhārata, but are nevertheless a relevant part of our culture",
       "stem": "What is the author's primary conclusion regarding regional tales and retellings of the Mahābhārata?",
       "options": [
-        "They are only meant for entertainment",
-        "They are living traditions and a relevant part of our culture",
         "They should be discarded for not being authentic",
+        "They are living traditions and a relevant part of our culture",
+        "They are only meant for entertainment",
         "They are irrelevant to the study of the Mahābhārata"
       ],
       "answer": "They are living traditions and a relevant part of our culture",
@@ -566,13 +567,393 @@
       "source_quote": "An elderly woman from the house gave Duryodhana, toddy to drink, which was customary at that time as a token of respect.",
       "stem": "What was offered to Duryodhana by an elderly woman of the Kurava community when he visited the Malanada hill?",
       "options": [
+        "Milk",
         "Water",
-        "Honey",
         "Toddy",
-        "Milk"
+        "Honey"
       ],
       "answer": "Toddy",
       "explanation": "The text states that the elderly woman offered Duryodhana toddy, which was the customary drink of respect for that community at the time (p. 143).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q31",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 2,
+      "section": "Story of Arāvan and the Kūvagam Festival",
+      "book_page": 138,
+      "source_quote": "The earliest surviving Tamil version of the Mahābhārata, Pārata Venpa, we come across a different account.",
+      "stem": "Who is credited with authoring the 'Pārata Venpa' in the ninth century?",
+      "options": [
+        "Kālidāsa",
+        "Kaṇva Maharṣi",
+        "Bibek Debroy",
+        "Pēruntevaṇār"
+      ],
+      "answer": "Pēruntevaṇār",
+      "explanation": "The text explicitly states that the ninth-century Tamil poet Pēruntevaṇār authored the 'Pārata Venpa', which provides an account of Arāvan's sacrifice not found in the Vyāsa Mahābhārata (p. 138).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q32",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 3,
+      "section": "Story of Arāvan and the Kūvagam Festival",
+      "book_page": 139,
+      "source_quote": "On the sixteenth day, the image of Arāvan is taken out in a procession.",
+      "stem": "What action occurs at the 'Azhukalam' on the sixteenth day of the Kūvagam festival?",
+      "options": [
+        "The priests tie the tāli around the necks of the devotees",
+        "The marriage ceremony is officiated by priests",
+        "The Arāvanis offer prayers for a long life",
+        "The effigy's decorations are removed and the Arāvanis mourn"
+      ],
+      "answer": "The effigy's decorations are removed and the Arāvanis mourn",
+      "explanation": "The text describes the sixteenth day as the time when the procession reaches the Azhukalam, where floral garlands are removed from the effigy, symbolizing the removal of flesh, followed by the collective mourning of the Arāvanis (p. 139-140).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q33",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 2,
+      "section": "Story of Arāvan and the Kūvagam Festival",
+      "book_page": 138,
+      "source_quote": "Arjuna was performing his rituals, bathing in the Gaṅgā, when he met Ulūpī, the Nāga princess.",
+      "stem": "Which of the following is NOT a name used for the son of Arjuna and Ulūpī in the text?",
+      "options": [
+        "Alambuṣa",
+        "Arāvan",
+        "Irāvān",
+        "Irāvat"
+      ],
+      "answer": "Alambuṣa",
+      "explanation": "The text lists Irāvān, Irāvat, and Arāvan as names for Arjuna's son, whereas Alambuṣa is identified as the rākṣasa whom Irāvān fights in the Vyāsa Mahābhārata (p. 138).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q34",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 4,
+      "section": "Story of Duṣyanta and Śakuntalā",
+      "book_page": 142,
+      "source_quote": "Duṣyanta pretends to forget them in order to avoid embarrassment in front of all and rejects both of them",
+      "stem": "In the Vyāsa Mahābhārata, what reason does Duṣyanta provide to his priests for initially rejecting Śakuntalā and her son?",
+      "options": [
+        "He feared that accepting them on her word alone would raise public suspicion",
+        "He did not recognize the ring presented to him",
+        "He was instructed by a disembodied voice to wait for a sign",
+        "He was under the influence of Durvāsā's curse"
+      ],
+      "answer": "He feared that accepting them on her word alone would raise public suspicion",
+      "explanation": "The text notes that in the Vyāsa Mahābhārata, Duṣyanta claims that accepting the boy based solely on Śakuntalā's words would lead to suspicion among the people, preventing the son from being considered his true heir (p. 142).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q35",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 3,
+      "section": "Story of Duṣyanta and Śakuntalā",
+      "book_page": 140,
+      "source_quote": "If Duṣyanta is shown something of theirs, he would remember her.",
+      "stem": "How did the curse of Durvāsā change in the version of the story involving the ring?",
+      "options": [
+        "The curse was completely revoked by the sage",
+        "The sage allowed the curse to be mitigated if a token was shown",
+        "The sage demanded a sacrifice to break the spell",
+        "The curse was transferred to the fisherman who found the ring"
+      ],
+      "answer": "The sage allowed the curse to be mitigated if a token was shown",
+      "explanation": "The text explains that Durvāsā could not take back the curse but mitigated it by stating that if Duṣyanta were shown something belonging to them, he would remember her (p. 140).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q36",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 2,
+      "section": "Malanada Duryodhana Temple",
+      "book_page": 143,
+      "source_quote": "The king understood that there is some divinity to the place and that the people possessed extraordinary powers",
+      "stem": "To which community did the elderly woman who offered Duryodhana toddy belong?",
+      "options": [
+        "Puru",
+        "Kaurava",
+        "Nāga",
+        "Kuruva"
+      ],
+      "answer": "Kuruva",
+      "explanation": "The text states that Duryodhana noticed the 'Kurathāli' ornament worn by the woman and understood she belonged to the Kuruva community, who were forest dwellers (p. 143).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q37",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 3,
+      "section": "Malanada Duryodhana Temple",
+      "book_page": 144,
+      "source_quote": "The temple follows the tradition of ancestral worship. There are thirteen sub-shrines to the temple including one for Duryodhanā's sister Duḥśalā.",
+      "stem": "Which of the following is an unusual administrative practice followed by the Malanada Duryodhana Temple?",
+      "options": [
+        "It forbids the entry of priests from the Kuruva community",
+        "It holds the festival only during the monsoon season",
+        "It pays property tax in the name of Duryodhana",
+        "It requires the king of the region to be the chief priest"
+      ],
+      "answer": "It pays property tax in the name of Duryodhana",
+      "explanation": "The text explicitly mentions that the temple pays property tax every year in the name of Duryodhana as part of its unique traditions (p. 144).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q38",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 4,
+      "section": "Malanada Duryodhana Temple",
+      "book_page": 144,
+      "source_quote": "Duryodhana also asks him to perform his last rites here considering him as his father. Hence the ūrāḷi at the Duryodhana temple is a prati-puruṣa",
+      "stem": "What is the significance of the ūrāḷi (priest) at the Malanada temple being a 'prati-puruṣa'?",
+      "options": [
+        "He performs the rites for the Pāṇḍavās",
+        "He acts as a representative of Duryodhana's son",
+        "He is the direct descendant of the Kuruva woman",
+        "He represents the divinity of Śiva"
+      ],
+      "answer": "He acts as a representative of Duryodhana's son",
+      "explanation": "The text explains that because Duryodhana asked the community head to perform his last rites if he did not return from the war, the priest acts as a 'prati-puruṣa', or representative, of Duryodhana's son (p. 144).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q39",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 1,
+      "section": "Malanada Duryodhana Temple",
+      "book_page": 143,
+      "source_quote": "Unlike other temples, there is no deity or sanctum as such in Malanada temple.",
+      "stem": "What is present at the Malanada temple instead of a traditional sanctum?",
+      "options": [
+        "A raised platform where Duryodhana meditated",
+        "A sacred tree where the Kuruva woman lived",
+        "A stone pillar representing the Kuruṣetra battlefield",
+        "A golden statue of Duryodhana"
+      ],
+      "answer": "A raised platform where Duryodhana meditated",
+      "explanation": "The text states that there is no deity or sanctum, but rather a raised platform at the spot where Duryodhana meditated on Bhagavān Śiva (p. 143).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q40",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 3,
+      "section": "Khāṭūśyām",
+      "book_page": 145,
+      "source_quote": "Barbarīka is born as the son of Ghaṭotkaca and Morwī.",
+      "stem": "Who were the parents of Morwī, the mother of Barbarīka?",
+      "options": [
+        "She was the daughter of the Nāga princess Ulūpī",
+        "She was the daughter of the rākṣasa Mura",
+        "She was the daughter of the priest of the Malanada temple",
+        "She was the sister of Hiḍimba"
+      ],
+      "answer": "She was the daughter of the rākṣasa Mura",
+      "explanation": "The text identifies Morwī as the daughter of a powerful rākṣasa named Mura from Prāgjyotiṣpur (p. 145).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q41",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 4,
+      "section": "Khāṭūśyām",
+      "book_page": 146,
+      "source_quote": "The first arrow would mark the people who need to be protected. The second arrow would mark the people to be killed",
+      "stem": "According to Barbarīka, what was the specific function of his third arrow?",
+      "options": [
+        "It would act as a shield for the Pāṇḍavās",
+        "It would kill the ones who need to be killed",
+        "It would destroy the Sudarśana Cakra",
+        "It would mark the people to be protected"
+      ],
+      "answer": "It would kill the ones who need to be killed",
+      "explanation": "Barbarīka explains to the disguised Kṛṣṇa that the first arrow marks those to be protected, the second marks those to be killed, and the third kills those who need to be killed (p. 146).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q42",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 5,
+      "section": "Khāṭūśyām",
+      "book_page": 146,
+      "source_quote": "I could see only the Sudarśana Cakra revolving everywhere, hacking the Kaurava army to pieces.",
+      "stem": "If you were an administrator analyzing the impact of Barbarīka's vision on the narrative of the war, what does his report suggest about the nature of the victory?",
+      "options": [
+        "The victory was a result of the Pāṇḍavās following the advice of Nārada",
+        "The victory was solely due to the sacrifice of the Kṣatriyas",
+        "The victory was achieved through human effort alone",
+        "The victory was a result of divine intervention by Kṛṣṇa"
+      ],
+      "answer": "The victory was a result of divine intervention by Kṛṣṇa",
+      "explanation": "Barbarīka's vision of the Sudarśana Cakra destroying the army and Draupadī as Mahākālī drinking blood suggests that the war's outcome was driven by divine forces rather than just the warriors on the field (p. 146).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q43",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 2,
+      "section": "Story of Arāvan and the Kūvagam Festival",
+      "book_page": 138,
+      "source_quote": "Maharṣi Nārada recommended this kind of agreement to ensure a healthy and sustainable relationship among themselves.",
+      "stem": "What was the primary reason for the agreement that led to Arjuna's exile?",
+      "options": [
+        "To allow Arjuna to train in the forest for twelve years",
+        "To ensure a healthy relationship among the Pāṇḍavās",
+        "To fulfill a promise made to the Nāga princess",
+        "To appease the Goddess Kālī before the war"
+      ],
+      "answer": "To ensure a healthy relationship among the Pāṇḍavās",
+      "explanation": "The text states that Nārada recommended the agreement regarding privacy to ensure a healthy and sustainable relationship among the brothers (p. 138).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q44",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 3,
+      "section": "Malanada Duryodhana Temple",
+      "book_page": 144,
+      "source_quote": "The beginning of the festival is proclaimed by 'Kodiyettu' (the temple flag hoisting ceremony by ūrāḷi or priest)",
+      "stem": "When does the 'Malakkuda' festival take place at the Malanada temple?",
+      "options": [
+        "On the second Friday of the month Meenam",
+        "On the first Friday of the month Meenam",
+        "On the full moon day of the month Caitra",
+        "During the month of the Lākṣāgṛha incident"
+      ],
+      "answer": "On the second Friday of the month Meenam",
+      "explanation": "The text states that the festival begins with Kodiyettu on the first Friday of Meenam, and the second Friday is celebrated as 'Malakkuda' (p. 144).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q45",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 2,
+      "section": "Story of Duṣyanta and Śakuntalā",
+      "book_page": 140,
+      "source_quote": "The story of Duṣyanta and Śakuntalā is dramatised in Kālidāsā's poetic play 'Abhijñānaśākuntalam'.",
+      "stem": "In Kālidāsa's version of the story, where was Śakuntalā living when she met Duṣyanta?",
+      "options": [
+        "In the forest hermitage of Kaṇva Maharṣi",
+        "In the kingdom of Prāgjyotiṣpur",
+        "In the palace of the Puru lineage",
+        "In the village of Kūvagam"
+      ],
+      "answer": "In the forest hermitage of Kaṇva Maharṣi",
+      "explanation": "The text notes that in the play 'Abhijñānaśākuntalam', Śakuntalā was living in the forest hermitage of Kaṇva Maharṣi when the king met her (p. 140).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q46",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 4,
+      "section": "Story of Arāvan and the Kūvagam Festival",
+      "book_page": 139,
+      "source_quote": "The priests act as representatives of Arāvan and tie the tāli or sacred thread or knot around their neck",
+      "stem": "During the Kūvagam festival, what do the priests tie around the necks of the Arāvanis?",
+      "options": [
+        "A gold ring",
+        "A symbol of the Sudarśana Cakra",
+        "A tāli or sacred thread",
+        "A floral garland from the effigy"
+      ],
+      "answer": "A tāli or sacred thread",
+      "explanation": "The text describes that the priests act as representatives of Arāvan and tie the tāli or sacred thread around the necks of the Arāvanis during the marriage ceremony (p. 139).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q47",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 3,
+      "section": "Khāṭūśyām",
+      "book_page": 145,
+      "source_quote": "Bhagavān advises Barbarīka to worship and meditate on Goddess Durgā.",
+      "stem": "What boon did Goddess Durgā grant to Barbarīka?",
+      "options": [
+        "The form of 'Śyām' in Kaliyuga",
+        "The ability to see the future of the war",
+        "The protection of the Sudarśana Cakra",
+        "Three infallible arrows"
+      ],
+      "answer": "Three infallible arrows",
+      "explanation": "The text states that seeing his devotion, Goddess Durgā granted Barbarīka three infallible arrows that would make him victorious in all three worlds (p. 145).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q48",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 2,
+      "section": "Malanada Duryodhana Temple",
+      "book_page": 144,
+      "source_quote": "There are thirteen sub-shrines to the temple including one for Duryodhanā's sister Duḥśalā.",
+      "stem": "How many sub-shrines are associated with the Malanada Duryodhana Temple?",
+      "options": [
+        "Ten",
+        "Eight",
+        "Thirteen",
+        "Eighteen"
+      ],
+      "answer": "Thirteen",
+      "explanation": "The text explicitly mentions that there are thirteen sub-shrines to the temple, including one dedicated to Duḥśalā (p. 144).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q49",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 4,
+      "section": "Story of Arāvan and the Kūvagam Festival",
+      "book_page": 138,
+      "source_quote": "Arāvan asks for certain boons from Bhagavān. Arāvan wanted to get married before his death.",
+      "stem": "Why did Arāvan request a marriage before his sacrifice?",
+      "options": [
+        "To satisfy his wish before his death in the kalappali ritual",
+        "To fulfill a condition set by Goddess Kālī",
+        "To gain the blessing of the Nāga princess",
+        "To ensure his lineage would continue"
+      ],
+      "answer": "To satisfy his wish before his death in the kalappali ritual",
+      "explanation": "The text explains that before his self-sacrifice in the kalappali ritual, Arāvan asked for the boon of getting married before his death, a wish Kṛṣṇa granted by becoming Mohinī (p. 138-139).",
+      "verified": true
+    },
+    {
+      "id": "ch11-q50",
+      "chapter": 11,
+      "domain": "Living Traditions",
+      "difficulty": 5,
+      "section": "Story of Duṣyanta and Śakuntalā",
+      "book_page": 142,
+      "source_quote": "The voice advised him to support his son and to accept Śakuntalā.",
+      "stem": "If you were applying the ADM (Administrative Decision Making) principles discussed in the text, why was the 'disembodied voice' a necessary narrative device in the Vyāsa Mahābhārata?",
+      "options": [
+        "To punish the king for his unrighteousness",
+        "To allow the sage Durvāsā to intervene in the court proceedings",
+        "To force the king to admit his love for Śakuntalā",
+        "To provide divine validation that bypassed the social skepticism of the court"
+      ],
+      "answer": "To provide divine validation that bypassed the social skepticism of the court",
+      "explanation": "The text indicates that Duṣyanta was concerned about public suspicion; the voice provided the necessary divine authority to validate the son's legitimacy, allowing the king to accept them without social backlash (p. 142).",
       "verified": true
     }
   ]

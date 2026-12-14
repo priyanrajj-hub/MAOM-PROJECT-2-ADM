@@ -46,6 +46,7 @@ def main():
         chapters_meta.append({
             "chapter": ch,
             "isMock": False,
+            "important": bool(qdata.get("important", False)),
             "theme": lesson["theme"],
             "domain": lesson.get("domain", "Dharma & Ethics"),
             "bookPageRange": lesson.get("book_page_range", ""),
@@ -72,6 +73,7 @@ def main():
         "export interface ChapterMeta {\n"
         "  chapter: number;\n"
         "  isMock: boolean;\n"
+        "  important?: boolean;\n"
         "  theme: string;\n"
         "  domain: string;\n"
         "  bookPageRange: string;\n"

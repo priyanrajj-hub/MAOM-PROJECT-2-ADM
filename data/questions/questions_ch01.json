@@ -2,8 +2,9 @@
   "chapter": 1,
   "theme": "A Preamble to the Grand Itihāsa",
   "domain": "Dharma & Itihāsa",
+  "important": true,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 70,
   "questions": [
     {
       "id": "ch01-q01",
@@ -15,10 +16,10 @@
       "source_quote": "The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side of a weighing scale, and Mahābhārata was placed on the other.",
       "stem": "According to the account of the Devās, what happened when the four Vedas were placed on one side of a scale and the Mahābhārata on the other?",
       "options": [
-        "The scale remained perfectly balanced",
         "The scale broke due to the weight",
-        "The scale tipped toward the Vedas",
-        "The scale tipped toward Mahābhārata"
+        "The scale remained perfectly balanced",
+        "The scale tipped toward Mahābhārata",
+        "The scale tipped toward the Vedas"
       ],
       "answer": "The scale tipped toward Mahābhārata",
       "explanation": "The text explicitly states that when the Devās quantified knowledge by weighing the Vedas against the Mahābhārata, the scales tipped toward the Mahābhārata (p. 3). The other options are incorrect as they contradict this specific narrative account.",
@@ -34,10 +35,10 @@
       "source_quote": "‘Iti iha āsa’, literally means ‘so indeed it was’",
       "stem": "What is the literal meaning of the term 'Itihāsa'?",
       "options": [
-        "The wisdom of the ancestors",
+        "So indeed it was",
         "Thus it is written",
         "The story of the past",
-        "So indeed it was"
+        "The wisdom of the ancestors"
       ],
       "answer": "So indeed it was",
       "explanation": "The text defines Itihāsa by breaking down the etymology: 'Iti iha āsa', which literally means 'so indeed it was' (p. 5).",
@@ -73,9 +74,9 @@
       "stem": "According to the account of the Devās, what happened when the four Vedas were weighed against the Mahābhārata?",
       "options": [
         "The scales tipped toward Mahābhārata",
-        "The scales remained perfectly balanced",
         "The Devās could not complete the measurement",
-        "The scales tipped toward the Vedas"
+        "The scales tipped toward the Vedas",
+        "The scales remained perfectly balanced"
       ],
       "answer": "The scales tipped toward Mahābhārata",
       "explanation": "The text explicitly states that when the Devās quantified knowledge by weighing the Vedas against the Mahābhārata, the scales tipped toward the Mahābhārata (p. 3). The other options contradict this specific narrative account provided in the chapter.",
@@ -91,10 +92,10 @@
       "source_quote": "Because of the huge size and weight of this Itihāsa, it was named Mahābhārata",
       "stem": "What is the literal reason provided in the text for the name 'Mahābhārata'?",
       "options": [
-        "It was named after the great King Bharata",
         "It was named because of its huge size and weight",
-        "It was named to signify the end of the Vedas",
-        "It was named for its focus on the Bharata dynasty"
+        "It was named for its focus on the Bharata dynasty",
+        "It was named after the great King Bharata",
+        "It was named to signify the end of the Vedas"
       ],
       "answer": "It was named because of its huge size and weight",
       "explanation": "The text cites the śloka 'Mahatvāt bhāravatvāt cha mahābhāratam uchyate' and explains that it was named Mahābhārata specifically because of its huge size and weight (p. 4). The other options are not the reasons cited for the name's origin in this section.",
@@ -110,10 +111,10 @@
       "source_quote": "The puruṣārthā, Kāma, means desire. In worldly life, an individual desires a number of things. All of those can be called kāma.",
       "stem": "In the context of the four puruṣārthas, how is 'Kāma' defined?",
       "options": [
-        "The care taken to maintain balance",
-        "Desire",
         "The ultimate freedom from bondage",
-        "The effort to acquire wealth"
+        "Desire",
+        "The effort to acquire wealth",
+        "The care taken to maintain balance"
       ],
       "answer": "Desire",
       "explanation": "The text explicitly defines the puruṣārthā 'Kāma' as 'desire' (p. 8). The other options describe Artha, Mokṣa, and Dharma respectively.",
@@ -129,10 +130,10 @@
       "source_quote": "As per His advice, Bhagavān Mahāgaṇapati was given the task of writing Mahābhārata from Maharṣi Vyāsa.",
       "stem": "Who wrote the Mahābhārata as it was dictated by Maharṣi Vyāsa?",
       "options": [
-        "Gaṇapati",
+        "Vaiśampāyana",
         "Śuka",
         "Ugraśravas",
-        "Vaiśampāyana"
+        "Gaṇapati"
       ],
       "answer": "Gaṇapati",
       "explanation": "The text notes that on Brahma's advice, Bhagavān Mahāgaṇapati was given the task of writing the Mahābhārata as dictated by Vyāsa (p. 10).",
@@ -148,10 +149,10 @@
       "source_quote": "Before starting Jaya, one has to offer namaskāram and bow down to the supreme Nara-Nārāyaṇa, Sarasvatī Devi and Maharṣi Vyāsa.",
       "stem": "According to the maṅgalācaraṇa śloka, to whom must one offer namaskāram before starting the 'Jaya'?",
       "options": [
+        "Nara-Nārāyaṇa, Sarasvatī Devi, and Maharṣi Vyāsa",
         "Brahma, Viṣṇu, and Śiva",
-        "Gaṇeśa, Vyāsa, and Kṛṣṇa",
         "The Pāṇḍavas and Kauravas",
-        "Nara-Nārāyaṇa, Sarasvatī Devi, and Maharṣi Vyāsa"
+        "Gaṇeśa, Vyāsa, and Kṛṣṇa"
       ],
       "answer": "Nara-Nārāyaṇa, Sarasvatī Devi, and Maharṣi Vyāsa",
       "explanation": "The text quotes the maṅgalācaraṇa śloka which explicitly mentions offering namaskāram to Nara-Nārāyaṇa, Sarasvatī Devi, and Maharṣi Vyāsa (p. 13).",
@@ -167,8 +168,8 @@
       "source_quote": "Because of the huge size and weight of this Itihāsa, it was named Mahābhārata",
       "stem": "What is the literal meaning behind the name 'Mahābhārata' as explained in the text?",
       "options": [
-        "The story of the great Bharata dynasty",
         "The huge size and weight of the Itihāsa",
+        "The story of the great Bharata dynasty",
         "The collection of eighteen lakh stories",
         "The supreme wisdom of the Vedas"
       ],
@@ -206,9 +207,9 @@
       "stem": "How does the size of the Mahābhārata compare to the combined Greek epics 'Iliad' and 'Odyssey'?",
       "options": [
         "It is double their size",
-        "It is one-tenth of their combined size",
         "It is equal to their size",
-        "It is ten times their combined size"
+        "It is ten times their combined size",
+        "It is one-tenth of their combined size"
       ],
       "answer": "It is ten times their combined size",
       "explanation": "The text states that the Iliad and Odyssey combined level to only one-tenth of the Mahābhārata (p. 4), which mathematically implies the Mahābhārata is ten times larger than their combined length.",
@@ -225,8 +226,8 @@
       "stem": "How does the text relate the puruṣārthā 'Artha' to human activity?",
       "options": [
         "It is the spiritual practice of renunciation",
-        "It is the study of Vedic scriptures",
         "It represents the effort and wealth needed to fulfill desires",
+        "It is the study of Vedic scriptures",
         "It is the ultimate goal of human life"
       ],
       "answer": "It represents the effort and wealth needed to fulfill desires",
@@ -245,8 +246,8 @@
       "options": [
         "That Gaṇeśa must write only after fully understanding the meaning of the verses",
         "That Gaṇeśa must finish the work within a year",
-        "That Gaṇeśa must write only during the day",
-        "That Gaṇeśa must write in a specific script"
+        "That Gaṇeśa must write in a specific script",
+        "That Gaṇeśa must write only during the day"
       ],
       "answer": "That Gaṇeśa must write only after fully understanding the meaning of the verses",
       "explanation": "The text describes the pact where Vyāsa asked Gaṇeśa to write only after fully understanding the meaning of the narrated verses, while Gaṇeśa required dictation without pause (p. 10).",
@@ -263,9 +264,9 @@
       "stem": "Who were the Nara-Nārāyaṇas born as in the Dwāpara Yuga?",
       "options": [
         "Nakula and Sahadeva",
-        "Śrī Kṛṣṇa and Arjuna",
+        "Vyāsa and Gaṇeśa",
         "Yudhiṣṭhira and Bhīma",
-        "Vyāsa and Gaṇeśa"
+        "Śrī Kṛṣṇa and Arjuna"
       ],
       "answer": "Śrī Kṛṣṇa and Arjuna",
       "explanation": "The text clarifies that the Nara-Nārāyaṇas, who were part of Bhagavān Viṣṇu, took birth as Śrī Kṛṣṇa and Arjuna in the Dwāpara Yuga (p. 13).",
@@ -281,8 +282,8 @@
       "source_quote": "During our struggle for freedom from British colonisation, Lokmānya Tilak wrote his commentary on Bhagavadgītā, ‘Gītārahasyam’, with a focus on Karmayoga",
       "stem": "What was the primary focus of Lokmānya Tilak’s 'Gītārahasyam'?",
       "options": [
-        "Bhaktiyoga",
         "Karmayoga",
+        "Bhaktiyoga",
         "Rājayoga",
         "Jñānayoga"
       ],
@@ -302,8 +303,8 @@
       "options": [
         "Eighteen lakh",
         "Sixty lakh",
-        "Thirty lakh",
-        "One lakh"
+        "One lakh",
+        "Thirty lakh"
       ],
       "answer": "Sixty lakh",
       "explanation": "The text explicitly states that Vyāsa authored a great book with sixty lakh ślokas, which were then distributed among the devās, pitṛs, gāndharvas, and mankind (p. 10-11). One lakh is the amount meant for mankind, not the total authored.",
@@ -340,8 +341,8 @@
       "options": [
         "To replace the need for effort in worldly life",
         "To act as a guide for spiritual liberation only",
-        "To ensure that one acquires maximum wealth",
-        "To ensure care is taken not to disrupt the balance with nature and others"
+        "To ensure care is taken not to disrupt the balance with nature and others",
+        "To ensure that one acquires maximum wealth"
       ],
       "answer": "To ensure care is taken not to disrupt the balance with nature and others",
       "explanation": "The text defines Dharma in this context as the care taken not to disrupt the existing balance towards nature and fellow beings while acquiring Artha and fulfilling Kāma (p. 8). The other options are incorrect interpretations of the role of Dharma.",
@@ -357,10 +358,10 @@
       "source_quote": "Duryodhana is a huge tree, angry by nature. Karṇa is its trunk, and Śakuni is the branch. Its flowers and fruits represent Duḥśāsana. And the naive Dhṛtarāṣṭra forms the roots",
       "stem": "In the tree metaphor used by Vyāsa in the Ādi Parva, who represents the roots of the tree of anger (Duryodhana)?",
       "options": [
-        "Duḥśāsana",
+        "Karṇa",
         "Śakuni",
-        "Dhṛtarāṣṭra",
-        "Karṇa"
+        "Duḥśāsana",
+        "Dhṛtarāṣṭra"
       ],
       "answer": "Dhṛtarāṣṭra",
       "explanation": "The text explicitly states that the naive Dhṛtarāṣṭra forms the roots of the tree of anger, which is represented by Duryodhana (p. 11).",
@@ -376,9 +377,9 @@
       "source_quote": "The Itihāsa touches on the hard and deep realities of life that lie beyond the saṅkalpa of the twin notions of Truth - False or Good - Evil.",
       "stem": "How does the Mahābhārata approach the concepts of 'Good' and 'Evil'?",
       "options": [
-        "It strictly categorizes characters into purely good or purely evil",
         "It argues that truth is relative and evil does not exist",
         "It touches on realities that lie beyond the twin notions of Truth-False or Good-Evil",
+        "It strictly categorizes characters into purely good or purely evil",
         "It ignores these concepts entirely in favor of political strategy"
       ],
       "answer": "It touches on realities that lie beyond the twin notions of Truth-False or Good-Evil",
@@ -395,10 +396,10 @@
       "source_quote": "It is not a myth or an epic. History is the analysis and interpretation of the past",
       "stem": "Why does the author argue that classifying the Mahābhārata as an 'Epic' is a 'categorical blunder'?",
       "options": [
-        "Because it is strictly a historical record",
-        "Because it imposes a unique literary genre of another language onto the Itihāsa",
+        "Because it is actually a collection of myths",
         "Because it is too short to be considered an epic",
-        "Because it is actually a collection of myths"
+        "Because it imposes a unique literary genre of another language onto the Itihāsa",
+        "Because it is strictly a historical record"
       ],
       "answer": "Because it imposes a unique literary genre of another language onto the Itihāsa",
       "explanation": "The text explains that equating unique literary genres of other languages (like the Aristotelian definition of an epic) to an Itihāsa is a grievous error and a categorical blunder (p. 6-7). The other options do not reflect the author's reasoning regarding genre classification.",
@@ -414,9 +415,9 @@
       "source_quote": "He was born as Kṛṣṇadwaipāyana to Satyavati and Parāśara Muni. He divided the Vedas into four and composed the fifth Veda, Mahābhārata.",
       "stem": "Which of the following is NOT attributed to Maharṣi Veda Vyāsa in the text?",
       "options": [
+        "Writing the Iliad and the Odyssey",
         "Dividing the Vedas into four",
         "Composing the Mahābhārata",
-        "Writing the Iliad and the Odyssey",
         "Writing the commentary on Patañjali Yoga Sūtras"
       ],
       "answer": "Writing the Iliad and the Odyssey",
@@ -453,8 +454,8 @@
       "stem": "Why does the Mahābhārata suggest that the essence of the Vedas must be explained through Itihāsas and Purāṇas?",
       "options": [
         "Because Itihāsas are considered more ancient than the Vedas",
-        "Because the Vedas are too short to be understood",
         "Because the Vedas are afraid of people with half-knowledge who might interpret them wrongly",
+        "Because the Vedas are too short to be understood",
         "Because the Vedas were written in a language no one understands"
       ],
       "answer": "Because the Vedas are afraid of people with half-knowledge who might interpret them wrongly",
@@ -471,10 +472,10 @@
       "source_quote": "On the other hand, Yudhiṣṭhira is a great tree of Dharma. Arjuna is the trunk, and Bhīma is the branch. The flowers and fruits are Nakula-Sahadeva. And its roots, Bhagavān Śrī Kṛṣṇa Himself, the Brahma-jñas, and the Vedas",
       "stem": "In the tree metaphor for Yudhiṣṭhira, what constitutes the roots of the tree of Dharma?",
       "options": [
-        "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas",
         "The Pāṇḍava army",
-        "Arjuna and Bhīma",
-        "Nakula and Sahadeva"
+        "Nakula and Sahadeva",
+        "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas",
+        "Arjuna and Bhīma"
       ],
       "answer": "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas",
       "explanation": "The text describes Yudhiṣṭhira as the tree of Dharma, where the roots are Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas (p. 11).",
@@ -510,9 +511,9 @@
       "stem": "In the tree metaphor used by Vyāsa, who represents the roots of the tree of anger (Duryodhana)?",
       "options": [
         "Dhṛtarāṣṭra",
-        "Bhīma",
         "Arjuna",
-        "Śakuni"
+        "Śakuni",
+        "Bhīma"
       ],
       "answer": "Dhṛtarāṣṭra",
       "explanation": "The text describes the tree of anger (Duryodhana) as having Karṇa as the trunk, Śakuni as the branch, Duḥśāsana as the flowers/fruits, and the naive Dhṛtarāṣṭra as the roots (p. 11). The other options are associated with the tree of Dharma.",
@@ -529,8 +530,8 @@
       "stem": "Who were the Nara-Nārāyaṇas in the Dwāpara Yuga?",
       "options": [
         "Vyāsa and Gaṇeśa",
-        "Yudhiṣṭhira and Bhīma",
         "Śrī Kṛṣṇa and Arjuna",
+        "Yudhiṣṭhira and Bhīma",
         "Duryodhana and Karṇa"
       ],
       "answer": "Śrī Kṛṣṇa and Arjuna",
@@ -547,10 +548,10 @@
       "source_quote": "As per His advice, Bhagavān Mahāgaṇapati was given the task of writing Mahābhārata from Maharṣi Vyāsa.",
       "stem": "Who acted as the scribe for the Mahābhārata according to the regional versions mentioned?",
       "options": [
-        "Bhagavān Mahāgaṇapati",
+        "Satyavatī",
         "Ugrasravas",
-        "Vaiśampāyana",
-        "Satyavatī"
+        "Bhagavān Mahāgaṇapati",
+        "Vaiśampāyana"
       ],
       "answer": "Bhagavān Mahāgaṇapati",
       "explanation": "The text notes that on Brahma's advice, Bhagavān Mahāgaṇapati was tasked with writing the Mahābhārata as dictated by Vyāsa (p. 10). The other names are associated with narrating or other roles, not the scribe.",
@@ -566,13 +567,773 @@
       "source_quote": "On the other hand, Yudhiṣṭhira is a great tree of Dharma. Arjuna is the trunk, and Bhīma is the branch.",
       "stem": "In the tree metaphor used by Vyāsa, who represents the roots of the tree of Dharma (Yudhiṣṭhira)?",
       "options": [
-        "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas",
         "Karṇa",
         "Dhṛtarāṣṭra",
-        "Nakula and Sahadeva"
+        "Nakula and Sahadeva",
+        "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas"
       ],
       "answer": "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas",
       "explanation": "The text identifies the roots of the tree of Dharma (Yudhiṣṭhira) as Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas (p. 11). The other options are incorrect parts of the metaphor.",
+      "verified": true
+    },
+    {
+      "id": "ch01-q31",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "Name, size and greatness",
+      "book_page": 4,
+      "source_quote": "Even the Greek epics ‘Iliad’ and ‘Odyssey’ combined level to only one-tenth of Mahābhārata.",
+      "stem": "How does the total volume of the Greek epics 'Iliad' and 'Odyssey' compare to the Mahābhārata?",
+      "options": [
+        "They are equal in size",
+        "They are four times larger than the Mahābhārata",
+        "They represent one-tenth of the Mahābhārata",
+        "They are twice the size of the Mahābhārata"
+      ],
+      "answer": "They represent one-tenth of the Mahābhārata",
+      "explanation": "The text notes that the combined size of the Iliad and the Odyssey equals only one-tenth of the Mahābhārata (p. 4).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q32",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "The four puruṣārthas",
+      "book_page": 8,
+      "source_quote": "Mahābhārata proclaims that, since Vedas themselves are afraid of people with half knowledge (alpaśruta)",
+      "stem": "According to the Mahābhārata, why is the essence of the Vedas explained through Itihāsas and purāṇās?",
+      "options": [
+        "Because the Vedas are too short to contain all knowledge",
+        "Because the Vedas are afraid of people with half-knowledge who might interpret them wrongly",
+        "Because the Vedas do not discuss Dharma",
+        "Because the Vedas are intended only for the Devās"
+      ],
+      "answer": "Because the Vedas are afraid of people with half-knowledge who might interpret them wrongly",
+      "explanation": "The text cites Mahābhārata 1.1.205, stating that the Vedas fear the alpaśruta (half-knowledgeable) because they may interpret the Vedas incorrectly (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q33",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The author",
+      "book_page": 9,
+      "source_quote": "He was born as Kṛṣṇadwaipāyana to Satyavati and Parāśara Muni.",
+      "stem": "Why is Maharṣi Veda Vyāsa also known by the name 'Dwaipāyana'?",
+      "options": [
+        "Because he lived in the forest",
+        "Because he divided the Vedas into two",
+        "Because he was born on an island",
+        "Because he was the son of a king"
+      ],
+      "answer": "Because he was born on an island",
+      "explanation": "The text explains that he is known as Dwaipāyana because he was born on an island (p. 9).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q34",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "Birth of the Itihāsa",
+      "book_page": 10,
+      "source_quote": "In Ādi Parva of Mahābhārata, it is said that the great Maharṣi Veda Vyāsa authored a great book with sixty lakh ślokas.",
+      "stem": "According to the Ādi Parva, how were the sixty lakh ślokas of the original Mahābhārata distributed among different beings?",
+      "options": [
+        "15 lakh for Devās, 30 lakh for Pitṛs, 14 lakh for Gāndharvas, 1 lakh for mankind",
+        "30 lakh for Devās, 15 lakh for Pitṛs, 14 lakh for Gāndharvas, 1 lakh for mankind",
+        "20 lakh for Devās, 20 lakh for Pitṛs, 10 lakh for Gāndharvas, 10 lakh for mankind",
+        "40 lakh for Devās, 10 lakh for Pitṛs, 5 lakh for Gāndharvas, 5 lakh for mankind"
+      ],
+      "answer": "30 lakh for Devās, 15 lakh for Pitṛs, 14 lakh for Gāndharvas, 1 lakh for mankind",
+      "explanation": "The text specifies the distribution of the sixty lakh ślokas as 30 lakh for Devās, 15 lakh for Pitṛs, 14 lakh for Gāndharvas, and 1 lakh for mankind (p. 10-11).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q35",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "The four puruṣārthas",
+      "book_page": 8,
+      "source_quote": "The puruṣārthā, Artha, represents this effort (effort translates to wealth).",
+      "stem": "How does the text define the relationship between Artha and human activity?",
+      "options": [
+        "Artha represents the effort and wealth needed to fulfill desires",
+        "Artha is the freedom from all worldly desires",
+        "Artha is the ultimate goal of life",
+        "Artha is the care taken to protect nature"
+      ],
+      "answer": "Artha represents the effort and wealth needed to fulfill desires",
+      "explanation": "The text defines Artha as the effort (which translates to wealth) required to fulfill one's desires (Kāma) (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q36",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "Inside the Mahābhārata",
+      "book_page": 11,
+      "source_quote": "Duryodhana is a huge tree, angry by nature. Karṇa is its trunk, and Śakuni is the branch.",
+      "stem": "In the tree metaphor for Duryodhana, who represents the flowers and fruits?",
+      "options": [
+        "Karṇa",
+        "Śakuni",
+        "Duḥśāsana",
+        "Dhṛtarāṣṭra"
+      ],
+      "answer": "Duḥśāsana",
+      "explanation": "The text describes Duryodhana as a tree where Karṇa is the trunk, Śakuni is the branch, and Duḥśāsana represents the flowers and fruits (p. 11).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q37",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The Bhagavadgītā connection",
+      "book_page": 4,
+      "source_quote": "He described Bhagavadgītā as the quintessence of all the Vedas",
+      "stem": "Which philosopher described the Bhagavadgītā as the quintessence of all the Vedas?",
+      "options": [
+        "Śrī Abhinavagupta",
+        "Lokmānya Tilak",
+        "Śrī Rāmānujācārya",
+        "Śrī Ādi Śaṅkarācārya"
+      ],
+      "answer": "Śrī Ādi Śaṅkarācārya",
+      "explanation": "The text explicitly attributes the description of the Bhagavadgītā as the quintessence of all the Vedas to Śrī Ādi Śaṅkarācārya (p. 4).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q38",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "What is an Itihāsa?",
+      "book_page": 7,
+      "source_quote": "O Bharatarṣabha! (the best among the Bharatas), whatever is found in Mahābhārata about dharma, artha, kāma, and mokṣa, may be found elsewhere.",
+      "stem": "According to the verse quoted from the Mahābhārata (1.56.33), what is the unique status of the Mahābhārata?",
+      "options": [
+        "It is a summary of all other Itihāsas",
+        "It is the only text that discusses Mokṣa",
+        "It contains everything that is found nowhere else",
+        "It is the only text that discusses Dharma"
+      ],
+      "answer": "It contains everything that is found nowhere else",
+      "explanation": "The verse states that what is not in this Itihāsa cannot be found anywhere else, implying its unique completeness (p. 7).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q39",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The author",
+      "book_page": 9,
+      "source_quote": "In Śrīmad Bhagavadgītā, Bhagavān Kṛṣṇa reveals that \"Among Maharṣis, I am Vyāsa.\"",
+      "stem": "In which text does Bhagavān Kṛṣṇa reveal that \"Among Maharṣis, I am Vyāsa\"?",
+      "options": [
+        "Śrīmad Bhagavadgītā",
+        "Śrīmad Bhāgavata Purāṇa",
+        "Brahmasūtra",
+        "Patañjali Yoga Sūtras"
+      ],
+      "answer": "Śrīmad Bhagavadgītā",
+      "explanation": "The text cites the Bhagavadgītā (Chapter 10, Verse 37) as the source where Bhagavān Kṛṣṇa identifies himself as Vyāsa among the Maharṣis (p. 9).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q40",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "Birth of the Itihāsa",
+      "book_page": 11,
+      "source_quote": "Mahābhārata records that it was Lomaharṣaṇa's son, Ugrasravas, who narrated Mahābhārata to the Ṛṣi in Śaunaka's satrā at Naimiṣāraṇyam.",
+      "stem": "To whom did Ugrasravas narrate the Mahābhārata at Naimiṣāraṇyam?",
+      "options": [
+        "King Janamejaya",
+        "The Ṛṣis in Śaunaka's satra",
+        "Arjuna",
+        "Maharṣi Vyāsa"
+      ],
+      "answer": "The Ṛṣis in Śaunaka's satra",
+      "explanation": "The text states that Ugrasravas, the son of Lomaharṣaṇa, narrated the Mahābhārata to the Ṛṣis at Śaunaka's satra at Naimiṣāraṇyam (p. 10-11).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q41",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The weighing of knowledge",
+      "book_page": 3,
+      "source_quote": "Mahābhārata reveals that all Itihāsas and purāṇās are intended to convey the supreme ideas of Vedas to untrained people",
+      "stem": "According to the text, what is the primary purpose of Itihāsas and purāṇās in relation to the Vedas?",
+      "options": [
+        "To replace the Vedas as the primary source of infinite wisdom",
+        "To provide a simplified version of the Nāṭyaśāstra",
+        "To convey supreme Vedic ideas to untrained people",
+        "To serve as a historical record of the Devās' weighing experiment"
+      ],
+      "answer": "To convey supreme Vedic ideas to untrained people",
+      "explanation": "The text explicitly states that Itihāsas and purāṇās are intended to convey the supreme ideas of the Vedas to untrained people (p. 3). The other options misrepresent the relationship between these texts and the Vedas.",
+      "verified": true
+    },
+    {
+      "id": "ch01-q42",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "What is an Itihāsa?",
+      "book_page": 6,
+      "source_quote": "Aristotle observed that an epic is a narrative that revolves around a particular incident discussing its origin, progress, and consequences",
+      "stem": "Why does the author classify the labeling of an Itihāsa as an 'Epic' as a 'categorical blunder'?",
+      "options": [
+        "Because Itihāsas focus on divine mythology rather than human history",
+        "Because Aristotle specifically excluded Indian literature from his definition of an epic",
+        "Because Itihāsas are significantly shorter than traditional epics",
+        "Because it imposes a specific literary genre of one language onto a unique genre of another"
+      ],
+      "answer": "Because it imposes a specific literary genre of one language onto a unique genre of another",
+      "explanation": "The author argues that equating unique literary genres of other languages to a specific genre like an 'Epic' is a categorical blunder, as it fails to respect the distinct nature of the Itihāsa (p. 7).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q43",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "The four puruṣārthas",
+      "book_page": 8,
+      "source_quote": "The puruṣārthā, Artha, represents this effort (effort translates to wealth).",
+      "stem": "In the context of the four puruṣārthas, how is the relationship between Artha and Kāma defined?",
+      "options": [
+        "Artha and Kāma are independent of each other and should not be pursued together",
+        "Artha is the final goal of life, while Kāma is the means to achieve it",
+        "Artha is the desire itself, while Kāma is the effort to fulfill it",
+        "Artha is the effort or wealth required to fulfill the desires known as Kāma"
+      ],
+      "answer": "Artha is the effort or wealth required to fulfill the desires known as Kāma",
+      "explanation": "The text explains that Kāma means desire, and Artha represents the effort or wealth needed to fulfill those desires (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q44",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The Author",
+      "book_page": 9,
+      "source_quote": "He is known by the name Dwaipāyana as he was born on an island.",
+      "stem": "Why is Maharṣi Veda Vyāsa referred to by the name 'Dwaipāyana'?",
+      "options": [
+        "Because he was born on an island",
+        "Because he divided the Vedas into two parts",
+        "Because he lived on a mountain",
+        "Because he was the son of a fisherman"
+      ],
+      "answer": "Because he was born on an island",
+      "explanation": "The text states that he is known by the name Dwaipāyana as he was born on an island (p. 9).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q45",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "Conclusion",
+      "book_page": 13,
+      "source_quote": "Nara-Nārāyaṇas are Mahāmunis, who were once part of Bhagavān Viṣṇu Himself.",
+      "stem": "Who were the Nara-Nārāyaṇas in the Dwāpara Yuga according to the Mahābhārata?",
+      "options": [
+        "They were born as Śrī Kṛṣṇa and Arjuna",
+        "They were the sages who narrated the story to Janamejaya",
+        "They were the authors of the Vedas",
+        "They were the ancestors of the Kauravas"
+      ],
+      "answer": "They were born as Śrī Kṛṣṇa and Arjuna",
+      "explanation": "The text explains that the Nara-Nārāyaṇas were Mahāmunis who were part of Bhagavān Viṣṇu and took birth as Śrī Kṛṣṇa and Arjuna in the Dwāpara Yuga (p. 13).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q46",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "The Author",
+      "book_page": 9,
+      "source_quote": "In Śrīmad Bhagavadgītā, Bhagavān Kṛṣṇa reveals that \"Among Maharṣis, I am Vyāsa.\"",
+      "stem": "In which text does Bhagavān Kṛṣṇa explicitly identify himself with Maharṣi Vyāsa?",
+      "options": [
+        "The Śrīmad Bhāgavata Purāṇa",
+        "The Śrīmad Bhagavadgītā",
+        "The Ādi Parva",
+        "The Brahmasūtra"
+      ],
+      "answer": "The Śrīmad Bhagavadgītā",
+      "explanation": "The text quotes the Bhagavadgītā (Chapter 10, Verse 37) where Bhagavān Kṛṣṇa states, 'Among Maharṣis, I am Vyāsa' (p. 9).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q47",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "The Author",
+      "book_page": 10,
+      "source_quote": "Mahābhārata presents itself as a narration by Vaiśampāyana, as commanded by Maharṣi Vyāsa, in the sarpa-satra yajña of King Janamejaya.",
+      "stem": "Who narrated the Mahābhārata during the sarpa-satra yajña of King Janamejaya?",
+      "options": [
+        "Gaṇeśa",
+        "Vaiśampāyana",
+        "Ugrasravas",
+        "Śuka"
+      ],
+      "answer": "Vaiśampāyana",
+      "explanation": "The text explicitly states that the Mahābhārata was narrated by Vaiśampāyana, as commanded by Maharṣi Vyāsa, during the sarpa-satra yajña of King Janamejaya (p. 11).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q48",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "The four puruṣārthas",
+      "book_page": 8,
+      "source_quote": "The culture of Bharat celebrates the idea that one must acquire Artha in accordance with Dharma and experience Kāma also in accordance with Dharma.",
+      "stem": "How does the culture of Bharat define the correct relationship between Artha, Kāma, and Dharma?",
+      "options": [
+        "Dharma should be pursued only after Artha and Kāma are satisfied",
+        "Artha and Kāma are obstacles to the practice of Dharma",
+        "Artha and Kāma should be pursued independently of Dharma",
+        "Artha and Kāma must be pursued in accordance with Dharma"
+      ],
+      "answer": "Artha and Kāma must be pursued in accordance with Dharma",
+      "explanation": "The text states that the culture of Bharat celebrates acquiring Artha and experiencing Kāma in accordance with Dharma, leading toward the final goal of Mokṣa (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q49",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The weighing of knowledge",
+      "book_page": 3,
+      "source_quote": "The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side of a weighing scale, and Mahābhārata was placed on the other.",
+      "stem": "According to the account of the Devās regarding the weighing of knowledge, what was the result of placing the four Vedas on one side and the Mahābhārata on the other?",
+      "options": [
+        "The scale tipped toward the Vedas, signifying their supreme status.",
+        "The scale tipped toward the Mahābhārata.",
+        "The scale remained perfectly balanced, signifying equal weight.",
+        "The scale could not be measured as both are infinite."
+      ],
+      "answer": "The scale tipped toward the Mahābhārata.",
+      "explanation": "The text explicitly states that when the Devās put the Vedas and the Mahābhārata to the test on a weighing scale, the scales tipped toward the Mahābhārata (p. 3).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q50",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "Conclusion",
+      "book_page": 13,
+      "source_quote": "Known as Jaya, Bhārata, Kṛṣnaveda, and Mahābhārata, this grand Itihāsa begins with the chanting of the maṅgalācaraṇa śloka.",
+      "stem": "Which of the following is NOT listed as a name for the Mahābhārata in the conclusion of the chapter?",
+      "options": [
+        "Jaya",
+        "Itihāsa-Purāṇa",
+        "Kṛṣnaveda",
+        "Bhārata"
+      ],
+      "answer": "Itihāsa-Purāṇa",
+      "explanation": "The text lists the names of the grand Itihāsa as Jaya, Bhārata, Kṛṣnaveda, and Mahābhārata; 'Itihāsa-Purāṇa' is a category, not one of these specific names (p. 13).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q51",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "What is an Itihāsa?",
+      "book_page": 7,
+      "source_quote": "Swāmi Vivekānanda describes Itihāsas as the encyclopedia of knowledge and Āryasaṃskṛti.",
+      "stem": "How does Swāmi Vivekānanda characterize the Itihāsas in the context of Indian civilization?",
+      "options": [
+        "As myths that have no relevance to modern society.",
+        "As the encyclopedia of knowledge and Āryasaṃskṛti.",
+        "As a collection of poems about the gods.",
+        "As simple historical accounts of ancient kings."
+      ],
+      "answer": "As the encyclopedia of knowledge and Āryasaṃskṛti.",
+      "explanation": "The text notes that Swāmi Vivekānanda described Itihāsas as the encyclopedia of knowledge and Āryasaṃskṛti, further noting they envisage an ideal culture yet to be achieved (p. 7).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q52",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The weighing of knowledge",
+      "book_page": 3,
+      "source_quote": "The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side of a weighing scale, and Mahābhārata was placed on the other.",
+      "stem": "According to the account of the Devās regarding the measurement of knowledge, what was the outcome when the four Vedas were weighed against the Mahābhārata?",
+      "options": [
+        "The scale tipped toward the Mahābhārata.",
+        "The scale remained perfectly balanced.",
+        "The scale tipped toward the four Vedas.",
+        "The Devās declared the test inconclusive."
+      ],
+      "answer": "The scale tipped toward the Mahābhārata.",
+      "explanation": "The text explicitly states that as the Devās put the Vedas and the Mahābhārata to the test on a weighing scale, the scales tipped toward the Mahābhārata (p. 3).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q53",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "Inside Mahābhārata",
+      "book_page": 12,
+      "source_quote": "While the important parts of the story are set with Hastināpura and Indraprastha as the centre, this position is often taken by places like Dwāraka",
+      "stem": "Besides Hastināpura and Indraprastha, which other locations are frequently mentioned as central to the Mahābhārata narrative?",
+      "options": [
+        "Ujjain and Taxila.",
+        "Kāśī and Prayāga.",
+        "Ayodhyā and Mithilā.",
+        "Dvāraka, the Gaṅgā, Magadha, Pāñcāla, and Matsya."
+      ],
+      "answer": "Dvāraka, the Gaṅgā, Magadha, Pāñcāla, and Matsya.",
+      "explanation": "The text notes that while Hastināpura and Indraprastha are the centers, this position is often taken by places like Dvāraka, the Gaṅgā, Magadha, the Kingdom of Pāñcāla, and the Kingdom of Matsya (p. 12).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q54",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "Conclusion",
+      "book_page": 13,
+      "source_quote": "Let us discover the mysteries of puruṣārthās with the aid of the divine words of wisdom from Maharṣi Vyāsa. Let the study of Mahābhārata become an initiation, upanayana, into the divine wisdom of Bhāratmāta.",
+      "stem": "How does the author characterize the study of the Mahābhārata in the conclusion of the chapter?",
+      "options": [
+        "As a historical analysis of the past.",
+        "As a simple reading of mythological stories.",
+        "As a literary critique of ancient poetry.",
+        "As an initiation (upanayana) into the divine wisdom of Bhāratmāta."
+      ],
+      "answer": "As an initiation (upanayana) into the divine wisdom of Bhāratmāta.",
+      "explanation": "The author suggests that the study of Mahābhārata should become an initiation (upanayana) into the divine wisdom of Bhāratmāta (p. 13).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q55",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The weighing of knowledge",
+      "book_page": 3,
+      "source_quote": "The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side of a weighing scale, and Mahābhārata was placed on the other.",
+      "stem": "According to the account of the Devās regarding the measurement of knowledge, what was the outcome of the weighing process?",
+      "options": [
+        "The Vedas weighed more than the Mahābhārata due to their infinite nature.",
+        "The scale remained perfectly balanced, signifying equal weight.",
+        "The scale tipped toward the Mahābhārata.",
+        "The Mahābhārata was found to be lighter than the four Vedas."
+      ],
+      "answer": "The scale tipped toward the Mahābhārata.",
+      "explanation": "The text explicitly states that as the Devās put the Vedas and the Mahābhārata to the test on a weighing scale, the scales tipped toward the Mahābhārata (p. 3). This illustrates the unique status of the Itihāsa as a comprehensive repository of wisdom.",
+      "verified": true
+    },
+    {
+      "id": "ch01-q56",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The weighing of knowledge",
+      "book_page": 3,
+      "source_quote": "The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side of a weighing scale",
+      "stem": "According to the account of the Devās regarding the measurement of knowledge, which specific items were placed on the scale opposite the Mahābhārata?",
+      "options": [
+        "The four Vedas: Rig, Yajur, Sāma, and Atharva",
+        "The ten Upaniṣads and the Nāṭyaśāstra",
+        "The combined works of the Iliad and the Odyssey",
+        "The eighteen Purāṇas and the Brahmasūtra"
+      ],
+      "answer": "The four Vedas: Rig, Yajur, Sāma, and Atharva",
+      "explanation": "The text explicitly states that the Devās quantified knowledge by placing the four Vedas on one side of the scale and the Mahābhārata on the other (p. 3). The other options represent either other literary works mentioned in the chapter or incorrect combinations.",
+      "verified": true
+    },
+    {
+      "id": "ch01-q57",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "Name, size and greatness",
+      "book_page": 4,
+      "source_quote": "Because of the huge size and weight of this Itihāsa, it was named Mahābhārata",
+      "stem": "What is the literal etymological explanation provided in the text for the name 'Mahābhārata'?",
+      "options": [
+        "Mahat-kāvya-bhāra-sāra-mahābhāratam",
+        "Mahatvāt bhāravatvāt cha mahābhāratam uchyate",
+        "Bhārata-vaṃśa-kathā-sāra-mahābhāratam",
+        "Mahā-bhāra-tātparyam iti mahābhāratam"
+      ],
+      "answer": "Mahatvāt bhāravatvāt cha mahābhāratam uchyate",
+      "explanation": "The text cites the śloka 'Mahatvāt bhāravatvāt cha mahābhāratam uchyate' to explain that the name is derived from the huge size (mahatvāt) and weight (bhāravatvāt) of the Itihāsa (p. 4).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q58",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "What is an Itihāsa?",
+      "book_page": 7,
+      "source_quote": "Itihāsas explain the four puruṣārthas, dharma, artha, kāma, and mokṣa by narrating historic events in the form of stories",
+      "stem": "According to the definition provided in the text, what is the primary structural function of an Itihāsa?",
+      "options": [
+        "To provide a chronological analysis of historical interpretations",
+        "To serve as an epic narrative focusing on a single incident's consequences",
+        "To narrate historic events as stories to explain the four puruṣārthas",
+        "To document the genealogy of divine beings and their mythic origins"
+      ],
+      "answer": "To narrate historic events as stories to explain the four puruṣārthas",
+      "explanation": "The text defines Itihāsa through the śloka 'dharmārtha kāmamokṣāṇām pūrvavritham kadhayuktham itihāsa prachakshyathe', noting that it explains the four puruṣārthas by narrating historic events as stories (p. 7).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q59",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "The Bhagavadgītā connection",
+      "book_page": 5,
+      "source_quote": "During our struggle for freedom from British colonisation, Lokmānya Tilak wrote his commentary on Bhagavadgītā, ‘Gītārahasyam’",
+      "stem": "What was the central focus of Lokmānya Tilak's 'Gītārahasyam' as mentioned in the text?",
+      "options": [
+        "A historical analysis of the Vṛṣṇivaṃśa",
+        "Karmayoga to inspire the freedom movement",
+        "Advaita Vedānta philosophy",
+        "The devotional aspects of Viṣṇu Sahasranāma"
+      ],
+      "answer": "Karmayoga to inspire the freedom movement",
+      "explanation": "The text states that Lokmānya Tilak wrote 'Gītārahasyam' with a focus on Karmayoga to inspire the freedom movement against British colonization (p. 5).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q60",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 5,
+      "section": "The four puruṣārthas",
+      "book_page": 8,
+      "source_quote": "In the quest to acquire artha and fulfil kāma, care must be taken to not disrupt the existing balance towards nature and fellow beings.",
+      "stem": "In the context of the four puruṣārthas, how does the text define the role of 'Dharma'?",
+      "options": [
+        "The ultimate freedom from the bondage of material wealth",
+        "The specific effort required to match the value of one's desires",
+        "The care taken to maintain balance with nature and others while pursuing artha and kāma",
+        "The desire for worldly things and their acquisition"
+      ],
+      "answer": "The care taken to maintain balance with nature and others while pursuing artha and kāma",
+      "explanation": "The text defines Dharma as the care taken not to disrupt the balance with nature and fellow beings while acquiring artha and fulfilling kāma (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q61",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "Birth of the Itihāsa",
+      "book_page": 10,
+      "source_quote": "He then approached Brahma for a solution. As per His advice, Bhagavān Mahāgaṇapati was given the task of writing Mahābhārata",
+      "stem": "According to regional versions mentioned in the text, what condition did Maharṣi Vyāsa set in his pact with Gaṇeśa for writing the Mahābhārata?",
+      "options": [
+        "Gaṇeśa must dictate the story while Vyāsa writes it down",
+        "The writing must be completed within a specific number of days",
+        "The writing must be done in a specific script known only to the Devās",
+        "Gaṇeśa must write only after fully understanding the meaning of the narrated verses"
+      ],
+      "answer": "Gaṇeśa must write only after fully understanding the meaning of the narrated verses",
+      "explanation": "The text explains the pact where Vyāsa asked that Gaṇeśa write only after fully understanding the meaning of the narrated verses, while Gaṇeśa required Vyāsa to dictate without pause (p. 10).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q62",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 4,
+      "section": "What is an Itihāsa?",
+      "book_page": 8,
+      "source_quote": "Mahābhārata proclaims that, since Vedas themselves are afraid of people with half knowledge (alpaśruta)... the essence of Vedas have to be explained with the help of Itihāsas and purāṇās",
+      "stem": "According to the Mahābhārata (1.1.205), why is it necessary to explain the essence of the Vedas through Itihāsas and purāṇās?",
+      "options": [
+        "Because Itihāsas contain more historical data than the Vedas",
+        "Because the Vedas are too long for ordinary people to memorize",
+        "Because the Vedas are only meant for the Devās",
+        "Because the Vedas are afraid of people with half-knowledge (alpaśruta) who might interpret them wrongly"
+      ],
+      "answer": "Because the Vedas are afraid of people with half-knowledge (alpaśruta) who might interpret them wrongly",
+      "explanation": "The text cites Mahābhārata 1.1.205, stating that the Veda fears the person of half-knowledge (alpaśruta), necessitating the explanation of Vedic meaning through Itihāsa and Purāṇa (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q63",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "Birth of the Itihāsa",
+      "book_page": 10,
+      "source_quote": "Mahābhārata records that it was Lomaharṣaṇa's son, Ugrasravas, who narrated Mahābhārata to the Ṛṣi in Śaunaka's satrā at Naimiṣāraṇyam.",
+      "stem": "Who narrated the Mahābhārata to the Ṛṣis at Naimiṣāraṇyam during Śaunaka's satra?",
+      "options": [
+        "Ugrasravas, the son of Lomaharṣaṇa",
+        "Maharṣi Veda Vyāsa",
+        "Vaiśampāyana",
+        "King Janamejaya"
+      ],
+      "answer": "Ugrasravas, the son of Lomaharṣaṇa",
+      "explanation": "The text records that Ugrasravas, the son of Lomaharṣaṇa, narrated the Mahābhārata to the Ṛṣis at Naimiṣāraṇyam during Śaunaka's satra (p. 10).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q64",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "Name, size and greatness",
+      "book_page": 4,
+      "source_quote": "Mahābhārata is described as the pañcamaveda or the fifth Veda.",
+      "stem": "Which other texts are sometimes categorized as the 'pañcamaveda' alongside the Mahābhārata?",
+      "options": [
+        "Nāṭyaśāstra and Āyurveda",
+        "The Iliad and the Odyssey",
+        "The Brahmasūtra and the ten Upaniṣads",
+        "The Gītārahasyam and the Yoga Sūtras"
+      ],
+      "answer": "Nāṭyaśāstra and Āyurveda",
+      "explanation": "The text notes that sometimes Nāṭyaśāstra and Āyurveda are categorized similarly to the Mahābhārata as the fifth Veda (p. 3).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q65",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "Name, size and greatness",
+      "book_page": 4,
+      "source_quote": "Mahābhārata is great in size and weight, with eighteen lakh words or one lakh ślokas.",
+      "stem": "How does the total śloka count of the Mahābhārata compare to the Rāmāyaṇa as mentioned in the text?",
+      "options": [
+        "It is equal in size to the Rāmāyaṇa",
+        "It is double the size of the Rāmāyaṇa",
+        "It is four times bigger than the Rāmāyaṇa",
+        "It is ten times bigger than the Rāmāyaṇa"
+      ],
+      "answer": "It is four times bigger than the Rāmāyaṇa",
+      "explanation": "The text states that the Mahābhārata contains one lakh ślokas, which makes it four times bigger than the first Itihāsa, the Rāmāyaṇa (p. 4).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q66",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 2,
+      "section": "The weighing of knowledge",
+      "book_page": 3,
+      "source_quote": "the Devās came together and quantified knowledge. The four Vedas, Rig, Yajur, Sāma, and Atharva, were placed on one side",
+      "stem": "According to the account of the Devās regarding the measurement of knowledge, what is the significance of the Mahābhārata being placed on the weighing scale?",
+      "options": [
+        "The scale remained balanced, indicating that Itihāsa and Veda are identical.",
+        "It was found to be equal in weight to the combined four Vedas.",
+        "The scale tipped toward the Mahābhārata, signifying its status as the fifth Veda.",
+        "It was lighter than the Vedas, proving that Itihāsas are secondary to Śruti."
+      ],
+      "answer": "The scale tipped toward the Mahābhārata, signifying its status as the fifth Veda.",
+      "explanation": "The text explicitly states that when the four Vedas were placed on one side and the Mahābhārata on the other, the scales tipped toward the Mahābhārata (p. 3). This event serves as the foundational narrative for why the Mahābhārata is described as the pañcamaveda or the fifth Veda.",
+      "verified": true
+    },
+    {
+      "id": "ch01-q67",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "The Bhagavadgītā connection",
+      "book_page": 5,
+      "source_quote": "During our struggle for freedom from British colonisation, Lokmānya Tilak wrote his commentary on Bhagavadgītā, ‘Gītārahasyam’",
+      "stem": "How did Lokmānya Tilak utilize the Bhagavadgītā during the Indian freedom struggle?",
+      "options": [
+        "He focused on the philosophy of Mokṣa to encourage renunciation.",
+        "He translated it into English to gain international support for independence.",
+        "He used it to argue for the superiority of Indian culture over British colonial rule.",
+        "He wrote 'Gītārahasyam' with a focus on Karmayoga to inspire the movement."
+      ],
+      "answer": "He wrote 'Gītārahasyam' with a focus on Karmayoga to inspire the movement.",
+      "explanation": "The text notes that Lokmānya Tilak wrote 'Gītārahasyam' during the struggle for freedom from British colonization, specifically emphasizing Karmayoga to inspire the freedom movement (p. 5).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q68",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 5,
+      "section": "The four puruṣārthas",
+      "book_page": 8,
+      "source_quote": "In the quest to acquire artha and fulfil kāma, care must be taken to not disrupt the existing balance towards nature and fellow beings.",
+      "stem": "In the context of the four puruṣārthas, what is the specific role of 'Dharma' when pursuing Artha and Kāma?",
+      "options": [
+        "It is the desire to attain liberation from worldly responsibilities.",
+        "It is the regulatory mechanism that ensures balance with nature and society.",
+        "It acts as the final goal that renders Artha and Kāma unnecessary.",
+        "It is the accumulation of wealth through ethical means."
+      ],
+      "answer": "It is the regulatory mechanism that ensures balance with nature and society.",
+      "explanation": "The text defines Dharma as the care taken not to disrupt the existing balance towards nature and fellow beings while acquiring Artha and fulfilling Kāma (p. 8).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q69",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 3,
+      "section": "Birth of the Itihāsa",
+      "book_page": 11,
+      "source_quote": "In Ādi Parva, Maharṣi Vyāsa uses a beautiful metaphor to sketch and compare the characters Yudhiṣṭhira and Duryodhana.",
+      "stem": "In the tree metaphor used by Vyāsa in the Ādi Parva, what constitutes the roots of the tree of Dharma (Yudhiṣṭhira)?",
+      "options": [
+        "Nakula and Sahadeva.",
+        "Arjuna and Bhīma.",
+        "The Kauravas and their allies.",
+        "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas."
+      ],
+      "answer": "Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas.",
+      "explanation": "The text describes the tree of Dharma (Yudhiṣṭhira) as having Arjuna as the trunk, Bhīma as the branch, Nakula-Sahadeva as flowers and fruits, and Bhagavān Śrī Kṛṣṇa, the Brahma-jñas, and the Vedas as the roots (p. 11).",
+      "verified": true
+    },
+    {
+      "id": "ch01-q70",
+      "chapter": 1,
+      "domain": "Dharma & Itihāsa",
+      "difficulty": 5,
+      "section": "Conclusion",
+      "book_page": 13,
+      "source_quote": "Before starting Jaya, one has to offer namaskāram and bow down to the supreme Nara-Nārāyaṇa, Sarasvatī Devi and Maharṣi Vyāsa.",
+      "stem": "According to the maṅgalācaraṇa śloka, who are the Nara-Nārāyaṇas, and what is their connection to the Dwāpara Yuga?",
+      "options": [
+        "They are ancient sages who were born as the parents of Kṛṣṇa.",
+        "They are the authors of the Vedas who appeared as the Pandavas.",
+        "They are divine beings who witnessed the war but did not participate.",
+        "They are Mahāmunis who were once part of Bhagavān Viṣṇu and took birth as Śrī Kṛṣṇa and Arjuna."
+      ],
+      "answer": "They are Mahāmunis who were once part of Bhagavān Viṣṇu and took birth as Śrī Kṛṣṇa and Arjuna.",
+      "explanation": "The text explains that Nara-Nārāyaṇas are Mahāmunis, once part of Bhagavān Viṣṇu, who took birth in the Dwāpara Yuga as Śrī Kṛṣṇa and Arjuna (p. 13).",
       "verified": true
     }
   ]

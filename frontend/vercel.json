@@ -2,6 +2,9 @@
   "functions": {
     "api/chat.js": {
       "includeFiles": "api/_rag/**"
+    },
+    "api/generate-questions.js": {
+      "includeFiles": "api/_rag/**"
     }
   },
   "headers": [

@@ -2,8 +2,9 @@
   "chapter": 3,
   "theme": "Mahābhārata: What's and What Nots",
   "domain": "Dharma & Ethics",
+  "important": false,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 50,
   "questions": [
     {
       "id": "ch03-q01",
@@ -15,10 +16,10 @@
       "source_quote": "An Itihāsa is an effort to convey the universal truth as stories related to humans and non-humans.",
       "stem": "According to the text, what is the primary purpose of an Itihāsa?",
       "options": [
-        "To list the lineage of the Vedic sages",
-        "To provide a manual for ritualistic worship",
+        "To record historical dates of ancient kings",
         "To convey universal truth through stories",
-        "To record historical dates of ancient kings"
+        "To list the lineage of the Vedic sages",
+        "To provide a manual for ritualistic worship"
       ],
       "answer": "To convey universal truth through stories",
       "explanation": "The text explicitly defines Itihāsa as an effort to convey universal truth as stories related to humans and non-humans (p. 35). The other options are not mentioned as the primary purpose of an Itihāsa in the provided text.",
@@ -34,10 +35,10 @@
       "source_quote": "Vyāsa says that the essence of Dharma is Niṣkāma Karma which is the central topic explained in every anecdote of Mahābhārata.",
       "stem": "What does Vyāsa identify as the essence of Dharma?",
       "options": [
-        "Niṣkāma Karma",
+        "The attainment of heaven",
         "The performance of rigorous vratas",
         "The study of the four Vedas",
-        "The attainment of heaven"
+        "Niṣkāma Karma"
       ],
       "answer": "Niṣkāma Karma",
       "explanation": "The text explicitly states that Vyāsa identifies Niṣkāma Karma as the essence of Dharma (p. 38).",
@@ -53,10 +54,10 @@
       "source_quote": "The Ṛṣis are often called ‘Mantra dṛṣṭākkal’. ‘Dṛṣṭākkal’ means one who has experienced it.",
       "stem": "What is the literal meaning of the term 'Dṛṣṭākkal' as used in the context of Ṛṣis?",
       "options": [
-        "One who has experienced it",
         "One who has taught the students",
         "One who has written the Vedas",
-        "One who has memorized the aphorisms"
+        "One who has memorized the aphorisms",
+        "One who has experienced it"
       ],
       "answer": "One who has experienced it",
       "explanation": "The text clarifies that Ṛṣis are called 'Mantra dṛṣṭākkal', and explicitly defines 'Dṛṣṭākkal' as 'one who has experienced it' (p. 35). The other options misinterpret the role of the Ṛṣis as creators or teachers rather than experiencers.",
@@ -73,8 +74,8 @@
       "stem": "Which term describes decorative statements that narrate the fame or infamy of a person or incident?",
       "options": [
         "Jñāna Vākya",
-        "Praśasti Vākya",
         "Vidhi Vākya",
+        "Praśasti Vākya",
         "Brahma Sūtra"
       ],
       "answer": "Praśasti Vākya",
@@ -91,10 +92,10 @@
       "source_quote": "Mahābhārata is a text that contains the technology of the Vedānta system. That’s why Vyāsa called Mahābhārata the fifth Veda.",
       "stem": "Why is the Mahābhārata referred to as the 'fifth Veda'?",
       "options": [
+        "Because it contains the technology of the Vedānta system",
         "Because it was written by five different sages",
-        "Because it is longer than the other four Vedas",
         "Because it has five distinct sections of truth",
-        "Because it contains the technology of the Vedānta system"
+        "Because it is longer than the other four Vedas"
       ],
       "answer": "Because it contains the technology of the Vedānta system",
       "explanation": "The text states that Mahābhārata is called the fifth Veda because it contains the technology of the Vedānta system (p. 37).",
@@ -110,10 +111,10 @@
       "source_quote": "A person's act of serving others by controlling his sense organs and mind is called Niṣkāma Karma.",
       "stem": "How does the text define Niṣkāma Karma?",
       "options": [
-        "Serving others by controlling sense organs and mind",
+        "Avoiding all actions to remain in a state of inactivity",
         "Performing actions without any desire for results",
-        "Strictly following the dos and don'ts of the Vedas",
-        "Avoiding all actions to remain in a state of inactivity"
+        "Serving others by controlling sense organs and mind",
+        "Strictly following the dos and don'ts of the Vedas"
       ],
       "answer": "Serving others by controlling sense organs and mind",
       "explanation": "The text defines Niṣkāma Karma as a person's act of serving others by controlling his sense organs and mind (p. 38).",
@@ -130,9 +131,9 @@
       "stem": "Who is the sage responsible for editing the Vedas?",
       "options": [
         "The authors of the Upaniṣads",
+        "Veda Vyāsa (Kṛṣṇa Dvaipāyana)",
         "The Mantra dṛṣṭākkal",
-        "The authors of the Brahma Sūtra",
-        "Veda Vyāsa (Kṛṣṇa Dvaipāyana)"
+        "The authors of the Brahma Sūtra"
       ],
       "answer": "Veda Vyāsa (Kṛṣṇa Dvaipāyana)",
       "explanation": "The text identifies Kṛṣṇa Dvaipāyana as the one who combined, classified, and edited the Vedas, earning him the name Veda Vyāsa (p. 35).",
@@ -149,8 +150,8 @@
       "stem": "What does the term 'Mantra dṛṣṭākkal' signify regarding the Ṛṣis?",
       "options": [
         "They are those who have experienced the truth",
-        "They are editors of the Vedas",
         "They are those who perform rituals",
+        "They are editors of the Vedas",
         "They are creators of aphorisms"
       ],
       "answer": "They are those who have experienced the truth",
@@ -167,10 +168,10 @@
       "source_quote": "Vidhi Vākyas are generally concerned with the dos and don'ts in a person's life.",
       "stem": "Why are Vidhi Vākyas considered variable entities?",
       "options": [
-        "Because they are only found in the Upaniṣads",
-        "Because they are written in reverse syntactic order",
         "Because they depend on individual contexts and situations",
-        "Because they are based on the likes and dislikes of the speaker"
+        "Because they are based on the likes and dislikes of the speaker",
+        "Because they are written in reverse syntactic order",
+        "Because they are only found in the Upaniṣads"
       ],
       "answer": "Because they depend on individual contexts and situations",
       "explanation": "The text states that Vidhi Vākyas are variable because deciding factors depend on the situation, and what is expected in one context may differ in another (p. 36). Likes and dislikes define Praśasti Vākyas, not Vidhi Vākyas.",
@@ -186,9 +187,9 @@
       "source_quote": "The syntactic order of the statements can't change in the structure or the meaning of the statements.",
       "stem": "What characterizes a 'statement of truth' (Jñāna Vākya) in the Vedic system?",
       "options": [
-        "It is context-dependent and variable",
         "It is like an equation where word order does not change the meaning",
         "It is a set of dos and don'ts for daily life",
+        "It is context-dependent and variable",
         "It is based on the fame or infamy of the subject"
       ],
       "answer": "It is like an equation where word order does not change the meaning",
@@ -206,9 +207,9 @@
       "stem": "What is the distinction between 'eligibility' and 'competence' as explained in the text?",
       "options": [
         "Eligibility is a formal qualification, while competence is the actual ability to perform",
-        "Eligibility is for Mokṣa, while competence is for heaven",
+        "Eligibility is for humans, competence is for non-humans",
         "Eligibility is the ability to learn, competence is the ability to perform",
-        "Eligibility is for humans, competence is for non-humans"
+        "Eligibility is for Mokṣa, while competence is for heaven"
       ],
       "answer": "Eligibility is a formal qualification, while competence is the actual ability to perform",
       "explanation": "The text uses the civil servant analogy to show that while many may be eligible (like passing a degree), not all are competent to perform the role (p. 37).",
@@ -243,10 +244,10 @@
       "source_quote": "These two types of statements have been compiled in Brāhmaṇās and Āraṇyakās.",
       "stem": "Which two types of Vedic statements are compiled in the Brāhmaṇas and Āraṇyakas?",
       "options": [
-        "Praśasti Vākya and Jñāna Vākya",
         "Jñāna Vākya and Vidhi Vākya",
-        "Brahma Sūtra and Upaniṣads",
-        "Praśasti Vākya and Vidhi Vākya"
+        "Praśasti Vākya and Vidhi Vākya",
+        "Praśasti Vākya and Jñāna Vākya",
+        "Brahma Sūtra and Upaniṣads"
       ],
       "answer": "Praśasti Vākya and Vidhi Vākya",
       "explanation": "The text explicitly states that Praśasti Vākya and Vidhi Vākya are the two types of statements compiled in the Brāhmaṇas and Āraṇyakas (p. 36).",
@@ -262,10 +263,10 @@
       "source_quote": "The syntactic order of the statements can't change in the structure or the meaning of the statements.",
       "stem": "Which type of Vedic statement is characterized by being order-independent, similar to an equation?",
       "options": [
-        "Saṃhitā Vākya",
-        "Jñāna Vākya",
         "Praśasti Vākya",
-        "Vidhi Vākya"
+        "Vidhi Vākya",
+        "Jñāna Vākya",
+        "Saṃhitā Vākya"
       ],
       "answer": "Jñāna Vākya",
       "explanation": "The text describes Jñāna Vākyas (statements of truth) as being like equations where the syntactic order does not change the meaning, such as 'Ahaṃ Brahma asmi' (p. 37).",
@@ -282,9 +283,9 @@
       "stem": "Why does the text argue that Saṃhitā statements are not 'statements of truth'?",
       "options": [
         "Because they are Praśasti Vākyas based on personal likes and dislikes",
+        "Because they are too short to contain truth",
         "Because they are written in a language that is no longer understood",
-        "Because they are only meant for non-human beings",
-        "Because they are too short to contain truth"
+        "Because they are only meant for non-human beings"
       ],
       "answer": "Because they are Praśasti Vākyas based on personal likes and dislikes",
       "explanation": "The text states that Saṃhitā statements are Praśasti Vākyas, which involve fame/infamy and are based on the likes and dislikes of the person, thus lacking the veracity of a statement of truth (p. 36).",
@@ -300,10 +301,10 @@
       "source_quote": "Unlike other religious notions, heaven is not the final destination in Indian thought. It is not a permanent destination.",
       "stem": "According to the text, why is heaven not considered the final destination in Indian thought?",
       "options": [
-        "Because it is only for the gods",
         "Because Mokṣa is only available to those who never go to heaven",
-        "Because it is an impermanent state and one may return to earth",
-        "Because heaven is a myth created by the Ṛṣis"
+        "Because heaven is a myth created by the Ṛṣis",
+        "Because it is only for the gods",
+        "Because it is an impermanent state and one may return to earth"
       ],
       "answer": "Because it is an impermanent state and one may return to earth",
       "explanation": "The text explains that heaven is not a permanent destination, and once one's time is over, they may have to return to earth, making Mokṣa the true ultimate purpose (p. 38).",
@@ -319,10 +320,10 @@
       "source_quote": "One must be responsible for their actions / dormancy and cannot blame any external force for its results.",
       "stem": "According to the text, who is responsible for the results of one's actions?",
       "options": [
-        "The Ṛṣis who wrote the aphorisms",
-        "The external forces of the universe",
         "The society in which one lives",
-        "The individual performing the action"
+        "The external forces of the universe",
+        "The individual performing the action",
+        "The Ṛṣis who wrote the aphorisms"
       ],
       "answer": "The individual performing the action",
       "explanation": "The text emphasizes that one must be responsible for their actions or dormancy and cannot blame external forces (p. 39).",
@@ -338,10 +339,10 @@
       "source_quote": "Vedas or the Upaniṣads are the sourcebooks, Brahma Sūtra is the text and Bhagavadgītā is the technology",
       "stem": "In the hierarchy of Vedic knowledge, what role does the Bhagavadgītā play?",
       "options": [
-        "It is the sourcebook",
-        "It is the editor of the Vedas",
+        "It is the technology for enacting lessons",
         "It is the systematic text",
-        "It is the technology for enacting lessons"
+        "It is the editor of the Vedas",
+        "It is the sourcebook"
       ],
       "answer": "It is the technology for enacting lessons",
       "explanation": "The text explicitly categorizes the Bhagavadgītā as the 'technology' with which Vedic lessons are enacted, while the Vedas are sourcebooks and Brahma Sūtra is the text (p. 37).",
@@ -357,10 +358,10 @@
       "source_quote": "Mahābhārata offers a distinctive means for them through the multifaceted life experiences illustrated in it.",
       "stem": "How does the Mahābhārata assist those who are eligible for Mokṣa but lack the competence to study the Vedas?",
       "options": [
-        "By providing simple rules for heaven",
         "By forcing them to become Ṛṣis",
-        "By teaching them rigorous vratas",
-        "By illustrating multifaceted life experiences"
+        "By providing simple rules for heaven",
+        "By illustrating multifaceted life experiences",
+        "By teaching them rigorous vratas"
       ],
       "answer": "By illustrating multifaceted life experiences",
       "explanation": "The text explains that for those who are eligible but incompetent to follow the rigorous Vedic training, the Mahābhārata offers a means through its multifaceted life experiences (p. 38).",
@@ -376,10 +377,10 @@
       "source_quote": "So, inaction or inactivity is logically an inconceivable term. The human body must inevitably be engaged in some activities.",
       "stem": "Why does the text argue that inaction is inconceivable?",
       "options": [
-        "Because it is a type of Praśasti Vākya",
-        "Because it prevents one from attaining heaven",
         "Because the Vedas forbid it",
-        "Because the human body is dynamic and must act"
+        "Because it is a type of Praśasti Vākya",
+        "Because the human body is dynamic and must act",
+        "Because it prevents one from attaining heaven"
       ],
       "answer": "Because the human body is dynamic and must act",
       "explanation": "The text argues that because the human body is dynamic, it must undertake actions and undergo reactions, making total inaction logically inconceivable (p. 39).",
@@ -395,9 +396,9 @@
       "source_quote": "the Upanisads are the sourcebooks, Brahma Siitra the text and Bhagavadgita is the technology",
       "stem": "How does the text categorize the relationship between the Upaniṣads, Brahma Sūtra, and Bhagavadgītā?",
       "options": [
-        "Upaniṣads as technology, Brahma Sūtra as source, Gītā as text",
         "Upaniṣads as text, Brahma Sūtra as technology, Gītā as source",
         "Upaniṣads as sourcebooks, Brahma Sūtra as text, Gītā as technology",
+        "Upaniṣads as technology, Brahma Sūtra as source, Gītā as text",
         "Upaniṣads as technology, Brahma Sūtra as text, Gītā as source"
       ],
       "answer": "Upaniṣads as sourcebooks, Brahma Sūtra as text, Gītā as technology",
@@ -414,10 +415,10 @@
       "source_quote": "Mahābhārata offers a distinctive means for them through the multifaceted life experiences illustrated in it.",
       "stem": "How does the Mahābhārata serve those who are eligible for Mokṣa but incompetent to study the Vedas?",
       "options": [
-        "By granting them automatic Mokṣa through reading",
-        "By illustrating Dharma through multifaceted life experiences",
         "By teaching them the rigorous vratas of the Ṛṣis",
-        "By providing a simplified list of dos and don'ts"
+        "By granting them automatic Mokṣa through reading",
+        "By providing a simplified list of dos and don'ts",
+        "By illustrating Dharma through multifaceted life experiences"
       ],
       "answer": "By illustrating Dharma through multifaceted life experiences",
       "explanation": "The text states that for those who are eligible but incompetent, the Mahābhārata offers a means to Mokṣa by illustrating how Dharma operates through multifaceted life experiences (p. 38).",
@@ -433,9 +434,9 @@
       "source_quote": "Niṣkāma Karma is widely misunderstood by the presumed intelligentsia as a confined term, discussed and elaborated only in the Bhagavadgītā.",
       "stem": "What is the common misconception regarding Niṣkāma Karma mentioned in the text?",
       "options": [
-        "That it is impossible to achieve in the modern world",
         "That it is discussed and elaborated only in the Bhagavadgītā",
         "That it is only for the Ṛṣis",
+        "That it is impossible to achieve in the modern world",
         "That it is the same as Praśasti Vākya"
       ],
       "answer": "That it is discussed and elaborated only in the Bhagavadgītā",
@@ -452,10 +453,10 @@
       "source_quote": "One must be responsible for their actions / dormancy and cannot blame any external force for its results.",
       "stem": "According to the text, what is the individual's responsibility regarding their actions?",
       "options": [
-        "They are not responsible for their actions",
+        "They can blame external forces for results",
         "They must take responsibility for actions and dormancy",
-        "They should only act when told by a Ṛṣi",
-        "They can blame external forces for results"
+        "They are not responsible for their actions",
+        "They should only act when told by a Ṛṣi"
       ],
       "answer": "They must take responsibility for actions and dormancy",
       "explanation": "The text emphasizes that one must take responsibility for their actions or dormancy and cannot blame external forces for the results (p. 39).",
@@ -471,10 +472,10 @@
       "source_quote": "The Vedic aphorisms are actualized in the Gītā in accordance with real-life circumstances.",
       "stem": "What is the relationship between Vedic aphorisms and the Gītā?",
       "options": [
-        "The Gītā ignores the aphorisms",
         "The Gītā actualizes the aphorisms in real-life circumstances",
         "The Gītā replaces the aphorisms with new rules",
-        "The Gītā creates the aphorisms"
+        "The Gītā creates the aphorisms",
+        "The Gītā ignores the aphorisms"
       ],
       "answer": "The Gītā actualizes the aphorisms in real-life circumstances",
       "explanation": "The text states that the Gītā serves as the technology that actualizes Vedic aphorisms in accordance with real-life circumstances (p. 37).",
@@ -490,9 +491,9 @@
       "source_quote": "The decorative statements that narrate the fame or infamy of a deity, an incident, a person, or an experience are called Praśasti Vākya.",
       "stem": "What are 'Praśasti Vākyas' primarily concerned with?",
       "options": [
-        "Decorative statements of fame or infamy",
         "Statements of absolute truth",
         "Rules for daily conduct",
+        "Decorative statements of fame or infamy",
         "Mathematical equations"
       ],
       "answer": "Decorative statements of fame or infamy",
@@ -509,10 +510,10 @@
       "source_quote": "A person's act of serving others by controlling his sense organs and mind is called Niṣkāma Karma.",
       "stem": "How is Niṣkāma Karma defined in the text?",
       "options": [
-        "Performing actions for fame",
-        "Serving others while controlling sense organs and mind",
         "Following Vidhi Vākyas",
-        "Avoiding all actions"
+        "Performing actions for fame",
+        "Avoiding all actions",
+        "Serving others while controlling sense organs and mind"
       ],
       "answer": "Serving others while controlling sense organs and mind",
       "explanation": "The text defines Niṣkāma Karma as serving others while maintaining control over one's sense organs and mind (p. 39).",
@@ -528,8 +529,8 @@
       "source_quote": "For instance, those who pass a degree course are eligible to become civil servants. But they are not all competent to become civil servants.",
       "stem": "What is the primary distinction between 'eligibility' and 'competence' as used in the chapter?",
       "options": [
-        "Eligibility is for Mokṣa, competence is for heaven",
         "Eligibility is for Ṛṣis, competence is for humans",
+        "Eligibility is for Mokṣa, competence is for heaven",
         "Eligibility is a status, competence is the ability to perform",
         "There is no distinction between them"
       ],
@@ -548,9 +549,9 @@
       "stem": "What is a common misconception regarding Niṣkāma Karma?",
       "options": [
         "That it is only for Ṛṣis",
+        "That it is impossible to achieve",
         "That it is a type of Praśasti Vākya",
-        "That it is only found in the Bhagavadgītā",
-        "That it is impossible to achieve"
+        "That it is only found in the Bhagavadgītā"
       ],
       "answer": "That it is only found in the Bhagavadgītā",
       "explanation": "The text notes that the 'presumed intelligentsia' wrongly believe Niṣkāma Karma is confined only to the Bhagavadgītā, whereas it is found everywhere (p. 39).",
@@ -566,13 +567,393 @@
       "source_quote": "If someone praises something, it does not necessarily mean that they have made a statement based on an authentic evaluation of their experience.",
       "stem": "Why does the text suggest that Saṃhitā statements lack veracity?",
       "options": [
-        "Because they are too short",
         "Because they are written in a foreign language",
         "Because they are based on personal likes and dislikes",
+        "Because they are too short",
         "Because they are not in the Upaniṣads"
       ],
       "answer": "Because they are based on personal likes and dislikes",
       "explanation": "The text explains that Saṃhitā statements are Praśasti Vākyas, which involve fame or infamy based on personal likes and dislikes, thus lacking authentic veracity (p. 36).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q31",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "What an Itihāsa conveys",
+      "book_page": 35,
+      "source_quote": "The Ṛṣis are often called ‘Mantra dṛṣṭākkal’. ‘Dṛṣṭākkal’ means one who has experienced it.",
+      "stem": "According to the text, why are the Ṛṣis referred to as 'Mantra dṛṣṭākkal'?",
+      "options": [
+        "Because they were responsible for editing the Vedas into four texts",
+        "Because they have experienced the truths they verbalized in meditation",
+        "Because they possess the authority to change the syntax of truth statements",
+        "Because they are the original creators of the Vedic aphorisms"
+      ],
+      "answer": "Because they have experienced the truths they verbalized in meditation",
+      "explanation": "The text clarifies that Ṛṣis are not creators of aphorisms but are called 'Mantra dṛṣṭākkal' because they have experienced the truths during their meditations (p. 35). This distinguishes them from authors, as they are verbalizing experienced realities.",
+      "verified": true
+    },
+    {
+      "id": "ch03-q32",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "all the Saṃhitā statements are Praśasti Vākyas, not the statements of the truth.",
+      "stem": "Why does the author argue that Saṃhitā statements lack the status of 'statements of truth'?",
+      "options": [
+        "Because they are compiled in the Brāhmaṇas rather than the Upaniṣads",
+        "Because they are order-dependent and change meaning if rearranged",
+        "Because they involve fame or infamy based on personal likes and dislikes",
+        "Because they are considered variable entities that change with context"
+      ],
+      "answer": "Because they involve fame or infamy based on personal likes and dislikes",
+      "explanation": "The text explains that Praśasti Vākyas involve components of fame and infamy, which are subject to an individual's personal likes and dislikes, thereby removing the veracity required for a 'statement of truth' (p. 36).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q33",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "Vidhi Vākyas are generally concerned with the dos and don'ts in a person's life.",
+      "stem": "Which characteristic makes Vidhi Vākyas distinct from Jñāna Vākyas?",
+      "options": [
+        "Vidhi Vākyas are always fixed, whereas Jñāna Vākyas are variable",
+        "Vidhi Vākyas are compiled exclusively in the Upaniṣads",
+        "Vidhi Vākyas are variable entities dependent on individual contexts and situations",
+        "Vidhi Vākyas are order-independent like mathematical equations"
+      ],
+      "answer": "Vidhi Vākyas are variable entities dependent on individual contexts and situations",
+      "explanation": "Vidhi Vākyas are described as variable because the decision to act or not depends on the specific situation, whereas Jñāna Vākyas are fixed, equation-like statements of truth (p. 36).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q34",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "the Vedas or the Upaniṣads are the sourcebooks, Brahma Sūtra is the text and Bhagavadgītā is the technology",
+      "stem": "In the hierarchy of Vedic knowledge presented in the text, what is the specific role of the Bhagavadgītā?",
+      "options": [
+        "It serves as the systematic text derived from truth statements",
+        "It functions as the technology to enact and undertake Vedic lessons",
+        "It is the primary text compiled by Kṛṣṇa Dvaipāyana",
+        "It acts as the sourcebook for all Vedic aphorisms"
+      ],
+      "answer": "It functions as the technology to enact and undertake Vedic lessons",
+      "explanation": "The text explicitly defines the Bhagavadgītā as the 'technology' with which the lessons from the sourcebooks (Vedas/Upaniṣads) and the text (Brahma Sūtra) are enacted and undertaken (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q35",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Eligibility vs competence",
+      "book_page": 38,
+      "source_quote": "It conveys lofty ideas in simple words. Thus, it helps those who are eligible for the attainment of Mokṣa but are incompetent",
+      "stem": "If a person is eligible for Mokṣa but lacks the competence to study the Vedas, how does the Mahābhārata specifically assist them?",
+      "options": [
+        "By providing a list of rigorous vratas that they must practice",
+        "By illustrating how Dharma operates through multifaceted life experiences",
+        "By replacing the need for Dharma with simple stories of non-humans",
+        "By teaching them how to edit the Vedas as Kṛṣṇa Dvaipāyana did"
+      ],
+      "answer": "By illustrating how Dharma operates through multifaceted life experiences",
+      "explanation": "The text explains that the Mahābhārata helps those who are eligible but incompetent by using simple language and multifaceted life experiences to illustrate how Dharma operates in numerous contexts (p. 38).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q36",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Niṣkāma Karma: the essence of Dharma",
+      "book_page": 39,
+      "source_quote": "The human body is dynamic. Anything dynamic must undertake some action as well as undergo some reactions.",
+      "stem": "What logical conclusion does the author draw from the fact that the human body is dynamic?",
+      "options": [
+        "That one must avoid all reactions to maintain Dharma",
+        "That total inaction is impossible and inconceivable",
+        "That the human body is the primary source of karmic elements",
+        "That the human body is not suited for Niṣkāma Karma"
+      ],
+      "answer": "That total inaction is impossible and inconceivable",
+      "explanation": "Because the human body is dynamic and must undergo actions and reactions, the text argues that total inaction is logically inconceivable (p. 39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q37",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Niṣkāma Karma: the essence of Dharma",
+      "book_page": 39,
+      "source_quote": "One must be responsible for their actions / dormancy and cannot blame any external force for its results.",
+      "stem": "According to the text, what is required of an individual when performing actions?",
+      "options": [
+        "They must rely on external forces to determine the results",
+        "They must ensure their actions are confined to the Bhagavadgītā's teachings",
+        "They must avoid all actions to prevent negative karmic reactions",
+        "They must control their sense organs and manas while weighing pros and cons"
+      ],
+      "answer": "They must control their sense organs and manas while weighing pros and cons",
+      "explanation": "The text emphasizes that one must take responsibility for their actions, think about pros and cons, and maintain control over their sense organs and manas (p. 39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q38",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 37,
+      "source_quote": "No matter how you change the order of the words, the meaning of the statement remains unchanged.",
+      "stem": "Which of the following is an example of a 'statement of truth' (Jñāna Vākya) mentioned in the text?",
+      "options": [
+        "The statement 'tat tvam asi'",
+        "The rules for rigorous vratas",
+        "The description of fame and infamy",
+        "The classification of the four Vedas"
+      ],
+      "answer": "The statement 'tat tvam asi'",
+      "explanation": "The text identifies 'tat tvam asi' (and its reverse 'asi tat tvam') as a statement of truth because its meaning remains unchanged regardless of the word order, similar to a mathematical equation (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q39",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Niṣkāma Karma: the essence of Dharma",
+      "book_page": 38,
+      "source_quote": "Vyāsa says that the essence of Dharma is Niṣkāma Karma which is the central topic explained in every anecdote of Mahābhārata.",
+      "stem": "What is the primary misconception regarding Niṣkāma Karma mentioned by the author?",
+      "options": [
+        "That it is only applicable to non-human beings",
+        "That it is the essence of Dharma in every anecdote",
+        "That it requires the total abandonment of all social duties",
+        "That it is a confined term elaborated only in the Bhagavadgītā"
+      ],
+      "answer": "That it is a confined term elaborated only in the Bhagavadgītā",
+      "explanation": "The text notes that the 'presumed intelligentsia' wrongly assumes Niṣkāma Karma is only discussed in the Bhagavadgītā, whereas it is actually found everywhere in the universe and in every anecdote of the Mahābhārata (p. 38-39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q40",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "What an Itihāsa conveys",
+      "book_page": 35,
+      "source_quote": "All the aphorisms expressed by the great Ṛṣis based on their experiences have been combined, classified, and edited by the great sage named Kṛṣṇa Dvaipāyana.",
+      "stem": "Why did Kṛṣṇa Dvaipāyana come to be known as 'Veda Vyāsa'?",
+      "options": [
+        "Because he established the rules for eligibility and competence",
+        "Because he authored the Upaniṣads from scratch",
+        "Because he combined, classified, and edited the Vedas",
+        "Because he was the first Ṛṣi to experience the truth"
+      ],
+      "answer": "Because he combined, classified, and edited the Vedas",
+      "explanation": "The text states that Kṛṣṇa Dvaipāyana is known as the editor of the Vedas (Veda Vyāsa) because he was responsible for combining, classifying, and editing the aphorisms expressed by the Ṛṣis (p. 35).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q41",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "Brahma Sūtra is a text on the Vedanta system. It is derived from Vedas by taking statements of truth and placing them in a systematic order.",
+      "stem": "How is the Brahma Sūtra constructed according to the text?",
+      "options": [
+        "By arranging statements of truth from the Vedas in a systematic order",
+        "By recording the life stories of various characters",
+        "By translating the Bhagavadgītā into simple words",
+        "By compiling all Praśasti Vākyas into a single volume"
+      ],
+      "answer": "By arranging statements of truth from the Vedas in a systematic order",
+      "explanation": "The text defines the Brahma Sūtra as a Vedānta text derived by taking the statements of truth (Jñāna Vākyas) and organizing them systematically (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q42",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Eligibility vs competence",
+      "book_page": 37,
+      "source_quote": "For instance, those who pass a degree course are eligible to become civil servants. But they are not all competent to become civil servants.",
+      "stem": "What analogy does the author use to distinguish between 'eligibility' and 'competence'?",
+      "options": [
+        "The difference between reading the Vedas and writing them",
+        "The difference between human beings and non-human beings",
+        "The difference between heaven and the earth",
+        "The difference between passing a degree and being a competent civil servant"
+      ],
+      "answer": "The difference between passing a degree and being a competent civil servant",
+      "explanation": "The text uses the civil service analogy to explain that while many may meet the eligibility criteria for a role, they may not possess the necessary competence to perform it (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q43",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Niṣkāma Karma: the essence of Dharma",
+      "book_page": 39,
+      "source_quote": "A person's act of serving others by controlling his sense organs and mind is called Niṣkāma Karma.",
+      "stem": "Which of the following is a core component of Niṣkāma Karma as defined in the text?",
+      "options": [
+        "The act of serving others while controlling the sense organs and mind",
+        "The reliance on external forces to achieve results",
+        "The total avoidance of all karmic reactions",
+        "The focus on fame and infamy to guide one's actions"
+      ],
+      "answer": "The act of serving others while controlling the sense organs and mind",
+      "explanation": "The text defines Niṣkāma Karma as the performance of karma without karmic elements, specifically involving the service of others while maintaining control over the mind (manas) and sense organs (p. 38-39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q44",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "Each Veda has been classified into four texts - Saṃhitā, Āraṇyaka, Brāhmaṇa, and Upaniṣads.",
+      "stem": "Into which four texts is each Veda classified?",
+      "options": [
+        "Mantra, Dṛṣṭākkal, Karma, and Dharma",
+        "Veda, Itihāsa, Gītā, and Brahma Sūtra",
+        "Saṃhitā, Āraṇyaka, Brāhmaṇa, and Upaniṣads",
+        "Praśasti, Vidhi, Jñāna, and Sūtra"
+      ],
+      "answer": "Saṃhitā, Āraṇyaka, Brāhmaṇa, and Upaniṣads",
+      "explanation": "The text explicitly lists these four categories as the classification for each Veda (p. 36).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q45",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Eligibility vs competence",
+      "book_page": 38,
+      "source_quote": "Human beings may fail to practice rigorous vratas and training systematically envisaged by the Ṛṣis for this purpose.",
+      "stem": "Why are many humans considered 'incompetent' to learn the Vedas?",
+      "options": [
+        "Because they focus too much on Niṣkāma Karma",
+        "Because they cannot practice the rigorous vratas and systematic training required",
+        "Because they are not eligible for Mokṣa",
+        "Because they do not have access to the Brahma Sūtra"
+      ],
+      "answer": "Because they cannot practice the rigorous vratas and systematic training required",
+      "explanation": "The text explains that Vedic study requires strict rules, vratas, and training, which many humans fail to practice, rendering them incompetent for that specific path (p. 38).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q46",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 5,
+      "section": "Niṣkāma Karma: the essence of Dharma",
+      "book_page": 39,
+      "source_quote": "While undertaking actions, one must keep in mind that it should be beneficial to everyone.",
+      "stem": "In the context of Niṣkāma Karma, what is the required mindset when performing actions?",
+      "options": [
+        "One must prioritize their own fame to ensure the action is recognized",
+        "One must act with the benefit of everyone in mind",
+        "One must avoid all actions to ensure they do not harm anyone",
+        "One must act according to their personal likes and dislikes"
+      ],
+      "answer": "One must act with the benefit of everyone in mind",
+      "explanation": "The text states that while undertaking actions, one must ensure they are beneficial to everyone, as social beings must commit to Niṣkāma Karma (p. 39).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q47",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "From Veda to Gītā",
+      "book_page": 37,
+      "source_quote": "That’s why Vyāsa called Mahābhārata the fifth Veda.",
+      "stem": "Why did Vyāsa refer to the Mahābhārata as the 'fifth Veda'?",
+      "options": [
+        "Because it replaces the need for the Brahma Sūtra",
+        "Because it is the only text that contains Praśasti Vākyas",
+        "Because it is the sourcebook for the Upaniṣads",
+        "Because it contains the technology of the Vedānta system"
+      ],
+      "answer": "Because it contains the technology of the Vedānta system",
+      "explanation": "The text explicitly states that the Mahābhārata is called the fifth Veda because it contains the technology of the Vedānta system (p. 37).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q48",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 4,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "Since it involves the components of fame and infamy, there must be an act of commission and omission based on the likes and dislikes of the concerned person.",
+      "stem": "How does the presence of 'fame and infamy' affect the veracity of a narrative?",
+      "options": [
+        "It makes the narrative a statement of truth by adding context",
+        "It enhances the truth by making it more relatable",
+        "It ensures the narrative is order-independent",
+        "It takes away the veracity because it relies on personal likes and dislikes"
+      ],
+      "answer": "It takes away the veracity because it relies on personal likes and dislikes",
+      "explanation": "The text argues that because fame and infamy depend on personal likes and dislikes, any narrative containing them involves commission and omission, which invalidates its status as a statement of truth (p. 36).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q49",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 3,
+      "section": "Eligibility vs competence",
+      "book_page": 38,
+      "source_quote": "According to the Indian system of thought mentioned in the Vedas, all human and non-human beings are eligible to attain Mokṣa",
+      "stem": "Who is eligible to attain Mokṣa according to the Indian system of thought mentioned in the text?",
+      "options": [
+        "Only human beings who practice rigorous vratas",
+        "All human and non-human beings",
+        "Only those who have reached heaven",
+        "Only those who have mastered the Vedas"
+      ],
+      "answer": "All human and non-human beings",
+      "explanation": "The text explicitly states that all human and non-human beings are eligible to attain Mokṣa, which is the ultimate purpose of every living being (p. 37-38).",
+      "verified": true
+    },
+    {
+      "id": "ch03-q50",
+      "chapter": 3,
+      "domain": "Dharma & Ethics",
+      "difficulty": 2,
+      "section": "Structure of the Veda and types of statements",
+      "book_page": 36,
+      "source_quote": "Since it involves the components of fame and infamy, there must be an act of commission and omission",
+      "stem": "Why does the author classify Saṃhitā statements as Praśasti Vākyas rather than 'statements of truth'?",
+      "options": [
+        "Because they are order-dependent and cannot be rearranged like equations",
+        "Because they are context-dependent and variable in nature",
+        "Because they are written in a complex, archaic form of Sanskrit",
+        "Because they involve personal likes and dislikes, affecting their veracity"
+      ],
+      "answer": "Because they involve personal likes and dislikes, affecting their veracity",
+      "explanation": "The text states that Praśasti Vākyas involve fame and infamy, which rely on the speaker's likes and dislikes, thereby taking away the veracity of the narrative (p. 36). The other options describe different types of statements or incorrect characteristics.",
       "verified": true
     }
   ]

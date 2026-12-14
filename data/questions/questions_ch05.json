@@ -2,8 +2,9 @@
   "chapter": 5,
   "theme": "The Unbroken Legacy",
   "domain": "Culture & Continuity",
+  "important": false,
   "grounded": true,
-  "total_verified": 30,
+  "total_verified": 50,
   "questions": [
     {
       "id": "ch05-q01",
@@ -34,10 +35,10 @@
       "source_quote": "Karaga Festival is celebrated in Karṇātaka annually, in the month of Caitra (March / April), chiefly by the Tigaḷa community.",
       "stem": "In which month is the Karaga festival celebrated in Karnataka?",
       "options": [
-        "Caitra",
-        "Phālguna",
         "Vaiśākha",
-        "Māgha"
+        "Caitra",
+        "Māgha",
+        "Phālguna"
       ],
       "answer": "Caitra",
       "explanation": "The text states the Karaga Festival is celebrated in the month of Caitra (March/April) (p. 54). The other months are not mentioned in relation to this festival.",
@@ -54,9 +55,9 @@
       "stem": "To whom was the idol of Pūrṇatrayīśa believed to have been given by Bhagavān Viṣṇu?",
       "options": [
         "Arjuna",
+        "Yudhiṣṭhira",
         "Bhīma",
-        "Sahadeva",
-        "Yudhiṣṭhira"
+        "Sahadeva"
       ],
       "answer": "Arjuna",
       "explanation": "The text states that the idol of Pūrṇatrayīśa was given to Arjuna by Bhagavān Viṣṇu (p. 56). The other Pāṇḍavas are not associated with this specific event.",
@@ -72,8 +73,8 @@
       "source_quote": "Chhau dance is another old and popular tradition giving continuity to Mahābhārata. It is popular in Bengāl, Bihār and Odiṣā.",
       "stem": "In which states is the Chhau dance tradition popular?",
       "options": [
-        "Assam, Manipur, and Nagaland",
         "Bengāl, Bihār, and Odiṣā",
+        "Assam, Manipur, and Nagaland",
         "Punjab, Haryana, and Delhi",
         "Kerala, Tamil Nādu, and Karnataka"
       ],
@@ -91,8 +92,8 @@
       "source_quote": "Mahābhāratam Kilippāttu by Śrī. Thunchath Ezhuthachan.",
       "stem": "Who is the author of the Malayalam work 'Mahābhāratam Kilippāttu'?",
       "options": [
-        "Niranath Sankara Panicker",
         "Sarala Dās",
+        "Niranath Sankara Panicker",
         "Thunchath Ezhuthachan",
         "Cherusseri"
       ],
@@ -110,10 +111,10 @@
       "source_quote": "Bhagavān granted him this boon by taking the female form of Mohinī and marrying him.",
       "stem": "In the Kuvākam festival story, who takes the form of Mohinī to marry Irāvān?",
       "options": [
-        "Arjuna",
+        "Draupadī",
         "Bhagavān Śrī Kṛṣṇa",
-        "Bhīma",
-        "Draupadī"
+        "Arjuna",
+        "Bhīma"
       ],
       "answer": "Bhagavān Śrī Kṛṣṇa",
       "explanation": "The text explains that Bhagavān Śrī Kṛṣṇa granted Irāvān's boon by taking the female form of Mohinī to marry him before his sacrifice (p. 54). The other characters listed were not involved in this specific act.",
@@ -129,10 +130,10 @@
       "source_quote": "Kalamkāri is a painted or block-printed cotton or silk fabric produced mainly in parts of Āndhra Pradesh and Tamil Nādu.",
       "stem": "Kalamkāri is a type of fabric production primarily found in which two Indian states?",
       "options": [
-        "Kerala and Karnataka",
         "Andhra Pradesh and Tamil Nādu",
         "Bihar and Odisha",
-        "Assam and West Bengal"
+        "Assam and West Bengal",
+        "Kerala and Karnataka"
       ],
       "answer": "Andhra Pradesh and Tamil Nādu",
       "explanation": "The text defines Kalamkāri as a fabric produced mainly in parts of Andhra Pradesh and Tamil Nādu (p. 57). The other states listed are not identified as the primary production centers.",
@@ -148,10 +149,10 @@
       "source_quote": "Bhāravi, a poet of the sixth Century CE, wrote the Mahākāvya ‘Kirātārjunīyam’ based on this context.",
       "stem": "Which Mahākāvya was written by the poet Bhāravi in the sixth Century CE?",
       "options": [
-        "Abhijñānaśākuntalam",
-        "Bālacaritam",
+        "Naiṣadha Cārithaṃ",
         "Kirātārjunīyam",
-        "Naiṣadha Cārithaṃ"
+        "Abhijñānaśākuntalam",
+        "Bālacaritam"
       ],
       "answer": "Kirātārjunīyam",
       "explanation": "The text states that Bhāravi wrote 'Kirātārjunīyam' based on the context of Arjuna worshipping Bhagavān Parameśvara (p. 53). Naiṣadha Cārithaṃ was written by Śrīharṣa, and Abhijñānaśākuntalam by Kālidāsa.",
@@ -167,10 +168,10 @@
       "source_quote": "Karaga Festival is celebrated in Karṇātaka annually, in the month of Caitra (March / April), chiefly by the Tigaḷa community.",
       "stem": "Which community chiefly celebrates the Karaga festival in Karnataka?",
       "options": [
-        "Kachari",
-        "Tigaḷa",
         "Niṣāda",
-        "Yavana"
+        "Yavana",
+        "Tigaḷa",
+        "Kachari"
       ],
       "answer": "Tigaḷa",
       "explanation": "The text identifies the Tigaḷa community as the primary celebrants of the Karaga festival (p. 54). The other groups mentioned are not associated with this specific festival in the text.",
@@ -187,9 +188,9 @@
       "stem": "The Dhungrī Mela is celebrated in Manāli to commemorate the birthday of which character?",
       "options": [
         "Hiḍimbā Devī",
+        "Gaṅgā Devī",
         "Mohinī",
-        "Draupadī",
-        "Gaṅgā Devī"
+        "Draupadī"
       ],
       "answer": "Hiḍimbā Devī",
       "explanation": "The text explicitly states that the Dhungrī Mela is celebrated on the birthday of Hiḍimbā Devī (p. 55). She is described as a Rākṣasī married to Bhīma.",
@@ -205,10 +206,10 @@
       "source_quote": "Bhāravi, a poet of the sixth Century CE, wrote the Mahākāvya ‘Kirātārjunīyam’ based on this context.",
       "stem": "Which specific event from the Vana Parva serves as the basis for Bhāravi’s 'Kirātārjunīyam'?",
       "options": [
-        "The birth of the Pāṇḍavas",
-        "The story of King Nala",
         "Arjuna's worship of Śiva for the Pāśupatāstra",
-        "The exile of the Pāṇḍavas"
+        "The exile of the Pāṇḍavas",
+        "The story of King Nala",
+        "The birth of the Pāṇḍavas"
       ],
       "answer": "Arjuna's worship of Śiva for the Pāśupatāstra",
       "explanation": "The text states that in the Vana Parva, Arjuna worships Bhagavān Parameśvara to attain the Pāśupatāstra, and Bhāravi wrote 'Kirātārjunīyam' based on this context (p. 53). The other options are either unrelated to this specific work or are general events.",
@@ -224,10 +225,10 @@
       "source_quote": "Manāli is perhaps the only place in India where Hiḍimbā is worshipped as a goddess [4]. This festival is also known as Hiḍimbā Devī Mela.",
       "stem": "What is unique about the worship of Hiḍimbā in Manāli?",
       "options": [
-        "She is worshipped as a royal ancestor",
-        "She is worshipped as a warrior queen",
         "She is worshipped as a forest spirit",
-        "She is worshipped as a goddess"
+        "She is worshipped as a goddess",
+        "She is worshipped as a warrior queen",
+        "She is worshipped as a royal ancestor"
       ],
       "answer": "She is worshipped as a goddess",
       "explanation": "The text notes that Manāli is perhaps the only place in India where Hiḍimbā is worshipped as a goddess (p. 55). The other options misrepresent the specific religious status mentioned.",
@@ -243,10 +244,10 @@
       "source_quote": "There is an interesting belief in the Kalamkāri community that the Hanumān flag on the chariot of Arjuna was made in Kalamkāri style.",
       "stem": "What is the belief regarding the Hanumān flag on Arjuna's chariot within the Kalamkāri community?",
       "options": [
-        "It was woven by Draupadī",
-        "It was gifted by Kṛṣṇa",
         "It was made in Kalamkāri style",
-        "It was made of gold"
+        "It was made of gold",
+        "It was gifted by Kṛṣṇa",
+        "It was woven by Draupadī"
       ],
       "answer": "It was made in Kalamkāri style",
       "explanation": "The text mentions the belief that the Hanumān flag on Arjuna's chariot was made in the Kalamkāri style (p. 57). The other options are not mentioned as part of this specific community belief.",
@@ -262,10 +263,10 @@
       "source_quote": "Mahābhārata lists three hundred and sixty-three Janās or jātis on different occasions [12].",
       "stem": "How many Janās or jātis does the Mahābhārata list on different occasions?",
       "options": [
+        "One hundred",
         "Three hundred and sixty-three",
-        "Five hundred",
         "Two hundred and fifty",
-        "One hundred"
+        "Five hundred"
       ],
       "answer": "Three hundred and sixty-three",
       "explanation": "The text explicitly states that the Mahābhārata lists three hundred and sixty-three Janās or jātis (p. 63). The other numbers are not mentioned in this context.",
@@ -282,9 +283,9 @@
       "stem": "The story of King Nala, narrated by Muni Bṛhadaśva to console the Pāṇḍavās, served as the basis for which work?",
       "options": [
         "Pañcarātram",
-        "Abhijñānaśākuntalam",
+        "Naiṣadha Cārithaṃ",
         "Kirātārjunīyam",
-        "Naiṣadha Cārithaṃ"
+        "Abhijñānaśākuntalam"
       ],
       "answer": "Naiṣadha Cārithaṃ",
       "explanation": "The text confirms that Śrīharṣa wrote the Naiṣadha Cārithaṃ based on the story of King Nala (p. 53). Kirātārjunīyam is based on Arjuna's penance, and the other options are not linked to the Nala narrative in this context.",
@@ -300,10 +301,10 @@
       "source_quote": "Devotees are supposed to start their pilgrimage with the Tṛccittāṭṭ Mahāviṣṇu Temple built by Yudhiṣṭhira.",
       "stem": "Which temple is the starting point for the pilgrimage of the Pañca Pāṇḍava temples in Kerala?",
       "options": [
-        "Tṛccittāṭṭ Mahāviṣṇu Temple",
-        "Tṛppuliyūr Mahāviṣṇu Temple",
         "Tṛkoṭittānam Mahāviṣṇu Temple",
-        "Āranmuḷa Pārthasārathy Temple"
+        "Tṛppuliyūr Mahāviṣṇu Temple",
+        "Āranmuḷa Pārthasārathy Temple",
+        "Tṛccittāṭṭ Mahāviṣṇu Temple"
       ],
       "answer": "Tṛccittāṭṭ Mahāviṣṇu Temple",
       "explanation": "The text states that devotees are supposed to start their pilgrimage with the Tṛccittāṭṭ Mahāviṣṇu Temple, which was built by Yudhiṣṭhira (p. 56).",
@@ -319,10 +320,10 @@
       "source_quote": "Almost all the characters in the Itihāsa have faced inner conflicts rather than with others. This has beautifully portrayed the inevitable consequences of one’s own Karma.",
       "stem": "What is the primary focus of the character struggles in the Mahābhārata as described in the text?",
       "options": [
-        "Struggles against divine beings",
-        "Conflicts with external enemies",
+        "Inner conflicts and consequences of Karma",
         "Political disputes over land",
-        "Inner conflicts and consequences of Karma"
+        "Struggles against divine beings",
+        "Conflicts with external enemies"
       ],
       "answer": "Inner conflicts and consequences of Karma",
       "explanation": "The text emphasizes that characters face inner conflicts rather than external ones, which illustrates the consequences of their own Karma (p. 53). While political disputes occur, the text highlights the inner psychological and moral dimension as the primary focus.",
@@ -338,10 +339,10 @@
       "source_quote": "According to folklore, it is believed that Draupadī performed Chaṭha Pūjā during their years in exile.",
       "stem": "Which character is associated with the performance of Chaṭha Pūjā during their exile in folklore?",
       "options": [
+        "Kuntī",
         "Subhadrā",
         "Draupadī",
-        "Gāndhārī",
-        "Kuntī"
+        "Gāndhārī"
       ],
       "answer": "Draupadī",
       "explanation": "The text explicitly links the performance of Chaṭha Pūjā to Draupadī during the years of the Pāṇḍavas' exile (p. 56). The other characters are not mentioned in this context.",
@@ -357,10 +358,10 @@
       "source_quote": "Pāṇḍav Līlā is not an annual fixed affair, it is staged to offset bad omens and seek blessings of the Pāṇḍavās for peace and prosperity.",
       "stem": "What is the primary purpose of staging the Pāṇḍav Līlā in the Garhwal region?",
       "options": [
-        "To teach children the epic",
         "To celebrate a harvest",
         "To commemorate a historical battle",
-        "To offset bad omens and seek blessings"
+        "To offset bad omens and seek blessings",
+        "To teach children the epic"
       ],
       "answer": "To offset bad omens and seek blessings",
       "explanation": "The text explains that Pāṇḍav Līlā is staged to offset bad omens and seek the blessings of the Pāṇḍavas for peace and prosperity (p. 58). It is not an annual fixed affair.",
@@ -376,9 +377,9 @@
       "source_quote": "There is an interesting belief in the Kalamkāri community that the Hanumān flag on the chariot of Arjuna was made in Kalamkāri style.",
       "stem": "What is the belief regarding the Hanumān flag on Arjuna's chariot in the Kalamkāri community?",
       "options": [
+        "It was made of gold",
         "It was made in Kalamkāri style",
         "It was gifted by Kṛṣṇa",
-        "It was made of gold",
         "It was lost in the battle"
       ],
       "answer": "It was made in Kalamkāri style",
@@ -414,9 +415,9 @@
       "source_quote": "Muni Bṛhadaśva narrates the story of King Nala of the Kingdom of Niṣādas, to console the Pāṇḍavās who were wandering in the forest",
       "stem": "Why did Muni Bṛhadaśva narrate the story of King Nala to the Pāṇḍavas?",
       "options": [
-        "To warn them about the Kauravas",
-        "To console them during their forest exile",
         "To explain the importance of the Pāśupatāstra",
+        "To console them during their forest exile",
+        "To warn them about the Kauravas",
         "To teach them about statecraft"
       ],
       "answer": "To console them during their forest exile",
@@ -433,10 +434,10 @@
       "source_quote": "Devotees are supposed to start their pilgrimage with the Tṛccittāṭṭ Mahāviṣṇu Temple built by Yudhiṣṭhira.",
       "stem": "In the pilgrimage of the Pañca Pāṇḍava temples in Kerala, which temple is visited first?",
       "options": [
-        "Tṛppuliyūr Mahāviṣṇu Temple",
         "Āranmuḷa Pārthasārathy Temple",
         "Tṛkoṭittānam Mahāviṣṇu Temple",
-        "Tṛccittāṭṭ Mahāviṣṇu Temple"
+        "Tṛccittāṭṭ Mahāviṣṇu Temple",
+        "Tṛppuliyūr Mahāviṣṇu Temple"
       ],
       "answer": "Tṛccittāṭṭ Mahāviṣṇu Temple",
       "explanation": "The text states that devotees are supposed to start their pilgrimage with the Tṛccittāṭṭ Mahāviṣṇu Temple, which was built by Yudhiṣṭhira (p. 56). The other temples are part of the sequence but are not the starting point.",
@@ -453,9 +454,9 @@
       "stem": "What unique feature characterizes the Chākyār kūthu performance?",
       "options": [
         "It is performed only by women",
+        "It is a silent dance",
         "It includes satire and social criticism",
-        "It is strictly a religious ritual without social commentary",
-        "It is a silent dance"
+        "It is strictly a religious ritual without social commentary"
       ],
       "answer": "It includes satire and social criticism",
       "explanation": "The text highlights that Chākyār kūthu includes satire and social criticism, and that the narrator could even criticize the king (p. 60). The other options are incorrect as they contradict the description of the performance.",
@@ -471,10 +472,10 @@
       "source_quote": "Only then that we turn absolutely speechless, bowing down to the genius of Maharṣi Vyāsa. Only then do we truly appreciate the unbroken legacy of this monumental work in its entirety!",
       "stem": "According to the conclusion of the chapter, what is the ultimate reaction to understanding the depth of the Mahābhārata's impact?",
       "options": [
-        "To bow down to the genius of Maharṣi Vyāsa",
         "To perform the Pāṇḍav Līlā",
         "To build more temples",
-        "To write a new version"
+        "To write a new version",
+        "To bow down to the genius of Maharṣi Vyāsa"
       ],
       "answer": "To bow down to the genius of Maharṣi Vyāsa",
       "explanation": "The text concludes by stating that upon realizing the depth of the impact, one turns speechless and bows down to the genius of Maharṣi Vyāsa (p. 65).",
@@ -490,10 +491,10 @@
       "source_quote": "Bhīṣma Ekādaśī is celebrated by people in the month of Māgha (Jan / Feb), in honour of Bhīṣma Pitāmaha",
       "stem": "In which month is Bhīṣma Ekādaśī celebrated?",
       "options": [
-        "Phālguna",
         "Māgha",
-        "Caitra",
-        "Vaiśākha"
+        "Vaiśākha",
+        "Phālguna",
+        "Caitra"
       ],
       "answer": "Māgha",
       "explanation": "The text specifies that Bhīṣma Ekādaśī is celebrated in the month of Māgha (Jan/Feb) (p. 55). Caitra is associated with the Karaga festival.",
@@ -509,10 +510,10 @@
       "source_quote": "Two of the most prominent centres of Kalamkāri production are Śrīkālahasti, Ciṭṭūr District, and Macilipataṇam, Kṛṣṇa District in Āndhra Pradesh",
       "stem": "Which of the following is a prominent centre of Kalamkāri production?",
       "options": [
-        "Manāli",
-        "Villupuram",
+        "Bengaluru",
         "Śrīkālahasti",
-        "Bengaluru"
+        "Manāli",
+        "Villupuram"
       ],
       "answer": "Śrīkālahasti",
       "explanation": "The text identifies Śrīkālahasti and Macilipataṇam as the two most prominent centres of Kalamkāri production (p. 57). The other locations are associated with different festivals or temples.",
@@ -528,10 +529,10 @@
       "source_quote": "Pāṇḍav Līlā in Garhval region (Uttarākhand) is one such ritualistic performance that celebrates the characters of Mahābhārata.",
       "stem": "In which region is the Pāṇḍav Līlā performed?",
       "options": [
-        "Tamil Nādu",
         "Kerala",
         "Assām",
-        "Garhval"
+        "Garhval",
+        "Tamil Nādu"
       ],
       "answer": "Garhval",
       "explanation": "The text specifies that Pāṇḍav Līlā is a ritualistic performance in the Garhval region of Uttarakhand (p. 58).",
@@ -547,8 +548,8 @@
       "source_quote": "Chhau dance is another old and popular tradition giving continuity to Mahābhārata. It is popular in Bengāl, Bihār and Odiṣā.",
       "stem": "Chhau dance is popular in which of the following states?",
       "options": [
-        "Himāchal Pradesh and Punjab",
         "Kerala and Tamil Nādu",
+        "Himāchal Pradesh and Punjab",
         "Bengāl, Bihār and Odiṣā",
         "Karnataka and Andhra Pradesh"
       ],
@@ -567,12 +568,392 @@
       "stem": "What is a unique characteristic of the Chākyār kūthu performance?",
       "options": [
         "It includes satire and social criticism",
+        "It depicts only the war scenes",
         "It is a martial dance",
-        "It is performed only by women",
-        "It depicts only the war scenes"
+        "It is performed only by women"
       ],
       "answer": "It includes satire and social criticism",
       "explanation": "The text highlights that Chākyār kūthu is known for including satire and social criticism, allowing the narrator to even criticize the king (p. 60).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q31",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Impact of Mahābhārata on Indian Literature",
+      "book_page": 53,
+      "source_quote": "Bhāsa, who wrote seven plays Bālacaritam, Karṇabhāram, Ūrubhaṅgam, Madhyamavyāyogam, Pañcarātram, Dūtakhatotkacham and Dūtavākyam, all based on Mahābhārata.",
+      "stem": "Which of the following plays is explicitly identified as one of the seven works by the poet Bhāsa based on the Mahābhārata?",
+      "options": [
+        "Kirātārjunīyam",
+        "Naiṣadha Cārithaṃ",
+        "Abhijñānaśākuntalam",
+        "Madhyamavyāyogam"
+      ],
+      "answer": "Madhyamavyāyogam",
+      "explanation": "The text explicitly lists Madhyamavyāyogam as one of the seven plays written by Bhāsa (p. 53). Abhijñānaśākuntalam is attributed to Kālidāsa, while Kirātārjunīyam and Naiṣadha Cārithaṃ are Mahākāvyas by Bhāravi and Śrīharṣa respectively.",
+      "verified": true
+    },
+    {
+      "id": "ch05-q32",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Impact of Mahābhārata on Indian Literature",
+      "book_page": 53,
+      "source_quote": "Muni Bṛhadaśva narrates the story of King Nala of the Kingdom of Niṣādas, to console the Pāṇḍavās",
+      "stem": "In the Vana Parva, what was the primary narrative purpose of Muni Bṛhadaśva sharing the story of King Nala with the Pāṇḍavas?",
+      "options": [
+        "To explain the lineage of the Niṣāda kingdom",
+        "To teach them the art of chariot warfare",
+        "To warn them about the dangers of gambling",
+        "To console them during their forest exile"
+      ],
+      "answer": "To console them during their forest exile",
+      "explanation": "The text states that Muni Bṛhadaśva narrated the story of King Nala specifically to console the Pāṇḍavas who were wandering in the forest after losing their kingdom (p. 53).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q33",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 4,
+      "section": "Impact of Mahābhārata on Indian Literature",
+      "book_page": 53,
+      "source_quote": "Almost all the characters in the Itihāsa have faced inner conflicts rather than with others.",
+      "stem": "According to the analysis of character development in the Mahābhārata, what is the primary source of struggle for the epic's figures?",
+      "options": [
+        "External political rivalries between kingdoms",
+        "The inevitable consequences of one’s own Karma",
+        "Struggles against the limitations of their social status",
+        "Conflicts arising from divine intervention"
+      ],
+      "answer": "The inevitable consequences of one’s own Karma",
+      "explanation": "The text notes that characters face inner conflicts rather than external ones, which beautifully portrays the inevitable consequences of one’s own Karma (p. 53).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q34",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Festivals",
+      "book_page": 54,
+      "source_quote": "Karaga Festival is celebrated in Karṇātaka annually, in the month of Caitra (March / April), chiefly by the Tigaḷa community.",
+      "stem": "The Tigaḷa community, who celebrate the Karaga festival, identify themselves as the descendants of which Mahābhārata character?",
+      "options": [
+        "Draupadī",
+        "Kuntī",
+        "Subhadrā",
+        "Gāndhārī"
+      ],
+      "answer": "Draupadī",
+      "explanation": "The text explicitly states that the Tigaḷa community, who celebrate the Karaga festival in Karnataka, consider themselves descendants of Draupadī (p. 54).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q35",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Festivals",
+      "book_page": 54,
+      "source_quote": "Bhagavān granted him this boon by taking the female form of Mohinī and marrying him.",
+      "stem": "In the context of the Kuvākam festival, why did Bhagavān Śrī Kṛṣṇa assume the form of Mohinī?",
+      "options": [
+        "To provide a moral lesson on the nature of illusion",
+        "To fulfill Irāvān’s wish to marry before his self-sacrifice",
+        "To deceive the Kauravas during the battlefield negotiations",
+        "To test the devotion of the Pāṇḍavas"
+      ],
+      "answer": "To fulfill Irāvān’s wish to marry before his self-sacrifice",
+      "explanation": "The text explains that Irāvān wanted to get married before his death, and Kṛṣṇa granted this boon by taking the form of Mohinī to marry him (p. 54).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q36",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Festivals",
+      "book_page": 55,
+      "source_quote": "Manāli is perhaps the only place in India where Hiḍimbā is worshipped as a goddess",
+      "stem": "Which location is highlighted as the unique site where Hiḍimbā is worshipped as a goddess, with a temple containing a cave shrine?",
+      "options": [
+        "Véláchérī, Tamil Nādu",
+        "Narkātārī, Haryānā",
+        "Tṛppūṇittura, Kerala",
+        "Manāli, Himāchal Pradesh"
+      ],
+      "answer": "Manāli, Himāchal Pradesh",
+      "explanation": "The text identifies Manāli as the place where Hiḍimbā is worshipped as a goddess and mentions the temple sanctum is a cave shrine believed to have her foot imprints (p. 55).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q37",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Temples Associated with Mahābhārata",
+      "book_page": 56,
+      "source_quote": "It is believed that the Vigraha (idol) of Pūrṇatrayīśa was given to Arjuna by Bhagavān Viṣṇu",
+      "stem": "According to the belief associated with the Śrī Pūrṇatrayīśa Temple in Tṛppūṇittura, who originally received the idol from Bhagavān Viṣṇu?",
+      "options": [
+        "Sahadeva",
+        "Bhīma",
+        "Arjuna",
+        "Yudhiṣṭhira"
+      ],
+      "answer": "Arjuna",
+      "explanation": "The text notes that it is believed the Vigraha of Pūrṇatrayīśa was given to Arjuna by Bhagavān Viṣṇu (p. 56).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q38",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Ancient Indian Hand Painting",
+      "book_page": 57,
+      "source_quote": "Two of the most prominent centres of Kalamkāri production are Śrīkālahasti, Ciṭṭūr District, and Macilipataṇam, Kṛṣṇa District in Āndhra Pradesh",
+      "stem": "Which two districts in Andhra Pradesh are identified as the prominent centres for Kalamkāri production?",
+      "options": [
+        "Ciṭṭūr and Kṛṣṇa",
+        "Kurnool and Anantapur",
+        "Guntūr and Nellore",
+        "Viśākhapaṭṇam and Prakāśam"
+      ],
+      "answer": "Ciṭṭūr and Kṛṣṇa",
+      "explanation": "The text identifies Śrīkālahasti in Ciṭṭūr District and Macilipataṇam in Kṛṣṇa District as the two most prominent centres of Kalamkāri production (p. 57).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q39",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 4,
+      "section": "Performing Arts",
+      "book_page": 58,
+      "source_quote": "Pāṇḍav līlā is not an annual fixed affair, it is staged to offset bad omens and seek blessings of the Pāṇḍavās",
+      "stem": "What is the primary ritualistic motivation for staging the Pāṇḍav Līlā in the Garhwal region?",
+      "options": [
+        "To provide a platform for political debate",
+        "To celebrate the harvest season annually",
+        "To commemorate the birth of local kings",
+        "To offset bad omens and seek blessings for peace and prosperity"
+      ],
+      "answer": "To offset bad omens and seek blessings for peace and prosperity",
+      "explanation": "The text clarifies that Pāṇḍav Līlā is not a fixed annual affair but is staged to offset bad omens and seek the blessings of the Pāṇḍavās (p. 58).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q40",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Performing Arts",
+      "book_page": 60,
+      "source_quote": "Chākyār kūthu is a performance that includes satire and social criticism. In the olden days, Chākyār (narrator) could even criticise the king",
+      "stem": "What unique characteristic distinguishes the Chākyār kūthu performance from other traditional art forms?",
+      "options": [
+        "It is performed only in the month of Māgha",
+        "It includes satire and allows the narrator to criticize the king",
+        "It focuses solely on martial arts and sword fighting",
+        "It is performed exclusively by female dancers"
+      ],
+      "answer": "It includes satire and allows the narrator to criticize the king",
+      "explanation": "The text highlights that Chākyār kūthu includes satire and social criticism, noting that the narrator could even criticize the king in the olden days (p. 60).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q41",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Performing Arts",
+      "book_page": 61,
+      "source_quote": "Chhau is taught to male dancers from families of traditional artists or from local communities. The dance is performed at night",
+      "stem": "Which musical instruments are specifically mentioned as accompanying the Chhau dance tradition?",
+      "options": [
+        "Tabla and Sitar",
+        "Mṛdaṅgam and Veena",
+        "Flute and Mridangam",
+        "Mohurī and Shehnāi"
+      ],
+      "answer": "Mohurī and Shehnāi",
+      "explanation": "The text states that Chhau dance is performed to traditional and folk melodies played on the reed pipes mohurī and shehnāi (p. 61).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q42",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Performing Arts",
+      "book_page": 61,
+      "source_quote": "Vēlakali is a martial dance, in which the dancers hold a sword and a shield in their hands. It depicts a fight sequence",
+      "stem": "What specific narrative does the martial dance Vēlakali depict?",
+      "options": [
+        "The marriage of Arjuna and Subhadrā",
+        "The birth of the Pāṇḍavas",
+        "The exile of the Pāṇḍavas in the forest",
+        "The fight sequence between the Pāṇḍavās and the Kauravās"
+      ],
+      "answer": "The fight sequence between the Pāṇḍavās and the Kauravās",
+      "explanation": "The text describes Vēlakali as a martial dance that depicts a fight sequence between the Pāṇḍavās and the Kauravās (p. 61).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q43",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Anthropological information in Mahābhārata",
+      "book_page": 63,
+      "source_quote": "Mahābhārata lists three hundred and sixty-three Janās or jātis on different occasions",
+      "stem": "According to the anthropological data within the Mahābhārata, how many Janās or jātis are listed?",
+      "options": [
+        "Four hundred and twenty",
+        "One hundred and eight",
+        "Two hundred and fifty",
+        "Three hundred and sixty-three"
+      ],
+      "answer": "Three hundred and sixty-three",
+      "explanation": "The text explicitly states that the Mahābhārata lists three hundred and sixty-three Janās or jātis on different occasions (p. 63).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q44",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 4,
+      "section": "Anthropological information in Mahābhārata",
+      "book_page": 63,
+      "source_quote": "The two terms, jana and jāti (from the root 'ja', meaning born or descended from), are broadly interchangeable",
+      "stem": "What is the primary distinction between the terms 'jana' and 'jāti' as defined in the text?",
+      "options": [
+        "Jana refers to a people forming a state, while jāti connotes a community or segment of a jana",
+        "Jana refers to the northern tribes, while jāti refers to the southern tribes",
+        "Jana is a Sanskrit term, while jāti is a regional dialect term",
+        "Jana refers to a community, while jāti refers to a kingdom"
+      ],
+      "answer": "Jana refers to a people forming a state, while jāti connotes a community or segment of a jana",
+      "explanation": "The text clarifies that while both terms share the root 'ja', jana refers to a people forming a state, whereas jāti connotes a community or segment of a jana (p. 63).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q45",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Anthropological information in Mahābhārata",
+      "book_page": 63,
+      "source_quote": "Kirātās correspond to the Indo-Mongoloids of the Northeast. There is a tradition that identifies Ghaṭotkaca with the Kacārī kingdom in Assām",
+      "stem": "Which Mahābhārata character is traditionally identified with the Kacārī kingdom in Assam?",
+      "options": [
+        "Karṇa",
+        "Bhīma",
+        "Arjuna",
+        "Ghaṭotkaca"
+      ],
+      "answer": "Ghaṭotkaca",
+      "explanation": "The text mentions a tradition that identifies Ghaṭotkaca with the Kacārī kingdom in Assam (p. 63).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q46",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Influence in Architecture",
+      "book_page": 64,
+      "source_quote": "From the majestic Mahābhārata carvings at Hoyeśałeśwara Temple, Karnātaka and the epitome of architectural perfection 'Arjuna's Penance' at Mahābalipuram, Tamil Nādu",
+      "stem": "Which temple is cited as containing majestic Mahābhārata carvings in Karnataka?",
+      "options": [
+        "Kailāśa Temple",
+        "Daśāvatāra Temple",
+        "Hoyeśałeśwara Temple",
+        "Mallikārjuna Temple"
+      ],
+      "answer": "Hoyeśałeśwara Temple",
+      "explanation": "The text explicitly mentions the majestic Mahābhārata carvings at the Hoyeśałeśwara Temple in Karnataka (p. 64).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q47",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 5,
+      "section": "Influence in Architecture",
+      "book_page": 64,
+      "source_quote": "Ammā might be symbolising the 'rejuvenated Arjuna who fights to re-establish Dharma'. And through this sculpture, Ammā might be requesting us to do the same.",
+      "stem": "In the Kālī temple at Amṛtapurī, what does the sculpture of Arjuna and Kṛṣṇa in a charging chariot symbolize according to the author's interpretation?",
+      "options": [
+        "The final victory of the Pāṇḍavas over the Kauravas",
+        "The rejuvenated Arjuna who fights to re-establish Dharma",
+        "The divine friendship between the devotee and the Lord",
+        "The necessity of renouncing the world to find peace"
+      ],
+      "answer": "The rejuvenated Arjuna who fights to re-establish Dharma",
+      "explanation": "The text suggests that the sculpture represents the rejuvenated Arjuna who fights to re-establish Dharma, and that Ammā might be requesting us to do the same (p. 64).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q48",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Festivals",
+      "book_page": 55,
+      "source_quote": "Bhīṣma Ekādaśī is celebrated by people in the month of Māgha (Jan / Feb), in honour of Bhīṣma Pitāmaha",
+      "stem": "In which month is Bhīṣma Ekādaśī celebrated to honour Bhīṣma Pitāmaha?",
+      "options": [
+        "Māgha",
+        "Caitra",
+        "Vaiśākha",
+        "Phālguna"
+      ],
+      "answer": "Māgha",
+      "explanation": "The text states that Bhīṣma Ekādaśī is celebrated in the month of Māgha (Jan/Feb) (p. 55).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q49",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 3,
+      "section": "Festivals",
+      "book_page": 55,
+      "source_quote": "According to folklore, it is believed that Draupadī performed Chaṭha Pūjā during their years in exile.",
+      "stem": "Which Mahābhārata character is believed by folklore to have performed Chaṭha Pūjā during their exile?",
+      "options": [
+        "Kuntī",
+        "Subhadrā",
+        "Gāndhārī",
+        "Draupadī"
+      ],
+      "answer": "Draupadī",
+      "explanation": "The text notes that according to folklore, it is believed that Draupadī performed Chaṭha Pūjā during their years in exile (p. 55).",
+      "verified": true
+    },
+    {
+      "id": "ch05-q50",
+      "chapter": 5,
+      "domain": "Culture & Continuity",
+      "difficulty": 2,
+      "section": "Temples Associated with Mahābhārata",
+      "book_page": 56,
+      "source_quote": "Pañca Pāṇḍava Temples in Kerala are five temples in the Ceṅṅannūr area. It is believed that each temple was built by one of the Pāṇḍavās.",
+      "stem": "In the Pañca Pāṇḍava temple pilgrimage in Kerala, which Pāṇḍava is associated with the Tṛppuliyūr Mahāviṣṇu Temple?",
+      "options": [
+        "Arjuna",
+        "Nakula",
+        "Bhīma",
+        "Yudhiṣṭhira"
+      ],
+      "answer": "Bhīma",
+      "explanation": "The text lists the Tṛppuliyūr Mahāviṣṇu Temple as being built by Bhīma (p. 56).",
       "verified": true
     }
   ]
