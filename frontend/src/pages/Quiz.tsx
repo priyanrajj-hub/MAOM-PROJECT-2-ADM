@@ -15,6 +15,7 @@ import {
     Loader2,
 } from 'lucide-react';
 import { Question, QuizEngine } from '../lib/QuizEngine';
+import { getChapterMedia } from '../data/chapterMedia';
 import { appendGeneratedQuestions, loadGeneratedQuestions, recordQuizAttempt } from '../lib/storage';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D'];
@@ -289,16 +290,29 @@ export default function Quiz() {
         const pct = engine.getPercentage();
         const grade = pct >= 85 ? 'Mastery Achieved!' : pct >= 70 ? 'Strong Understanding!' : pct >= 50 ? 'Good Progress' : 'Review Recommended';
         const missed = engine.getMissedQuestions();
+        const chapterMedia = getChapterMedia(chNum);
 
         return (
             <div className="max-w-3xl mx-auto space-y-6 mt-8 pb-20 animate-in fade-in zoom-in duration-300">
-                <div className="text-center space-y-4 bg-slate-900 border border-slate-800 rounded-3xl p-8">
-                    <div className={`w-20 h-20 flex items-center justify-center rounded-full mx-auto border-4 ${pct >= 70 ? 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30' : 'bg-amber-500/20 text-amber-400 border-amber-500/30'}`}>
-                        <Activity size={40} />
-                    </div>
-                    <p className="text-xs uppercase tracking-widest text-amber-400 font-bold">
-                        Chapter {chNum}: {chapterTheme}
-                    </p>
+                <div className="relative overflow-hidden text-center space-y-4 bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                    <img
+                        src={chapterMedia.bannerUrl}
+                        alt=""
+                        aria-hidden="true"
+                        className="absolute inset-0 w-full h-full object-cover opacity-15 pointer-events-none"
+                    />
+                    <div className="relative space-y-4">
+                        <img
+                            src={chapterMedia.iconUrl}
+                            alt={`Chapter ${chNum} icon`}
+                            className="w-20 h-20 rounded-2xl mx-auto shadow-2xl"
+                        />
+                        <div className={`w-12 h-12 flex items-center justify-center rounded-full mx-auto border-2 ${pct >= 70 ? 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30' : 'bg-amber-500/20 text-amber-400 border-amber-500/30'}`}>
+                            <Activity size={22} />
+                        </div>
+                        <p className="text-xs uppercase tracking-widest text-amber-400 font-bold">
+                            Chapter {chNum}: {chapterTheme}
+                        </p>
                     <h2 className="text-4xl font-black text-white">{pct}% — {grade}</h2>
                     <p className="text-slate-300">
                         You answered <strong className="text-white">{engine.state.score}</strong> of <strong className="text-white">{engine.state.pool.length}</strong> book-verified questions correctly.
@@ -326,6 +340,7 @@ export default function Quiz() {
                         <Link to={`/lesson/${chNum}`} className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white font-bold rounded-xl transition-all">
                             Review Lesson
                         </Link>
+                    </div>
                     </div>
                 </div>
 
@@ -434,15 +449,22 @@ export default function Quiz() {
                 </div>
             )}
 
-            <div className="space-y-1">
-                <p className="text-xs font-bold uppercase tracking-widest text-amber-400">
-                    Chapter {chNum}: {chapterTheme}
-                </p>
-                <div className="w-full bg-slate-800 rounded-full h-2">
-                    <div
-                        className="bg-gradient-to-r from-indigo-500 to-amber-500 h-2 rounded-full transition-all duration-500"
-                        style={{ width: `${progress}%` }}
-                    />
+            <div className="flex items-center gap-3">
+                <img
+                    src={getChapterMedia(chNum).iconUrl}
+                    alt={`Chapter ${chNum} icon`}
+                    className="w-11 h-11 rounded-xl shadow-lg flex-shrink-0"
+                />
+                <div className="flex-1 space-y-1.5 min-w-0">
+                    <p className="text-xs font-bold uppercase tracking-widest text-amber-400 truncate">
+                        Chapter {chNum}: {chapterTheme}
+                    </p>
+                    <div className="w-full bg-slate-800 rounded-full h-2">
+                        <div
+                            className="bg-gradient-to-r from-indigo-500 to-amber-500 h-2 rounded-full transition-all duration-500"
+                            style={{ width: `${progress}%` }}
+                        />
+                    </div>
                 </div>
             </div>
 

@@ -24,6 +24,7 @@ import {
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import Mindmap from '../components/Mindmap';
+import { getChapterMedia } from '../data/chapterMedia';
 import { loadProgress, setLastChapter, toggleLessonComplete } from '../lib/storage';
 
 export default function Lesson() {
@@ -96,6 +97,8 @@ export default function Lesson() {
         data.exam_practice?.length ? { id: 'sec-practice', label: 'Exam Practice' } : null,
     ].filter(Boolean) as { id: string; label: string }[];
 
+    const media = getChapterMedia(data.chapter || chNum);
+
     return (
         <div className="max-w-4xl mx-auto space-y-10 pb-28">
             {/* Top Navigation */}
@@ -127,35 +130,61 @@ export default function Lesson() {
                 </div>
             </div>
 
-            {/* Chapter Header */}
+            {/* Chapter Header with Real Artwork Hero */}
             <header id="sec-summary" className="space-y-5 border-b border-slate-800 pb-8">
-                <div className="flex flex-wrap items-center gap-2.5">
-                    <div className="bg-amber-500/10 p-2 rounded-xl text-amber-400 border border-amber-500/20">
-                        <BookOpen size={20} />
+                <div className="relative rounded-3xl overflow-hidden border border-amber-500/25 shadow-2xl bg-slate-950">
+                    <img
+                        src={media.bannerUrl}
+                        alt={media.alt}
+                        className="w-full h-56 sm:h-72 object-cover object-center"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#080b14] via-[#080b14]/55 to-transparent" />
+                    <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-7 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                        <div className="flex items-end gap-4">
+                            <img
+                                src={media.iconUrl}
+                                alt={`Chapter ${data.chapter} icon`}
+                                className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl shadow-2xl flex-shrink-0"
+                            />
+                            <div className="space-y-2">
+                                <div className="flex flex-wrap items-center gap-2">
+                                    <span className="text-xs font-bold text-amber-300 border border-amber-400/35 bg-slate-950/75 backdrop-blur px-3 py-0.5 rounded-full tracking-widest uppercase">
+                                        Chapter {data.chapter}
+                                    </span>
+                                    {data.book_page_range && (
+                                        <span className="text-xs font-semibold text-emerald-300 bg-slate-950/75 backdrop-blur border border-emerald-500/30 px-2.5 py-0.5 rounded-full flex items-center gap-1">
+                                            <ShieldCheck size={12} /> Book {data.book_page_range}
+                                        </span>
+                                    )}
+                                    {data.domain && (
+                                        <span className="text-xs font-semibold text-indigo-300 bg-slate-950/75 backdrop-blur border border-indigo-500/30 px-2.5 py-0.5 rounded-full">
+                                            {data.domain}
+                                        </span>
+                                    )}
+                                    {data.estimated_read_minutes && (
+                                        <span className="text-xs text-slate-300 bg-slate-950/70 px-2 py-0.5 rounded-full flex items-center gap-1">
+                                            <Clock size={12} /> ~{data.estimated_read_minutes} min
+                                        </span>
+                                    )}
+                                </div>
+                                <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-white font-cinzel leading-tight drop-shadow-lg">
+                                    {data.theme}
+                                </h1>
+                            </div>
+                        </div>
                     </div>
-                    <span className="text-xs font-bold text-amber-400 border border-amber-400/20 bg-amber-400/5 px-3 py-1 rounded-full tracking-widest uppercase">
-                        Chapter {data.chapter}
-                    </span>
-                    {data.book_page_range && (
-                        <span className="text-xs font-semibold text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full flex items-center gap-1">
-                            <ShieldCheck size={12} /> Book {data.book_page_range}
-                        </span>
-                    )}
-                    {data.domain && (
-                        <span className="text-xs font-semibold text-indigo-300 bg-indigo-500/10 border border-indigo-500/25 px-3 py-1 rounded-full">
-                            {data.domain}
-                        </span>
-                    )}
-                    {data.estimated_read_minutes && (
-                        <span className="text-xs text-slate-400 flex items-center gap-1">
-                            <Clock size={12} /> ~{data.estimated_read_minutes} min
-                        </span>
-                    )}
                 </div>
-
-                <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-white font-cinzel leading-tight">
-                    {data.theme}
-                </h1>
+                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400 -mt-2 px-1">
+                    <span>Artwork: <em className="text-slate-300">{media.title}</em></span>
+                    <a
+                        href={media.sourceUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-amber-300/80 hover:text-amber-300 hover:underline"
+                    >
+                        {media.credit} • {media.license}
+                    </a>
+                </div>
                 <p className="text-slate-300 text-base leading-relaxed">{data.abstract}</p>
 
                 {/* Quick Jump Chips */}

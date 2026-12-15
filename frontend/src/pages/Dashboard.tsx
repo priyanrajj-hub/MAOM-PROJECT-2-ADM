@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import HeroCanvas from '../components/HeroCanvas';
 import chaptersData from '../data/chapters';
+import { getChapterMedia, SITE_MEDIA } from '../data/chapterMedia';
 import { getBestScoreByChapter, loadProgress } from '../lib/storage';
 
 const themeColors = [
@@ -64,26 +65,36 @@ export default function Dashboard() {
     const totalFlashcards = chapters.reduce((acc, c) => acc + c.flashcardCount, 0);
     const resumeCh = progress.lastChapter || 1;
     const featured = chapters[6] || chapters[0]; // Chapter 7: Pratijñā
+    const featuredMedia = getChapterMedia(featured.chapter);
 
     return (
         <div className="space-y-0 -mt-8 animate-in fade-in duration-700">
-            {/* 3D Hero Section */}
-            <section className="relative h-[430px] w-full overflow-hidden rounded-3xl mb-8 shadow-2xl">
-                <HeroCanvas />
-                <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-900/70 to-transparent" />
-                <div className="absolute inset-0 flex flex-col justify-center px-8 sm:px-10 max-w-2xl">
-                    <p className="text-amber-400 font-semibold text-xs sm:text-sm tracking-[0.25em] uppercase mb-3 flex items-center gap-2">
-                        <ShieldCheck size={15} /> Strategic Lessons from Mahābhārata • ADM Platform
+            {/* Real Kurukṣetra Chariot + 3D Sudarshana Chakra Hero */}
+            <section className="relative h-[440px] sm:h-[460px] w-full overflow-hidden rounded-3xl mb-8 shadow-2xl border border-amber-500/20">
+                <img
+                    src={SITE_MEDIA.hero.url}
+                    alt={SITE_MEDIA.hero.alt}
+                    className="absolute inset-0 w-full h-full object-cover object-[center_45%] scale-105 opacity-75"
+                />
+                <div className="absolute inset-0 opacity-65 mix-blend-screen pointer-events-none">
+                    <HeroCanvas />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-r from-[#080b14]/95 via-[#080b14]/80 to-[#080b14]/25" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#080b14]/85 via-transparent to-[#080b14]/30" />
+                <div className="absolute inset-0 flex flex-col justify-center px-6 sm:px-10 max-w-2xl">
+                    <p className="text-amber-300 font-semibold text-xs tracking-[0.14em] uppercase mb-3 flex items-center gap-2">
+                        <ShieldCheck size={15} className="flex-shrink-0" />
+                        <span>Amrita Chennai • Strategic Lessons from Mahābhārata</span>
                     </p>
-                    <h1 className="text-4xl sm:text-5xl font-black text-white leading-tight mb-4">
+                    <h1 className="text-4xl sm:text-5xl font-black text-white leading-tight mb-4 drop-shadow-lg">
                         Master the
                         <br />
-                        <span className="bg-gradient-to-r from-amber-400 to-orange-300 bg-clip-text text-transparent">
+                        <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-orange-300 bg-clip-text text-transparent">
                             Epic of Ages
                         </span>
                     </h1>
-                    <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-7 max-w-lg">
-                        15 book-verified chapters with deep point-by-point explanations, cited Sanskrit ślokas, {totalQuestions} verified MCQs, {totalFlashcards} flashcards, and a zero-hallucination RAG AI tutor + live RAG quiz generator.
+                    <p className="text-slate-200 text-sm sm:text-base leading-relaxed mb-7 max-w-lg drop-shadow">
+                        15 book-verified chapters with authentic classical artwork, deep point-by-point explanations, cited Sanskrit ślokas, {totalQuestions} verified MCQs, {totalFlashcards} flashcards, and a zero-hallucination RAG AI tutor.
                     </p>
                     <div className="flex flex-wrap gap-3">
                         <Link
@@ -95,19 +106,58 @@ export default function Dashboard() {
                         </Link>
                         <Link
                             to={`/book/${resumeCh}`}
-                            className="flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 backdrop-blur text-white font-bold rounded-xl border border-white/20 transition-all"
+                            className="flex items-center gap-2 px-6 py-3 bg-slate-950/60 hover:bg-slate-900/80 backdrop-blur text-white font-bold rounded-xl border border-white/25 transition-all"
                         >
                             <BookOpen size={18} /> Open Flipbook
                         </Link>
                         <Link
                             to={`/quiz/${resumeCh}`}
-                            className="flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 backdrop-blur text-white font-bold rounded-xl border border-white/20 transition-all"
+                            className="flex items-center gap-2 px-6 py-3 bg-slate-950/60 hover:bg-slate-900/80 backdrop-blur text-white font-bold rounded-xl border border-white/25 transition-all"
                         >
                             <Target size={18} /> Take Quiz
                         </Link>
                     </div>
                 </div>
-                <div className="absolute top-1/2 right-16 -translate-y-1/2 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+                <span className="hidden md:block absolute bottom-3 right-4 text-[10px] text-slate-300/80 bg-slate-950/60 backdrop-blur px-2.5 py-1 rounded-full border border-white/10">
+                    {SITE_MEDIA.hero.title} • Kurukṣetra
+                </span>
+            </section>
+
+            {/* Amrita Vishwa Vidyapeetham — Chennai Campus Showcase */}
+            <section className="relative overflow-hidden rounded-3xl border border-white/10 bg-slate-900/90 mb-8 shadow-xl">
+                <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                    <div className="lg:col-span-5 relative min-h-[190px] sm:min-h-[220px] overflow-hidden">
+                        <img
+                            src={SITE_MEDIA.amritaChennai.url}
+                            alt={SITE_MEDIA.amritaChennai.alt}
+                            className="w-full h-full object-cover object-center"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-slate-900/90" />
+                        <span className="absolute bottom-3 left-3 text-[10px] font-bold uppercase tracking-wider text-white bg-slate-950/75 backdrop-blur border border-white/15 px-2.5 py-1 rounded-full">
+                            Vengal, Chennai Campus
+                        </span>
+                    </div>
+                    <div className="lg:col-span-7 p-5 sm:p-6 flex flex-col justify-center gap-3">
+                        <div className="flex flex-wrap items-center gap-3">
+                            <div className="bg-white rounded-lg px-2.5 py-1.5 shadow-sm">
+                                <img
+                                    src={SITE_MEDIA.amritaLogo.url}
+                                    alt={SITE_MEDIA.amritaLogo.alt}
+                                    className="h-6 sm:h-7 w-auto"
+                                />
+                            </div>
+                            <span className="text-[11px] font-bold uppercase tracking-widest text-amber-300 bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 rounded-full">
+                                Amrita Darshanam • ADM
+                            </span>
+                        </div>
+                        <h2 className="text-lg sm:text-xl font-black text-white font-cinzel">
+                            Amrita Vishwa Vidyapeetham, Chennai — Strategic Lessons from Mahābhārata
+                        </h2>
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-2xl">
+                            Built directly around the Amrita textbook covering all 15 chapters (pp. 3–193), complete with scanned flipbook pages, revision notes, teaching decks, classical museum artwork icons for every chapter, and citation-verified assessment tools.
+                        </p>
+                    </div>
+                </div>
             </section>
 
             {/* Live Grounded Curriculum Stats */}
@@ -141,38 +191,50 @@ export default function Dashboard() {
                     </h2>
                 </div>
                 <Link to={`/lesson/${featured.chapter}`} className="block group">
-                    <div className="relative rounded-2xl overflow-hidden border border-amber-500/30 hover:border-amber-500/60 transition-all hover:shadow-xl hover:shadow-amber-500/10">
-                        <div className="absolute inset-0 bg-gradient-to-br from-amber-500/10 via-orange-500/5 to-transparent" />
-                        <div className="relative p-6 sm:p-8 flex items-center justify-between gap-4">
-                            <div className="space-y-3">
-                                <div className="flex flex-wrap items-center gap-2">
-                                    <span className="text-xs font-bold text-amber-400 bg-amber-400/10 border border-amber-400/20 px-3 py-1 rounded-full">
-                                        CHAPTER {featured.chapter}
-                                    </span>
-                                    <span className="text-xs text-slate-300 bg-slate-800/80 px-2.5 py-0.5 rounded-full">
-                                        Book {featured.bookPageRange}
-                                    </span>
-                                    <span className="text-xs text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">
-                                        {featured.domain}
-                                    </span>
-                                </div>
-                                <h3 className="text-2xl sm:text-3xl font-black text-white">{featured.theme}</h3>
-                                <p className="text-slate-300 text-sm max-w-2xl leading-relaxed">{featured.abstract}</p>
-                                <div className="flex flex-wrap items-center gap-4 pt-1 text-xs text-slate-400">
-                                    <span className="flex items-center gap-1">
-                                        <Clock size={12} /> ~{featured.estimatedReadMinutes} min read
-                                    </span>
-                                    <span className="flex items-center gap-1">
-                                        <Layers size={12} /> {featured.sectionCount} deep sections
-                                    </span>
-                                    <span className="flex items-center gap-1">
-                                        <Target size={12} /> {featured.questionCount} verified MCQs
-                                    </span>
+                    <div className="relative rounded-2xl overflow-hidden border border-amber-500/35 hover:border-amber-400/70 transition-all hover:shadow-2xl hover:shadow-amber-500/15 bg-slate-900">
+                        <img
+                            src={featuredMedia.bannerUrl}
+                            alt={featuredMedia.alt}
+                            className="absolute inset-0 w-full h-full object-cover object-[center_28%] opacity-40 group-hover:scale-105 group-hover:opacity-50 transition-all duration-500"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-r from-[#080b14]/95 via-slate-950/85 to-slate-950/35" />
+                        <div className="relative p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                            <div className="flex items-start gap-4 sm:gap-5">
+                                <img
+                                    src={featuredMedia.iconUrl}
+                                    alt={`Chapter ${featured.chapter} icon`}
+                                    className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl shadow-2xl flex-shrink-0 hidden sm:block group-hover:scale-105 transition-transform"
+                                />
+                                <div className="space-y-3">
+                                    <div className="flex flex-wrap items-center gap-2">
+                                        <span className="text-xs font-bold text-amber-300 bg-amber-400/15 border border-amber-400/30 px-3 py-1 rounded-full">
+                                            CHAPTER {featured.chapter}
+                                        </span>
+                                        <span className="text-xs text-slate-200 bg-slate-900/80 border border-white/10 px-2.5 py-0.5 rounded-full">
+                                            Book {featured.bookPageRange}
+                                        </span>
+                                        <span className="text-xs text-emerald-300 bg-emerald-500/15 border border-emerald-500/25 px-2.5 py-0.5 rounded-full">
+                                            {featured.domain}
+                                        </span>
+                                    </div>
+                                    <h3 className="text-2xl sm:text-3xl font-black text-white font-cinzel">{featured.theme}</h3>
+                                    <p className="text-slate-200 text-sm max-w-2xl leading-relaxed">{featured.abstract}</p>
+                                    <div className="flex flex-wrap items-center gap-4 pt-1 text-xs text-slate-300">
+                                        <span className="flex items-center gap-1">
+                                            <Clock size={12} /> ~{featured.estimatedReadMinutes} min read
+                                        </span>
+                                        <span className="flex items-center gap-1">
+                                            <Layers size={12} /> {featured.sectionCount} deep sections
+                                        </span>
+                                        <span className="flex items-center gap-1">
+                                            <Target size={12} /> {featured.questionCount} verified MCQs
+                                        </span>
+                                    </div>
                                 </div>
                             </div>
                             <ChevronRight
                                 size={32}
-                                className="text-amber-400 group-hover:translate-x-2 transition-transform flex-shrink-0"
+                                className="text-amber-400 group-hover:translate-x-2 transition-transform flex-shrink-0 hidden sm:block"
                             />
                         </div>
                     </div>
@@ -218,47 +280,77 @@ export default function Dashboard() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                         {filtered.map(ch => {
                             const gradient = themeColors[(ch.chapter - 1) % themeColors.length];
+                            const media = getChapterMedia(ch.chapter);
                             const isDone = progress.completedLessons.includes(ch.chapter);
                             const best = bestScores[ch.chapter];
                             return (
                                 <div
                                     key={ch.chapter}
-                                    className="group relative bg-slate-900 rounded-2xl border border-slate-800 hover:border-slate-600 transition-all duration-300 overflow-hidden hover:shadow-lg hover:-translate-y-0.5 flex flex-col"
+                                    className="group relative bg-slate-900 rounded-2xl border border-slate-800 hover:border-amber-500/40 transition-all duration-300 overflow-hidden hover:shadow-xl hover:shadow-amber-500/10 hover:-translate-y-0.5 flex flex-col"
                                 >
-                                    <div className={`h-1 w-full bg-gradient-to-r ${gradient}`} />
-                                    <div className="p-5 flex-1 flex flex-col space-y-3">
-                                        <div className="flex items-start justify-between gap-2">
-                                            <div className="flex flex-wrap gap-1.5 items-center">
-                                                <span
-                                                    className={`text-xs font-bold px-2 py-0.5 rounded-md bg-gradient-to-r ${gradient} text-white`}
-                                                >
-                                                    Ch. {ch.chapter}
-                                                </span>
-                                                <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-800 text-slate-300">
-                                                    {ch.bookPageRange}
-                                                </span>
-                                                {ch.important && (
-                                                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 uppercase tracking-wider">
-                                                        Core • {ch.questionCount}Q
+                                    {/* Real Mahabharata Artwork Banner */}
+                                    <Link
+                                        to={`/lesson/${ch.chapter}`}
+                                        title={media.title}
+                                        className="relative h-40 w-full overflow-hidden bg-slate-950 block"
+                                    >
+                                        <img
+                                            src={media.bannerUrl}
+                                            alt={media.alt}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                                        />
+                                        <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent" />
+                                        <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${gradient}`} />
+                                        {best !== undefined && (
+                                            <span
+                                                className={`absolute top-3 right-3 text-[10px] font-bold px-2.5 py-0.5 rounded-full backdrop-blur shadow ${
+                                                    best >= 80
+                                                        ? 'bg-emerald-950/85 text-emerald-300 border border-emerald-500/40'
+                                                        : best >= 60
+                                                        ? 'bg-amber-950/85 text-amber-300 border border-amber-500/40'
+                                                        : 'bg-rose-950/85 text-rose-300 border border-rose-500/40'
+                                                }`}
+                                            >
+                                                Best {best}%
+                                            </span>
+                                        )}
+                                    </Link>
+
+                                    <div className="px-5 pb-5 pt-2 flex-1 flex flex-col space-y-3">
+                                        <div className="flex items-end justify-between gap-2 -mt-9 relative z-10">
+                                            <div className="flex items-end gap-2.5">
+                                                <img
+                                                    src={media.iconUrl}
+                                                    alt={`Chapter ${ch.chapter} icon — ${media.title}`}
+                                                    loading="lazy"
+                                                    className="w-14 h-14 rounded-xl shadow-xl flex-shrink-0 group-hover:scale-105 transition-transform bg-slate-950"
+                                                />
+                                                <div className="flex flex-wrap gap-1.5 items-center pb-0.5">
+                                                    <span
+                                                        className={`text-xs font-bold px-2 py-0.5 rounded-md bg-gradient-to-r ${gradient} text-white shadow`}
+                                                    >
+                                                        Ch. {ch.chapter}
                                                     </span>
-                                                )}
-                                                {isDone && (
-                                                    <span className="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-                                                        <CheckCircle2 size={10} /> Read
+                                                    <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-800 text-slate-300">
+                                                        {ch.bookPageRange}
                                                     </span>
-                                                )}
+                                                </div>
                                             </div>
-                                            {best !== undefined && (
-                                                <span
-                                                    className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                                                        best >= 80
-                                                            ? 'bg-emerald-500/15 text-emerald-300'
-                                                            : best >= 60
-                                                            ? 'bg-amber-500/15 text-amber-300'
-                                                            : 'bg-rose-500/15 text-rose-300'
-                                                    }`}
-                                                >
-                                                    Best {best}%
+                                        </div>
+
+                                        <div className="flex flex-wrap gap-1.5 items-center">
+                                            {ch.important && (
+                                                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 uppercase tracking-wider">
+                                                    Core • {ch.questionCount}Q
+                                                </span>
+                                            )}
+                                            <span className="text-[10px] font-medium px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">
+                                                {ch.domain}
+                                            </span>
+                                            {isDone && (
+                                                <span className="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                                                    <CheckCircle2 size={10} /> Read
                                                 </span>
                                             )}
                                         </div>

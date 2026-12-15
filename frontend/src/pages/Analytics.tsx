@@ -12,6 +12,7 @@ import {
     ArrowRight,
 } from 'lucide-react';
 import chaptersData from '../data/chapters';
+import { getChapterMedia } from '../data/chapterMedia';
 import { clearProgress, computeStreakDays, getBestScoreByChapter, loadProgress } from '../lib/storage';
 
 export default function Analytics() {
@@ -153,8 +154,13 @@ export default function Analytics() {
                                 {stats.weakChapters.map(w => (
                                     <div key={w.chapter} className="p-4 bg-slate-800/50 rounded-xl border border-slate-700/50 space-y-2">
                                         <div className="flex justify-between items-center gap-2">
-                                            <h4 className="font-bold text-slate-200 text-sm">
-                                                Ch {w.chapter}: {w.theme}
+                                            <h4 className="font-bold text-slate-200 text-sm flex items-center gap-2.5">
+                                                <img
+                                                    src={getChapterMedia(w.chapter).iconUrl}
+                                                    alt={`Chapter ${w.chapter} icon`}
+                                                    className="w-7 h-7 rounded-lg flex-shrink-0"
+                                                />
+                                                <span>Ch {w.chapter}: {w.theme}</span>
                                             </h4>
                                             <span className="text-xs font-bold text-rose-400">{w.percent}%</span>
                                         </div>
@@ -193,8 +199,13 @@ export default function Analytics() {
                                 return (
                                     <tr key={a.id}>
                                         <td className="py-3 pr-4 text-white font-medium">
-                                            <Link to={`/quiz/${a.chapter}`} className="hover:text-amber-300">
-                                                Ch {a.chapter}: {chTheme}
+                                            <Link to={`/quiz/${a.chapter}`} className="hover:text-amber-300 inline-flex items-center gap-2.5">
+                                                <img
+                                                    src={getChapterMedia(a.chapter).iconUrl}
+                                                    alt={`Chapter ${a.chapter} icon`}
+                                                    className="w-7 h-7 rounded-lg flex-shrink-0"
+                                                />
+                                                <span>Ch {a.chapter}: {chTheme}</span>
                                             </Link>
                                         </td>
                                         <td className="py-3 pr-4 text-slate-400">{a.domain}</td>

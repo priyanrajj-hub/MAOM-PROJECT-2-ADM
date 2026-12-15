@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Target, CheckCircle2, RefreshCcw, ChevronRight, BrainCircuit, X } from 'lucide-react';
 import flashcardsData from '../data/flashcards.json';
+import { getChapterMedia } from '../data/chapterMedia';
 import { loadProgress, rateFlashcard } from '../lib/storage';
 
 interface Flashcard {
@@ -126,7 +127,14 @@ export default function Review() {
                         <div className="h-1.5 w-full bg-gradient-to-r from-amber-500 to-indigo-500" />
                         <div className="p-8 md:p-12 space-y-8 min-h-[300px] flex flex-col">
                             <div className="flex flex-wrap justify-between items-center gap-2 text-xs font-bold text-slate-400 uppercase tracking-wider">
-                                <span>{currentCard.chapterLabel}</span>
+                                <span className="inline-flex items-center gap-2.5">
+                                    <img
+                                        src={getChapterMedia(currentCard.chapter).iconUrl}
+                                        alt={`Chapter ${currentCard.chapter} icon`}
+                                        className="w-8 h-8 rounded-lg shadow"
+                                    />
+                                    <span>{currentCard.chapterLabel}</span>
+                                </span>
                                 <span className="bg-slate-800 px-3 py-1 rounded-full text-amber-300">
                                     {currentCard.concept}
                                 </span>

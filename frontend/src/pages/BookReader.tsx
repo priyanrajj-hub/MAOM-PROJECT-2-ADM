@@ -21,6 +21,7 @@ import {
     Layers,
 } from 'lucide-react';
 import chaptersData from '../data/chapters';
+import { getChapterMedia } from '../data/chapterMedia';
 
 interface BookPageItem {
     index: number;
@@ -306,6 +307,7 @@ export default function BookReader() {
 
     const currentSlide = slides[slideIdx];
     const animClass = turnDir === 'next' ? 'animate-page-next' : turnDir === 'prev' ? 'animate-page-prev' : '';
+    const chapterMedia = getChapterMedia(chNum);
 
     return (
         <div className="max-w-7xl mx-auto space-y-5 pb-20">
@@ -349,24 +351,38 @@ export default function BookReader() {
             </div>
 
             {/* Header + 4-Mode Switcher */}
-            <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                <div>
-                    <div className="flex flex-wrap items-center gap-2 mb-1">
-                        <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                            Chapter {chNum} Book Reader
-                        </span>
-                        {extras?.pageRange && (
-                            <span className="text-[11px] text-slate-300 bg-slate-800 px-2.5 py-0.5 rounded-full">
-                                {extras.pageRange} • {totalPages} scanned pages
+            <div className="relative overflow-hidden bg-slate-900/90 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <img
+                    src={chapterMedia.bannerUrl}
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 w-full h-full object-cover object-center opacity-15 pointer-events-none"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/80 to-slate-950/90 pointer-events-none" />
+                <div className="relative flex items-center gap-3.5">
+                    <img
+                        src={chapterMedia.iconUrl}
+                        alt={`Chapter ${chNum} icon`}
+                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl shadow-xl flex-shrink-0"
+                    />
+                    <div>
+                        <div className="flex flex-wrap items-center gap-2 mb-1">
+                            <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                                Chapter {chNum} Book Reader
                             </span>
-                        )}
+                            {extras?.pageRange && (
+                                <span className="text-[11px] text-slate-300 bg-slate-800/90 px-2.5 py-0.5 rounded-full">
+                                    {extras.pageRange} • {totalPages} scanned pages
+                                </span>
+                            )}
+                        </div>
+                        <h1 className="text-xl sm:text-2xl font-black text-white font-cinzel">
+                            {extras?.title || chaptersData.chapters[chNum - 1]?.theme}
+                        </h1>
                     </div>
-                    <h1 className="text-xl sm:text-2xl font-black text-white font-cinzel">
-                        {extras?.title || chaptersData.chapters[chNum - 1]?.theme}
-                    </h1>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-1.5 bg-slate-950/80 p-1 rounded-xl border border-slate-800">
+                <div className="relative flex flex-wrap items-center gap-1.5 bg-slate-950/80 p-1 rounded-xl border border-slate-800">
                     {(
                         [
                             { id: 'flipbook', label: 'Flipbook', icon: BookOpen },

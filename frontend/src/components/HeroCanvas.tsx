@@ -5,15 +5,24 @@ export default function HeroCanvas() {
     const mountRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-        const mount = mountRef.current!;
-        const w = mount.clientWidth, h = mount.clientHeight;
+        const mount = mountRef.current;
+        if (!mount) return;
+        const w = mount.clientWidth || 800;
+        const h = mount.clientHeight || 440;
+
+        let renderer: THREE.WebGLRenderer;
+        try {
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        } catch {
+            // Gracefully fall back to the real Kurukṣetra chariot image when WebGL is unavailable.
+            return;
+        }
 
         // Scene
         const scene = new THREE.Scene();
         const camera = new THREE.PerspectiveCamera(60, w / h, 0.1, 1000);
         camera.position.z = 22;
 
-        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
         renderer.setSize(w, h);
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
         mount.appendChild(renderer.domElement);
