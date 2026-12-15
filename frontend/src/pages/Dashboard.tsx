@@ -288,8 +288,8 @@ export default function Dashboard() {
                                         </p>
 
                                         <div className="flex items-center justify-between pt-3 mt-1 border-t border-[#26201a] text-xs">
-                                            <span className="text-[#7f7465]">
-                                                {ch.sectionCount} sections · {ch.questionCount} MCQs
+                                            <span className="text-[#8f8373]">
+                                                ~{ch.estimatedReadMinutes} min · {ch.questionCount} MCQs
                                             </span>
                                             <div className="flex items-center gap-3.5 font-medium">
                                                 <Link
