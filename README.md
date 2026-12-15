@@ -9,6 +9,10 @@ An interactive, **source-grounded** learning platform and reproducible RAG conte
 
 ## Key Capabilities
 
+- **Interactive Chapter Flipbook & Multi-Mode Reader (`/book/:chapterId`)**:
+  - **Flipbook**: 173 clean, deduplicated WebP scanned book pages across Chapters 1–15 with 3D-feel page-turn animations, 2-page spread / 1-page toggle, zoom (`75%–175%`), keyboard & touch-swipe navigation, thumbnail strip, fullscreen mode, and automatic `localStorage` bookmarks.
+  - **Readable Text**: Verbatim chapter text with `Sepia` / `Light` / `Dark` themes, `A-`/`A+` font scaling, ślokas, footnotes, and `"View scanned page →"` links.
+  - **Word Notes & Teaching Slides**: In-app viewer for all 15 `.docx` revision manuscripts (sections + tables) and all 15 `.pptx` teaching decks (with speaker notes and grid view), plus direct `.docx`/`.pptx` downloads.
 - **Book-Verified 15-Chapter Curriculum**: Canonical chapter titles, exact printed book page ranges, 3-part **Detailed Chapter Summaries**, **146 Detailed Chapter Highlights** (with page badges), **91 Actionable Key Takeaways**, learning objectives, character/text spotlights, 89 point-by-point complete sections, Sanskrit ślokas, key facts/numbers, comparison tables, ADM takeaways, glossaries, exam practice Q&As, and Mermaid concept maps.
 - **Verified Zero-Error Quiz Banks (910 MCQs)**: **70 dual-verified MCQs** for the 8 core exam chapters (Ch. 1, 2, 4, 7, 8, 9, 12, 15) and **50 dual-verified MCQs** for the remaining 7 chapters, balanced evenly across difficulties 1–5 and option positions A–D. Every question carries a `book_page` citation, verbatim `source_quote`, and multi-sentence explanation — verified via both programmatic quote-containment checks and an independent LLM fact/ambiguity auditor.
 - **On-Demand AI RAG Quiz Generator (`/api/generate-questions`)**: Generate `+5` or `+10` fresh MCQs on any chapter or topic directly from retrieved book passages. Every generated MCQ must pass verbatim quote-containment verification before reaching the user, and saves to `localStorage`.
@@ -32,6 +36,9 @@ An interactive, **source-grounded** learning platform and reproducible RAG conte
 | `04_build_lessons.py` | Generates in-depth, cited lesson JSONs and flashcards grounded strictly in each chapter's text. |
 | `05_generate_and_verify_mcqs.py` | Generates 30 MCQs/chapter with dual anti-hallucination verification (quote containment + independent LLM audit). |
 | `06_sync_and_audit.py` | Cleanly syncs verified lessons, questions, chapter metadata, and flashcards into `frontend/src/data/`. |
+| `07_expand_mcqs.py` | Expands question banks to `50` MCQs (standard chapters) and `70` MCQs (8 core chapters) = `910` total dual-verified MCQs. |
+| `08_enrich_summaries_takeaways.py` | Generates 3-part Detailed Summaries, structured Detailed Highlights, and actionable Key Takeaways across all 15 chapters. |
+| `09_build_flipbook_assets.py` | Converts the 3 clean PDFs into 173 deduplicated, ordered WebP flipbook pages + per-chapter `extras.json` bundles under `frontend/public/book/`. |
 
 ---
 
