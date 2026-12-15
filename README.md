@@ -3,12 +3,16 @@
 [![CI Pipeline](https://github.com/priyanrajj-hub/MAOM-PROJECT-2-ADM/actions/workflows/ci.yml/badge.svg)](https://github.com/priyanrajj-hub/MAOM-PROJECT-2-ADM/actions/workflows/ci.yml)
 [![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-success?logo=vercel&logoColor=white)](https://maom-project-2-adm.vercel.app)
 
-An interactive, **source-grounded** learning platform and reproducible RAG content pipeline built directly from the book ***Strategic Lessons from Mahābhārata*** (Chapters 1–15, book pages 3–193) and companion revision manuscripts.
+An interactive, **source-grounded** learning platform and reproducible RAG content pipeline built directly from ***Strategic Lessons from Mahābhārata*** (**Amrita Vishwa Vidyapeetham, Chennai Campus • Amrita Darshanam**, Chapters 1–15, book pages 3–193) and companion revision manuscripts.
 
 ---
 
 ## Key Capabilities
 
+- **Authentic Epic Artwork, Amrita Chennai Branding & Chapter Icons**:
+  - Real bronze **Kurukṣetra Śrī Kṛṣṇa–Arjuna Chariot** hero backdrop (with graceful WebGL fallback when hardware acceleration is unavailable) and crafted circular app/browser icons (`favicon.png`, `icon-192.png`, `apple-touch-icon.png`).
+  - Official **Amrita Vishwa Vidyapeetham, Chennai Campus (Vengal)** photograph and logo showcase on the Dashboard and footer.
+  - **15 curated public-domain / Creative Commons Mahābhārata banners** (`960×540` WebP) and **15 crafted gold-rimmed chapter icons** (`256×256` WebP) under `frontend/public/images/`, mapped with full source/license attribution in `frontend/src/data/chapterMedia.ts` and displayed across Dashboard, Lesson, Book Reader, Quiz, Review, and Analytics.
 - **Interactive Chapter Flipbook & Multi-Mode Reader (`/book/:chapterId`)**:
   - **Flipbook**: 173 clean, deduplicated WebP scanned book pages across Chapters 1–15 with 3D-feel page-turn animations, 2-page spread / 1-page toggle, zoom (`75%–175%`), keyboard & touch-swipe navigation, thumbnail strip, fullscreen mode, and automatic `localStorage` bookmarks.
   - **Readable Text**: Verbatim chapter text with `Sepia` / `Light` / `Dark` themes, `A-`/`A+` font scaling, ślokas, footnotes, and `"View scanned page →"` links.
@@ -76,6 +80,12 @@ python3 scripts/audit_data.py
 # RAG retrieval, abstention, and citation-validation tests
 node scripts/test_rag.mjs
 ```
+
+---
+
+## Artwork & Image Attribution
+
+All historical paintings, Sanskrit manuscript folios, temple reliefs, and campus imagery are stored locally under `frontend/public/images/` and attributed with license and source links in `frontend/src/data/chapterMedia.ts`, lesson headers, and the collapsible footer credits drawer. Sources include Wikimedia Commons (Public Domain, CC0, CC BY-SA 3.0/4.0, CC BY 4.0) and official Amrita Vishwa Vidyapeetham Chennai campus assets.
 
 ---
 
