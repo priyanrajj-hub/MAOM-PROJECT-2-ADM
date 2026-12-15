@@ -13,6 +13,15 @@ import chaptersData from '../data/chapters';
 import { getChapterMedia, SITE_MEDIA } from '../data/chapterMedia';
 import { getBestScoreByChapter, loadProgress } from '../lib/storage';
 
+const prefetchedChapters = new Set<number>();
+function prefetchLesson(chapter: number) {
+    if (prefetchedChapters.has(chapter)) return;
+    prefetchedChapters.add(chapter);
+    const id = String(chapter).padStart(2, '0');
+    import('./Lesson').catch(() => {});
+    import(`../data/lessons/ch${id}.json`).catch(() => {});
+}
+
 export default function Dashboard() {
     const chapters = chaptersData.chapters;
     const progress = useMemo(() => loadProgress(), []);
@@ -57,6 +66,11 @@ export default function Dashboard() {
                 <img
                     src={SITE_MEDIA.hero.url}
                     alt={SITE_MEDIA.hero.alt}
+                    width={1280}
+                    height={576}
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
                     className="absolute inset-0 w-full h-full object-cover object-[center_42%]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#100e0c]/95 via-[#100e0c]/75 to-[#100e0c]/15" />
@@ -135,13 +149,18 @@ export default function Dashboard() {
                 </div>
                 <Link
                     to={`/lesson/${featured.chapter}`}
+                    onMouseEnter={() => prefetchLesson(featured.chapter)}
+                    onFocus={() => prefetchLesson(featured.chapter)}
                     className="group grid grid-cols-1 md:grid-cols-12 rounded-xl overflow-hidden border border-[#2c251e] hover:border-[#6e5734] bg-[#171310] transition-colors"
                 >
                     <div className="md:col-span-5 relative aspect-[16/10] md:aspect-auto md:min-h-[260px] overflow-hidden bg-[#0e0c0a]">
                         <img
                             src={featuredMedia.bannerUrl}
                             alt={featuredMedia.alt}
-                            className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+                            width={800}
+                            height={450}
+                            decoding="async"
+                            className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-300"
                         />
                     </div>
                     <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center space-y-4">
@@ -226,14 +245,19 @@ export default function Dashboard() {
                                     {/* Single clean full-bleed artwork plate — zero overlapping badges */}
                                     <Link
                                         to={`/lesson/${ch.chapter}`}
+                                        onMouseEnter={() => prefetchLesson(ch.chapter)}
+                                        onFocus={() => prefetchLesson(ch.chapter)}
                                         title={`${media.title} — ${media.credit}`}
                                         className="relative aspect-[16/10] w-full overflow-hidden bg-[#0e0c0a] block border-b border-[#26201a]"
                                     >
                                         <img
                                             src={media.bannerUrl}
                                             alt={media.alt}
+                                            width={800}
+                                            height={450}
                                             loading="lazy"
-                                            className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+                                            decoding="async"
+                                            className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-300"
                                         />
                                     </Link>
 
@@ -302,7 +326,10 @@ export default function Dashboard() {
                     <img
                         src={SITE_MEDIA.amritaChennai.url}
                         alt={SITE_MEDIA.amritaChennai.alt}
+                        width={960}
+                        height={409}
                         loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover object-center"
                     />
                 </div>

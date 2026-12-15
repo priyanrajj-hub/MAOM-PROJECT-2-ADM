@@ -77,11 +77,11 @@ function getCurrentChapterFromPath(pathname: string): number | null {
     return ch >= 1 && ch <= 15 ? ch : null;
 }
 
-export default function Chatbot() {
+export default function Chatbot({ initialOpen = false }: { initialOpen?: boolean } = {}) {
     const location = useLocation();
     const currentChapter = getCurrentChapterFromPath(location.pathname);
 
-    const [isOpen, setIsOpen] = useState(false);
+    const [isOpen, setIsOpen] = useState(initialOpen);
     const [input, setInput] = useState('');
     const [messages, setMessages] = useState<ChatMessage[]>([WELCOME]);
     const [expandedSources, setExpandedSources] = useState<Record<number, boolean>>({});

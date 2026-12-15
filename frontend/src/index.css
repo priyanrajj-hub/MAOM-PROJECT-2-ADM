@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Cinzel:wght@400;600;700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -11,10 +9,6 @@
     --surface: #181411;
     --border-warm: #2c2620;
     --parchment: #ece5d8;
-  }
-
-  * {
-    scroll-behavior: smooth;
   }
 
   body {

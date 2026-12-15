@@ -21,6 +21,15 @@ function readJsonBody(req: any): Promise<any> {
 }
 
 export default defineConfig({
+    build: {
+        rollupOptions: {
+            output: {
+                manualChunks: {
+                    'react-vendor': ['react', 'react-dom', 'react-router-dom'],
+                },
+            },
+        },
+    },
     plugins: [
         react(),
         {

@@ -42,7 +42,7 @@ export default function Lesson() {
         setData(null);
         setError(null);
         setOpenQA({});
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo(0, 0);
 
         const id = String(chNum).padStart(2, '0');
         import(`../data/lessons/ch${id}.json`)
@@ -135,6 +135,10 @@ export default function Lesson() {
                     <img
                         src={media.bannerUrl}
                         alt={media.alt}
+                        width={800}
+                        height={450}
+                        decoding="async"
+                        fetchPriority="high"
                         className="w-full h-60 sm:h-80 object-cover object-center"
                     />
                     <figcaption className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 border-t border-[#26201a] text-[11px] text-[#9b8f7e]">

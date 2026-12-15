@@ -1,14 +1,47 @@
+import { lazy, Suspense, useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, Link, useLocation } from 'react-router-dom';
 import Dashboard from './pages/Dashboard';
-import Lesson from './pages/Lesson';
-import Quiz from './pages/Quiz';
-import Review from './pages/Review';
-import Analytics from './pages/Analytics';
-import BookReader from './pages/BookReader';
-import Chatbot from './components/Chatbot';
-import NotFound from './pages/NotFound';
 import { CHAPTER_MEDIA, SITE_MEDIA } from './data/chapterMedia';
-import { LayoutDashboard, Activity, Clock, BookOpen, ExternalLink } from 'lucide-react';
+import { LayoutDashboard, Activity, Clock, BookOpen, ExternalLink, MessageSquare } from 'lucide-react';
+
+// Route-level code splitting keeps `/` initial JS tiny and fast.
+const Lesson = lazy(() => import('./pages/Lesson'));
+const Quiz = lazy(() => import('./pages/Quiz'));
+const Review = lazy(() => import('./pages/Review'));
+const Analytics = lazy(() => import('./pages/Analytics'));
+const BookReader = lazy(() => import('./pages/BookReader'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+const Chatbot = lazy(() => import('./components/Chatbot'));
+
+function PageFallback() {
+    return (
+        <div className="min-h-[50vh] flex items-center justify-center">
+            <div className="w-7 h-7 border-2 border-[#c89a45] border-t-transparent rounded-full animate-spin" />
+        </div>
+    );
+}
+
+function LazyChatbot() {
+    const [mounted, setMounted] = useState(false);
+    if (!mounted) {
+        return (
+            <button
+                onClick={() => setMounted(true)}
+                onMouseEnter={() => { import('./components/Chatbot'); }}
+                aria-label="Open AI tutor"
+                className="fixed bottom-6 right-6 bg-[#1b1612] hover:bg-[#241d17] text-[#efe5d4] border border-[#c89a45]/60 px-4 py-3 rounded-lg shadow-xl transition-colors z-50 flex items-center gap-2"
+            >
+                <MessageSquare size={16} className="text-[#d4a24c]" />
+                <span className="hidden sm:inline text-xs font-medium tracking-wide">Book Tutor</span>
+            </button>
+        );
+    }
+    return (
+        <Suspense fallback={null}>
+            <Chatbot initialOpen />
+        </Suspense>
+    );
+}
 
 const navLinks = [
     { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
@@ -125,19 +158,21 @@ function App() {
             <div className="min-h-screen bg-[#100e0c] text-[#ece5d8] flex flex-col selection:bg-[#c89a45]/30">
                 <Navigation />
                 <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
-                    <Routes>
-                        <Route path="/" element={<Dashboard />} />
-                        <Route path="/book" element={<Navigate to="/book/1" replace />} />
-                        <Route path="/book/:chapterId" element={<BookReader />} />
-                        <Route path="/lesson/:chapterId" element={<Lesson />} />
-                        <Route path="/quiz/:chapterId" element={<Quiz />} />
-                        <Route path="/review" element={<Review />} />
-                        <Route path="/analytics" element={<Analytics />} />
-                        <Route path="*" element={<NotFound />} />
-                    </Routes>
+                    <Suspense fallback={<PageFallback />}>
+                        <Routes>
+                            <Route path="/" element={<Dashboard />} />
+                            <Route path="/book" element={<Navigate to="/book/1" replace />} />
+                            <Route path="/book/:chapterId" element={<BookReader />} />
+                            <Route path="/lesson/:chapterId" element={<Lesson />} />
+                            <Route path="/quiz/:chapterId" element={<Quiz />} />
+                            <Route path="/review" element={<Review />} />
+                            <Route path="/analytics" element={<Analytics />} />
+                            <Route path="*" element={<NotFound />} />
+                        </Routes>
+                    </Suspense>
                 </main>
                 <SiteFooter />
-                <Chatbot />
+                <LazyChatbot />
             </div>
         </BrowserRouter>
     )
