@@ -106,7 +106,13 @@ export default function Lesson() {
                 >
                     <ArrowLeft size={16} /> Back to Dashboard
                 </Link>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
+                    <Link
+                        to={`/book/${chNum}`}
+                        className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold border border-amber-500/40 bg-amber-500/15 text-amber-300 hover:bg-amber-500/25 transition-all"
+                    >
+                        <BookOpen size={13} /> Open Flipbook & Slides
+                    </Link>
                     <button
                         onClick={handleToggleComplete}
                         className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold border transition-all ${

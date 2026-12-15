@@ -94,6 +94,12 @@ export default function Dashboard() {
                             {progress.lastChapter ? `Resume Chapter ${resumeCh}` : 'Start Chapter 1'}
                         </Link>
                         <Link
+                            to={`/book/${resumeCh}`}
+                            className="flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 backdrop-blur text-white font-bold rounded-xl border border-white/20 transition-all"
+                        >
+                            <BookOpen size={18} /> Open Flipbook
+                        </Link>
+                        <Link
                             to={`/quiz/${resumeCh}`}
                             className="flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 backdrop-blur text-white font-bold rounded-xl border border-white/20 transition-all"
                         >
@@ -268,18 +274,24 @@ export default function Dashboard() {
                                             <span>{ch.estimatedReadMinutes}m</span>
                                         </div>
 
-                                        <div className="flex gap-2 pt-1">
+                                        <div className="flex gap-1.5 pt-1">
+                                            <Link
+                                                to={`/book/${ch.chapter}`}
+                                                className="flex-1 flex items-center justify-center gap-1 py-2 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 rounded-lg text-xs font-semibold transition-colors"
+                                            >
+                                                <BookOpen size={12} /> Book
+                                            </Link>
                                             <Link
                                                 to={`/lesson/${ch.chapter}`}
-                                                className="flex-1 flex items-center justify-center gap-1.5 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded-lg text-xs font-semibold transition-colors"
+                                                className="flex-1 flex items-center justify-center gap-1 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded-lg text-xs font-semibold transition-colors"
                                             >
-                                                <BookOpen size={13} /> Study
+                                                <Layers size={12} /> Study
                                             </Link>
                                             <Link
                                                 to={`/quiz/${ch.chapter}`}
-                                                className={`flex-1 flex items-center justify-center gap-1.5 py-2 bg-gradient-to-r ${gradient} text-white rounded-lg text-xs font-semibold transition-all hover:opacity-90`}
+                                                className={`flex-1 flex items-center justify-center gap-1 py-2 bg-gradient-to-r ${gradient} text-white rounded-lg text-xs font-semibold transition-all hover:opacity-90`}
                                             >
-                                                <Target size={13} /> Quiz
+                                                <Target size={12} /> Quiz
                                             </Link>
                                         </div>
                                     </div>

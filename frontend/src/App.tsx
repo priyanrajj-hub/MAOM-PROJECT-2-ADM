@@ -1,15 +1,17 @@
-import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, Link, useLocation } from 'react-router-dom';
 import Dashboard from './pages/Dashboard';
 import Lesson from './pages/Lesson';
 import Quiz from './pages/Quiz';
 import Review from './pages/Review';
 import Analytics from './pages/Analytics';
+import BookReader from './pages/BookReader';
 import Chatbot from './components/Chatbot';
 import NotFound from './pages/NotFound';
-import { LayoutDashboard, Activity, Clock, BookMarked } from 'lucide-react';
+import { LayoutDashboard, Activity, Clock, BookMarked, BookOpen } from 'lucide-react';
 
 const navLinks = [
     { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
+    { to: '/book/1', icon: BookOpen, label: 'Book Reader' },
     { to: '/review', icon: Clock, label: 'Spaced Review' },
     { to: '/analytics', icon: Activity, label: 'Analytics' },
 ];
@@ -35,7 +37,7 @@ function Navigation() {
 
                     <div className="flex flex-1 justify-end items-center gap-2 overflow-x-auto hide-scrollbar pb-1 sm:pb-0">
                         {navLinks.map(({ to, icon: Icon, label }) => {
-                            const active = location.pathname === to;
+                            const active = to.startsWith('/book') ? location.pathname.startsWith('/book') : location.pathname === to;
                             return (
                                 <Link key={to} to={to} className={`px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1.5 transition-all ${active
                                     ? 'text-white bg-white/10 border border-white/10'
@@ -63,6 +65,8 @@ function App() {
                 <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
                     <Routes>
                         <Route path="/" element={<Dashboard />} />
+                        <Route path="/book" element={<Navigate to="/book/1" replace />} />
+                        <Route path="/book/:chapterId" element={<BookReader />} />
                         <Route path="/lesson/:chapterId" element={<Lesson />} />
                         <Route path="/quiz/:chapterId" element={<Quiz />} />
                         <Route path="/review" element={<Review />} />

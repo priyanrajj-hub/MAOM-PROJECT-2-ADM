@@ -1,0 +1,157 @@
+{
+  "bookTitle": "Strategic Lessons from Mahābhārata",
+  "totalPages": 173,
+  "totalSizeMB": 17.58,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "A Preamble to the Grand Itihāsa",
+      "pageRange": "pp. 3–15",
+      "pageCount": 13,
+      "slideCount": 36,
+      "hasDocx": true,
+      "coverUrl": "/book/ch01/p_001.webp",
+      "extrasUrl": "/book/ch01/extras.json"
+    },
+    {
+      "chapter": 2,
+      "title": "Mahābhārata: A Brief Summary",
+      "pageRange": "pp. 19–32",
+      "pageCount": 15,
+      "slideCount": 37,
+      "hasDocx": true,
+      "coverUrl": "/book/ch02/p_001.webp",
+      "extrasUrl": "/book/ch02/extras.json"
+    },
+    {
+      "chapter": 3,
+      "title": "Mahābhārata: What's and What Nots",
+      "pageRange": "pp. 35–39",
+      "pageCount": 6,
+      "slideCount": 27,
+      "hasDocx": true,
+      "coverUrl": "/book/ch03/p_001.webp",
+      "extrasUrl": "/book/ch03/extras.json"
+    },
+    {
+      "chapter": 4,
+      "title": "Dharmic Insights of a Butcher",
+      "pageRange": "pp. 43–49",
+      "pageCount": 7,
+      "slideCount": 25,
+      "hasDocx": true,
+      "coverUrl": "/book/ch04/p_001.webp",
+      "extrasUrl": "/book/ch04/extras.json"
+    },
+    {
+      "chapter": 5,
+      "title": "The Unbroken Legacy",
+      "pageRange": "pp. 51–66",
+      "pageCount": 17,
+      "slideCount": 35,
+      "hasDocx": true,
+      "coverUrl": "/book/ch05/p_001.webp",
+      "extrasUrl": "/book/ch05/extras.json"
+    },
+    {
+      "chapter": 6,
+      "title": "A Timeless Itihāsa for Timely Needs",
+      "pageRange": "pp. 69–80",
+      "pageCount": 13,
+      "slideCount": 28,
+      "hasDocx": true,
+      "coverUrl": "/book/ch06/p_001.webp",
+      "extrasUrl": "/book/ch06/extras.json"
+    },
+    {
+      "chapter": 7,
+      "title": "Pratijñā",
+      "pageRange": "pp. 83–94",
+      "pageCount": 13,
+      "slideCount": 26,
+      "hasDocx": true,
+      "coverUrl": "/book/ch07/p_001.webp",
+      "extrasUrl": "/book/ch07/extras.json"
+    },
+    {
+      "chapter": 8,
+      "title": "Karṇa: The Maestro Who Went Wide of the Mark",
+      "pageRange": "pp. 97–106",
+      "pageCount": 11,
+      "slideCount": 27,
+      "hasDocx": true,
+      "coverUrl": "/book/ch08/p_001.webp",
+      "extrasUrl": "/book/ch08/extras.json"
+    },
+    {
+      "chapter": 9,
+      "title": "Kingship and Polity Acumen",
+      "pageRange": "pp. 109–120",
+      "pageCount": 13,
+      "slideCount": 29,
+      "hasDocx": true,
+      "coverUrl": "/book/ch09/p_001.webp",
+      "extrasUrl": "/book/ch09/extras.json"
+    },
+    {
+      "chapter": 10,
+      "title": "Mahābhārata in Adages",
+      "pageRange": "pp. 123–134",
+      "pageCount": 13,
+      "slideCount": 27,
+      "hasDocx": true,
+      "coverUrl": "/book/ch10/p_001.webp",
+      "extrasUrl": "/book/ch10/extras.json"
+    },
+    {
+      "chapter": 11,
+      "title": "Popular Regional Tales",
+      "pageRange": "pp. 137–147",
+      "pageCount": 12,
+      "slideCount": 28,
+      "hasDocx": true,
+      "coverUrl": "/book/ch11/p_001.webp",
+      "extrasUrl": "/book/ch11/extras.json"
+    },
+    {
+      "chapter": 12,
+      "title": "Strategical Silhouette of an Extraordinary Peace Mission",
+      "pageRange": "pp. 151–162",
+      "pageCount": 13,
+      "slideCount": 28,
+      "hasDocx": true,
+      "coverUrl": "/book/ch12/p_001.webp",
+      "extrasUrl": "/book/ch12/extras.json"
+    },
+    {
+      "chapter": 13,
+      "title": "Yājñasenī: A Woman from Fire",
+      "pageRange": "pp. 166–172",
+      "pageCount": 8,
+      "slideCount": 26,
+      "hasDocx": true,
+      "coverUrl": "/book/ch13/p_001.webp",
+      "extrasUrl": "/book/ch13/extras.json"
+    },
+    {
+      "chapter": 14,
+      "title": "Death and Deathlessness",
+      "pageRange": "pp. 175–184",
+      "pageCount": 11,
+      "slideCount": 27,
+      "hasDocx": true,
+      "coverUrl": "/book/ch14/p_001.webp",
+      "extrasUrl": "/book/ch14/extras.json"
+    },
+    {
+      "chapter": 15,
+      "title": "The Goal of Life",
+      "pageRange": "pp. 187–193",
+      "pageCount": 8,
+      "slideCount": 27,
+      "hasDocx": true,
+      "coverUrl": "/book/ch15/p_001.webp",
+      "extrasUrl": "/book/ch15/extras.json"
+    }
+  ]
+}

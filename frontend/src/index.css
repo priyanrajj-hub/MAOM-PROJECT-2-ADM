@@ -100,4 +100,43 @@
   .text-gradient-indigo {
     @apply bg-gradient-to-r from-indigo-400 to-cyan-300 bg-clip-text text-transparent;
   }
+
+  /* Realistic flipbook page turn animations */
+  .flipbook-stage {
+    perspective: 2200px;
+  }
+
+  @keyframes pageTurnNext {
+    0% {
+      opacity: 0.72;
+      transform: rotateY(-18deg) scale(0.985);
+      transform-origin: left center;
+    }
+    100% {
+      opacity: 1;
+      transform: rotateY(0deg) scale(1);
+      transform-origin: left center;
+    }
+  }
+
+  @keyframes pageTurnPrev {
+    0% {
+      opacity: 0.72;
+      transform: rotateY(18deg) scale(0.985);
+      transform-origin: right center;
+    }
+    100% {
+      opacity: 1;
+      transform: rotateY(0deg) scale(1);
+      transform-origin: right center;
+    }
+  }
+
+  .animate-page-next {
+    animation: pageTurnNext 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .animate-page-prev {
+    animation: pageTurnPrev 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 }
