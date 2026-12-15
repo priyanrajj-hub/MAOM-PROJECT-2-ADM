@@ -18,7 +18,6 @@ import {
     Compass,
     FileQuestion,
     Clock,
-    ShieldCheck,
     Table as TableIcon,
 } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
@@ -130,62 +129,50 @@ export default function Lesson() {
                 </div>
             </div>
 
-            {/* Chapter Header with Real Artwork Hero */}
-            <header id="sec-summary" className="space-y-5 border-b border-slate-800 pb-8">
-                <div className="relative rounded-3xl overflow-hidden border border-amber-500/25 shadow-2xl bg-slate-950">
+            {/* Chapter Header — Unobstructed Artwork Plate */}
+            <header id="sec-summary" className="space-y-5 border-b border-[#2b241d] pb-8">
+                <figure className="rounded-xl overflow-hidden border border-[#2c251e] bg-[#161310]">
                     <img
                         src={media.bannerUrl}
                         alt={media.alt}
-                        className="w-full h-56 sm:h-72 object-cover object-center"
+                        className="w-full h-60 sm:h-80 object-cover object-center"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#080b14] via-[#080b14]/55 to-transparent" />
-                    <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-7 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-                        <div className="flex items-end gap-4">
-                            <img
-                                src={media.iconUrl}
-                                alt={`Chapter ${data.chapter} icon`}
-                                className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl shadow-2xl flex-shrink-0"
-                            />
-                            <div className="space-y-2">
-                                <div className="flex flex-wrap items-center gap-2">
-                                    <span className="text-xs font-bold text-amber-300 border border-amber-400/35 bg-slate-950/75 backdrop-blur px-3 py-0.5 rounded-full tracking-widest uppercase">
-                                        Chapter {data.chapter}
-                                    </span>
-                                    {data.book_page_range && (
-                                        <span className="text-xs font-semibold text-emerald-300 bg-slate-950/75 backdrop-blur border border-emerald-500/30 px-2.5 py-0.5 rounded-full flex items-center gap-1">
-                                            <ShieldCheck size={12} /> Book {data.book_page_range}
-                                        </span>
-                                    )}
-                                    {data.domain && (
-                                        <span className="text-xs font-semibold text-indigo-300 bg-slate-950/75 backdrop-blur border border-indigo-500/30 px-2.5 py-0.5 rounded-full">
-                                            {data.domain}
-                                        </span>
-                                    )}
-                                    {data.estimated_read_minutes && (
-                                        <span className="text-xs text-slate-300 bg-slate-950/70 px-2 py-0.5 rounded-full flex items-center gap-1">
-                                            <Clock size={12} /> ~{data.estimated_read_minutes} min
-                                        </span>
-                                    )}
-                                </div>
-                                <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-white font-cinzel leading-tight drop-shadow-lg">
-                                    {data.theme}
-                                </h1>
-                            </div>
+                    <figcaption className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 border-t border-[#26201a] text-[11px] text-[#9b8f7e]">
+                        <span><em className="text-[#d6cbb9]">{media.title}</em></span>
+                        <a
+                            href={media.sourceUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="text-[#c89a45] hover:text-[#e3bb72] hover:underline"
+                        >
+                            {media.credit} · {media.license}
+                        </a>
+                    </figcaption>
+                </figure>
+
+                <div className="flex items-start gap-4 pt-1">
+                    <img
+                        src={media.iconUrl}
+                        alt={`Chapter ${data.chapter} plate`}
+                        className="w-14 h-14 sm:w-16 sm:h-16 rounded-lg flex-shrink-0 hidden sm:block"
+                    />
+                    <div className="space-y-2">
+                        <div className="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.14em] text-[#b99352]">
+                            <span>Chapter {data.chapter}</span>
+                            {data.book_page_range && <span className="text-[#9e9281]">· Book {data.book_page_range}</span>}
+                            {data.domain && <span className="text-[#9e9281]">· {data.domain}</span>}
+                            {data.estimated_read_minutes && (
+                                <span className="text-[#9e9281] inline-flex items-center gap-1 normal-case tracking-normal">
+                                    · <Clock size={11} /> ~{data.estimated_read_minutes} min
+                                </span>
+                            )}
                         </div>
+                        <h1 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#f6efe2] font-cinzel leading-tight">
+                            {data.theme}
+                        </h1>
                     </div>
                 </div>
-                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400 -mt-2 px-1">
-                    <span>Artwork: <em className="text-slate-300">{media.title}</em></span>
-                    <a
-                        href={media.sourceUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-amber-300/80 hover:text-amber-300 hover:underline"
-                    >
-                        {media.credit} • {media.license}
-                    </a>
-                </div>
-                <p className="text-slate-300 text-base leading-relaxed">{data.abstract}</p>
+                <p className="text-[#c9beac] text-base leading-relaxed">{data.abstract}</p>
 
                 {/* Quick Jump Chips */}
                 <div className="flex flex-wrap gap-1.5 pt-2">
@@ -193,7 +180,7 @@ export default function Lesson() {
                         <a
                             key={chip.id}
                             href={`#${chip.id}`}
-                            className="text-xs font-medium px-3 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors"
+                            className="text-xs font-medium px-3 py-1 rounded-md bg-[#191511] hover:bg-[#241e18] text-[#bfb4a2] hover:text-[#f3ece0] border border-[#2c251e] transition-colors"
                         >
                             {chip.label}
                         </a>
@@ -680,12 +667,12 @@ export default function Lesson() {
             </div>
 
             {/* Sticky CTA */}
-            <div className="fixed bottom-0 left-0 right-0 p-3.5 bg-[#080b14]/95 backdrop-blur-xl border-t border-white/5 flex justify-center z-40">
+            <div className="fixed bottom-0 left-0 right-0 p-3.5 bg-[#100e0c]/95 backdrop-blur-md border-t border-[#2a241d] flex justify-center z-40">
                 <Link
                     to={`/quiz/${chNum}`}
-                    className="flex items-center gap-2 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-900 font-black py-3 px-10 rounded-xl shadow-lg shadow-amber-500/25 transition-all hover:scale-105 active:scale-95"
+                    className="flex items-center gap-2 bg-[#c89a45] hover:bg-[#d6ab5a] text-[#14110e] font-semibold py-2.5 px-8 rounded-md transition-colors"
                 >
-                    <Target size={18} /> Start Chapter {data.chapter} Verified Quiz
+                    <Target size={16} /> Start Chapter {data.chapter} Verified Quiz
                 </Link>
             </div>
         </div>

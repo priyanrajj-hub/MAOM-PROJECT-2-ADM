@@ -4,7 +4,6 @@ import {
     MessageSquare,
     X,
     Send,
-    Sparkles,
     AlertCircle,
     RotateCcw,
     Lightbulb,
@@ -164,28 +163,25 @@ export default function Chatbot() {
             <button
                 onClick={() => setIsOpen(true)}
                 aria-label="Open AI tutor"
-                className="fixed bottom-6 right-6 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white p-4 rounded-full shadow-[0_10px_25px_rgba(79,70,229,0.5)] transition-all hover:scale-110 active:scale-95 z-50 flex items-center gap-2 group"
+                className="fixed bottom-6 right-6 bg-[#1b1612] hover:bg-[#241d17] text-[#efe5d4] border border-[#c89a45]/60 px-4 py-3 rounded-lg shadow-xl transition-colors z-50 flex items-center gap-2"
             >
-                <Sparkles size={22} className="group-hover:rotate-12 transition-transform" />
-                <span className="hidden sm:inline text-xs font-bold pr-1">RAG Tutor</span>
+                <MessageSquare size={16} className="text-[#d4a24c]" />
+                <span className="hidden sm:inline text-xs font-medium tracking-wide">Book Tutor</span>
             </button>
         );
     }
 
     return (
-        <div className="fixed bottom-6 right-6 w-[430px] max-w-[calc(100vw-1.5rem)] h-[610px] max-h-[calc(100vh-3rem)] bg-slate-900 border border-indigo-500/30 rounded-2xl shadow-2xl flex flex-col overflow-hidden z-50">
+        <div className="fixed bottom-6 right-6 w-[430px] max-w-[calc(100vw-1.5rem)] h-[610px] max-h-[calc(100vh-3rem)] bg-[#161310] border border-[#3a3126] rounded-xl shadow-2xl flex flex-col overflow-hidden z-50">
             {/* Header */}
-            <div className="bg-gradient-to-r from-indigo-600 to-purple-700 px-4 py-3 flex justify-between items-center shadow-md">
+            <div className="bg-[#1e1914] border-b border-[#322a22] px-4 py-3 flex justify-between items-center">
                 <div className="flex items-center gap-2.5">
-                    <div className="relative">
-                        <MessageSquare size={18} className="text-white" />
-                        <span className="absolute -bottom-0.5 -right-0.5 w-2 h-2 bg-emerald-400 rounded-full border border-indigo-900" />
-                    </div>
+                    <MessageSquare size={16} className="text-[#d4a24c]" />
                     <div>
-                        <h3 className="text-white font-bold text-sm tracking-wide">Mahābhārata RAG Tutor</h3>
-                        <p className="text-[10px] text-indigo-100 flex items-center gap-1">
-                            <ShieldCheck size={10} /> Book-Grounded • Zero-Hallucination Guard
-                            {currentChapter ? ` • Ch ${currentChapter}` : ''}
+                        <h3 className="text-[#f3ece0] font-semibold text-sm font-cinzel">Mahābhārata RAG Tutor</h3>
+                        <p className="text-[10px] text-[#a69a89] flex items-center gap-1">
+                            <ShieldCheck size={10} className="text-[#c89a45]" /> Cited passages from the book
+                            {currentChapter ? ` · Ch. ${currentChapter}` : ''}
                         </p>
                     </div>
                 </div>
@@ -194,14 +190,14 @@ export default function Chatbot() {
                         onClick={handleReset}
                         title="Reset Chat"
                         aria-label="Reset chat"
-                        className="text-indigo-200 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors"
+                        className="text-[#a69a89] hover:text-[#f3ece0] p-1.5 rounded-md hover:bg-[#2b241d] transition-colors"
                     >
                         <RotateCcw size={15} />
                     </button>
                     <button
                         onClick={() => setIsOpen(false)}
                         aria-label="Close chat"
-                        className="text-indigo-200 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors"
+                        className="text-[#a69a89] hover:text-[#f3ece0] p-1.5 rounded-md hover:bg-[#2b241d] transition-colors"
                     >
                         <X size={17} />
                     </button>
@@ -209,17 +205,17 @@ export default function Chatbot() {
             </div>
 
             {/* Messages */}
-            <div className="flex-1 p-4 overflow-y-auto space-y-4 bg-slate-950/60">
+            <div className="flex-1 p-4 overflow-y-auto space-y-4 bg-[#100e0c]">
                 {messages.map((m, i) => {
                     const hasSources = Boolean(m.citations && m.citations.length > 0);
                     const isExpanded = Boolean(expandedSources[i]);
                     return (
                         <div key={i} className={`flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                             <div
-                                className={`max-w-[90%] rounded-2xl p-3.5 text-sm ${
+                                className={`max-w-[90%] rounded-lg p-3.5 text-sm ${
                                     m.role === 'user'
-                                        ? 'bg-indigo-600 text-white rounded-br-none shadow-md font-medium'
-                                        : 'bg-slate-900 text-slate-100 border border-slate-800 rounded-bl-none shadow-md space-y-2.5'
+                                        ? 'bg-[#c89a45] text-[#14110e] rounded-br-none font-medium'
+                                        : 'bg-[#1a1612] text-[#e8dfd0] border border-[#2c251e] rounded-bl-none space-y-2.5'
                                 }`}
                             >
                                 {m.role === 'model' && m.mode && (
@@ -324,16 +320,16 @@ export default function Chatbot() {
 
             {/* Prompt Suggestions */}
             {messages.length <= 2 && !isLoading && (
-                <div className="px-3 py-2 bg-slate-900/90 border-t border-slate-800/80 flex flex-wrap gap-1.5">
-                    <span className="text-[10px] text-slate-400 flex items-center gap-1 w-full font-medium">
-                        <Lightbulb size={10} className="text-amber-400" />
+                <div className="px-3 py-2 bg-[#161310] border-t border-[#28221c] flex flex-wrap gap-1.5">
+                    <span className="text-[10px] text-[#9b8f7e] flex items-center gap-1 w-full font-medium">
+                        <Lightbulb size={10} className="text-[#c89a45]" />
                         {currentChapter ? `Try asking about Chapter ${currentChapter}:` : 'Suggested questions:'}
                     </span>
                     {suggestedPrompts.map((prompt, pIdx) => (
                         <button
                             key={pIdx}
                             onClick={() => handleSend(prompt)}
-                            className="text-[11px] bg-slate-800 hover:bg-indigo-600/30 text-indigo-200 hover:text-white border border-indigo-500/20 rounded-lg px-2.5 py-1 text-left transition-colors"
+                            className="text-[11px] bg-[#1e1a15] hover:bg-[#2a231b] text-[#d6cbb9] border border-[#342c24] rounded-md px-2.5 py-1 text-left transition-colors"
                         >
                             {prompt}
                         </button>
@@ -342,7 +338,7 @@ export default function Chatbot() {
             )}
 
             {/* Input Bar */}
-            <div className="p-3 bg-slate-900 border-t border-slate-800 flex gap-2">
+            <div className="p-3 bg-[#161310] border-t border-[#2c251e] flex gap-2">
                 <input
                     type="text"
                     value={input}
@@ -355,13 +351,13 @@ export default function Chatbot() {
                     }
                     maxLength={2000}
                     disabled={isLoading}
-                    className="flex-1 bg-slate-800/80 border border-slate-700/80 rounded-xl px-4 py-2 text-white text-sm focus:outline-none focus:border-indigo-500 disabled:opacity-50 transition-colors"
+                    className="flex-1 bg-[#1e1914] border border-[#362e25] rounded-md px-3.5 py-2 text-[#f3ece0] placeholder-[#7f7465] text-sm focus:outline-none focus:border-[#c89a45] disabled:opacity-50 transition-colors"
                 />
                 <button
                     onClick={() => handleSend()}
                     disabled={!input.trim() || isLoading}
                     aria-label="Send message"
-                    className="p-2.5 px-3 bg-indigo-600 hover:bg-indigo-500 disabled:bg-slate-800 text-white rounded-xl transition-all disabled:text-slate-500 disabled:cursor-not-allowed"
+                    className="p-2.5 px-3 bg-[#c89a45] hover:bg-[#d6ab5a] disabled:bg-[#231d18] text-[#14110e] rounded-md transition-colors disabled:text-[#6f6457] disabled:cursor-not-allowed"
                 >
                     <Send size={16} />
                 </button>

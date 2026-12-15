@@ -6,8 +6,11 @@
 
 @layer base {
   :root {
-    --gold: #f59e0b;
-    --indigo: #6366f1;
+    --gold: #c89a45;
+    --ink: #100e0c;
+    --surface: #181411;
+    --border-warm: #2c2620;
+    --parchment: #ece5d8;
   }
 
   * {
@@ -15,7 +18,7 @@
   }
 
   body {
-    @apply bg-[#080b14] text-slate-100 antialiased;
+    @apply bg-[#100e0c] text-[#ece5d8] antialiased;
     font-family: 'Inter', system-ui, sans-serif;
   }
 
@@ -25,21 +28,21 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #0f172a;
+    background: #14110e;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #334155;
+    background: #3a3128;
     border-radius: 3px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #6366f1;
+    background: #c89a45;
   }
 
   /* Sanskrit / heading font */
   .font-cinzel {
-    font-family: 'Cinzel', serif;
+    font-family: 'Cinzel', Georgia, serif;
   }
 }
 

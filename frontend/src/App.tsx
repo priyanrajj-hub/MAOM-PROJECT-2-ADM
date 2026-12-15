@@ -20,35 +20,32 @@ const navLinks = [
 function Navigation() {
     const location = useLocation();
     return (
-        <nav aria-label="Main Navigation" className="border-b border-white/5 sticky top-0 z-50 bg-[#080b14]/85 backdrop-blur-xl">
+        <nav aria-label="Main Navigation" className="border-b border-[#2a241d] sticky top-0 z-50 bg-[#100e0c]/95 backdrop-blur-md">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex h-16 items-center justify-between gap-4">
-                    <Link to="/" className="flex items-center gap-2.5 group flex-shrink-0">
-                        <div className="relative w-10 h-10">
-                            <div className="absolute inset-0 bg-amber-500 rounded-full opacity-25 group-hover:opacity-45 transition-opacity blur-sm" />
-                            <img
-                                src={SITE_MEDIA.appIcon}
-                                alt="Mahābhārata ADM Kurukṣetra Chariot"
-                                className="relative w-10 h-10 rounded-full object-cover shadow-lg ring-1 ring-amber-400/50"
-                            />
-                        </div>
-                        <div>
-                            <span className="text-base font-black tracking-tight text-white font-cinzel">Mahābhārata</span>
-                            <span className="text-[10px] sm:text-xs block text-amber-400 font-semibold tracking-[0.12em] uppercase -mt-0.5">Amrita Chennai • ADM</span>
+                    <Link to="/" className="flex items-center gap-3 group flex-shrink-0">
+                        <img
+                            src={SITE_MEDIA.appIcon}
+                            alt="Kurukṣetra Chariot emblem"
+                            className="w-9 h-9 rounded-full object-cover ring-1 ring-[#c89a45]/60"
+                        />
+                        <div className="leading-tight">
+                            <span className="text-sm sm:text-base font-bold tracking-[0.04em] text-[#f3ece0] font-cinzel block">Mahābhārata</span>
+                            <span className="text-[10px] block text-[#b99352] font-medium tracking-[0.14em] uppercase">Amrita Chennai</span>
                         </div>
                     </Link>
 
-                    <div className="flex flex-1 justify-end items-center gap-2 overflow-x-auto hide-scrollbar pb-1 sm:pb-0">
+                    <div className="flex flex-1 justify-start sm:justify-end items-center gap-1 sm:gap-2 overflow-x-auto hide-scrollbar min-w-0">
                         {navLinks.map(({ to, icon: Icon, label }) => {
                             const active = to.startsWith('/book') ? location.pathname.startsWith('/book') : location.pathname === to;
                             return (
-                                <Link key={to} to={to} className={`px-3.5 sm:px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1.5 whitespace-nowrap transition-all ${active
-                                    ? 'text-white bg-white/10 border border-white/10'
-                                    : 'text-slate-400 hover:text-white hover:bg-white/5'
+                                <Link key={to} to={to} className={`px-3 sm:px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium flex items-center gap-1.5 whitespace-nowrap transition-colors ${active
+                                    ? 'text-[#f3ece0] bg-[#1e1914] border border-[#3a3127]'
+                                    : 'text-[#9e9281] hover:text-[#f3ece0] hover:bg-[#191511]'
                                     }`}
                                     aria-current={active ? 'page' : undefined}
                                 >
-                                    <Icon size={15} />
+                                    <Icon size={14} className={active ? 'text-[#c89a45]' : 'opacity-75'} />
                                     {label}
                                 </Link>
                             );
@@ -63,28 +60,28 @@ function Navigation() {
 function SiteFooter() {
     const mediaList = Object.values(CHAPTER_MEDIA);
     return (
-        <footer className="border-t border-white/5 bg-slate-950/70 mt-12">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-5">
+        <footer className="border-t border-[#26201a] bg-[#0c0a09] mt-16">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 space-y-5">
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-5">
                     <div className="flex items-center gap-4">
                         <a
                             href={SITE_MEDIA.amritaChennai.sourceUrl}
                             target="_blank"
                             rel="noreferrer"
-                            className="bg-white rounded-xl px-3 py-1.5 shadow-sm flex-shrink-0 hover:opacity-95 transition-opacity"
+                            className="bg-[#f7f4ee] rounded-md px-3 py-1.5 flex-shrink-0 hover:opacity-90 transition-opacity"
                         >
                             <img
                                 src={SITE_MEDIA.amritaLogo.url}
                                 alt={SITE_MEDIA.amritaLogo.alt}
-                                className="h-7 w-auto"
+                                className="h-6 w-auto"
                             />
                         </a>
                         <div className="space-y-0.5">
-                            <p className="text-sm font-bold text-white">
-                                Amrita Vishwa Vidyapeetham • Chennai Campus
+                            <p className="text-sm font-semibold text-[#ece5d8]">
+                                Amrita Vishwa Vidyapeetham, Chennai Campus
                             </p>
-                            <p className="text-xs text-slate-400">
-                                Course companion for <em className="text-slate-300">Strategic Lessons from Mahābhārata</em> (Amrita Darshanam • ADM)
+                            <p className="text-xs text-[#9b8f7e]">
+                                Study companion for <em className="text-[#c9beac]">Strategic Lessons from Mahābhārata</em> (Vengal, Tamil Nadu)
                             </p>
                         </div>
                     </div>
@@ -92,26 +89,26 @@ function SiteFooter() {
                         src={SITE_MEDIA.amritaChennai.url}
                         alt={SITE_MEDIA.amritaChennai.alt}
                         loading="lazy"
-                        className="h-14 w-32 rounded-lg object-cover border border-white/10 shadow-md hidden sm:block"
+                        className="h-14 w-36 rounded-md object-cover border border-[#2c251f] hidden sm:block"
                     />
                 </div>
 
-                <details className="text-xs text-slate-400 border border-slate-800/80 rounded-xl bg-slate-900/40 px-4 py-2.5">
-                    <summary className="cursor-pointer font-semibold text-slate-300 hover:text-amber-300 transition-colors select-none">
-                        Authentic Artwork & Image Credits (Public Domain / Creative Commons — Wikimedia Commons & Amrita)
+                <details className="text-xs text-[#9b8f7e] border-t border-[#221d18] pt-4">
+                    <summary className="cursor-pointer font-medium text-[#c5b9a6] hover:text-[#d4a24c] transition-colors select-none">
+                        Image & Artwork Credits — Public Domain / Creative Commons (Wikimedia Commons & Amrita)
                     </summary>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1.5 pt-3 text-[11px] leading-relaxed">
-                        <a href={SITE_MEDIA.hero.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-amber-300 inline-flex items-center gap-1">
+                        <a href={SITE_MEDIA.hero.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-[#d4a24c] inline-flex items-center gap-1">
                             Hero: {SITE_MEDIA.hero.title} ({SITE_MEDIA.hero.license}) <ExternalLink size={10} />
                         </a>
-                        <a href={SITE_MEDIA.amritaChennai.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-amber-300 inline-flex items-center gap-1">
+                        <a href={SITE_MEDIA.amritaChennai.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-[#d4a24c] inline-flex items-center gap-1">
                             Campus: {SITE_MEDIA.amritaChennai.title} <ExternalLink size={10} />
                         </a>
-                        <a href={SITE_MEDIA.amritaLogo.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-amber-300 inline-flex items-center gap-1">
+                        <a href={SITE_MEDIA.amritaLogo.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-[#d4a24c] inline-flex items-center gap-1">
                             Logo: Amrita Vishwa Vidyapeetham ({SITE_MEDIA.amritaLogo.license}) <ExternalLink size={10} />
                         </a>
                         {mediaList.map(m => (
-                            <a key={m.chapter} href={m.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-amber-300 inline-flex items-center gap-1">
+                            <a key={m.chapter} href={m.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-[#d4a24c] inline-flex items-center gap-1">
                                 Ch. {m.chapter}: {m.title} ({m.license}) <ExternalLink size={10} />
                             </a>
                         ))}
@@ -125,7 +122,7 @@ function SiteFooter() {
 function App() {
     return (
         <BrowserRouter>
-            <div className="min-h-screen bg-[#080b14] text-slate-100 flex flex-col selection:bg-indigo-500/30">
+            <div className="min-h-screen bg-[#100e0c] text-[#ece5d8] flex flex-col selection:bg-[#c89a45]/30">
                 <Navigation />
                 <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
                     <Routes>

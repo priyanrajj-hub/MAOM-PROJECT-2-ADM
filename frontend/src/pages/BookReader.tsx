@@ -316,7 +316,7 @@ export default function BookReader() {
                 <div className="flex flex-wrap items-center gap-2">
                     <Link
                         to="/"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white text-xs font-medium"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#171310] border border-[#2c251e] text-[#bfb4a2] hover:text-[#f3ece0] text-xs font-medium"
                     >
                         <ArrowLeft size={14} /> Dashboard
                     </Link>
@@ -324,7 +324,7 @@ export default function BookReader() {
                         aria-label="Select chapter book"
                         value={chNum}
                         onChange={e => navigate(`/book/${e.target.value}${tab !== 'flipbook' ? `?tab=${tab}` : ''}`)}
-                        className="bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-xs font-semibold text-white focus:outline-none focus:border-amber-500 max-w-[290px]"
+                        className="bg-[#171310] border border-[#342c24] rounded-md px-3 py-1.5 text-xs font-medium text-[#ece5d8] focus:outline-none focus:border-[#c89a45] max-w-[290px]"
                     >
                         {chaptersData.chapters.map(c => (
                             <option key={c.chapter} value={c.chapter}>
@@ -337,13 +337,13 @@ export default function BookReader() {
                 <div className="flex flex-wrap items-center gap-2">
                     <Link
                         to={`/lesson/${chNum}`}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600/20 hover:bg-indigo-600/35 border border-indigo-500/30 text-indigo-200 text-xs font-bold"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#1a1612] hover:bg-[#241e18] border border-[#342c24] text-[#d6cbb9] text-xs font-medium"
                     >
                         <Layers size={13} /> Summary & Notes
                     </Link>
                     <Link
                         to={`/quiz/${chNum}`}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-900 text-xs font-bold"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#c89a45] hover:bg-[#d6ab5a] text-[#14110e] text-xs font-semibold"
                     >
                         <Target size={13} /> Chapter {chNum} Quiz
                     </Link>
@@ -351,38 +351,31 @@ export default function BookReader() {
             </div>
 
             {/* Header + 4-Mode Switcher */}
-            <div className="relative overflow-hidden bg-slate-900/90 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                <img
-                    src={chapterMedia.bannerUrl}
-                    alt=""
-                    aria-hidden="true"
-                    className="absolute inset-0 w-full h-full object-cover object-center opacity-15 pointer-events-none"
-                />
-                <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/80 to-slate-950/90 pointer-events-none" />
-                <div className="relative flex items-center gap-3.5">
+            <div className="bg-[#171310] border border-[#2c251e] rounded-xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div className="flex items-center gap-3.5">
                     <img
                         src={chapterMedia.iconUrl}
                         alt={`Chapter ${chNum} icon`}
-                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl shadow-xl flex-shrink-0"
+                        className="w-12 h-12 sm:w-14 sm:h-14 rounded-lg flex-shrink-0"
                     />
                     <div>
-                        <div className="flex flex-wrap items-center gap-2 mb-1">
-                            <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                        <div className="flex flex-wrap items-center gap-2 mb-1 text-[11px] uppercase tracking-[0.12em]">
+                            <span className="text-[#c89a45] font-medium">
                                 Chapter {chNum} Book Reader
                             </span>
                             {extras?.pageRange && (
-                                <span className="text-[11px] text-slate-300 bg-slate-800/90 px-2.5 py-0.5 rounded-full">
-                                    {extras.pageRange} • {totalPages} scanned pages
+                                <span className="text-[#9e9281] normal-case tracking-normal">
+                                    · {extras.pageRange} · {totalPages} scanned pages
                                 </span>
                             )}
                         </div>
-                        <h1 className="text-xl sm:text-2xl font-black text-white font-cinzel">
+                        <h1 className="text-xl sm:text-2xl font-bold text-[#f3ece0] font-cinzel">
                             {extras?.title || chaptersData.chapters[chNum - 1]?.theme}
                         </h1>
                     </div>
                 </div>
 
-                <div className="relative flex flex-wrap items-center gap-1.5 bg-slate-950/80 p-1 rounded-xl border border-slate-800">
+                <div className="flex flex-wrap items-center gap-1 bg-[#100e0c] p-1 rounded-lg border border-[#2c251e]">
                     {(
                         [
                             { id: 'flipbook', label: 'Flipbook', icon: BookOpen },
@@ -397,10 +390,10 @@ export default function BookReader() {
                             <button
                                 key={t.id}
                                 onClick={() => switchTab(t.id)}
-                                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold transition-all ${
+                                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium transition-colors ${
                                     active
-                                        ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-slate-900 shadow-md'
-                                        : 'text-slate-300 hover:text-white hover:bg-slate-800'
+                                        ? 'bg-[#c89a45] text-[#14110e]'
+                                        : 'text-[#bfb4a2] hover:text-[#f3ece0] hover:bg-[#1e1914]'
                                 }`}
                             >
                                 <Icon size={14} />
